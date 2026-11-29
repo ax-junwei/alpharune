@@ -1,0 +1,38 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Blossoming Dreamroot
+3 Command: Attack
+3 Defy
+3 Discipline
+3 Frigid Jewel
+3 Mask of Foresight
+3 Patched Porobot
+3 Sprite Fountain
+3 Stupefy
+3 The Ball
+2 Back Off
+2 Cloth Armor
+2 Jayce, Man of Progress
+2 Thousand-Tailed Watcher
+1 Helm of Suppression
+
+Battlefields:
+1 Ornn's Forge
+1 Veiled Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+3 Disarming Rake
+2 Decree of Focus
+2 Decree of Insight
+2 Not So Fast
+1 Helm of Suppression

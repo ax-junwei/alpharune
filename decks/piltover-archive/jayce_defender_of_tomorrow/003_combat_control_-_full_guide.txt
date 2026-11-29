@@ -1,0 +1,43 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Man of Progress
+
+MainDeck:
+3 Acceleration Gate
+3 Applied Researchers
+3 Dredge Up
+3 Lecturing Yordle
+3 Patched Porobot
+3 Plundering Poro
+3 Rampage
+3 Smoke Screen
+3 Tools of Empire
+2 Kai'Sa, Evolutionary
+2 Punch First
+2 Sabotage
+1 Aspiring Engineer
+1 Bellows Breath
+1 Noxian Demolitionist
+1 Progress Day
+1 Rengar, Trophy Hunter
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Rockfall Path
+1 Zaun Warrens
+1 Veiled Temple
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Decree of Insight
+2 Ruin Runner
+1 Bellows Breath
+1 Challenge
+1 Repulse
+1 Sprite Fountain

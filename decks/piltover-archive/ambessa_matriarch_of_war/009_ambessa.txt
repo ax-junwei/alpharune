@@ -1,0 +1,40 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Ambessa, Respected and Feared
+3 Kayle, Justified
+3 Kinkou Initiate
+3 Legion Marauder
+3 Nidalee, Cat Form
+3 Platewyrm Egg
+3 Profiteer
+2 Challenge
+2 Dragonsoul Sage
+2 Honest Broker
+2 Pit Rookie
+2 Public Execution
+2 Punch First
+2 Sabotage
+1 Corrupted Dragon
+1 Repulse
+1 Unyielding Spirit
+1 Yi, Honed
+
+Battlefields:
+1 Risen Altar
+1 Sunken Temple
+1 Seat of Power
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+2 Gangplank, Naval
+2 Onslaught

@@ -1,0 +1,39 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Hotheaded
+
+MainDeck:
+3 Hextech Gauntlets
+3 Legion Rearguard
+3 Red Brambleback
+3 Seal of Rage
+3 Tactical Retreat
+2 Against the Odds
+2 Cleave
+2 Darius, Trifarian
+2 Piercing Light
+2 Rengar, Pouncing
+2 Sun Disc
+2 Tryndamere, Barbarian
+2 Upstage Comedy
+2 Vayne, Hunter
+2 Vi, Destructive
+2 Void Seeker
+1 Blood Rush
+1 Vi, Hotheaded
+
+Battlefields:
+1 Rockfall Path
+1 Void Gate
+1 Windswept Hillock
+
+Runes:
+12 Fury Rune
+
+Sideboard:
+2 Iron Ballista
+2 Long Sword
+2 Serrated Dirk
+2 Shakedown

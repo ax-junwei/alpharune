@@ -1,0 +1,41 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Carrion Dredger
+3 Guttural Roar
+3 Kayle, Justified
+3 Legion Marauder
+3 Noxian Emissary
+3 Public Execution
+3 Punch First
+3 Rampage
+2 Aurok General
+2 First Mate
+2 Rengar, Trophy Hunter
+2 Sabotage
+2 Seal of Strength
+2 Shadow's Call
+1 Hidden Blade
+1 Ki Barrier
+1 Repulse
+
+Battlefields:
+1 Treasure Hoard
+1 Risen Altar
+1 The Candlelit Sanctum
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Disposal Order
+2 Unyielding Spirit
+1 Ambessa, Respected and Feared
+1 Repulse
+1 Sabotage

@@ -1,0 +1,39 @@
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+3 Ezreal, Prodigy
+3 Flash
+3 Long Sword
+3 Noxus Hopeful
+3 Shadow Assassin
+3 Traveling Merchant
+2 Baron Nashor
+2 Blood Rush
+2 Cleave
+2 Gust Monk
+2 Overzealous Fan
+2 Ride the Wind
+2 Siren's Song
+2 Switcheroo
+2 Tideturner
+2 Vex, Apathetic
+1 Edge of Night
+
+Battlefields:
+1 Rockfall Path
+1 Shadow Temple
+1 Startipped Peak
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+3 Falling Star
+2 Abandon
+2 Angler Beast

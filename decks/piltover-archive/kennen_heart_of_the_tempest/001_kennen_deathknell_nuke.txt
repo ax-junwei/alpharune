@@ -1,0 +1,41 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Black Rose Dignitary
+3 Glasc Mixologist
+3 Honest Broker
+3 Karthus, Eternal
+3 Kog'Maw, Caustic
+3 Lightning Rush
+3 Rift Herald
+3 Soaring Scout
+3 Trifarian Captain
+2 Heedless Resurrection
+2 Ride the Wind
+2 Switcheroo
+2 The Good Stuff
+2 Vi, Peacekeeper
+1 Baron Nashor
+1 Mordekaiser, Dominating
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Ruined Monastery
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+2 Salvage
+2 Star-Crossed
+2 Tactical Retreat
+1 Imperial Decree
+1 Invert Timelines
+1 Ocean Drake
+1 The Ruination

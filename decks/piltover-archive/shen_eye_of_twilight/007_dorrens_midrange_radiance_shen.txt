@@ -1,0 +1,45 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Kayle, Justified
+3 Mournful Witness
+3 Mutated Mouser
+3 Sona, Harmonious
+2 Back Off
+2 Charm
+2 Hunker Down
+2 Life from Stone
+2 Meditation
+2 Vi, Peacekeeper
+1 Blitzcrank, Impassive
+1 Disciple of Shen
+1 Hidden Blade
+1 Hush
+1 Invigorating Bloom
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+1 Scuttle Crab
+1 Vilemaw
+
+Battlefields:
+1 Grove of the God-Willow
+1 Hallowed Tomb
+1 Kinkou Temple
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+3 Tomb-Raider Barbara
+2 Decree of Focus
+2 Decree of Unity
+1 For Demacia!
+1 Hush
+1 Not So Fast

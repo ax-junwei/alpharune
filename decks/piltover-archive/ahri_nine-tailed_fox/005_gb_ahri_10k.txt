@@ -1,0 +1,42 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Inquisitive
+
+MainDeck:
+3 Charm
+3 Defy
+3 Discipline
+3 En Garde
+3 Lecturing Yordle
+3 Ravenbloom Student
+3 Stalwart Poro
+3 Stupefy
+3 Thousand-Tailed Watcher
+2 Clockwork Keeper
+2 Retreat
+2 Tasty Faefolk
+1 Find Your Center
+1 Fox-Fire
+1 Rune Prison
+1 Singularity
+1 Time Warp
+1 Wind Wall
+
+Battlefields:
+1 Grove of the God-Willow
+1 Trifarian War Camp
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Mega-Mech
+2 Sprite Mother
+1 Ahri, Alluring
+1 Fox-Fire
+1 Mystic Reversal
+1 Unchecked Power

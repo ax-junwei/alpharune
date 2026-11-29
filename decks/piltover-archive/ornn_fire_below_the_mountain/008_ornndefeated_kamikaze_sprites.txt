@@ -1,0 +1,39 @@
+Legend:
+1 Ornn, Fire Below the Mountain
+
+Champion:
+1 Ornn, Blacksmith
+
+MainDeck:
+3 Brutalizer
+3 Charm
+3 Defy
+3 Discipline
+3 Pit Crew
+3 Sprite Fountain
+3 Sterak's Gage
+3 Twilight Shroud
+2 Block
+2 Dropboarder
+2 Janna, Savior
+2 Lecturing Yordle
+2 Lonely Poro
+2 Seal of Focus
+2 Sprite Burst
+1 Shurelya's Requiem
+
+Battlefields:
+1 Dusk Rose Lab
+1 Seat of Power
+1 Sunken Temple
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+3 Disarming Rake
+2 Hush
+2 Unchecked Power
+2 Wind Wall
+1 Helm of Suppression

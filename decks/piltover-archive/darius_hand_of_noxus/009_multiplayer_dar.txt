@@ -1,0 +1,31 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Blind Fury
+3 Commander Ledros
+3 Falling Star
+3 Forge of the Future
+3 Hextech Ray
+3 King's Edict
+3 Noxus Hopeful
+3 Soaring Scout
+3 Vanguard Captain
+3 Viktor, Leader
+2 Cull the Weak
+2 Hidden Blade
+2 Seal of Rage
+2 Seal of Unity
+1 Noxian Guillotine
+
+Battlefields:
+1 Altar to Unity
+1 The Grand Plaza
+1 Zaun Warrens
+
+Runes:
+7 Order Rune
+5 Fury Rune

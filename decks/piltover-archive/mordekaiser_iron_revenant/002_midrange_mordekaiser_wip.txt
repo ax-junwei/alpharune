@@ -1,0 +1,42 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Gem Jammer
+3 Honest Broker
+3 Jarvan IV, Royal Heir
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Realm of Death
+3 Rift Herald
+3 Soaring Scout
+2 Bilgewater Tracker
+2 Harnessed Dragon
+2 Magma Wurm
+2 Twilight Reveler
+2 Vi, Peacekeeper
+1 Darius, Trifarian
+1 Deathgrip
+1 Ferrous Forerunner
+1 Mordekaiser, Dominating
+1 Rek'Sai, Breacher
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+7 Order Rune
+5 Fury Rune
+
+Sideboard:
+2 Decree of Unity
+2 Kayle, Justified
+2 Noxus Saboteur
+2 Salvage
+1 Ferrous Forerunner
+1 Thermo Beam

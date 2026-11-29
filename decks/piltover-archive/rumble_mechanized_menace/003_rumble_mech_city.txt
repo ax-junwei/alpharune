@@ -1,0 +1,44 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+3 Gem Jammer
+3 Patched Porobot
+2 Antagonistic Apparatus
+2 Bubble Bot
+2 Clanging Sentry
+2 Cloth Armor
+2 Deadly Flourish
+2 Ferrous Forerunner
+2 Forecaster
+2 Kai'Sa, Survivor
+2 Piltovan Guidebot
+2 Production Surge
+2 Retreat
+2 Rumble, Scrapper
+2 Singularity
+2 Smoke Screen
+2 Stupefy
+1 Danger Zone
+1 Rage Amplifier
+1 Rumble, Hotheaded
+
+Battlefields:
+1 Grove of the God-Willow
+1 Fortified Position
+1 Rockfall Path
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Rocket Barrage
+2 Thousand-Tailed Watcher
+1 Bellows Breath
+1 Unchecked Power

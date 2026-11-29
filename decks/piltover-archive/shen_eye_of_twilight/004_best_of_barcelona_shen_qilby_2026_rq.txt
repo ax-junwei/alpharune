@@ -1,0 +1,42 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Defy
+3 Disciple of Shen
+3 Discipline
+3 Scuttle Crab
+3 Sona, Harmonious
+2 Akali, Silent
+2 Back Off
+2 Dragon Form
+2 Kennen, Keeper of Balance
+2 Ki Barrier
+2 Meditation
+2 Mutated Mouser
+2 Nami, Headstrong
+2 Shadow Dash
+2 Vi, Peacekeeper
+1 Charm
+1 Hidden Blade
+1 Shen, Kinkou
+1 Shen, Leader of the Kinkou Order
+
+Battlefields:
+1 Forbidding Waste
+1 Grove of the God-Willow
+1 Kinkou Temple
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Crumbling Sands
+2 Decree of Focus
+2 Decree of Unity
+2 Janna, Savior
+2 Salvage

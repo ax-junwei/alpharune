@@ -1,0 +1,45 @@
+Legend:
+1 Lee Sin, Blind Monk
+
+Champion:
+1 Lee Sin, Centered
+
+MainDeck:
+3 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+3 Iridescent Avian
+3 Rampage
+3 Scuttle Crab
+3 Sneaky Zeebles
+2 Guardian Angel
+2 Pillaged Armory
+2 Pit Rookie
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Sett, Brawler
+1 Elder Dragon
+1 Not So Fast
+1 Portable Portal
+1 Punch First
+1 Sabotage
+1 Vilemaw
+
+Battlefields:
+1 Monastery of Hirana
+1 Hunters' Circle
+1 Grove of the God-Willow
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Graves, Blasting Through
+2 Unyielding Spirit
+1 Decree of Focus
+1 Decree of Strength
+1 Dragon's Rage
+1 Hush
+1 Lee Sin, Ascetic
+1 Not So Fast

@@ -1,0 +1,45 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Scrapper
+
+MainDeck:
+3 Banner of Conquest
+3 Clanging Sentry
+3 Dredge Up
+3 Forecaster
+3 Plundering Poro
+3 Rumble, Hotheaded
+3 Stupefy
+2 Breakneck Mech
+2 Bubble Bot
+2 Falling Star
+2 Gem Jammer
+2 Long Sword
+2 Smoke Screen
+1 Bellows Breath
+1 Danger Zone
+1 Ferrous Forerunner
+1 Perfect Execution
+1 Singularity
+1 Time Warp
+
+Battlefields:
+1 Trifarian War Camp
+1 Durand Memorial
+1 Fortified Position
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+2 Brittle Steel
+2 Thousand-Tailed Watcher
+1 Against the Odds
+1 Decree of Insight
+1 Decree of Rage
+1 Pickpocket
+1 Thermo Beam
+1 Unchecked Power

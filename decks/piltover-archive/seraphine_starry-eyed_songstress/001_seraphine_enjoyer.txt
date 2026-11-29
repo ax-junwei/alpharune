@@ -1,0 +1,41 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Carrion Dredger
+3 Eclipse
+3 Encore
+3 Ravenbloom Student
+3 Stupefy
+3 Temporal Breach
+3 Watchful Sentry
+2 Concert Poster
+2 Diana, Lunari
+2 Hidden Blade
+2 Imperial Decree
+2 Raucous Anthem
+2 Sprite Burst
+1 Salvage
+1 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Rockfall Path
+1 Ravenbloom Conservatory
+1 Forbidding Waste
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Tactical Retreat
+2 Decree of Unity
+2 Hunting Dog
+1 Decree of Insight
+1 Hidden Blade
+1 Salvage

@@ -1,0 +1,38 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Blitzcrank, Impassive
+3 Daring Poro
+3 Defy
+3 Discipline
+3 Friendship
+3 Frisky Hunter
+3 Hidden Blade
+3 Loyal Poro
+3 Mutated Mouser
+3 Stalwart Poro
+3 Trusty Ramhound
+2 Daisy!
+1 Back Off
+1 Charm
+1 Flurry of Feathers
+1 Vilemaw
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Vaults of Helia
+
+Runes:
+8 Calm Rune
+4 Order Rune
+
+Sideboard:
+3 Salvage
+2 Back Off
+2 Not So Fast
+1 Alpha Wildclaw

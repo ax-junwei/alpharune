@@ -1,0 +1,40 @@
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Unstoppable
+
+MainDeck:
+3 Master Yi, Tempered
+3 Mosstomper
+3 Scuttle Crab
+3 Wuju Apprentice
+2 Alpha Strike
+2 Arachnoid Horror
+2 Combat Experience
+2 Concentrate
+2 Defy
+2 Grim Resolve
+2 Herald of Spring
+2 Honeyfruit
+2 Hunter's Machete
+2 Not So Fast
+2 Punch First
+2 Skyward Strike
+2 Voracious Gromp
+1 Repulse
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Windswept Hillock
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+3 Disarming Rake
+2 Akshan, Mischievous
+2 Ruin Runner
+1 Unyielding Spirit

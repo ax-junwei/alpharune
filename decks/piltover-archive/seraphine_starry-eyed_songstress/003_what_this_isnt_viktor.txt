@@ -1,0 +1,40 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Carrion Dredger
+3 Concert Poster
+3 Cull the Weak
+3 Honest Broker
+3 Hunting Dog
+3 Imperial Decree
+3 Stupefy
+3 Vanguard Captain
+3 Wages of Pain
+2 Encore
+2 Hidden Blade
+2 Shadow's Call
+1 Corina Veraza
+1 Thousand-Tailed Watcher
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Void Gate
+1 Targon's Peak
+1 Vilemaw's Lair
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Pickpocket
+2 Unchecked Power
+1 Encore
+1 Singularity

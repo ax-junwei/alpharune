@@ -1,0 +1,40 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Zealot
+
+MainDeck:
+3 Back Off
+3 Call to Glory
+3 Defy
+3 Discipline
+3 Fiora, Victorious
+3 Guardian Angel
+3 Honest Broker
+3 Scuttle Crab
+3 Vi, Peacekeeper
+2 Irelia, Fervent
+2 Janna, Savior
+2 Nami, Headstrong
+2 Sett, Kingpin
+2 Zenith Blade
+1 Charm
+1 Emperor's Divide
+
+Battlefields:
+1 Targon's Peak
+1 Monastery of Hirana
+1 Packed Amphitheater
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Akali, Silent
+2 Decree of Focus
+2 Disarming Rake
+2 Not So Fast
+1 Hush
+1 Leona, Determined

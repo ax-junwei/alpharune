@@ -1,0 +1,39 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Man of Progress
+
+MainDeck:
+3 First Mate
+3 Gangplank, Naval
+3 Hextech Disc
+3 Lucian, Merciless
+3 Orb of Regret
+3 Patched Porobot
+3 Plundering Poro
+3 Punch First
+3 Questionable Tome
+3 Stupefy
+3 Tools of Empire
+3 Watchful Sentry
+2 Hextech Formula
+1 Seal of Strength
+
+Battlefields:
+1 Ornn's Forge
+1 Veiled Temple
+1 Piltovan Forge
+
+Runes:
+12 Body Rune
+
+Sideboard:
+1 Akshan, Mischievous
+1 Challenge
+1 Dropboarder
+1 Heimerdinger, Inventor
+1 Pit Crew
+1 Rengar, Trophy Hunter
+1 Retreat
+1 Sabotage

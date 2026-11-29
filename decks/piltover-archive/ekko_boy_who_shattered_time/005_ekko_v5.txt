@@ -1,0 +1,47 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Inferna
+3 Noxus Hopeful
+3 Seal of Insight
+3 Thousand-Tailed Watcher
+3 Watchful Sentry
+2 Bellows Breath
+2 Blast Corps Cadet
+2 Ferrous Forerunner
+2 Kai'Sa, Survivor
+2 Riptide Rex
+2 Temporal Breach
+1 Consult the Past
+1 Darius, Trifarian
+1 Ekko, Ingenious
+1 Lecturing Yordle
+1 Long Sword
+1 Perfect Execution
+1 Portal Rescue
+1 Premonition
+1 Retreat
+1 Shock Blast
+1 Time Warp
+1 Vayne, Hunter
+
+Battlefields:
+1 Vilemaw's Lair
+1 Rockfall Path
+1 Forgotten Monument
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+3 Decree of Insight
+2 Brittle Steel
+2 Vayne, Hunter
+1 Bellows Breath
+1 Temporal Breach
+1 Unchecked Power

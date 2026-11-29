@@ -1,0 +1,47 @@
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Patched Porobot
+3 Pit Crew
+3 Plaza Guardian
+3 Reckless Innovator
+3 Seal of Discord
+3 Stupefy
+3 Treasure Hunter
+2 Bellows Breath
+2 Gust
+2 Pack of Wonders
+2 Ride the Wind
+2 The Good Stuff
+1 Arcane Shift
+1 Fizz, Trickster
+1 Last Rites
+1 Ornn, Forge God
+1 Spirit of the Forge
+1 Star-Crossed
+1 Swain, Visionary
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Ornn's Forge
+1 Treasure Hoard
+1 Veiled Temple
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+2 Ravenbloom Prefect
+1 Arcane Shift
+1 Aspiring Engineer
+1 Existential Dread
+1 Fizz, Trickster
+1 Star-Crossed
+1 Tail-Cloaked Matriarch
+1 Thousand-Tailed Watcher
+1 Turn to Dust

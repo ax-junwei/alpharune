@@ -1,0 +1,44 @@
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+3 Falling Star
+3 Hextech Ray
+3 Noxus Hopeful
+3 Plundering Poro
+3 Stupefy
+3 Watchful Sentry
+2 Bilgewater Tracker
+2 Ferrous Forerunner
+2 Lecturing Yordle
+2 Smoke Screen
+2 Temporal Breach
+2 The Empyrean
+2 Thousand-Tailed Watcher
+2 Void Seeker
+1 Bellows Breath
+1 Icathian Rain
+1 Perfect Execution
+1 Singularity
+1 Time Warp
+
+Battlefields:
+1 Void Gate
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Decree of Rage
+1 Brittle Steel
+1 Lost to the Sands
+1 Morgana, Vindictive
+1 Thermo Beam

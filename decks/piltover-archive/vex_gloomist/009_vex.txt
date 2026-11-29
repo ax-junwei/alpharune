@@ -1,0 +1,30 @@
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Mocking
+
+MainDeck:
+3 Abandon
+3 Allay, Eager Admirer
+3 Back Off
+3 Bone Skewer
+3 Lonely Poro
+3 Shadow
+3 Syndra, Transcendent
+3 Tricksy Tentacles
+3 Vex, Apathetic
+3 Vilemaw
+3 Yuumi, Magical Cat
+2 Lunar Boon
+2 Star-Crossed
+2 Vex, Mocking
+
+Battlefields:
+1 Amateur Recital
+1 The Academy
+1 Abandoned Hall
+
+Runes:
+6 Calm Rune
+6 Chaos Rune

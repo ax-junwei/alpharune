@@ -1,0 +1,39 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Azir, Sovereign
+3 Back Off
+3 Crimson Pigeons
+3 Defy
+3 Discipline
+3 Emperor's Divide
+3 Frisky Hunter
+3 Hidden Blade
+3 Mutated Mouser
+3 Stalwart Poro
+3 Trusty Ramhound
+2 Meditation
+2 Vi, Peacekeeper
+1 Charm
+1 Not So Fast
+
+Battlefields:
+1 Vilemaw's Lair
+1 Rockfall Path
+1 Vaults of Helia
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Disarming Rake
+2 Flurry of Feathers
+1 Charm
+1 Ivern, Friend to all
+1 Not So Fast
+1 Vilemaw

@@ -1,0 +1,43 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Carrion Dredger
+3 Pouty Poro
+3 Realm of Death
+3 Rengar, Unseen
+2 Bilgewater Tracker
+2 Divining Shells
+2 Falling Star
+2 Ferrous Forerunner
+2 Gem Jammer
+2 Imperial Decree
+2 Kai'Sa, Survivor
+2 Long Sword
+2 Sacrifice
+2 Shen, Kinkou
+2 Spectral Matron
+2 Vanguard Captain
+1 Hidden Blade
+1 Pyke, Dockside Butcher
+1 Rek'Sai, Breacher
+
+Battlefields:
+1 Zaun Warrens
+1 Ruined Monastery
+1 Minefield
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Against the Odds
+2 Ashe, Focused
+2 Thermo Beam
+2 Vi, Peacekeeper
+1 Brittle Steel
+1 Mordekaiser, Dominating

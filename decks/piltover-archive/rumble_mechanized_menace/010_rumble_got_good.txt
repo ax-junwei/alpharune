@@ -1,0 +1,40 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Scrapper
+
+MainDeck:
+3 Applied Researchers
+3 Bubble Bot
+3 Danger Zone
+3 Forecaster
+3 Gem Jammer
+3 Iterative Design
+3 Stupefy
+2 Breakneck Mech
+2 Cloth Armor
+2 Eclipse
+2 Falling Star
+2 Ferrous Forerunner
+2 Patched Porobot
+2 Production Surge
+2 Rage Amplifier
+2 Rumble, Hotheaded
+
+Battlefields:
+1 Fortified Position
+1 Startipped Peak
+1 Trifarian War Camp
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+2 Thousand-Tailed Watcher
+1 Against the Odds
+1 Unchecked Power

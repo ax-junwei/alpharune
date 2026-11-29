@@ -1,0 +1,41 @@
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+3 Discipline
+3 En Garde
+3 Mask of Foresight
+3 Ravenbloom Student
+3 Scuttle Crab
+3 Smoke and Mirrors
+3 Sprite Burst
+3 Sprite Fountain
+2 Defy
+2 Heart of Dark Ice
+2 Lilting Lullaby
+2 Sprite Call
+2 Stupefy
+2 Thousand-Tailed Watcher
+1 Honeyfruit
+1 Lillia, Fae Fawn
+1 Unchecked Power
+
+Battlefields:
+1 Dusk Rose Lab
+1 Targon's Peak
+1 Rockfall Path
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Disarming Rake
+2 Singularity
+1 Bellows Breath
+1 Riptide Rex
+1 Unchecked Power
+1 Whiteflame Protector

@@ -1,0 +1,39 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Altar of Memories
+3 Ashe, Focused
+3 Blood Money
+3 Honest Broker
+3 Mordekaiser, Dominating
+3 Progress Day
+3 Promising Future
+3 Rousing Display
+3 Soaring Scout
+3 Sprite Queen
+3 Time Warp
+2 Hidden Blade
+2 Seal of Insight
+1 Plundering Poro
+1 The Ruination
+
+Battlefields:
+1 The Papertree
+1 Rakelstake
+1 Forgotten Library
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Salvage
+2 Sprite Burst
+2 Vanguard Armory
+2 Wages of Pain
+1 Rocket Barrage
+1 The Ruination

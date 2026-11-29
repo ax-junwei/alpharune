@@ -1,0 +1,39 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Scrapper
+
+MainDeck:
+3 Danger Zone
+3 Experimental Hexplate
+3 Forecaster
+3 Gem Jammer
+3 Long Sword
+3 Production Surge
+3 Rumble, Hotheaded
+2 Assembly Rig
+2 Bubble Bot
+2 Dropboarder
+2 Mega-Mech
+2 Rek'Sai, Breacher
+2 Rell, Magnetic
+2 Rocket Barrage
+2 Vi, Destructive
+1 Ferrous Forerunner
+1 Rumble, Scrapper
+
+Battlefields:
+1 Marai Spire
+1 Forge of the Fluft
+1 The Papertree
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+2 Bard, Mercurial
+2 Cleave
+2 Lecturing Yordle
+2 Rengar, Pouncing

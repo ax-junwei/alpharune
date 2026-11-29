@@ -1,0 +1,35 @@
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Innovator
+
+MainDeck:
+3 Bellows Breath
+3 Blood Money
+3 Consult the Past
+3 Cull the Weak
+3 Drag Under
+3 Hidden Blade
+3 Honest Broker
+3 Imperial Decree
+3 Jayce, Man of Progress
+3 Singularity
+3 Stupefy
+3 Vanguard Armory
+3 Wages of Pain
+
+Battlefields:
+1 Vilemaw's Lair
+1 Ravenbloom Conservatory
+1 Treasure Hoard
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Harnessed Dragon
+2 Rally the Troops
+1 Renata Glasc, Industrialist

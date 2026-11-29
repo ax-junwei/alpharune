@@ -1,0 +1,42 @@
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Ferrous Forerunner
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Lonely Poro
+3 Mournful Witness
+3 Noxus Hopeful
+3 Shuriken Flip
+2 Back Off
+2 Blitzcrank, Impassive
+2 Falling Star
+2 Long Sword
+1 Akali, Brash
+1 Emperor's Divide
+1 Pendulum Blade
+1 Vilemaw
+
+Battlefields:
+1 Black Market
+1 Void Gate
+1 Packed Amphitheater
+
+Runes:
+7 Fury Rune
+5 Calm Rune
+
+Sideboard:
+2 Brittle Steel
+2 Charm
+2 Decree of Focus
+1 Akali, Silent
+1 Hush
+1 Not So Fast
+1 Twilight Shroud

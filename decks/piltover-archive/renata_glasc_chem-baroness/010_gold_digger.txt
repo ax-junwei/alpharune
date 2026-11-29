@@ -1,0 +1,41 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Bellows Breath
+3 Heimerdinger, Inventor
+3 Honest Broker
+3 Imperial Decree
+3 Plundering Poro
+3 Stupefy
+3 Vanguard Armory
+2 Cull the Weak
+2 Deathgrip
+2 Hidden Blade
+2 Hostile Takeover
+2 Jayce, Man of Progress
+2 Rocket Barrage
+2 Trove Golem
+1 B.F. Sword
+1 Renata Glasc, Mastermind
+1 Temporal Portal
+1 Wages of Pain
+
+Battlefields:
+1 Veiled Temple
+1 Treasure Hoard
+1 The Papertree
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Blood Money
+2 Salvage
+2 Vengeance
+1 Cull the Weak
+1 Hostile Takeover

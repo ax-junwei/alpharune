@@ -1,0 +1,40 @@
+Legend:
+1 Miss Fortune, Bounty Hunter
+
+Champion:
+1 Miss Fortune, Captain
+
+MainDeck:
+3 Beast Below
+3 Catalyst of Aeons
+3 First Mate
+3 Gangplank, Naval
+3 Mobilize
+3 Ocean Drake
+3 Sneaky Deckhand
+3 Transpositionist
+2 Angler Wyrm
+2 Punch First
+2 Rampage
+2 Siren's Song
+2 Star-Crossed
+2 The Good Stuff
+2 Traveling Merchant
+1 Bullet Time
+
+Battlefields:
+1 Sunken Temple
+1 Zaun Warrens
+1 Hunters' Circle
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Angler Beast
+2 Decree of Strength
+2 Hard Bargain
+2 Tideturner
+1 Downwell
+1 Miss Fortune, Buccaneer

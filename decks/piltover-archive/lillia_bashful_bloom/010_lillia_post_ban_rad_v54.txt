@@ -1,0 +1,44 @@
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+3 Battle Preparations
+3 Brutalizer
+3 Defy
+3 Discipline
+3 Mask of Foresight
+3 Ravenbloom Student
+3 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+2 Charm
+2 En Garde
+2 Lonely Poro
+2 Smoke and Mirrors
+1 Akali, Silent
+1 Singularity
+1 Smoke Screen
+1 Twilight Shroud
+
+Battlefields:
+1 Dusk Rose Lab
+1 Seat of Power
+1 Black Flame Altar
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+2 Tomb-Raider Barbara
+1 Akali, Silent
+1 Charm
+1 Decree of Insight
+1 Last Stand
+1 Lilting Lullaby
+1 Smoke and Mirrors
+1 Thousand-Tailed Watcher
+1 Unchecked Power

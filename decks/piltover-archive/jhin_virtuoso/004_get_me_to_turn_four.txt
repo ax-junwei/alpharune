@@ -1,0 +1,47 @@
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Curtain Call
+3 Noxus Hopeful
+3 Piercing Light
+2 Bellows Breath
+2 Consult the Past
+2 Downstage Dramatics
+2 Immortal Phoenix
+2 Plundering Poro
+2 Ravenborn Tome
+2 Riptide Rex
+2 Singularity
+2 Sprite Burst
+2 Thousand-Tailed Watcher
+2 Unchecked Power
+2 Watchful Sentry
+1 Deadly Flourish
+1 Falling Comet
+1 Orb of Regret
+1 Progress Day
+1 Rocket Barrage
+1 Time Warp
+
+Battlefields:
+1 Void Gate
+1 Rockfall Path
+1 Heisho, Shell of the World
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+2 Ferrous Forerunner
+2 Thermo Beam
+1 Bellows Breath
+1 Decree of Insight
+1 Decree of Rage
+1 Get Excited!
+1 Pickpocket
+1 Square Up

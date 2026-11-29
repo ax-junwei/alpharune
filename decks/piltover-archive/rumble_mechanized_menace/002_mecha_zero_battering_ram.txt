@@ -1,0 +1,36 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+3 Angle Shot
+3 Blood Rush
+3 Bushwhack
+3 Danger Zone
+3 Ferrous Forerunner
+3 Forecaster
+3 Gem Jammer
+3 Lecturing Yordle
+3 Ravenbloom Student
+3 Stupefy
+3 The Zero Drive
+2 Cleave
+2 Rumble, Hotheaded
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Windswept Hillock
+1 Trifarian War Camp
+1 Forge of the Fluft
+
+Runes:
+8 Mind Rune
+4 Fury Rune
+
+Sideboard:
+2 Against the Odds
+2 Detonate
+2 Singularity
+2 Unchecked Power

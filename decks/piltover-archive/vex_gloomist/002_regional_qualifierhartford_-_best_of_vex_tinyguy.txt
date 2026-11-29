@@ -1,0 +1,43 @@
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Back Off
+3 Defy
+3 Discipline
+3 Evelynn, Entrancing
+3 Mutated Mouser
+3 Overzealous Fan
+3 Sona, Harmonious
+2 Ahri, Alluring
+2 Boots of Swiftness
+2 Existential Dread
+2 Gust
+2 Shadow
+2 Star-Crossed
+1 Allay, Eager Admirer
+1 Charm
+1 Hard Bargain
+1 Ride the Wind
+1 Switcheroo
+1 Vilemaw
+
+Battlefields:
+1 Startipped Peak
+1 The Papertree
+1 Ravenbloom Conservatory
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Disarming Rake
+2 Kha'Zix, Mutating Horror
+1 Emperor's Divide
+1 Hard Bargain
+1 Not So Fast
+1 Rebuke

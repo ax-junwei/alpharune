@@ -1,0 +1,39 @@
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Everywhere at Once
+
+MainDeck:
+3 Black Rose Dignitary
+3 Honest Broker
+3 Tactical Retreat
+3 Thousand-Tailed Watcher
+3 Watchful Sentry
+3 Zilean, Time Mage
+2 Commander Ledros
+2 Consult the Past
+2 Eclipse
+2 Hidden Blade
+2 LeBlanc, Fragmented
+2 Plundering Poro
+2 Shadow's Call
+2 Stupefy
+2 Wages of Pain
+1 Atakhan
+1 Rift Herald
+1 Singularity
+
+Battlefields:
+1 Windswept Hillock
+1 Dusk Rose Lab
+1 Black Flame Altar
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Bellows Breath
+3 Salvage
+2 Cull the Weak

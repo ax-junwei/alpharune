@@ -1,0 +1,42 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Detonate
+3 Honest Broker
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Realm of Death
+3 Runeblade Anvil
+3 Seal of Rage
+3 Trifarian Captain
+3 Vanguard Captain
+2 Carrion Dredger
+2 Falling Star
+2 Hidden Blade
+2 Jhin, Murderous Artist
+1 Deathgrip
+1 Ferrous Forerunner
+1 Long Sword
+1 Protector's Shield
+
+Battlefields:
+1 Zaun Warrens
+1 The Candlelit Sanctum
+1 Black Rose Sanctum
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Ferrous Forerunner
+2 Vi, Peacekeeper
+2 Zaun Punk
+1 Falling Star
+1 Long Sword
+1 Minotaur Reckoner
+1 Mordekaiser, Twice Slain

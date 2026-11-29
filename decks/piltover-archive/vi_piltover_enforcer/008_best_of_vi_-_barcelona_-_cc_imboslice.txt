@@ -1,0 +1,41 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+3 Carrion Dredger
+3 Deathgrip
+3 Hextech Gauntlets
+3 Honest Broker
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Kennen, Keeper of Balance
+3 Rengar, Unseen
+2 Blighted Battleaxe
+2 Ferrous Forerunner
+2 Hidden Blade
+2 Long Sword
+2 Tactical Retreat
+2 Unsung Hero
+1 Rek'Sai, Breacher
+1 Seal of Rage
+1 Shen, Kinkou
+
+Battlefields:
+1 Forge of the Fluft
+1 Sunken Temple
+1 Vilemaw's Lair
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Decree of Unity
+2 Forge of the Future
+2 Salvage
+1 Brittle Steel
+1 Facebreaker

@@ -1,0 +1,43 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Cull the Weak
+3 Glasc Mixologist
+3 Hidden Blade
+3 Honest Broker
+3 Karthus, Eternal
+3 Wages of Pain
+3 Watchful Sentry
+2 Bellows Breath
+2 Escaped Grayback
+2 Noxian Emissary
+2 Ruined Rex
+2 Soaring Scout
+2 Thousand-Tailed Watcher
+1 Commander Ledros
+1 Hostile Takeover
+1 Sacrifice
+1 Shen, Kinkou
+1 Turn to Dust
+1 Xin Zhao, Vigilant
+
+Battlefields:
+1 Power Nexus
+1 Dusk Rose Lab
+1 Amateur Recital
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+2 Atakhan
+2 Decree of Insight
+2 Decree of Unity
+2 Singularity
+1 Lacerate
+1 Time Warp

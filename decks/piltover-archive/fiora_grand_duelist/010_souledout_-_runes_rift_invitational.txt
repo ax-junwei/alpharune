@@ -1,0 +1,36 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 Call to Glory
+3 Challenge
+3 Hidden Blade
+3 Lucian, Merciless
+3 Pit Rookie
+3 Punch First
+3 Riposte
+3 Trinity Force
+3 Trusty Ramhound
+3 Unsung Hero
+3 Warmog's Armor
+2 Fiora, Victorious
+2 Sabotage
+2 Strike Down
+
+Battlefields:
+1 Sigil of the Storm
+1 Trifarian War Camp
+1 Monastery of Hirana
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+2 Ruin Runner
+2 Salvage
+2 Unyielding Spirit
+2 Vanguard Armory

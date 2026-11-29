@@ -1,0 +1,45 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Carrion Dredger
+3 Kai'Sa, Survivor
+3 Karthus, Eternal
+3 Noxian Emissary
+3 Realm of Death
+3 Vanguard Captain
+2 Bilgewater Tracker
+2 Cull the Weak
+2 Detonation Amplifier
+2 Ferrous Forerunner
+2 Hidden Blade
+2 Machine Evangel
+2 Rage Amplifier
+2 Trifarian Captain
+2 Xin Zhao, Vigilant
+1 Blade of the Ruined King
+1 Grand Strategem
+1 Imperial Decree
+
+Battlefields:
+1 Trifarian War Camp
+1 Black Rose Sanctum
+1 Zaun Warrens
+
+Runes:
+7 Order Rune
+5 Fury Rune
+
+Sideboard:
+2 Lost to the Sands
+1 Falling Star
+1 Grand Strategem
+1 Imperial Decree
+1 Mordekaiser, Dominating
+1 Raucous Anthem
+1 Salvage
+1 Scorched Earth
+1 Thermo Beam

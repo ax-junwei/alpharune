@@ -1,0 +1,39 @@
+Legend:
+1 Lucian, Purifier
+
+Champion:
+1 Lucian, Merciless
+
+MainDeck:
+3 Challenge
+3 Doran's Blade
+3 First Mate
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Relentless Pursuit
+3 Trinity Force
+2 Gem Jammer
+2 Kinkou Initiate
+2 Long Sword
+2 Lucian, Merciless
+2 Punch First
+2 Red Brambleback
+2 Repulse
+2 Skyfall of Areion
+1 Sabotage
+1 Void Seeker
+
+Battlefields:
+1 Forge of the Fluft
+1 Ornn's Forge
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+3 Akshan, Mischievous
+2 Disposal Order
+2 Sabotage
+1 Ferrous Forerunner

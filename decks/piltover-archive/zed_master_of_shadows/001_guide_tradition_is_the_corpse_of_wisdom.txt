@@ -1,0 +1,43 @@
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+3 Noxus Hopeful
+3 Pouty Poro
+3 Ride the Wind
+3 Runeblade Anvil
+3 Traveling Merchant
+2 Blood Rush
+2 Death Mark
+2 Long Sword
+2 Mask Mother
+2 Perfect Execution
+2 Reckless Innovator
+2 Rek'Sai, Breacher
+2 Shadow Order Disciple
+2 The Good Stuff
+2 Up from the Deep
+1 Against the Odds
+1 Brittle Steel
+1 Mordekaiser, Twice Slain
+1 Vi, Destructive
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Forbidding Waste
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Abandon
+2 Blighted Battleaxe
+2 Ekko, Revolutionary
+2 Star-Crossed
+1 Brittle Steel
+1 Up from the Deep

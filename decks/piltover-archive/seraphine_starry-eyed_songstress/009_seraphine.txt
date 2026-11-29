@@ -1,0 +1,43 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Concert Poster
+3 Lecturing Yordle
+3 Plundering Poro
+3 Stupefy
+3 Watchful Sentry
+2 Blade of the Ruined King
+2 Corina Veraza
+2 Eclipse
+2 Encore
+2 For Demacia!
+2 Hidden Blade
+2 Thousand-Tailed Watcher
+2 Vanguard Armory
+2 Vanguard Captain
+1 Cull the Weak
+1 Facebreaker
+1 Grand Strategem
+1 Heimerdinger, Academy Instructor
+1 Imperial Decree
+1 Unchecked Power
+
+Battlefields:
+1 Trifarian War Camp
+1 Rockfall Path
+1 Forbidding Waste
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Decree of Insight
+2 Decree of Unity
+2 Singularity
+1 Cull the Weak

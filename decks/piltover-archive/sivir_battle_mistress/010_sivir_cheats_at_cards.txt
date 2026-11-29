@@ -1,0 +1,41 @@
+Legend:
+1 Sivir, Battle Mistress
+
+Champion:
+1 Sivir, Mercenary
+
+MainDeck:
+3 Gangplank, Naval
+3 Graves, Blasting Through
+3 Pack of Wonders
+3 Rampage
+3 Ride the Wind
+3 Star-Crossed
+3 Transpositionist
+2 Elder Dragon
+2 Portable Portal
+2 Punch First
+2 Reckless Innovator
+2 Teemo, Scout
+2 The Good Stuff
+2 Traveling Merchant
+2 Treasure Hunter
+1 Demon Shade
+1 Fizz, Trickster
+
+Battlefields:
+1 Hunters' Circle
+1 Packed Amphitheater
+1 Trifarian War Camp
+
+Runes:
+7 Chaos Rune
+5 Body Rune
+
+Sideboard:
+3 Sneaky Deckhand
+2 An Offer You Can't Refuse
+2 Disposal Order
+1 Cataclysm
+1 Cataclysmic Duel
+1 Downwell

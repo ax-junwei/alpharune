@@ -1,0 +1,39 @@
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+3 Demacian Diplomat
+3 Grim Resolve
+3 Irresistible Faefolk
+3 Reckless Innovator
+3 Rengar, Trophy Hunter
+3 Shadow Order Disciple
+3 Vex, Apathetic
+3 Void Assault
+2 Fizz, Trickster
+2 Hard Bargain
+2 Punch First
+2 Rampage
+2 Ride the Wind
+2 Star-Crossed
+2 Zed, Without a Sound
+1 Baron Nashor
+
+Battlefields:
+1 Forbidding Waste
+1 Sandswept Tomb
+1 Monastery of Hirana
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+3 Staunch Survivor
+2 An Offer You Can't Refuse
+2 Graves, Blasting Through
+2 Gust
+1 Rampage

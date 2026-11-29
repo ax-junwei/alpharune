@@ -1,0 +1,34 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bilgewater Tracker
+3 Detonate
+3 Falling Star
+3 Pack of Wonders
+3 Seal of Rage
+3 Shimmering Swimmer
+3 Treasure Trove
+2 Acceptable Losses
+2 Bewitching Spirit
+2 Ekko, Revolutionary
+2 Runeblade Anvil
+2 The List
+1 Detonation Amplifier
+1 Hexplosive Minefield
+1 Morgana, Vindictive
+1 Piercing Light
+1 Satchel Charge
+
+Battlefields:
+1 Void Gate
+1 Forbidding Waste
+1 Rakelstake
+
+Runes:
+8 Fury Rune
+4 Chaos Rune

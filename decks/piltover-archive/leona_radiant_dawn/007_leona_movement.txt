@@ -1,0 +1,43 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Zealot
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Lonely Poro
+3 Scuttle Crab
+3 Solari Shieldbearer
+3 Vi, Peacekeeper
+2 Back Off
+2 Call to Glory
+2 Charm
+2 Fiora, Victorious
+2 Kayle, Justified
+2 Mournful Witness
+2 Nami, Headstrong
+2 Solari Chief
+2 Zenith Blade
+1 Leona, Determined
+1 Leona, Determined
+1 Salvage
+
+Battlefields:
+1 Monastery of Hirana
+1 Startipped Peak
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Hidden Blade
+2 Not So Fast
+2 Stalwart Poro
+1 Fiora, Victorious
+1 Mournful Witness
+1 Salvage
+1 Zenith Blade

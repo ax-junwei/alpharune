@@ -1,0 +1,47 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Inquisitive
+
+MainDeck:
+3 Discipline
+3 Mutated Mouser
+3 Ravenbloom Student
+3 Sona, Harmonious
+3 Stupefy
+2 Charm
+2 Consult the Heavens
+2 Defy
+2 Diana, Lunari
+2 Find Your Center
+2 Frigid Touch
+2 Mournful Witness
+2 Thousand-Tailed Watcher
+1 Ahri, Confident
+1 Back Off
+1 Blitzcrank, Impassive
+1 Eclipse
+1 Fox-Fire
+1 Hunting Blind
+1 Kai'Sa, Evolutionary
+1 Not So Fast
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Disarming Rake
+1 Ahri, Alluring
+1 Decree of Focus
+1 Emperor's Divide
+1 Hush
+1 Janna, Savior
+1 Wind Wall

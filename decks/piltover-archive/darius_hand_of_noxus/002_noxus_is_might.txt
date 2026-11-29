@@ -1,0 +1,44 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Call to Glory
+3 Deathgrip
+3 Rally the Troops
+3 Trifarian Captain
+3 Trifarian Gloryseeker
+2 Hidden Blade
+2 Kai'Sa, Survivor
+2 Kayle, Justified
+2 Long Sword
+2 Noxus Hopeful
+2 Unsung Hero
+2 Vanguard Captain
+2 Xin Zhao, Vigilant
+1 Blighted Battleaxe
+1 Darius, Trifarian
+1 Falling Star
+1 Fiora, Victorious
+1 Kennen, Keeper of Balance
+1 Shen, Kinkou
+1 Vi, Peacekeeper
+1 Zed, From the Shadows
+
+Battlefields:
+1 Windswept Hillock
+1 Seat of Power
+1 Valley of Idols
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Grim Apothecary
+2 Ferrous Forerunner
+2 Salvage
+2 Thermo Beam
+1 Brittle Steel

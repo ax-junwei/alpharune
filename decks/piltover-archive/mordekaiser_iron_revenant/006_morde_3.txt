@@ -1,0 +1,41 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Carrion Dredger
+3 Honest Broker
+3 Kai'Sa, Survivor
+3 Realm of Death
+3 Trifarian Captain
+3 Vanguard Captain
+2 Escaped Grayback
+2 Faithful Manufactor
+2 Ferrous Forerunner
+2 Hidden Blade
+2 Hunting Dog
+2 Rage Amplifier
+2 Rengar, Pouncing
+2 Spectral Matron
+2 Vi, Peacekeeper
+2 Xin Zhao, Vigilant
+1 Kennen, Keeper of Balance
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Ruined Monastery
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Imperial Decree
+2 Safety Inspector
+2 Salvage
+1 Bilgewater Tracker
+1 Mordekaiser, Dominating

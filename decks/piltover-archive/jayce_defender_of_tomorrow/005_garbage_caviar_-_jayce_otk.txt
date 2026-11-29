@@ -1,0 +1,31 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Acceleration Gate
+3 Applied Researchers
+3 Downstage Dramatics
+3 Dredge Up
+3 Energy Conduit
+3 Mobilize
+3 Platewyrm Egg
+3 Premonition
+3 Progress Day
+3 Stupefy
+3 Sumpworks Map
+2 Garbage Grabber
+1 Consult the Past
+1 Heimerdinger, Inventor
+1 Renata Glasc, Mastermind
+1 Seal of Insight
+
+Battlefields:
+1 Sigil of the Storm
+1 Forgotten Monument
+1 The Papertree
+
+Runes:
+12 Mind Rune

@@ -1,0 +1,34 @@
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Innovator
+
+MainDeck:
+3 Bellows Breath
+3 Blast of Power
+3 Blood Money
+3 Cull the Weak
+3 Drag Under
+3 Facebreaker
+3 Falling Comet
+3 Hidden Blade
+3 Imperial Decree
+3 Singularity
+3 Stupefy
+3 Vengeance
+3 Wages of Pain
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Targon's Peak
+1 Vilemaw's Lair
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+3 King's Edict
+3 Salvage
+2 Divine Judgment

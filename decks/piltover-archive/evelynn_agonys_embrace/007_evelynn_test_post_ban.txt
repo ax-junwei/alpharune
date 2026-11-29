@@ -1,0 +1,49 @@
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Bedeviling Stranger
+3 Ezreal, Prodigy
+3 Pyke, Returned
+3 Switcheroo
+3 Tail-Cloaked Matriarch
+3 Tornado Warrior
+3 Vex, Apathetic
+2 Seal of Discord
+1 Boots of Swiftness
+1 Evelynn, In Control
+1 Existential Dread
+1 Fizz, Trickster
+1 Flash
+1 Gust
+1 Kha'Zix, Mutating Horror
+1 Kharox
+1 Punch First
+1 Rampage
+1 Rebuke
+1 Sabotage
+1 Siren's Song
+1 Star-Crossed
+1 Tideturner
+1 Up from the Deep
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Startipped Peak
+1 Trifarian War Camp
+
+Runes:
+7 Chaos Rune
+5 Body Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Strength
+2 Repulse
+1 Graves, Blasting Through
+1 Punch First
+1 Sabotage
+1 Star-Crossed

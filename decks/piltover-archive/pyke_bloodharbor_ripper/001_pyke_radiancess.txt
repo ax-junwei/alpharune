@@ -1,0 +1,46 @@
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Bewitching Spirit
+3 Falling Star
+3 Pack of Wonders
+3 Treasure Trove
+2 Bilgewater Tracker
+2 Brittle Steel
+2 Detonate
+2 Ferrous Forerunner
+2 Fizz, Trickster
+2 Lost to the Sands
+2 Noxus Hopeful
+2 Treasure Hunter
+2 Vex, Apathetic
+1 Baron Nashor
+1 Cleave
+1 Darius, Trifarian
+1 Death from Below
+1 Ezreal, Prodigy
+1 Morgana, Vindictive
+1 The Good Stuff
+1 The List
+1 Void Seeker
+
+Battlefields:
+1 Ripper's Bay
+1 Forbidding Waste
+1 Frozen Fortress
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Rage
+2 Hard Bargain
+2 Star-Crossed
+1 Angler Beast
+1 Downwell

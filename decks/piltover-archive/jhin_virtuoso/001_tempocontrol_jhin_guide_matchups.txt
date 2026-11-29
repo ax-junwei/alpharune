@@ -1,0 +1,46 @@
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Curtain Call
+3 Forecaster
+3 Noxus Hopeful
+3 Plundering Poro
+3 Sprite Burst
+3 Stupefy
+2 Bilgewater Tracker
+2 Consult the Past
+2 Deadly Flourish
+2 Lecturing Yordle
+2 Sprite Fountain
+2 The Empyrean
+2 Thousand-Tailed Watcher
+1 Falling Comet
+1 Falling Star
+1 Ferrous Forerunner
+1 Frigid Touch
+1 Singularity
+1 Thermo Beam
+1 Unchecked Power
+
+Battlefields:
+1 Void Gate
+1 Frozen Fortress
+1 Ravenbloom Conservatory
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+2 Decree of Rage
+2 Eclipse
+1 Decree of Insight
+1 Ferrous Forerunner
+1 Piercing Light
+1 Progress Day
+1 Square Up
+1 Thermo Beam

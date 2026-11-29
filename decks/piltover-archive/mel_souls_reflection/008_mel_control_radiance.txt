@@ -1,0 +1,48 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Applied Researchers
+3 Dredge Up
+3 Kai'Sa, Rebel
+3 Rebuttal
+3 Treasure Hunter
+2 Evelynn, Entrancing
+2 Reckless Innovator
+2 Ride the Wind
+2 Shock Blast
+2 Smoke Screen
+2 Stupefy
+2 Time Warp
+2 Wind and Ghosts
+1 Bedeviling Stranger
+1 Deadly Flourish
+1 Edge of Night
+1 Fading Memories
+1 Kai'Sa, Evolutionary
+1 Tideturner
+1 Traveling Merchant
+1 Vex, Apathetic
+
+Battlefields:
+1 Grove of the God-Willow
+1 Abandoned Hall
+1 Risen Altar
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Deadly Flourish
+1 Diana, No Longer human
+1 Edge of Night
+1 Invert Timelines
+1 Mel, Defiant Soul
+1 Singularity
+1 Vex, Apathetic
+1 Vex, Cheerless

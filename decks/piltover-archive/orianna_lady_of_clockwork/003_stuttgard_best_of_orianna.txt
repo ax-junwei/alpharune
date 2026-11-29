@@ -1,0 +1,39 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Brutalizer
+3 Charm
+3 Cloth Armor
+3 Defy
+3 Discipline
+3 Mask of Foresight
+3 Patched Porobot
+3 Pit Crew
+3 Scuttle Crab
+3 Sprite Fountain
+2 Blossoming Dreamroot
+2 Singularity
+2 Sprite Burst
+2 Sterak's Gage
+1 Card Sharp
+
+Battlefields:
+1 Ornn's Forge
+1 Veiled Temple
+1 Rockfall Path
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+3 Disarming Rake
+2 Gravity Field
+2 Helm of Suppression
+1 Hush
+1 Not So Fast
+1 Wind Wall

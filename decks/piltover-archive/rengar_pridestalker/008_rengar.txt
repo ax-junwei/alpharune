@@ -1,0 +1,42 @@
+Legend:
+1 Rengar, Pridestalker
+
+Champion:
+1 Rengar, Trophy Hunter
+
+MainDeck:
+3 First Mate
+3 Gem Jammer
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Kinkou Initiate
+3 Pit Rookie
+3 Punch First
+2 Elnuk Herd
+2 Grim Apothecary
+2 Nidalee, Cat Form
+2 Repulse
+2 Ruin Runner
+2 Sabotage
+2 Thrill of the Hunt
+1 K'Sante, Courageous
+1 Long Sword
+1 Lost to the Sands
+1 Onslaught
+
+Battlefields:
+1 Seat of Power
+1 Sunken Temple
+1 Hunters' Circle
+
+Runes:
+8 Body Rune
+4 Fury Rune
+
+Sideboard:
+2 Decree of Strength
+2 Graves, Blasting Through
+2 Stalwart Goatherd
+2 Unyielding Spirit
+1 Pyke, Dockside Butcher
+1 Thrill of the Hunt

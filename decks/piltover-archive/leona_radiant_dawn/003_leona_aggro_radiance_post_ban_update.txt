@@ -1,0 +1,37 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+3 Back Off
+3 Call to Glory
+3 Defy
+3 Discipline
+3 Fiora, Victorious
+3 Kennen, Keeper of Balance
+3 Ki Burst
+3 Mournful Witness
+3 Scuttle Crab
+3 Trifarian Captain
+3 Vi, Peacekeeper
+2 Facebreaker
+2 Iridescent Avian
+2 Nami, Headstrong
+
+Battlefields:
+1 Monastery of Hirana
+1 Sunken Temple
+1 Grove of the God-Willow
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+3 Blitzcrank, Impassive
+3 Disarming Rake
+2 Akali, Silent
+1 Hidden Blade
+1 Leona, Zealot

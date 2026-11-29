@@ -1,0 +1,43 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+3 Illaoi, Prophet of the Great Kraken
+3 Lightning Rush
+3 Lulu, Whimsical
+3 Noxian Emissary
+3 Up from the Deep
+3 Xin Zhao, Vigilant
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Carrion Dredger
+2 Concert Poster
+2 Cull the Weak
+2 Protector's Shield
+2 Ride the Wind
+2 The Good Stuff
+1 Baron Nashor
+1 Dragon Form
+1 Flash
+1 Star-Crossed
+1 Switcheroo
+
+Battlefields:
+1 Trifarian War Camp
+1 Forbidding Waste
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+2 Deathgrip
+2 Vex, Apathetic
+1 Cull the Weak
+1 Ride the Wind
+1 Star-Crossed

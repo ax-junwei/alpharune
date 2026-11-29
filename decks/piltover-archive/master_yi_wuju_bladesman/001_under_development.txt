@@ -1,0 +1,42 @@
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Yi, Honed
+
+MainDeck:
+3 Brutalizer
+3 Defy
+3 Fiora, Peerless
+3 Lucian, Merciless
+3 Punch First
+3 Stalwart Poro
+3 Svellsongur
+3 Yone, Blademaster
+2 Confront
+2 Discipline
+2 Poro Snax
+2 Veteran poro
+2 Yi, Meditative
+1 Akshan, Mischievous
+1 Janna, Savior
+1 Not So Fast
+1 Sabotage
+1 Trinity Force
+
+Battlefields:
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+1 Fortified Position
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Guardian Angel
+2 Irelia, Fervent
+1 Janna, Savior
+1 Poro Snax
+1 Sabotage
+1 Tianna Crownguard

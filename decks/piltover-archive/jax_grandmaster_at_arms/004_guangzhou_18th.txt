@@ -1,0 +1,40 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unrelenting
+
+MainDeck:
+3 Apprentice Smith
+3 Boneshiver
+3 Counter Strike
+3 Doran's Blade
+3 Guardian Angel
+3 Lonely Poro
+3 Lucian, Merciless
+3 Ruin Runner
+2 Akshan, Mischievous
+2 Challenge
+2 Confront
+2 Defy
+2 First Mate
+2 Punch First
+1 Not So Fast
+1 Thwonk!
+1 Wind Wall
+
+Battlefields:
+1 Reckoner's Arena
+1 Sunken Temple
+1 Ornn's Forge
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Block
+2 Tianna Crownguard
+2 Whiteflame Protector
+1 Confront
+1 Defy

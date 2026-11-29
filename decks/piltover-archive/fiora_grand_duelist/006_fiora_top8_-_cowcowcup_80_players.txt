@@ -1,0 +1,34 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 Akshan, Mischievous
+3 B.F. Sword
+3 Boneshiver
+3 First Mate
+3 Jax, Unrelenting
+3 Lucian, Merciless
+3 Punch First
+3 Veteran poro
+2 Confront
+2 Doran's Blade
+2 Riposte
+2 Ruin Runner
+2 Unsung Hero
+1 Challenge
+1 Deadbloom Predator
+1 Hexdrinker
+1 Strike Down
+1 Yone, Blademaster
+
+Battlefields:
+1 Hall of Legends
+1 Sunken Temple
+1 Ornn's Forge
+
+Runes:
+7 Body Rune
+5 Order Rune

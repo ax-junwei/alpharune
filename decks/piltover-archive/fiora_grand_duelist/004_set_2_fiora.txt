@@ -1,0 +1,38 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+3 Challenge
+3 Doran's Blade
+3 First Mate
+3 Hidden Blade
+3 Lucian, Merciless
+3 Pit Rookie
+3 Punch First
+3 Riposte
+3 Sett, Brawler
+3 Unsung Hero
+2 B.F. Sword
+2 Call to Glory
+2 Qiyana, Victorious
+1 Akshan, Mischievous
+1 Cithria of Cloudfield
+1 Warmog's Armor
+
+Battlefields:
+1 Windswept Hillock
+1 Sunken Temple
+1 Monastery of Hirana
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+3 Sabotage
+2 Akshan, Mischievous
+2 Unyielding Spirit
+1 Qiyana, Victorious

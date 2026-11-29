@@ -1,0 +1,48 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Lightning Rush
+3 Trifarian Captain
+2 Bedeviling Stranger
+2 Carrion Dredger
+2 Cull the Weak
+2 Faithful Manufactor
+2 Fizz, Trickster
+2 Gust
+2 Mordekaiser, Dominating
+2 Reckless Innovator
+2 Seal of Unity
+2 Spectral Matron
+2 Xin Zhao, Vigilant
+1 Burn Away
+1 Dragon Form
+1 Hidden Blade
+1 Imperial Decree
+1 Lacerate
+1 Last Rites
+1 Rebuke
+1 Star-Crossed
+1 Switcheroo
+1 The Good Stuff
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forbidding Waste
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Salvage
+2 Soraka, Wanderer
+2 Vanguard Captain
+1 Imperial Decree
+1 Star-Crossed

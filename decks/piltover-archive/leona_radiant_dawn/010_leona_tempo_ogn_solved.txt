@@ -1,0 +1,40 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+3 Call to Glory
+3 Clockwork Keeper
+3 Defy
+3 Discipline
+3 Fiora, Victorious
+3 Rune Prison
+3 Sona, Harmonious
+3 Stalwart Poro
+2 Charm
+2 Hidden Blade
+2 Leona, Determined
+2 Leona, Zealot
+2 Seal of Focus
+2 Soaring Scout
+2 Zenith Blade
+1 Meditation
+
+Battlefields:
+1 Vilemaw's Lair
+1 Startipped Peak
+1 Monastery of Hirana
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Sett, Kingpin
+2 Spirit's Refuge
+1 Divine Judgment
+1 Mageseeker Warden
+1 Mystic Reversal
+1 Shen, Kinkou

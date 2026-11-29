@@ -1,0 +1,37 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Challenge
+3 Enthralling Protector
+3 First Mate
+3 Gemhand Hunter
+3 Hunter's Machete
+3 Keeper's Verdict
+3 Nilah, Joyful Ascetic
+3 Punch First
+3 Rengar, Trophy Hunter
+3 Ruin Runner
+3 Voracious Gromp
+2 Blood Rose
+2 Hidden Blade
+1 Shepherd's Heirloom
+1 Vengeance
+
+Battlefields:
+1 Reckoner's Arena
+1 Gardens of Becoming
+1 Windswept Hillock
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+3 Salvage
+2 Heroic Charge
+2 Stare Down
+1 Unyielding Spirit

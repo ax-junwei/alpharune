@@ -1,0 +1,45 @@
+Legend:
+1 Sivir, Battle Mistress
+
+Champion:
+1 Sivir, Mercenary
+
+MainDeck:
+3 Rampage
+3 Reckless Innovator
+3 Rengar, Trophy Hunter
+2 Bedeviling Stranger
+2 Edge of Night
+2 Fizz, Trickster
+2 Gust Monk
+2 Irresistible Faefolk
+2 Punch First
+2 Ride the Wind
+2 Sabotage
+2 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+2 Vex, Apathetic
+2 Zed, Without a Sound
+1 Boots of Swiftness
+1 Evelynn, Entrancing
+1 Pyke, Returned
+1 Tideturner
+
+Battlefields:
+1 Sandswept Tomb
+1 Black Market
+1 Sigil of the Storm
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+2 Gust
+2 Ruin Runner
+1 Akshan, Mischievous
+1 An Offer You Can't Refuse
+1 Last Rites
+1 Sabotage

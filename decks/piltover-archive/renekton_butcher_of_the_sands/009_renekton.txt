@@ -1,0 +1,41 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Brute
+
+MainDeck:
+3 Determined Sentry
+3 First Mate
+3 Irresistible Faefolk
+3 Jayce, Hammer in Hand
+3 Kai'Sa, Survivor
+3 Kinkou Initiate
+3 Noxus Hopeful
+3 Punch First
+3 Seal of Strength
+2 Falling Star
+2 Pouty Poro
+2 Rengar, Trophy Hunter
+2 Sabotage
+1 Dominus
+1 Rampage
+1 Repulse
+1 Seal of Rage
+
+Battlefields:
+1 Zaun Warrens
+1 Protective Sands
+1 Seat of Power
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Disposal Order
+2 Ferrous Forerunner
+2 Ruin Runner
+1 Repulse
+1 Sabotage

@@ -1,0 +1,39 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Cull the Weak
+3 Falling Star
+3 Honest Broker
+3 Hunting Dog
+3 Imperial Decree
+3 Inferna
+3 Noxus Hopeful
+3 Trifarian Captain
+2 Kennen, Keeper of Balance
+2 Rengar, Pouncing
+2 Shimmering Swimmer
+1 Hidden Blade
+1 Long Sword
+1 Vi, Destructive
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Forbidding Waste
+1 Black Rose Sanctum
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Unity
+2 Decree of Rage
+2 Thermo Beam
+2 Void Rush
+1 Mordekaiser, Dominating

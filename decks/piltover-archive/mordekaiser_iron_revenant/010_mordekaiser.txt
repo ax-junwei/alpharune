@@ -1,0 +1,40 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Carrion Dredger
+3 Glasc Mixologist
+3 Honest Broker
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Noxus Hopeful
+3 Realm of Death
+3 Rengar, Pouncing
+3 Trifarian Captain
+3 Xin Zhao, Vigilant
+2 Deathgrip
+2 Mordekaiser, Twice Slain
+2 Shen, Kinkou
+1 Bilgewater Tracker
+1 Ferrous Forerunner
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Ruined Monastery
+1 Zaun Warrens
+1 Seat of Power
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Unity
+2 Decree of Rage
+2 Salvage
+1 Burn Away
+1 Ferrous Forerunner
+1 Rift Herald

@@ -1,0 +1,46 @@
+Legend:
+1 Miss Fortune, Bounty Hunter
+
+Champion:
+1 Miss Fortune, Buccaneer
+
+MainDeck:
+3 Baron Nashor
+3 Illaoi, Prophet of the Great Kraken
+3 Traveling Merchant
+3 Up from the Deep
+2 Confront
+2 Fizz, Trickster
+2 Lunar Boon
+2 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Soulgorger
+2 Star-Crossed
+2 Treasure Hunter
+2 Vex, Apathetic
+1 First Mate
+1 Hard Bargain
+1 Here to Help
+1 Ride the Wind
+1 Sabotage
+1 Switcheroo
+1 The Harrowing
+
+Battlefields:
+1 Trifarian War Camp
+1 Vilemaw's Lair
+1 Zaun Warrens
+
+Runes:
+8 Chaos Rune
+4 Body Rune
+
+Sideboard:
+2 Bewitching Spirit
+2 Fae Porter
+2 Ruin Runner
+1 Acceptable Losses
+1 Akshan, Mischievous
+1 Bullet Time
+1 Unyielding Spirit

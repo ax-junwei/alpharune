@@ -1,0 +1,33 @@
+Legend:
+1 Lee Sin, Blind Monk
+
+Champion:
+1 Lee Sin, Centered
+
+MainDeck:
+3 Challenge
+3 Discipline
+3 First Mate
+3 Pit Rookie
+3 Stalwart Poro
+3 Wielder of Water
+3 Wildclaw Shaman
+3 Wizened Elder
+2 Bilgewater Bully
+2 Charm
+2 Mountain Drake
+2 Pakaa Cub
+2 Stand United
+2 Stormclaw Ursine
+1 Mask of Foresight
+1 Mistfall
+1 Udyr, Wildman
+
+Battlefields:
+1 Monastery of Hirana
+1 Targon's Peak
+1 Grove of the God-Willow
+
+Runes:
+6 Body Rune
+6 Calm Rune

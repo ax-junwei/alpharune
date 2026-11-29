@@ -1,0 +1,43 @@
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Arcane Shift
+3 Bewitching Spirit
+3 Stupefy
+3 Temporal Breach
+3 Treasure Hunter
+2 Factory Recall
+2 Fizz, Trickster
+2 Gust Monk
+2 Mel, Newly Awakened
+2 Portal Rescue
+2 Riptide Rex
+2 Seal of Insight
+2 Star-Crossed
+2 Temporal Portal
+2 Thousand-Tailed Watcher
+2 Windsinger
+1 Rocket Barrage
+1 Soulgorger
+
+Battlefields:
+1 Sandswept Tomb
+1 The Academy
+1 Heisho, Shell of the World
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Hard Bargain
+2 Pickpocket
+2 Rocket Barrage
+1 Angler Beast
+1 Downwell
+1 Gust Monk
+1 Windsinger

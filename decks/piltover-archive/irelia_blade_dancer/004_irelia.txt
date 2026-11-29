@@ -1,0 +1,47 @@
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+3 Defiant Dance
+3 Defy
+3 Discipline
+3 Find Your Center
+3 Lonely Poro
+3 Reckless Innovator
+2 Battle Preparations
+2 Boots of Swiftness
+2 Charm
+2 Guardian Angel
+2 Ride the Wind
+2 The Good Stuff
+1 En Garde
+1 Flash
+1 Gust
+1 Hunker Down
+1 Not So Fast
+1 Spirit Wheel
+1 Star-Crossed
+1 Twilight Shroud
+1 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Targon's Peak
+1 Ravenbloom Conservatory
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+3 Adaptatron
+1 Abandon
+1 Akali, Silent
+1 Guardian Angel
+1 Gust
+1 Hunker Down
+1 Hush
+1 Rebuke

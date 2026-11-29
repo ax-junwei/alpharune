@@ -1,0 +1,31 @@
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Evolving Hunter
+
+MainDeck:
+3 Boneshiver
+3 Challenge
+3 Hunter's Machete
+3 Lucian, Merciless
+3 Mister Root
+3 Nidalee, Cat Form
+3 Ride the Wind
+3 Void Assault
+3 Yone, Blademaster
+2 Abandon
+2 Boots of Swiftness
+2 Flash
+2 Isolate
+2 Punch First
+2 Yasuo, Windrider
+
+Battlefields:
+1 Windswept Hillock
+1 Zaun Warrens
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Chaos Rune

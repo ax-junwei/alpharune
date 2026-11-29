@@ -1,0 +1,44 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Jayce, Man of Progress
+3 Plundering Poro
+3 Seal of Unity
+3 Stupefy
+3 Vanguard Armory
+3 Vanguard Captain
+2 Card Sharp
+2 Eclipse
+2 Hidden Blade
+2 Noxian Emissary
+2 Progress Day
+2 Shadow's Call
+2 Thousand-Tailed Watcher
+2 Time Warp
+2 Xin Zhao, Vigilant
+1 Blood Money
+1 Imperial Decree
+1 Sprite Burst
+
+Battlefields:
+1 Trifarian War Camp
+1 Void Gate
+1 Frozen Fortress
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Salvage
+1 Bellows Breath
+1 Imperial Decree
+1 Rocket Barrage
+1 Singularity
+1 Sprite Burst
+1 Thousand-Tailed Watcher

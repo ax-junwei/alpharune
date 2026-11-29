@@ -1,0 +1,41 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Comet
+3 Imperial Decree
+3 Recruit the Vanguard
+3 Singularity
+3 Soaring Scout
+3 Watchful Sentry
+2 Darius, Executioner
+2 Facebreaker
+2 Hidden Blade
+2 Lecturing Yordle
+2 Seal of Unity
+1 Back to Back
+1 Blast of Power
+1 Thousand-Tailed Watcher
+1 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Sigil of the Storm
+1 Startipped Peak
+1 Vilemaw's Lair
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Daring Poro
+2 Machine Evangel
+2 Salvage
+1 Thousand-Tailed Watcher
+1 Vengeance

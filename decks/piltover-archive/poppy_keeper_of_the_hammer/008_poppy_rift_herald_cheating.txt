@@ -1,0 +1,44 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Galio, Indefatigable
+3 Grim Resolve
+3 Rift Herald
+3 Sacrifice
+2 Baccai Witherclaw
+2 Black Rose Dignitary
+2 Carrion Dredger
+2 Confront
+2 Deathgrip
+2 Harnessed Dragon
+2 Hidden Blade
+2 Honest Broker
+2 Poppy, Defender of the Meek
+2 Shen, Kinkou
+2 Soaring Scout
+1 Atakhan
+1 Karthus, Eternal
+1 Mordekaiser, Dominating
+1 Staunch Survivor
+1 Volibear, Imposing
+
+Battlefields:
+1 Grove of the God-Willow
+1 Kinkou Temple
+1 Durand Memorial
+
+Runes:
+8 Order Rune
+4 Body Rune
+
+Sideboard:
+2 Decree of Unity
+2 Fallen Feline
+2 Ki Barrier
+2 One-Two Punch
+1 Cataclysmic Duel
+1 The Ruination

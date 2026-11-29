@@ -1,0 +1,43 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Executioner
+
+MainDeck:
+3 Battering Ram
+3 Concert Poster
+3 Detonate
+3 Honest Broker
+3 Noxus Hopeful
+3 Runeblade Anvil
+3 Trifarian Captain
+3 Vanguard Captain
+2 Cleave
+2 Falling Star
+2 Ferrous Forerunner
+2 Rengar, Pouncing
+2 Shimmering Swimmer
+2 Trifarian Gloryseeker
+1 Deathgrip
+1 Sun Disc
+1 Vi, Destructive
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Zaun Warrens
+1 Seat of Power
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Zaun Punk
+1 Deathgrip
+1 Falling Star
+1 Ferrous Forerunner
+1 Spectral Matron
+1 Thermo Beam
+1 Vengeance

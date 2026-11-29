@@ -1,0 +1,29 @@
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Yi, Honed
+
+MainDeck:
+3 Charm
+3 Clockwork Keeper
+3 Defy
+3 Discipline
+3 En Garde
+3 Gentlemen's Duel
+3 Pit Rookie
+3 Primal Strength
+3 Rune Prison
+3 Sona, Harmonious
+3 Stalwart Poro
+3 Wielder of Water
+3 Wind Wall
+
+Battlefields:
+1 Fortified Position
+1 Startipped Peak
+1 Altar to Unity
+
+Runes:
+8 Calm Rune
+4 Body Rune

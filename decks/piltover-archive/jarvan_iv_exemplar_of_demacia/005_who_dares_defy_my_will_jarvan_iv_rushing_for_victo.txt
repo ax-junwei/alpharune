@@ -1,0 +1,41 @@
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Demacian Standard
+3 Hidden Blade
+3 Nidalee, Cat Form
+3 Overloaded Traveler
+3 Pillaged Armory
+3 Portable Portal
+3 Punch First
+3 Sett, Brawler
+3 Skystrike Squadron
+3 Trifarian Captain
+2 Concert Poster
+2 Kinkou Initiate
+1 Fiora, Victorious
+1 Graves, Blasting Through
+1 Jarvan IV, Royal Heir
+1 Rampage
+1 Salvage
+
+Battlefields:
+1 Monastery of Hirana
+1 Seat of Power
+1 Hunters' Circle
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+3 Hold 'Em
+2 Ruin Runner
+2 Salvage
+1 Cataclysm
+1 Repulse
+1 Sabotage

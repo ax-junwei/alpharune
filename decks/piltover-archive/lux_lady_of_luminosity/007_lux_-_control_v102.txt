@@ -1,0 +1,47 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Concert Poster
+3 Hunting Dog
+3 Sprite Burst
+3 Vanguard Armory
+2 Drag Under
+2 Faithful Manufactor
+2 Imperial Decree
+2 Jhin, Meticulous Killer
+2 Plundering Poro
+2 Promising Future
+2 Seal of Unity
+2 Singularity
+2 The Ruination
+1 Bard, Mercurial
+1 Falling Comet
+1 For Demacia!
+1 Plundering Poro
+1 Raucous Anthem
+1 Seal of Insight
+1 Supernova
+1 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Treasure Hoard
+1 Ravenbloom Conservatory
+1 Ruined Monastery
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Bellows Breath
+2 Salvage
+1 Cull the Weak
+1 Raucous Anthem
+1 Unchecked Power
+1 Vi, Peacekeeper

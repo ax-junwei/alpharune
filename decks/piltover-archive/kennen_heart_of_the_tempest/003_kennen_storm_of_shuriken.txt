@@ -1,0 +1,43 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+3 Fizz, Trickster
+3 Gust
+3 Lacerate
+3 Lightning Rush
+3 Pack of Wonders
+3 Seal of Unity
+3 Treasure Trove
+2 Burn Away
+2 Cull the Weak
+2 Spectral Matron
+2 The Good Stuff
+2 The List
+2 The Ruination
+1 Annie, Stubborn
+1 Baron Nashor
+1 Forge of the Future
+1 Star-Crossed
+1 Vanguard Armory
+1 Vex, Apathetic
+
+Battlefields:
+1 Forgotten Monument
+1 Vilemaw's Lair
+1 Sigil of the Storm
+
+Runes:
+7 Order Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Angler Beast
+2 Bewitching Spirit
+2 Dockside Lock-Up
+1 Forge of the Future
+1 Vex, Apathetic

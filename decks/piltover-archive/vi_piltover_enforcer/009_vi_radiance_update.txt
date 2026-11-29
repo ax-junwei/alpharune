@@ -1,0 +1,44 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Destructive
+
+MainDeck:
+3 Bilgewater Tracker
+3 Brawl
+3 Hextech Gauntlets
+3 Vi, Hotheaded
+2 Ambessa, Respected and Feared
+2 Hextech Ray
+2 Hidden Blade
+2 Jhin, Murderous Artist
+2 LeBlanc, Fragmented
+2 Lotus Trap
+2 Perfect Execution
+2 Rengar, Unseen
+2 Trifarian Captain
+2 Twilight Reveler
+2 Vayne, Hunter
+2 Vi, Peacekeeper
+1 Harnessed Dragon
+1 Imperial Decree
+1 Mordekaiser, Twice Slain
+
+Battlefields:
+1 Zaun Warrens
+1 Firelights' Hideout
+1 Rockfall Path
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Against the Odds
+2 Brittle Steel
+2 Scorched Earth
+1 Ashe, Focused
+1 Decree of Rage
+1 Raucous Anthem
+1 Sudden Storm

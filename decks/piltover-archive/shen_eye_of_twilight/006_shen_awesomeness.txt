@@ -1,0 +1,44 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Discipline
+3 Loyal Poro
+3 Mournful Witness
+3 Scuttle Crab
+3 Undying Loyalty
+2 Back Off
+2 Black Rose Dignitary
+2 Defy
+2 Fallen Feline
+2 Ki Barrier
+2 Ol' Poro
+2 Sona, Harmonious
+2 Soulspinner
+2 Vi, Peacekeeper
+1 Charm
+1 Facebreaker
+1 Leona, Zealot
+1 Not So Fast
+1 Shadow Dash
+1 Vilemaw
+
+Battlefields:
+1 Forbidding Waste
+1 Heisho, Shell of the World
+1 Kinkou Temple
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Cull the Weak
+2 Janna, Savior
+2 Salvage
+2 Tomb-Raider Barbara
+1 Mageseeker Warden
+1 Wind Wall

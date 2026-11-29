@@ -1,0 +1,43 @@
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Dauntless
+
+MainDeck:
+3 Discipline
+3 Mutated Mouser
+3 Ntofo Strikes
+3 Rengar, Trophy Hunter
+3 Scuttle Crab
+2 Block
+2 Charm
+2 Defy
+2 First Mate
+2 Nazuman Ntofo
+2 Punch First
+2 Ruin Runner
+2 Stalwart Poro
+2 Stoic Ferryman
+2 Trinity Force
+1 Blitzcrank, Impassive
+1 Consult the Heavens
+1 Emperor's Divide
+1 Not So Fast
+
+Battlefields:
+1 Durand Memorial
+1 Fortified Position
+1 Startipped Peak
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Strength
+2 Stalwart Goatherd
+2 Tomb-Raider Barbara
+1 Hush
+1 Not So Fast

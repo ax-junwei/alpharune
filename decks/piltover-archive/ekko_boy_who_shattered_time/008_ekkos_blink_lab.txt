@@ -1,0 +1,43 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Bilgewater Tracker
+3 Chronobreak
+3 Lecturing Yordle
+3 Stupefy
+3 Temporal Breach
+3 Thousand-Tailed Watcher
+2 Antagonistic Apparatus
+2 Card Sharp
+2 Deadly Flourish
+2 Piltovan Guidebot
+2 Riptide Rex
+2 Shock Blast
+2 The Empyrean
+1 Bellows Breath
+1 Blastcone Fae
+1 Drakehound Packmaster
+1 Eclipse
+1 Rek'Sai, Breacher
+1 Rocket Barrage
+1 Time Warp
+
+Battlefields:
+1 Rockfall Path
+1 Treasure Hoard
+1 Void Gate
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+2 Brittle Steel
+2 Falling Star
+1 Blastcone Fae
+1 Ekko, Revolutionary
+1 Shock Blast

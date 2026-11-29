@@ -1,0 +1,38 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Bilgewater Tracker
+3 Kai'Sa, Survivor
+3 Lecturing Yordle
+3 Mordekaiser, Twice Slain
+3 Noxus Hopeful
+3 Plundering Poro
+3 Pyke, Dockside Butcher
+3 Stupefy
+3 Thousand-Tailed Watcher
+3 Watchful Sentry
+2 Chronobreak
+2 Shock Blast
+2 Smoke Screen
+2 Wages of Pain
+1 Temporal Breach
+
+Battlefields:
+1 Rockfall Path
+1 Forbidding Waste
+1 Frozen Fortress
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+2 Temporal Breach

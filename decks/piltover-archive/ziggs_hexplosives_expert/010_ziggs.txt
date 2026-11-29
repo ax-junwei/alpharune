@@ -1,0 +1,43 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Detonate
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Pack of Wonders
+3 Runeblade Anvil
+3 Seal of Rage
+3 Shimmering Swimmer
+3 Traveling Merchant
+3 Treasure Trove
+2 Bedeviling Stranger
+2 Falling Star
+1 An Offer You Can't Refuse
+1 Hexplosive Minefield
+1 Satchel Charge
+1 Star-Crossed
+1 Vex, Apathetic
+
+Battlefields:
+1 Void Gate
+1 Heisho, Shell of the World
+1 Ripper's Bay
+
+Runes:
+8 Fury Rune
+4 Chaos Rune
+
+Sideboard:
+2 Decree of Rage
+2 Ferrous Forerunner
+1 Baron Nashor
+1 Fizz, Trickster
+1 Hard Bargain
+1 Rebuke
+1 Star-Crossed
+1 Thermo Beam

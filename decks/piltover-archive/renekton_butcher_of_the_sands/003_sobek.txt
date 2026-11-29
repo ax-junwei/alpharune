@@ -1,0 +1,43 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Brute
+
+MainDeck:
+3 Baccai Reaper
+3 Dominus
+3 Forsaken Baccai
+3 Oasis Raider
+3 Tools of Empire
+2 Brazen Buccaneer
+2 Eclipse Dragon
+2 First Mate
+2 Grim Apothecary
+2 Guttural Roar
+2 Here to Help
+2 Inferna
+2 Nidalee, Cat Form
+2 Punch First
+2 Repulse
+2 Sudden Storm
+1 Renekton, Brute
+1 Renekton, Rage Fueled
+
+Battlefields:
+1 Protective Sands
+1 Threshold of the Gray
+1 Sigil of the Storm
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+1 Brittle Steel
+1 Decree of Rage
+1 Detonate
+1 Disposal Order
+1 Dune Surfer
+1 Grim Apothecary
+1 Irresistible Faefolk

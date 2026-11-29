@@ -1,0 +1,44 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Mechanical Marvel
+
+MainDeck:
+3 Defy
+3 Ornn, Forge God
+3 Patched Porobot
+3 Scuttle Crab
+3 Stupefy
+3 The Ball
+2 Apprentice Smith
+2 Heart of Dark Ice
+2 Helm of Suppression
+2 Honeyfruit
+2 Improvised Projectile
+2 Pit Crew
+2 Plaza Guardian
+2 Sprite Fountain
+1 Dropboarder
+1 Ornn, Blacksmith
+1 Resplendent Rostrum
+1 Sprite Burst
+1 Zero Point Inflection
+
+Battlefields:
+1 Veiled Temple
+1 Ornn's Forge
+1 Ruined Monastery
+
+Runes:
+7 Mind Rune
+5 Calm Rune
+
+Sideboard:
+2 Dropboarder
+1 Adaptatron
+1 Aspiring Engineer
+1 Bottled Constellation
+1 Clocktower Guardian
+1 Decree of Focus
+1 Ezreal, Dashing

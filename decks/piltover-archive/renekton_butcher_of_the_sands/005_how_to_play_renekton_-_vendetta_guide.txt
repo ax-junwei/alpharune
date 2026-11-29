@@ -1,0 +1,38 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 Eclipse Dragon
+3 Forsaken Baccai
+3 Inferna
+3 Kai'Sa, Survivor
+3 Oasis Raider
+3 Rengar, Trophy Hunter
+3 Ruin Runner
+3 Seal of Rage
+3 Seal of Strength
+2 Dominus
+2 Noxus Hopeful
+2 Rampage
+2 Repulse
+2 Show of Strength
+2 Warwick, Hunter
+
+Battlefields:
+1 Windswept Hillock
+1 Mystic Vortex
+1 Protective Sands
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Disposal Order
+2 Gangplank, Naval
+2 Sabotage
+2 Unyielding Spirit

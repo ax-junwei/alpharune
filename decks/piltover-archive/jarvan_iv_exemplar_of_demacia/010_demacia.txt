@@ -1,0 +1,40 @@
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Demacian Standard
+3 Irresistible Faefolk
+3 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Overloaded Traveler
+3 Pillaged Armory
+3 Punch First
+3 Skystrike Squadron
+3 Trifarian Captain
+2 Call to Glory
+2 Concert Poster
+2 Kennen, Keeper of Balance
+2 Vi, Peacekeeper
+1 Elnuk Herd
+1 Hidden Blade
+1 Rengar, Trophy Hunter
+1 Soulspinner
+
+Battlefields:
+1 Ornn's Forge
+1 Hunters' Circle
+1 Seat of Power
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Dockside Lock-Up
+2 Graves, Blasting Through
+2 Rampage
+2 Repulse
+2 Salvage

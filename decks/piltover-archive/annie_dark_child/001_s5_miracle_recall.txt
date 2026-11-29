@@ -1,0 +1,41 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+3 Battering Ram
+3 Factory Recall
+3 Inferna
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Reckless Innovator
+3 Runeblade Anvil
+3 Treasure Trove
+2 Cleave
+2 Ezreal, Prodigy
+2 Gust
+2 Long Sword
+2 Rengar, Pouncing
+2 Star-Crossed
+1 Rebuke
+1 Scorched Earth
+1 The Good Stuff
+
+Battlefields:
+1 Hunters' Circle
+1 Zaun Warrens
+1 Treasure Hoard
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+3 Decree of Rage
+2 Angler Beast
+2 Hard Bargain
+1 Falling Star
+1 Minotaur Reckoner
+1 Rebuke

@@ -1,0 +1,41 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Carrion Dredger
+3 Concert Poster
+3 Cull the Weak
+3 Encore
+3 Imperial Decree
+3 Plundering Poro
+3 Stupefy
+2 B.F. Sword
+2 Raucous Anthem
+2 Sprite Burst
+2 Thousand-Tailed Watcher
+2 Wages of Pain
+1 Facebreaker
+1 Hidden Blade
+1 High Note
+1 Salvage
+1 Shadow's Call
+
+Battlefields:
+1 Treasure Hoard
+1 Black Rose Sanctum
+1 Forbidding Waste
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Mournful Spirit
+2 Safety Inspector
+2 Salvage

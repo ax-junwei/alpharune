@@ -1,0 +1,42 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Applied Researchers
+3 Apprentice Mage
+3 Dredge Up
+3 Lunar Boon
+3 Ravenbloom Student
+3 Rebuttal
+3 Shock Blast
+3 Stupefy
+3 Traveling Merchant
+3 Up from the Deep
+2 Singularity
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Bellows Breath
+1 Progress Day
+1 Star-Crossed
+
+Battlefields:
+1 Rockfall Path
+1 Ravenbloom Conservatory
+1 Threshold of the Gray
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+2 Decree of Insight
+2 Pickpocket
+1 Abandon
+1 Acceptable Losses
+1 Kha'Zix, Mutating Horror
+1 Mel, Newly Awakened
+1 Star-Crossed
+1 Turn to Dust

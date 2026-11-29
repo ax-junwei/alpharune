@@ -1,0 +1,47 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Rebel
+
+MainDeck:
+3 Long Sword
+3 Overzealous Fan
+3 Super Mega Death Rocket!
+3 Traveling Merchant
+2 Bedeviling Stranger
+2 Falling Star
+2 Gust
+2 Reckless Innovator
+2 Rengar, Unseen
+2 Seal of Rage
+2 The Good Stuff
+2 Tideturner
+2 Vex, Apathetic
+1 Abandon
+1 Ekko, Revolutionary
+1 Flash
+1 Last Rites
+1 Lost to the Sands
+1 Rebuke
+1 Rengar, Pouncing
+1 Star-Crossed
+1 Unlicensed Armory
+
+Battlefields:
+1 Zaun Warrens
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Rage
+2 Ferrous Forerunner
+1 Dunebreaker
+1 Jinx, Demolitionist
+1 Sky Splitter
+1 Thermo Beam

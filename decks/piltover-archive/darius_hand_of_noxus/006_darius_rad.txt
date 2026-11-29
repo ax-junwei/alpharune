@@ -1,0 +1,38 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bilgewater Tracker
+3 Concert Poster
+3 Falling Star
+3 Hidden Blade
+3 Lingering Animus
+3 Noxus Hopeful
+3 Shadow's Call
+3 Shimmering Swimmer
+3 Trifarian Captain
+2 Cull the Weak
+2 Detonate
+2 Kennen, Keeper of Balance
+2 Rengar, Pouncing
+1 Long Sword
+
+Battlefields:
+1 Black Rose Sanctum
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Imperial Decree
+2 Brittle Steel
+2 Decree of Unity
+2 Shen, Kinkou
+1 Cull the Weak

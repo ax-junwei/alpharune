@@ -1,0 +1,40 @@
+Legend:
+1 Lucian, Purifier
+
+Champion:
+1 Lucian, Merciless
+
+MainDeck:
+3 Blighted Battleaxe
+3 Doran's Blade
+3 Gem Jammer
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Punch First
+3 Relentless Pursuit
+2 Challenge
+2 First Mate
+2 Kinkou Initiate
+2 Noxus Hopeful
+2 Ruin Runner
+2 Sabotage
+1 Legion Rearguard
+1 Poppy, Paragon
+1 Trinity Force
+
+Battlefields:
+1 Zaun Warrens
+1 Sunken Temple
+1 Forge of the Fluft
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Ferrous Forerunner
+2 Unyielding Spirit
+1 Ruin Runner
+1 Sabotage

@@ -1,0 +1,33 @@
+Legend:
+1 Miss Fortune, Bounty Hunter
+
+Champion:
+1 Miss Fortune, Captain
+
+MainDeck:
+3 Boneshiver
+3 Hard Bargain
+3 Lucian, Merciless
+3 Punch First
+3 Rebuke
+3 Spirit Wheel
+3 Switcheroo
+3 Traveling Merchant
+3 Vex, Cheerless
+2 Edge of Night
+2 Irresistible Faefolk
+2 The Syren
+2 Treasure Hunter
+1 Baron Nashor
+1 Doran's Blade
+1 Last Rites
+1 Miss Fortune, Captain
+
+Battlefields:
+1 Back-Alley Bar
+1 Targon's Peak
+1 Zaun Warrens
+
+Runes:
+6 Body Rune
+6 Chaos Rune

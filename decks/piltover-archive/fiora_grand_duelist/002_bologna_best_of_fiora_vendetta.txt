@@ -1,0 +1,41 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+3 Ambessa, The Wolf
+3 B.F. Sword
+3 Guttural Roar
+3 Kayle, Justified
+3 Kinkou Initiate
+3 Noxian Emissary
+3 Punch First
+3 Rampage
+3 Unsung Hero
+2 Kennen, Keeper of Balance
+2 Legion Marauder
+2 Riposte
+2 Vi, Peacekeeper
+1 Akshan, Mischievous
+1 Onslaught
+1 Sacrifice
+1 Spectral Matron
+
+Battlefields:
+1 Sunken Temple
+1 Risen Altar
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Ashe, Focused
+2 Akshan, Mischievous
+2 Unyielding Spirit
+1 Decree of Strength
+1 Divine Judgment
+1 Vi, Peacekeeper

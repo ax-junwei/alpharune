@@ -1,0 +1,43 @@
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Sneaky Deckhand
+2 Bilgewater Tracker
+2 Death from Below
+2 Demon Shade
+2 Downwell
+2 Evelynn, Entrancing
+2 Evelynn, In Control
+2 Falling Star
+2 Fizz, Trickster
+2 Mischievous Marai
+2 Miss Fortune, Buccaneer
+2 Monster Harpoon
+2 Noxus Hopeful
+2 Sai Scout
+2 Star-Crossed
+2 Switcheroo
+2 Vex, Apathetic
+2 Void Seeker
+2 Windsinger
+
+Battlefields:
+1 Vilemaw's Lair
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+2 Baron Nashor
+2 Hard Bargain
+2 Kai'Sa, Survivor
+2 Thermo Beam
+1 Against the Odds
+1 Beast Below

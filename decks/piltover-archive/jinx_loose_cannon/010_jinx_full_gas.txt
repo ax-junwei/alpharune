@@ -1,0 +1,37 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Chemtech Enforcer
+3 Flame Chompers
+3 Invert Timelines
+3 Kai'Sa, Survivor
+3 Punching Poro
+3 Ride the Wind
+3 Super Mega Death Rocket!
+3 Vi, Destructive
+3 Zed, From the Shadows
+2 Cleave
+2 Ekko, Revolutionary
+2 Fizz, Trickster
+2 Piercing Light
+2 Star-Crossed
+2 The Good Stuff
+
+Battlefields:
+1 Minefield
+1 Zaun Warrens
+1 Ruined Monastery
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+3 Decree of Discord
+3 Decree of Rage
+2 Lost to the Sands
+1 Thermo Beam

@@ -1,0 +1,46 @@
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+3 B.F. Sword
+3 Discipline
+3 Eye of the Herald
+3 Guardian Angel
+2 Arise!
+2 Brutalizer
+2 Cull the Weak
+2 Defy
+2 Desert's Call
+2 Doran's Shield
+2 Facebreaker
+2 Hidden Blade
+2 Thwonk!
+1 Deathgrip
+1 Fiora, Victorious
+1 Guards!
+1 Heart of Dark Ice
+1 Meditation
+1 Not So Fast
+1 Renata Glasc, Industrialist
+1 Salvage
+1 Seal of Unity
+
+Battlefields:
+1 Hall of Legends
+1 Ornn's Forge
+1 Trifarian War Camp
+
+Runes:
+7 Order Rune
+5 Calm Rune
+
+Sideboard:
+2 Blood Money
+2 Salvage
+1 Cull the Weak
+1 Defy
+1 Facebreaker
+1 Guards!

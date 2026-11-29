@@ -1,0 +1,41 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Falling Star
+3 Honest Broker
+3 Long Sword
+3 Noxus Hopeful
+3 Pouty Poro
+3 Seal of Rage
+3 Void Rush
+2 Cleave
+2 Cull the Weak
+2 Darius, Trifarian
+2 Ferrous Forerunner
+2 Hidden Blade
+2 Rumble, Hotheaded
+2 Undertitan
+2 Void Hatchling
+1 Piercing Light
+1 Sun Disc
+
+Battlefields:
+1 Zaun Warrens
+1 The Candlelit Sanctum
+1 Veiled Temple
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Get Excited!
+2 Piercing Light
+1 Angle Shot
+1 Cleave
+1 Ferrous Forerunner
+1 Vi, Destructive

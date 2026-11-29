@@ -1,0 +1,39 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Disciple of Shen
+3 Mournful Witness
+2 Charm
+2 Discipline
+2 Field Musicians
+2 Hand Hammer
+2 Keeper of Law
+2 Loyal Poro
+2 Noxian Emissary
+2 Pakaa Protector
+2 Sacred Protector
+2 Serene Ascetic
+2 Shen, Scourge of Shadows
+2 Soulspinner
+1 Dragon Form
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+1 Lacerate
+1 Resonating Strike
+1 Shadow Dash
+1 Shen, Leader of the Kinkou Order
+1 Steel Paws
+1 Twilight Shroud
+
+Battlefields:
+1 Kinkou Temple
+1 Threshold of the Gray
+1 Grove of the God-Willow
+
+Runes:
+6 Calm Rune
+6 Order Rune

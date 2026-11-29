@@ -1,0 +1,41 @@
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+3 Charm
+3 Consult the Heavens
+3 Defy
+3 Discipline
+3 Mutated Mouser
+3 Nazuman Ntofo
+3 Ntofo Strikes
+3 Orianna, Exquisite
+3 Stalwart Poro
+2 Guardian Angel
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Scuttle Crab
+2 Tomb-Raider Barbara
+1 Not So Fast
+1 Pillaged Armory
+
+Battlefields:
+1 Grove of the God-Willow
+1 Seat of Power
+1 Kinkou Temple
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Ruin Runner
+2 Sabotage
+1 Hush
+1 Not So Fast
+1 Punch First
+1 Tomb-Raider Barbara

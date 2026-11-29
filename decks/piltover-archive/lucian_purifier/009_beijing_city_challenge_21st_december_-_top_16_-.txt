@@ -1,0 +1,33 @@
+Legend:
+1 Lucian, Purifier
+
+Champion:
+1 Lucian, Merciless
+
+MainDeck:
+3 Angle Shot
+3 Confront
+3 Gem Jammer
+3 Punch First
+3 Serrated Dirk
+3 Trinity Force
+2 First Mate
+2 Kai'Sa, Survivor
+2 Long Sword
+2 Lucian, Merciless
+2 Noxus Hopeful
+2 Relentless Pursuit
+2 Ruin Runner
+2 Sabotage
+2 Skyfall of Areion
+2 Yone, Blademaster
+1 Akshan, Mischievous
+
+Battlefields:
+1 Sunken Temple
+1 Zaun Warrens
+1 The Candlelit Sanctum
+
+Runes:
+7 Body Rune
+5 Fury Rune

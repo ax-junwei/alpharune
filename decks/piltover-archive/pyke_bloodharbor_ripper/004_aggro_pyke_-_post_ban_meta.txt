@@ -1,0 +1,45 @@
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Bewitching Spirit
+3 Cleave
+3 Falling Star
+3 Mystic Poro
+3 The Good Stuff
+3 Traveling Merchant
+2 Blighted Battleaxe
+2 Disposal Expert
+2 Reckless Innovator
+2 Rengar, Pouncing
+2 Star-Crossed
+2 Tideturner
+2 Void Seeker
+1 Demon Shade
+1 Downwell
+1 Dunebreaker
+1 Edge of Night
+1 Gust
+1 Pyke, Returned
+1 Switcheroo
+
+Battlefields:
+1 Ripper's Bay
+1 Packed Amphitheater
+1 Forbidding Waste
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Fizz, Trickster
+2 Vex, Apathetic
+1 Gust
+1 Kha'Zix, Mutating Horror
+1 Pyke, Returned
+1 Void Seeker

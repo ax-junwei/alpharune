@@ -1,0 +1,37 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+3 Bedeviling Stranger
+3 Doran's Ring
+3 Hard Bargain
+3 Jinx, Rebel
+3 Overzealous Fan
+3 Seal of Discord
+3 Siren's Song
+3 Sneaky Deckhand
+3 Switcheroo
+2 Flash
+2 Kai'Sa, Survivor
+2 Last Rites
+2 Ride the Wind
+2 Star-Crossed
+2 Traveling Merchant
+
+Battlefields:
+1 Zaun Warrens
+1 Forbidding Waste
+1 Seat of Power
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Rebuke
+2 Vex, Apathetic
+1 Brittle Steel
+1 Gust

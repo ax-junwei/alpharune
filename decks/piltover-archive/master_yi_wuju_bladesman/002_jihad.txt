@@ -1,0 +1,46 @@
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Charm
+3 Discipline
+3 Lonely Poro
+3 Punch First
+3 Rengar, Trophy Hunter
+3 Ruin Runner
+2 Defy
+2 En Garde
+2 First Mate
+2 Legion Marauder
+2 Pit Rookie
+1 Alpha Strike
+1 Grim Resolve
+1 Irelia, Fervent
+1 Iridescent Avian
+1 Onslaught
+1 Rampage
+1 Sabotage
+1 Scuttle Crab
+1 Steel Paws
+1 Trinity Force
+1 Vilemaw
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Packed Amphitheater
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+3 Nami, Headstrong
+3 Stalwart Goatherd
+1 Irelia, Fervent
+1 Not So Fast
+1 Trinity Force
+1 Unyielding Spirit

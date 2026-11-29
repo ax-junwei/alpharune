@@ -1,0 +1,42 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Hwei, Brooding Painter
+3 Orb of Regret
+3 Patched Porobot
+3 Plundering Poro
+3 Punch First
+3 Stupefy
+2 Acceleration Gate
+2 Cloth Armor
+2 First Mate
+2 Irresistible Faefolk
+2 Portable Portal
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Sprite Fountain
+2 Tools of Empire
+1 Onslaught
+1 Repulse
+1 Smoke Screen
+
+Battlefields:
+1 Ornn's Forge
+1 Veiled Temple
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Strength
+2 Ruin Runner
+2 Turn to Dust
+1 Repulse
+1 Singularity

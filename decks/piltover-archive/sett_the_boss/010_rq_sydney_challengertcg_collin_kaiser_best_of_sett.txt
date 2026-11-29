@@ -1,0 +1,40 @@
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Kingpin
+
+MainDeck:
+3 Call to Glory
+3 Fiora, Victorious
+3 First Mate
+3 Irresistible Faefolk
+3 Pit Rookie
+3 Punch First
+3 Sabotage
+3 Showstopper
+2 Arena Bar
+2 Challenge
+2 Cithria of Cloudfield
+2 Fae Dragon
+2 Hidden Blade
+2 Lucian, Merciless
+1 Kinkou Monk
+1 Repulse
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Grove of the God-Willow
+1 Monastery of Hirana
+1 Valley of Idols
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Ashe, Focused
+2 Repulse
+1 Ruin Runner
+1 Vi, Peacekeeper

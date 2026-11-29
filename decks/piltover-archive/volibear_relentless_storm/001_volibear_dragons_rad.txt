@@ -1,0 +1,43 @@
+Legend:
+1 Volibear, Relentless Storm
+
+Champion:
+1 Volibear, Furious
+
+MainDeck:
+3 Bilgewater Tracker
+3 Blazing Scorcher
+3 Direwing
+3 Dune Drake
+3 Elder Dragon
+3 Gentle Gemdragon
+3 Kadregrin the Infernal
+3 Kinkou Initiate
+3 Seraphic Wyvern
+3 Sky Splitter
+2 Herald of Scales
+1 Challenge
+1 Falling Star
+1 Minotaur Reckoner
+1 Portable Portal
+1 Rengar, Trophy Hunter
+1 Repulse
+1 Stormbringer
+
+Battlefields:
+1 Dragon Roost
+1 Vilemaw's Lair
+1 Forgotten Monument
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Avalanche
+2 Brittle Steel
+2 Punch First
+1 Decree of Rage
+1 Disposal Order
+1 Falling Star
+1 Titanic Shrine

@@ -1,0 +1,41 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Carrion Dredger
+3 First Mate
+3 Honest Broker
+3 Kayle, Justified
+3 Kinkou Initiate
+3 Rampage
+2 Confront
+2 Cull the Weak
+2 Deathgrip
+2 Lacerate
+2 Public Execution
+2 Punch First
+2 Sabotage
+2 Salvage
+2 Shadow's Call
+2 Solari Sunhawk
+1 Ambessa, The Wolf
+
+Battlefields:
+1 Sunken Temple
+1 Zaun Warrens
+1 Seat of Power
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Ashe, Focused
+2 Fallen Feline
+2 Unyielding Spirit
+1 Ambessa, Respected and Feared
+1 Hidden Blade
+1 Sabotage

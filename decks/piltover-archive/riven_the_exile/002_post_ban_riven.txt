@@ -1,0 +1,39 @@
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Blade of the Exile
+3 Defy
+3 Discipline
+3 Gust
+3 Reckless Innovator
+3 Scuttle Crab
+3 Sneaky Deckhand
+3 Traveling Merchant
+2 Baron Nashor
+2 Bedeviling Stranger
+2 En Garde
+2 Ki Burst
+2 Star-Crossed
+2 Switcheroo
+2 Up from the Deep
+1 Battle Preparations
+
+Battlefields:
+1 Zaun Warrens
+1 Rakelstake
+1 Hunters' Circle
+
+Runes:
+7 Chaos Rune
+5 Calm Rune
+
+Sideboard:
+2 Akali, Silent
+2 Decree of Focus
+2 Hunker Down
+2 Hush
+2 Vex, Apathetic

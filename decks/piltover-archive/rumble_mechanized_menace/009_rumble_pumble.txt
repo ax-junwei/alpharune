@@ -1,0 +1,42 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+3 Bubble Bot
+3 Cleave
+3 Experimental Hexplate
+3 Production Surge
+3 Watchful Sentry
+2 Assembly Rig
+2 Blue Sentinel
+2 Breakneck Mech
+2 Danger Zone
+2 Ferrous Forerunner
+2 Gem Jammer
+2 Long Sword
+2 Plundering Poro
+2 Rell, Magnetic
+2 Seal of Rage
+2 Zilean, Time Mage
+1 Rumble, Hotheaded
+1 Rumble, Scrapper
+
+Battlefields:
+1 Fortified Position
+1 Ornn's Forge
+1 Forge of the Fluft
+
+Runes:
+8 Mind Rune
+4 Fury Rune
+
+Sideboard:
+2 Forecaster
+2 Lotus Trap
+1 Breakneck Mech
+1 Danger Zone
+1 Inferna
+1 Time Warp

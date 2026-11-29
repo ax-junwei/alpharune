@@ -1,0 +1,41 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Charm
+3 Disciple of Shen
+3 Discipline
+3 Hidden Blade
+3 Kennen, Keeper of Balance
+3 Serene Ascetic
+2 Back Off
+2 Consult the Heavens
+2 Daring Poro
+2 Defy
+2 Ki Barrier
+2 Ki Burst
+2 Shadow Dash
+2 Shen, Kinkou
+2 Sona, Harmonious
+1 For Demacia!
+1 Hush
+1 One-Two Punch
+
+Battlefields:
+1 Forbidding Waste
+1 Kinkou Temple
+1 Fortified Position
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Unity
+2 Ashe, Focused
+2 Disarming Rake
+2 Salvage
+1 Ahri, Alluring

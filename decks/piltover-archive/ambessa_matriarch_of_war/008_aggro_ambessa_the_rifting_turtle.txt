@@ -1,0 +1,41 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Carrion Dredger
+3 Escaped Grayback
+3 Guttural Roar
+3 Hidden Blade
+3 Noxian Emissary
+2 Cull the Weak
+2 Deathgrip
+2 Irresistible Faefolk
+2 Kayle, Justified
+2 Nidalee, Cat Form
+2 Public Execution
+2 Punch First
+2 Rampage
+2 Sabotage
+2 Shadow's Call
+2 Vi, Peacekeeper
+1 Kennen, Keeper of Balance
+1 Legion Marauder
+
+Battlefields:
+1 Seat of Power
+1 Risen Altar
+1 Windswept Hillock
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Decree of Strength
+2 Gangplank, Naval
+2 Repulse
+1 Yone, Blademaster

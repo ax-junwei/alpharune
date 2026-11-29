@@ -1,0 +1,35 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+3 Bubble Bot
+3 Dangerous Duo
+3 Forecaster
+3 Gem Jammer
+3 Plundering Poro
+3 Production Surge
+3 Void Seeker
+2 Breakneck Mech
+2 Consult the Past
+2 Ferrous Forerunner
+2 Frigid Touch
+2 Stupefy
+2 Wages of Pain
+1 Assembly Rig
+1 Danger Zone
+1 Long Sword
+1 Rumble, Hotheaded
+1 Rumble, Scrapper
+1 Singularity
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Minefield
+1 Treasure Hoard
+
+Runes:
+6 Fury Rune
+6 Mind Rune

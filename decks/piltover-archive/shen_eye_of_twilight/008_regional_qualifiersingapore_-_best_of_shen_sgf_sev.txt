@@ -1,0 +1,41 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Scourge of Shadows
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Hidden Blade
+3 Lonely Poro
+3 Loyal Poro
+3 Unsung Hero
+2 B.F. Sword
+2 Charm
+2 Deathgrip
+2 Emperor's Divide
+2 En Garde
+2 Fiora, Victorious
+2 Kennen, Keeper of Balance
+2 Ki Barrier
+2 Tasty Faefolk
+2 Vi, Peacekeeper
+1 Back Off
+
+Battlefields:
+1 Fortified Position
+1 Kinkou Temple
+1 Trifarian War Camp
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Decree of Focus
+2 Decree of Unity
+2 Disarming Rake
+1 Imperial Decree
+1 Vilemaw

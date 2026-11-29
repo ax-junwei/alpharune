@@ -1,0 +1,40 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Bewitching Spirit
+3 Detonate
+3 Falling Star
+3 Fizz, Trickster
+3 Kai'Sa, Survivor
+3 Pack of Wonders
+3 Seal of Rage
+3 Star-Crossed
+2 Acceptable Losses
+2 Gust
+2 Siren's Song
+2 The Good Stuff
+2 Treasure Trove
+2 Vex, Apathetic
+2 Void Seeker
+1 Ferrous Forerunner
+
+Battlefields:
+1 Void Gate
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Ferrous Forerunner
+2 Ravenbloom Prefect
+1 Baron Nashor
+1 Decree of Rage
+1 Rebuke

@@ -1,0 +1,45 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Catalyst of Aeons
+3 Cloud Drake
+3 Downstage Dramatics
+3 Dredge Up
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Mobilize
+3 Platewyrm Egg
+3 Retreat
+3 Show of Strength
+3 The Empyrean
+2 Garbage Grabber
+1 Acceleration Gate
+1 Clairvoyance
+1 Elder Dragon
+1 Renata Glasc, Mastermind
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+10 Body Rune
+2 Mind Rune
+
+Sideboard:
+1 Deadly Flourish
+1 Hextech Disc
+1 Neeko, Blending In
+1 Sabotage
+1 Temporal Breach
+1 Tools of Empire
+
+Neeko:
+1 Seraphine, Starry-Eyed Songstress
+1 Riven, The Exile
+1 Orianna, Lady of Clockwork

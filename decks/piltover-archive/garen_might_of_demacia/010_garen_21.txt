@@ -1,0 +1,37 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Rugged
+
+MainDeck:
+3 Azir, Sovereign
+3 Buhru Captain
+3 Catalyst of Aeons
+3 Cull the Weak
+3 Flurry of Blades
+3 Hidden Blade
+3 Imperial Decree
+3 Noxian Drummer
+3 Qiyana, Victorious
+3 Rally the Troops
+3 Recruit the Vanguard
+3 Vanguard Armory
+2 Altar of Memories
+1 Pirate's Haven
+
+Battlefields:
+1 Grove of the God-Willow
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+8 Order Rune
+4 Body Rune
+
+Sideboard:
+2 Blood Money
+2 Harnessed Dragon
+2 Salvage
+1 Grand Strategem
+1 Undertitan

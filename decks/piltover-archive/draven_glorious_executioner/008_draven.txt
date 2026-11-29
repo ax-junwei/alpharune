@@ -1,0 +1,44 @@
+Legend:
+1 Draven, Glorious Executioner
+
+Champion:
+1 Draven, Showboat
+
+MainDeck:
+3 Cleave
+3 Falling Star
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Overzealous Fan
+3 Spinning Axe
+3 Tideturner
+3 Up from the Deep
+2 Blighted Battleaxe
+2 Edge of Night
+2 Ferrous Forerunner
+2 Vex, Apathetic
+1 Existential Dread
+1 Illaoi, Prophet of the Great Kraken
+1 Perfect Execution
+1 Rebuke
+1 Ride the Wind
+1 Switcheroo
+1 Wind and Ghosts
+
+Battlefields:
+1 Targon's Peak
+1 Forge of the Fluft
+1 Ornn's Forge
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 Brittle Steel
+2 Ravenbloom Prefect
+2 Star-Crossed
+1 Abandon
+1 Darius, Trifarian
+1 Downwell
+1 Illaoi, Prophet of the Great Kraken

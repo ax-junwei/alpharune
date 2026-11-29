@@ -1,0 +1,41 @@
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+3 Astral Heron
+3 Defy
+3 Discipline
+3 Falling Star
+3 Find Your Center
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Shuriken Flip
+2 Back Off
+2 Blitzcrank, Impassive
+2 Emperor's Divide
+2 Guardian Angel
+2 Lonely Poro
+2 Mournful Witness
+2 Sky Splitter
+1 Not So Fast
+
+Battlefields:
+1 Threshold of the Gray
+1 Void Gate
+1 Forgotten Monument
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+2 Decree of Focus
+2 Hush
+2 Lost to the Sands
+1 Akali, Silent
+1 Block
+1 Decree of Rage
+1 Tomb-Raider Barbara

@@ -1,0 +1,38 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+3 Ashe, Focused
+3 B.F. Sword
+3 Cleave
+3 Gem Jammer
+3 Hextech Gauntlets
+3 Hidden Blade
+3 Inferna
+3 Kai'Sa, Survivor
+3 Shadow Fiend
+3 Sharkling
+3 Unsung Hero
+2 Blighted Battleaxe
+2 Rengar, Unseen
+1 Perfect Execution
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Vilemaw's Lair
+1 Ornn's Forge
+1 Amateur Recital
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Minotaur Reckoner
+3 Salvage
+2 Falling Star
+1 Brittle Steel
+1 Perfect Execution

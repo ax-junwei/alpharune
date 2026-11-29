@@ -1,0 +1,43 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Legion Rearguard
+3 Overzealous Fan
+3 Traveling Merchant
+2 Acceptable Losses
+2 Brazen Buccaneer
+2 Cleave
+2 Darius, Trifarian
+2 Dunebreaker
+2 Falling Star
+2 Flame Chompers
+2 Gust
+2 Noxus Hopeful
+2 Perfect Execution
+2 Pyke, Dockside Butcher
+2 Rebuke
+2 Rengar, Pouncing
+2 Ride the Wind
+1 Against the Odds
+1 Vayne, Hunter
+
+Battlefields:
+1 Zaun Warrens
+1 Windswept Hillock
+1 Targon's Peak
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 Abandon
+2 Ravenbloom Prefect
+2 Switcheroo
+2 Up from the Deep
+1 Brittle Steel
+1 Thermo Beam

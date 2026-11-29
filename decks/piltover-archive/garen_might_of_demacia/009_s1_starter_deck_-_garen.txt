@@ -1,0 +1,31 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Commander
+
+MainDeck:
+3 Back to Back
+3 Confront
+3 Crackshot Corsair
+3 Daring Poro
+3 Faithful Manufactor
+3 First Mate
+3 Noxian Drummer
+3 Recruit the Vanguard
+3 Vanguard Attendant
+3 Vanguard Sergeant
+2 Decisive Strike
+2 Dune Drake
+2 Garen, Rugged
+2 Petty Officer
+1 Garen, Commander
+
+Battlefields:
+1 Fortified Position
+1 Startipped Peak
+1 Trifarian War Camp
+
+Runes:
+6 Body Rune
+6 Order Rune

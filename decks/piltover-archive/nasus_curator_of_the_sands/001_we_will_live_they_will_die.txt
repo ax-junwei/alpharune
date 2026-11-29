@@ -1,0 +1,40 @@
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Bellows Breath
+3 Defy
+3 Discipline
+3 Find Your Center
+3 Life from Stone
+3 Ravenbloom Student
+3 Scuttle Crab
+3 Steel Paws
+3 Stupefy
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Back Off
+2 Temporal Breach
+1 Tasty Faefolk
+1 Time Warp
+
+Battlefields:
+1 Rockfall Path
+1 Vilemaw's Lair
+1 Sigil of the Storm
+
+Runes:
+7 Mind Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+2 Tomb-Raider Barbara
+1 Hush
+1 Not So Fast
+1 Twilight Shroud
+1 Vilemaw

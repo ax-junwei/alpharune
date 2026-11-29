@@ -1,0 +1,41 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Cloth Armor
+3 Command: Attack
+3 Defy
+3 Discipline
+3 Frigid Jewel
+3 The Ball
+2 Battle Preparations
+2 Blossoming Dreamroot
+2 Card Sharp
+2 Hunker Down
+2 Jayce, Man of Progress
+2 Meditation
+2 Poro Snax
+2 Sprite Fountain
+2 Wages of Pain
+1 Invigorating Bloom
+1 Irelia, Fervent
+1 Legion Quartermaster
+
+Battlefields:
+1 Veiled Temple
+1 Ornn's Forge
+1 Targon's Peak
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+3 Pickpocket
+2 Helm of Suppression
+2 Hush
+2 Tomb-Raider Barbara
+1 Irelia, Fervent

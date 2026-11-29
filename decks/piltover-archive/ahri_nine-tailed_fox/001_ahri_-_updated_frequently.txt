@@ -1,0 +1,49 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Confident
+
+MainDeck:
+3 Astral Heron
+3 Defy
+3 Discipline
+3 Mutated Mouser
+3 Ravenbloom Student
+3 Sona, Harmonious
+3 Stupefy
+2 Ahri, Inquisitive
+2 Back Off
+2 Charm
+2 Scuttle Crab
+2 Smoke Screen
+2 Thousand-Tailed Watcher
+1 Blitzcrank, Impassive
+1 Emperor's Divide
+1 Hunting Blind
+1 Neeko, Blending In
+1 Not So Fast
+1 Vilemaw
+
+Battlefields:
+1 Grove of the God-Willow
+1 Ravenbloom Conservatory
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Disarming Rake
+2 Hush
+1 Ahri, Alluring
+1 Emperor's Divide
+1 Fox-Fire
+1 Not So Fast
+
+Neeko:
+1 Vex, Gloomist
+1 Shen, Eye of Twilight
+1 Renata Glasc, Chem-Baroness

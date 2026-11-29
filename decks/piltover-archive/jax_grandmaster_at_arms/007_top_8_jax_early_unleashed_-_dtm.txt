@@ -1,0 +1,38 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unmatched
+
+MainDeck:
+3 Brutalizer
+3 Counter Strike
+3 Discipline
+3 Lonely Poro
+3 Lucian, Merciless
+3 Rengar, Trophy Hunter
+3 Warmog's Armor
+2 Challenge
+2 Defy
+2 Guardian Angel
+2 Irelia, Fervent
+2 Kinkou Initiate
+2 Nidalee, Cat Form
+2 Not So Fast
+2 Scuttle Crab
+1 Back Off
+1 Desert's Call
+
+Battlefields:
+1 Monastery of Hirana
+1 Ornn's Forge
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+3 Ruin Runner
+3 Unyielding Spirit
+2 Akshan, Mischievous

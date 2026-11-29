@@ -1,0 +1,38 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Zealot
+
+MainDeck:
+3 Back Off
+3 Charm
+3 Defy
+3 Discipline
+3 Hidden Blade
+3 Lonely Poro
+3 Nami, Headstrong
+3 Zenith Blade
+2 Call to Glory
+2 En Garde
+2 Fiora, Victorious
+2 Honest Broker
+2 Not So Fast
+2 Scuttle Crab
+2 Vi, Peacekeeper
+1 Vex, Mocking
+
+Battlefields:
+1 Monastery of Hirana
+1 Amateur Recital
+1 Rockfall Path
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+3 Salvage
+2 Vengeance
+2 Vilemaw
+1 Janna, Savior

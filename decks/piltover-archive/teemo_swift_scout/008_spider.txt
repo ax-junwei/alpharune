@@ -1,0 +1,30 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Strategist
+
+MainDeck:
+19 Spiderling
+3 Consult the Past
+3 Sprite Fountain
+2 Abandon
+2 Bone Skewer
+2 Existential Dread
+2 Invert Timelines
+2 Mushroom Pouch
+2 Teemo, Strategist
+1 Baron Nashor
+1 Evelynn, Entrancing
+
+Battlefields:
+1 Bandle Tree
+1 Trifarian War Camp
+1 Grove of the God-Willow
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+8 Spiderling

@@ -1,0 +1,39 @@
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Shattered
+
+MainDeck:
+3 Caitlyn, Patrolling
+3 Defy
+3 Discipline
+3 En Garde
+3 Hunker Down
+3 Life from Stone
+3 Lonely Poro
+3 Scuttle Crab
+2 Angler Wyrm
+2 Boots of Swiftness
+2 Ki Burst
+2 Reckless Innovator
+2 Ride the Wind
+2 Star-Crossed
+2 Treasure Hunter
+1 Irelia, Fervent
+
+Battlefields:
+1 Hunters' Circle
+1 Abandoned Hall
+1 Rakelstake
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+3 Tomb-Raider Barbara
+2 Gust
+2 Heartening Soul
+2 Hush
+1 Vex, Apathetic

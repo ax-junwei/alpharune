@@ -1,0 +1,43 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Chemtech Cask
+3 Cull the Weak
+3 Falling Comet
+3 Retreat
+3 Singularity
+3 Vanguard Armory
+2 Blast of Power
+2 Final Spark
+2 Hidden Blade
+2 Jayce, Man of Progress
+2 Renata Glasc, Industrialist
+2 Seal of Insight
+2 Unchecked Power
+2 Wages of Pain
+1 Grand Strategem
+1 Imperial Decree
+1 Lux, Crownguard
+1 Progress Day
+1 Time Warp
+
+Battlefields:
+1 Vilemaw's Lair
+1 Forgotten Monument
+1 Void Gate
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Rocket Barrage
+1 Energy Conduit
+1 Recruit the Vanguard
+1 Salvage
+1 Thousand-Tailed Watcher
+1 Wages of Pain

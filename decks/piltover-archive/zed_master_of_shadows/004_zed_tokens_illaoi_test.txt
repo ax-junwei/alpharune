@@ -1,0 +1,46 @@
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, From the Shadows
+
+MainDeck:
+3 Illaoi, Prophet of the Great Kraken
+3 Up from the Deep
+2 Blood Rush
+2 Death Mark
+2 Ezreal, Prodigy
+2 Falling Star
+2 Ferrous Forerunner
+2 Fizz, Trickster
+2 Kai'Sa, Survivor
+2 Overzealous Fan
+2 Ride the Wind
+2 Seal of Rage
+2 Shadow Order Disciple
+2 Star-Crossed
+2 Tideturner
+2 Traveling Merchant
+1 Darius, Trifarian
+1 Flash
+1 Switcheroo
+1 Vex, Apathetic
+1 Vi, Destructive
+
+Battlefields:
+1 Trifarian War Camp
+1 Zaun Warrens
+1 Treasure Hoard
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Against the Odds
+2 Brittle Steel
+2 Ravenbloom Prefect
+1 Darius, Trifarian
+1 Decree of Discord
+1 Rage Amplifier
+1 Stargazer

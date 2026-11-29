@@ -1,0 +1,40 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Bellows Breath
+3 Cull the Weak
+3 Drag Under
+3 Falling Comet
+3 Imperial Decree
+3 Singularity
+3 Vanguard Armory
+2 Blood Money
+2 Card Sharp
+2 Honest Broker
+2 Jayce, Man of Progress
+2 Plundering Poro
+2 Progress Day
+2 Time Warp
+2 Wages of Pain
+1 Garbage Grabber
+1 Salvage
+
+Battlefields:
+1 The Grand Plaza
+1 Veiled Temple
+1 Sigil of the Storm
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 King's Edict
+2 Pickpocket
+2 Salvage
+1 Blood Money
+1 Wages of Pain

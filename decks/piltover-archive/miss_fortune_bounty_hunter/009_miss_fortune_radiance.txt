@@ -1,0 +1,42 @@
+Legend:
+1 Miss Fortune, Bounty Hunter
+
+Champion:
+1 Miss Fortune, Captain
+
+MainDeck:
+3 Boneshiver
+3 Doran's Blade
+3 First Mate
+3 Lucian, Merciless
+3 Punch First
+3 Rampage
+3 Ride the Wind
+3 Traveling Merchant
+2 Graves, Blasting Through
+2 Kha'Zix, Mutating Horror
+2 Legion Marauder
+2 Reckless Innovator
+2 Ruin Runner
+2 Treasure Hunter
+1 Bullet Time
+1 Rengar, Trophy Hunter
+1 Sabotage
+
+Battlefields:
+1 Treasure Hoard
+1 Zaun Warrens
+1 Targon's Peak
+
+Runes:
+8 Body Rune
+4 Chaos Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 An Offer You Can't Refuse
+2 Rebuke
+1 Decree of Strength
+1 Repulse
+1 Unyielding Spirit
+1 Vex, Apathetic

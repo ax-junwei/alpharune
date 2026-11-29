@@ -1,0 +1,40 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Carrion Dredger
+3 Cull the Weak
+3 Hunting Dog
+3 Immortal Phoenix
+3 Kai'Sa, Survivor
+3 Realm of Death
+3 Trifarian Captain
+2 Falling Star
+2 Ferrous Forerunner
+2 Hidden Blade
+2 Honest Broker
+2 Long Sword
+2 Rek'Sai, Breacher
+2 Shen, Kinkou
+2 The Ruination
+1 Void Seeker
+1 Xin Zhao, Vigilant
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Ruined Monastery
+
+Runes:
+7 Order Rune
+5 Fury Rune
+
+Sideboard:
+3 Bilgewater Tracker
+2 Imperial Decree
+2 Salvage
+2 Vi, Peacekeeper
+1 Hidden Blade

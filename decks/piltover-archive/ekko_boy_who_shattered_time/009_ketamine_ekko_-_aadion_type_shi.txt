@@ -1,0 +1,40 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Battering Ram
+3 Detonate
+3 Forecaster
+3 Noxus Hopeful
+3 Runeblade Anvil
+3 Seal of Rage
+3 Sprite Fountain
+3 Thousand-Tailed Watcher
+3 Watchful Sentry
+2 Blood Rush
+2 Falling Star
+2 Legion Rearguard
+2 Pyke, Dockside Butcher
+2 Shock Blast
+2 Stupefy
+
+Battlefields:
+1 Seat of Power
+1 Dusk Rose Lab
+1 Black Market
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Decree of Rage
+1 Brittle Steel
+1 Ekko, Revolutionary
+1 Pickpocket
+1 Unchecked Power

@@ -1,0 +1,37 @@
+Legend:
+1 Sivir, Battle Mistress
+
+Champion:
+1 Sivir, Mercenary
+
+MainDeck:
+3 Baron Nashor
+3 Ezreal, Prodigy
+3 Fizz, Trickster
+3 Illaoi, Prophet of the Great Kraken
+3 Star-Crossed
+3 The Harrowing
+3 Traveling Merchant
+3 Up from the Deep
+3 Yordle Explorer
+2 Kennen, Storm of Shuriken
+2 Rebuke
+2 Ride the Wind
+2 Switcheroo
+2 Tideturner
+2 Treasure Hunter
+
+Battlefields:
+1 Zaun Warrens
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+8 Chaos Rune
+4 Body Rune
+
+Sideboard:
+3 Hard Bargain
+3 Ravenbloom Prefect
+2 Decree of Strength
+2 Mindsplitter

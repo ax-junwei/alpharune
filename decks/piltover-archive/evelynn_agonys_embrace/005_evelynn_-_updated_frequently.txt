@@ -1,0 +1,41 @@
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Edge of Night
+3 Gutter Guardian
+3 Hold 'Em
+3 Punch First
+3 Pyke, Returned
+3 Rampage
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Gust
+2 Kha'Zix, Mutating Horror
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+2 Vex, Apathetic
+1 K'Sante, Courageous
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Rakelstake
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Graves, Blasting Through
+2 Repulse
+2 Sabotage
+1 Evelynn, In Control
+1 K'Sante, Courageous

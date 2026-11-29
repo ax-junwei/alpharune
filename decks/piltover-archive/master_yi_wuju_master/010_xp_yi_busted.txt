@@ -1,0 +1,38 @@
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Arachnoid Horror
+3 Combat Experience
+3 Defy
+3 Demacian Diplomat
+3 Discipline
+3 Gemhand Hunter
+3 Herald of Spring
+3 Punch First
+3 Scuttle Crab
+3 Skyward Strike
+3 Voracious Gromp
+2 Grim Resolve
+2 Master Yi, Unstoppable
+1 Master Yi, Tempered
+1 Onslaught
+
+Battlefields:
+1 Reckoner's Arena
+1 Gardens of Becoming
+1 Seat of Power
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Strength
+2 Disarming Rake
+2 Not So Fast
+2 Poppy, Paragon

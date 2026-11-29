@@ -1,0 +1,31 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+3 Disintegrate
+3 Firestorm
+3 Gust
+3 Incinerate
+3 Maddened Marauder
+3 Morbid Return
+3 Mystic Poro
+3 Sai Scout
+3 Sneaky Deckhand
+3 Traveling Merchant
+2 Annie, Fiery
+2 Flash
+2 Pouty Poro
+2 Tibbers
+1 Annie, Stubborn
+
+Battlefields:
+1 Void Gate
+1 Targon's Peak
+1 Grove of the God-Willow
+
+Runes:
+6 Chaos Rune
+6 Fury Rune

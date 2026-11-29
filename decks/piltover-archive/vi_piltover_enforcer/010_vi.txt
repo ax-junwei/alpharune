@@ -1,0 +1,39 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Destructive
+
+MainDeck:
+3 Angle Shot
+3 Gem Jammer
+3 Hextech Gauntlets
+3 Kayle, Justified
+3 Rengar, Unseen
+3 Sentinel Adept
+3 Trifarian Captain
+3 Unsung Hero
+3 Vault Breaker
+2 B.F. Sword
+2 Blighted Battleaxe
+2 Divining Shells
+2 Karma, Channeler
+2 Sun Disc
+2 Upstage Comedy
+
+Battlefields:
+1 Windswept Hillock
+1 Forge of the Fluft
+1 Back-Alley Bar
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+3 Against the Odds
+2 Long Sword
+2 Shakedown
+1 B.F. Sword
+1 Divining Shells
+1 Upstage Comedy

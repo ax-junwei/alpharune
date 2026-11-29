@@ -1,0 +1,49 @@
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Irresistible Faefolk
+3 Pit Rookie
+3 Stalwart Poro
+2 Block
+2 Ntofo Strikes
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Stoic Ferryman
+1 Armored Tusker
+1 Back Off
+1 Charm
+1 Consult the Heavens
+1 Emperor's Divide
+1 First Mate
+1 Graves, Blasting Through
+1 Hunting Blind
+1 K'Sante, Dauntless
+1 Nazuman Ntofo
+1 Orianna, Exquisite
+1 Portable Portal
+
+Battlefields:
+1 Grove of the God-Willow
+1 Fortified Position
+1 Ravenbloom Conservatory
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Sabotage
+2 Stalwart Goatherd
+1 Back Off
+1 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Ruin Runner
+1 Twilight Shroud

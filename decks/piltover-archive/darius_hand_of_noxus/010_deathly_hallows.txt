@@ -1,0 +1,35 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Blood Rush
+3 Cleave
+3 Cull the Weak
+3 Deathgrip
+3 Gem Jammer
+3 Hextech Ray
+3 Hidden Blade
+3 Honest Broker
+3 Immortal Phoenix
+3 Noxian Guillotine
+3 Seal of Rage
+2 Altar of Memories
+2 Darius, Trifarian
+2 Rek'Sai, Breacher
+
+Battlefields:
+1 Windswept Hillock
+1 Sunken Temple
+1 Vilemaw's Lair
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+3 Daring Poro
+3 Salvage
+2 Divine Judgment

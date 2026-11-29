@@ -1,0 +1,49 @@
+Legend:
+1 Yasuo, Unforgiven
+
+Champion:
+1 Yasuo, Remorseful
+
+MainDeck:
+3 Discipline
+3 Mask of Foresight
+3 Scuttle Crab
+3 Treasure Hunter
+2 Akali, Silent
+2 Defy
+2 En Garde
+2 Gust
+2 Lonely Poro
+2 Reckless Innovator
+2 Ride the Wind
+2 Vex, Apathetic
+1 Adaptatron
+1 Boots of Swiftness
+1 Charm
+1 Illaoi, Prophet of the Great Kraken
+1 Kha'Zix, Mutating Horror
+1 Last Breath
+1 Not So Fast
+1 Star-Crossed
+1 The Syren
+1 Twilight Shroud
+1 Zed, Without a Sound
+
+Battlefields:
+1 Rockfall Path
+1 Targon's Peak
+1 Sunken Temple
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Charm
+2 Downwell
+1 Adaptatron
+1 Crumbling Sands
+1 Ride the Wind
+1 Star-Crossed
+1 Switcheroo
+1 Twilight Shroud
