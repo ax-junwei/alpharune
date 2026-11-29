@@ -15,8 +15,30 @@ still had column headers and no event rows. Showdown Budapest (November 28–29)
 was on day 2 of 2, with no results page and no live payload
 (`https://riftwatch.gg/api/live?event=showdown-budapest` returned 404).
 
+## November 29, 2026 Audit Update
+
+A comprehensive audit of RiftDecks on November 29, 2026 at ~07:00 UTC found
+**20+ events** from November 25–28, 2026 that were played under the November 23
+Radiance banlist. However, Cloudflare security blocks access to individual deck
+pages from cloud/datacenter IPs, returning "Sorry, you have been blocked" errors.
+
+**Key findings:**
+- **Budapest Showdown Main Event** (Nov 28): Standings visible (9 pages), but
+  no deck lists published yet on RiftDecks
+- **Riftbound Showdown Manila 2026** (Nov 27): Standings visible, no deck lists
+  published yet
+- **~250+ deck links** found across smaller events (Saikou Weekly Cup, KA Alliance,
+  TCGDealers Skirmish, etc.) but all individual deck pages are Cloudflare-blocked
+- **S5 Shanghai (ID 20003)**: New tournament page (different from existing 19014),
+  100+ deck links, all blocked
+
+**To import these events:** Fetch from a desktop browser with residential IP,
+or wait for Riftwatch to publish them. See `AUDIT-2026-11-29.md` for full
+details and the exact schema for manual data entry.
+
 The window is a start date on or after the Radiance release (2026-10-23)
-through November 22, 2026.
+through November 22, 2026 for existing data; events under the November 23
+Radiance banlist remain unfetched due to Cloudflare blocking.
 
 Each deck is one `.txt` file in the engine's deck format. A path works as
 `--deck1`, `--deck2`, or `--deck-breakdown`. See the repository `README.md`
