@@ -1,0 +1,57 @@
+# event: Gen.G Los Angeles Showdown
+# date: November 21–22, 2026
+# placement: 1st place
+# player: ASC Evansrhim
+# record: 12-1-1
+# source: https://riftwatch.gg/decks/los-angeles-showdown-november-1/
+# results: https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/
+# pulled: 1:34 AM ET on November 29, 2026
+# legal: Not legal in Standard Constructed. Nocturne, Horrifying and Rhasa the Sunderer are banned
+# banned in this list from 2026-11-23: Nocturne, Horrifying; Rhasa the Sunderer
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+2 Bedeviling Stranger
+1 Tideturner
+3 Traveling Merchant
+3 Trifarian Captain
+1 Fizz, Trickster
+2 Reckless Innovator
+3 Nocturne, Horrifying
+3 Rhasa the Sunderer
+3 Seal of Discord
+2 Edge of Night
+2 Last Rites
+2 Gust
+3 Lightning Rush
+1 An Offer You Can't Refuse
+1 Hard Bargain
+1 Hidden Blade
+1 Rebuke
+1 Ride the Wind
+2 Switcheroo
+2 Star-Crossed
+
+Battlefields:
+1 Minefield
+1 Veiled Temple
+1 Zaun Warrens
+
+Runes:
+9 Chaos Rune
+3 Order Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+2 Decree of Unity
+1 Lacerate
+1 Ride the Wind
+1 Fizz, Trickster
+2 Ravenbloom Prefect
+1 The Good Stuff

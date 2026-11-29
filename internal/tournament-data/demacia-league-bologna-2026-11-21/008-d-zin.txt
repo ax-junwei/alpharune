@@ -1,0 +1,53 @@
+# event: Demacia League Bologna
+# date: November 21, 2026
+# placement: Top 8
+# player: D. Zin
+# record: not stated
+# source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-8/
+# results: https://riftwatch.gg/tournaments/demacia-league-bologna-2026-11-21/
+# pulled: 1:34 AM ET on November 29, 2026
+# legal: Legal in Standard Constructed
+# note: Riftwatch says the event used the ban list announced on November 13, 2026, two days before it took effect. Places past 2nd are Top 4 or Top 8 on the page, not a single place number. The file number is Riftwatch's deck order.
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+1 Orianna, Exquisite
+1 Vi, Peacekeeper
+3 Doran's Shield
+3 Eye of the Herald
+3 Soul Sword
+3 Brutalizer
+2 Hand Hammer
+3 B.F. Sword
+1 Charm
+3 Defy
+2 Deathgrip
+3 Discipline
+3 Hidden Blade
+2 Back Off
+3 Guards!
+3 Arise!
+
+Battlefields:
+1 Hall of Legends
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Charm
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+2 Salvage
+1 Akali, Silent
+1 Tomb-Raider Barbara
+1 Vi, Peacekeeper

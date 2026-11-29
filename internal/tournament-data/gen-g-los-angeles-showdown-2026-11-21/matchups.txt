@@ -1,0 +1,23 @@
+# Gen.G Los Angeles Showdown
+# results: https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/
+# live: https://riftwatch.gg/api/live?event=showdown-los-angeles-november
+# pulled: 1:34 AM ET on November 29, 2026
+# live updatedAt: 2026-11-24T04:00:18.936Z
+# Scores are the winner's games, then the opponent's games. In the live payload
+# the winner is a player id and the two game counts follow that id, larger count first.
+# Swiss pairings are not in this payload. 692 of 721 players have no legend on the payload.
+
+Top cut
+
+Quarterfinals (round 12)
+- NBC Eric (Kennen, Heart of the Tempest, 3rd place, list not published) beat Cardinality (Riven, The Exile, 8th place, list not published) 2-0
+- Mishka (Riven, The Exile, 4th place, list not published) beat phi (Kennen, Heart of the Tempest, 5th place, internal/tournament-data/gen-g-los-angeles-showdown-2026-11-21/005-phi.txt) 2-0
+- ASC Evansrhim (Kennen, Heart of the Tempest, 1st place, internal/tournament-data/gen-g-los-angeles-showdown-2026-11-21/001-asc-evansrhim.txt) beat Violetexe (Vi, Piltover Enforcer, 6th place, internal/tournament-data/gen-g-los-angeles-showdown-2026-11-21/006-violetexe.txt) 2-0
+- TM2 (Riven, The Exile, 2nd place, list not published) beat Duo Fish (Riven, The Exile, 7th place, list not published) 2-1
+
+Semifinals (round 13)
+- ASC Evansrhim (Kennen, Heart of the Tempest, 1st place, internal/tournament-data/gen-g-los-angeles-showdown-2026-11-21/001-asc-evansrhim.txt) beat Mishka (Riven, The Exile, 4th place, list not published) 2-0
+- TM2 (Riven, The Exile, 2nd place, list not published) beat NBC Eric (Kennen, Heart of the Tempest, 3rd place, list not published) 2-0
+
+Final (round 14)
+- ASC Evansrhim (Kennen, Heart of the Tempest, 1st place, internal/tournament-data/gen-g-los-angeles-showdown-2026-11-21/001-asc-evansrhim.txt) beat TM2 (Riven, The Exile, 2nd place, list not published) 2-1

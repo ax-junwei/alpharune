@@ -1,0 +1,55 @@
+# event: Gen.G Los Angeles Showdown
+# date: November 21–22, 2026
+# placement: 6th place
+# player: Violetexe
+# record: 9-2-1
+# source: https://riftwatch.gg/decks/los-angeles-showdown-november-6/
+# results: https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/
+# pulled: 1:34 AM ET on November 29, 2026
+# legal: Legal in Standard Constructed
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+2 Cleave
+1 Deathgrip
+3 Gem Jammer
+3 Honest Broker
+3 Trifarian Captain
+2 Hidden Blade
+2 Long Sword
+1 Salvage
+2 Falling Star
+1 Bilgewater Tracker
+1 Grim Apothecary
+3 Hextech Gauntlets
+2 Kennen, Keeper of Balance
+2 Pyke, Dockside Butcher
+2 Rek'Sai, Breacher
+1 Rengar, Pouncing
+1 Shen, Kinkou
+3 Kai'Sa, Survivor
+3 Jhin, Murderous Artist
+1 Rengar, Unseen
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Vilemaw's Lair
+1 Packed Amphitheater
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Rage
+1 Deathgrip
+1 Decree of Unity
+1 Salvage
+1 Falling Star
+2 Bilgewater Tracker
+2 Imperial Decree
