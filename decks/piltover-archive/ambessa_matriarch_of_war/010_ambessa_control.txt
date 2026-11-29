@@ -1,0 +1,39 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Honest Broker
+3 Irresistible Faefolk
+3 Kayle, Justified
+3 Kinkou Initiate
+3 Legion Marauder
+3 Punch First
+3 Rampage
+3 Sabotage
+2 First Mate
+2 Onslaught
+2 Public Execution
+2 Rengar, Trophy Hunter
+2 Sacrifice
+2 Tactical Retreat
+2 Vi, Peacekeeper
+1 Primal Strength
+
+Battlefields:
+1 Risen Altar
+1 Sandswept Tomb
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Disposal Order
+2 Repulse
+2 Ruin Runner
+2 Salvage

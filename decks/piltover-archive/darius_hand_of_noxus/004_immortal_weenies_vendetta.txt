@@ -1,0 +1,39 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Executioner
+
+MainDeck:
+3 Cull the Weak
+3 Guards!
+3 Hidden Blade
+3 Immortal Phoenix
+3 Ki Barrier
+3 Pyke, Dockside Butcher
+3 Safety Inspector
+3 Seal of Rage
+3 Soraka, Wanderer
+3 Vanguard Captain
+2 Blood Money
+2 Glowstone
+2 Ruthless Strike
+2 Seal of Unity
+1 Salvage
+
+Battlefields:
+1 The Academy
+1 Dusk Rose Lab
+1 Altar of Blood
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Brittle Steel
+2 Forge of the Future
+2 Noxian Guillotine
+2 The Ruination
+1 Decree of Unity
+1 Glowstone

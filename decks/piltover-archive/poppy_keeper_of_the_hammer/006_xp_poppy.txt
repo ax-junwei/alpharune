@@ -1,0 +1,41 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Enthralling Protector
+3 Galio, Indefatigable
+3 Gemhand Hunter
+3 Grim Resolve
+3 Keeper's Verdict
+3 Master Yi, Tempered
+3 Rengar, Trophy Hunter
+2 Challenge
+2 First Mate
+2 Hunter's Machete
+2 Lucian, Merciless
+2 Punch First
+2 Sabotage
+2 Vi, Peacekeeper
+1 Akshan, Mischievous
+1 Demacian Diplomat
+1 Repulse
+1 Shepherd's Heirloom
+
+Battlefields:
+1 Valley of Idols
+1 Gardens of Becoming
+1 Reckoner's Arena
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+3 Salvage
+2 Repulse
+1 Challenge
+1 Tactical Retreat
+1 Unyielding Spirit

@@ -1,0 +1,40 @@
+Legend:
+1 Lucian, Purifier
+
+Champion:
+1 Lucian, Merciless
+
+MainDeck:
+3 Doran's Blade
+3 Legion Rearguard
+3 Noxus Hopeful
+3 Relentless Pursuit
+3 Ruin Runner
+3 Sea Monkey
+3 Warmog's Armor
+2 Angle Shot
+2 Challenge
+2 Darius, Trifarian
+2 First Mate
+2 Long Sword
+2 Punch First
+2 Qiyana, Victorious
+2 Wallop
+1 Confront
+1 Serrated Dirk
+
+Battlefields:
+1 Seat of Power
+1 Sunken Temple
+1 Monastery of Hirana
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Against the Odds
+2 Akshan, Mischievous
+2 Ferrous Forerunner
+1 Hexdrinker
+1 Piercing Light

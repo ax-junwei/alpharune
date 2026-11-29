@@ -1,0 +1,42 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, Respected and Feared
+
+MainDeck:
+3 First Mate
+3 Irresistible Faefolk
+3 Kayle, Justified
+3 Kinkou Initiate
+3 Legion Marauder
+3 Public Execution
+3 Punch First
+3 Tools of Empire
+3 Vi, Peacekeeper
+2 Noxian Emissary
+2 Rampage
+2 Sabotage
+2 Shadow's Call
+1 Carrion Dredger
+1 Grim Resolve
+1 Rengar, Trophy Hunter
+1 Repulse
+
+Battlefields:
+1 Windswept Hillock
+1 Sunken Temple
+1 Risen Altar
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+2 Solari Sunhawk
+1 Ambessa, The Wolf
+1 Ki Barrier
+1 Rampage
+1 Repulse

@@ -1,0 +1,41 @@
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Murderous Artist
+
+MainDeck:
+3 Curtain Call
+3 Deadly Flourish
+3 Downstage Dramatics
+3 Jhin, Meticulous Killer
+3 Noxus Hopeful
+3 Plundering Poro
+2 Consult the Past
+2 Falling Star
+2 Frigid Touch
+2 Pouty Poro
+2 Singularity
+2 Sprite Burst
+2 Stupefy
+2 Thousand-Tailed Watcher
+2 Time Warp
+2 Watchful Sentry
+1 Progress Day
+
+Battlefields:
+1 Forgotten Library
+1 Frozen Fortress
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Ferrous Forerunner
+2 Thermo Beam
+1 Falling Star
+1 Rocket Barrage
+1 Singularity
+1 Unchecked Power

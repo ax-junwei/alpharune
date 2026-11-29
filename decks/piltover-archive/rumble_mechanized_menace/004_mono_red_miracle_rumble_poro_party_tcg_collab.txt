@@ -1,0 +1,32 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+3 Detonate
+3 Endless Riches
+3 Jayce, Man of Progress
+3 Noxus Hopeful
+3 Plaza Guardian
+3 Plundering Poro
+3 Runeblade Anvil
+3 Seal of Rage
+2 Battering Ram
+2 Experimental Hexplate
+2 Ferrous Forerunner
+2 Long Sword
+2 Sun Disc
+2 Whirling Twirligig
+1 Bubble Bot
+1 Bushwhack
+1 Clanging Sentry
+
+Battlefields:
+1 Shadow Temple
+1 Zaun Warrens
+1 Minefield
+
+Runes:
+12 Fury Rune

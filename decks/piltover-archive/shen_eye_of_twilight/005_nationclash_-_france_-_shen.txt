@@ -1,0 +1,46 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Affectionate Poro
+3 Back Off
+3 Defy
+3 Disciple of Shen
+3 Discipline
+3 Mournful Witness
+3 Shadow Dash
+2 Astral Heron
+2 Charm
+2 Hidden Blade
+2 Ki Barrier
+2 Salvage
+2 Stalwart Poro
+1 Emperor's Divide
+1 Kennen, Keeper of Balance
+1 Mutated Mouser
+1 Shen, Kinkou
+1 Tomb-Raider Barbara
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Grove of the God-Willow
+1 Startipped Peak
+1 Kinkou Temple
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Tomb-Raider Barbara
+1 Astral Heron
+1 Charm
+1 Ki Barrier
+1 Not So Fast
+1 Salvage
+1 Shen, Kinkou
+1 Shen, Leader of the Kinkou Order
+1 Vilemaw

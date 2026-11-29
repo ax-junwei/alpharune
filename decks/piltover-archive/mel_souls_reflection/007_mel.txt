@@ -1,0 +1,42 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Kennen, Storm of Shuriken
+3 Mel, Defiant Soul
+3 Ravenbloom Student
+3 Rebuttal
+3 Seal of Insight
+3 Stupefy
+3 Watchful Sentry
+2 Ahri, Inquisitive
+2 Mesmerize
+2 Singularity
+2 Smoke Screen
+2 Star-Crossed
+2 Temporal Breach
+2 Thousand-Tailed Watcher
+2 Wind and Ghosts
+1 Ravenbloom Prefect
+1 Turn to Dust
+
+Battlefields:
+1 Forbidding Waste
+1 Targon's Peak
+1 Ravenbloom Conservatory
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Hwei, Brooding Painter
+1 Ravenbloom Prefect
+1 Star-Crossed
+1 The List
+1 Time Warp
+1 Turn to Dust
+1 Wind and Ghosts

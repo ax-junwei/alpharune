@@ -1,0 +1,37 @@
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Innovator
+
+MainDeck:
+3 Bellows Breath
+3 Blood Money
+3 Consult the Past
+3 Cull the Weak
+3 Hidden Blade
+3 Imperial Decree
+3 Jayce, Man of Progress
+3 Sprite Fountain
+3 Stupefy
+3 Vanguard Armory
+3 Wages of Pain
+3 Xin Zhao, Vigilant
+2 Singularity
+1 B.F. Sword
+
+Battlefields:
+1 Void Gate
+1 Forbidding Waste
+1 Treasure Hoard
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Insight
+2 Pickpocket
+2 Salvage
+2 Thousand-Tailed Watcher
+1 Unchecked Power

@@ -1,0 +1,40 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+3 Black Rose Dignitary
+3 Carrion Dredger
+3 Cull the Weak
+3 Hunting Dog
+3 Lightning Rush
+3 Meticulous Restorationist
+3 Soaring Scout
+3 Trusty Ramhound
+3 Up from the Deep
+2 Fizz, Trickster
+2 Hidden Blade
+2 Mordekaiser, Dominating
+2 Shadow's Call
+2 The Ruination
+1 Imperial Decree
+1 Safety Inspector
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Ruined Monastery
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+2 Flash
+2 Gust
+2 Hard Bargain
+2 Star-Crossed
+1 Decree of Unity
+1 Imperial Decree

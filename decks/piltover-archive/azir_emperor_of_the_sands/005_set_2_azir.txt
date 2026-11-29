@@ -1,0 +1,34 @@
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+3 Arise!
+3 B.F. Sword
+3 Brutalizer
+3 Cull the Weak
+3 Deathgrip
+3 Defy
+3 Desert's Call
+3 Discipline
+3 Doran's Shield
+3 Eye of the Herald
+3 Guards!
+3 Hidden Blade
+3 Sacred Shears
+
+Battlefields:
+1 Hall of Legends
+1 Trifarian War Camp
+1 Ornn's Forge
+
+Runes:
+8 Order Rune
+4 Calm Rune
+
+Sideboard:
+3 Salvage
+3 Vengeance
+2 Imperial Decree

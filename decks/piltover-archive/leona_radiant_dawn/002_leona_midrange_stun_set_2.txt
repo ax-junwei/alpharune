@@ -1,0 +1,38 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+3 Defy
+3 Desert's Call
+3 Discipline
+3 Fiora, Victorious
+3 Honest Broker
+3 Meditation
+3 Thwonk!
+3 Zenith Blade
+2 Blood Money
+2 Emperor's Divide
+2 Hidden Blade
+2 Leona, Zealot
+2 Lonely Poro
+2 Sett, Kingpin
+1 Adaptatron
+1 Blitzcrank, Impassive
+1 Tianna Crownguard
+
+Battlefields:
+1 Forgotten Monument
+1 Sigil of the Storm
+1 Windswept Hillock
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+3 Not So Fast
+3 Salvage
+2 Sandshifter

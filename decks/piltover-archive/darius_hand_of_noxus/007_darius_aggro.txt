@@ -1,0 +1,30 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Executioner
+
+MainDeck:
+3 Cleave
+3 Daring Poro
+3 Draven, Showboat
+3 Faithful Manufactor
+3 Kai'Sa, Survivor
+3 Legion Rearguard
+3 Noxus Hopeful
+3 Seal of Rage
+3 Trifarian Gloryseeker
+3 Vayne, Hunter
+3 Void Seeker
+2 Back to Back
+2 Hidden Blade
+2 Shakedown
+
+Battlefields:
+1 Grove of the God-Willow
+1 Targon's Peak
+1 Windswept Hillock
+
+Runes:
+8 Fury Rune
+4 Order Rune

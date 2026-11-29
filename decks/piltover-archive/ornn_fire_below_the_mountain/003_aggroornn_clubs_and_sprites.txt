@@ -1,0 +1,40 @@
+Legend:
+1 Ornn, Fire Below the Mountain
+
+Champion:
+1 Ornn, Blacksmith
+
+MainDeck:
+3 Brutalizer
+3 Discipline
+3 Dropboarder
+3 Lonely Poro
+3 Pit Crew
+3 Poro Snax
+3 Sprite Fountain
+3 Stupefy
+2 Charm
+2 Defy
+2 Plundering Poro
+2 Seal of Focus
+2 Sprite Burst
+2 Sterak's Gage
+2 Thousand-Tailed Watcher
+1 Not So Fast
+
+Battlefields:
+1 Treasure Hoard
+1 Ornn's Forge
+1 Veiled Temple
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+2 Disarming Rake
+2 Unchecked Power
+1 Defy
+1 Not So Fast
+1 Sprite Burst
+1 Wind Wall

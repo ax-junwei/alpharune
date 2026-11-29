@@ -1,0 +1,48 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 Call to Glory
+3 First Mate
+3 Pit Rookie
+3 Punch First
+3 Rampage
+3 Sea Monkey
+3 Shepherd's Heirloom
+2 Kennen, Keeper of Balance
+2 Kinkou Initiate
+2 Neeko, Blending In
+2 Poppy, Paragon
+2 Rengar, Trophy Hunter
+2 Rift Herald
+2 Riposte
+1 Hidden Blade
+1 Kayle, Justified
+1 Sacrifice
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Grove of the God-Willow
+1 Sunken Temple
+1 Valley of Idols
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Decree of Strength
+2 Harnessed Dragon
+1 Graves, Blasting Through
+1 Sabotage
+1 Salvage
+1 Vi, Peacekeeper
+
+Neeko:
+1 Ahri, Nine-Tailed Fox
+1 Miss Fortune, Bounty Hunter
+1 Sett, The Boss

@@ -1,0 +1,30 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Swarm Queen
+
+MainDeck:
+3 Darius, Executioner
+3 Eye of the Herald
+3 Facebreaker
+3 Fiora, Worthy
+3 Garen, Commander
+3 Hidden Blade
+3 Honest Broker
+3 Jhin, Murderous Artist
+3 Shadow's Call
+3 Tactical Retreat
+3 Void Rush
+3 Void Seeker
+2 Salvage
+1 Soaring Scout
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Dusk Rose Lab
+1 Sunken Temple
+
+Runes:
+6 Fury Rune
+6 Order Rune

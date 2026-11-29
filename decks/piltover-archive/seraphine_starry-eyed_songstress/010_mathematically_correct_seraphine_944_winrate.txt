@@ -1,0 +1,37 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Card Sharp
+3 Consult the Past
+3 Hidden Blade
+3 Imperial Decree
+3 Plundering Poro
+3 Vanguard Armory
+2 Cull the Weak
+2 Falling Comet
+2 Jayce, Man of Progress
+2 Keeper of Masks
+2 Salvage
+2 Singularity
+2 Soaring Scout
+2 Thousand-Tailed Watcher
+1 Galio, Indefatigable
+1 Progress Day
+
+Battlefields:
+1 Void Gate
+1 Forgotten Monument
+1 Heisho, Shell of the World
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Smoke Screen
+1 Salvage

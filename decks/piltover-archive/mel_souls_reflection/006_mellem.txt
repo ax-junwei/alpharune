@@ -1,0 +1,47 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Ezreal, Prodigy
+3 Shadow Order Disciple
+3 Stupefy
+3 Tail-Cloaked Matriarch
+3 Traveling Merchant
+2 Bellows Breath
+2 Fizz, Trickster
+2 Hwei, Brooding Painter
+2 Rebuttal
+2 Star-Crossed
+2 Tideturner
+2 Tornado Warrior
+2 Up from the Deep
+1 Acceptable Losses
+1 Eclipse
+1 Gust
+1 Pyke, Returned
+1 Ride the Wind
+1 Switcheroo
+1 Temporal Breach
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Zaun Warrens
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+3 Ravenbloom Prefect
+1 Mel, Newly Awakened
+1 Possession
+1 Rebuke
+1 Rebuttal
+1 Singularity
+1 Turn to Dust
+1 Unchecked Power

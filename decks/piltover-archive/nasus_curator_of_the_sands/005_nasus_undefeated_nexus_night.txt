@@ -1,0 +1,41 @@
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Astral Heron
+3 Defy
+3 Desert's Call
+3 Discipline
+3 Find Your Center
+3 Ravenbloom Student
+3 Sprite Queen
+3 Stupefy
+2 Back Off
+2 Bellows Breath
+2 Premonition
+2 Sprite Burst
+2 Tasty Faefolk
+2 Thousand-Tailed Watcher
+1 Dredge Up
+1 Lonely Poro
+1 Not So Fast
+
+Battlefields:
+1 Vilemaw's Lair
+1 Dusk Rose Lab
+1 Frozen Fortress
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+3 Turn to Dust
+2 Pickpocket
+2 Singularity
+1 Bellows Breath
+1 Not So Fast
+1 Vilemaw

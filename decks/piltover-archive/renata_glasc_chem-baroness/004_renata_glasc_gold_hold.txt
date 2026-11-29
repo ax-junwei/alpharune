@@ -1,0 +1,41 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Concert Poster
+3 Ornn, Forge God
+3 Patched Porobot
+3 Pit Crew
+3 Plundering Poro
+3 Resource Extractor
+3 Shadow's Call
+2 Cull the Weak
+2 Hidden Blade
+2 Hostile Takeover
+2 Shady Spectacles
+2 Sprite Burst
+2 Tactical Retreat
+2 Wages of Pain
+1 Convergent Mutation
+1 Sacrifice
+1 Shen, Kinkou
+1 Singularity
+
+Battlefields:
+1 Treasure Hoard
+1 Rockfall Path
+1 Black Market
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Imperial Decree
+2 Salvage
+2 Temporal Breach

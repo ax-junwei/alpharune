@@ -1,0 +1,43 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Lecturing Yordle
+3 Mask of Foresight
+3 Scuttle Crab
+3 Sprite Fountain
+3 Stupefy
+3 Temporal Breach
+3 The Ball
+3 Thousand-Tailed Watcher
+2 Bellows Breath
+2 Cloth Armor
+1 Back Off
+1 Eclipse
+1 Time Warp
+1 Tomb-Raider Barbara
+1 Twilight Shroud
+
+Battlefields:
+1 Void Gate
+1 Rockfall Path
+1 Frozen Fortress
+
+Runes:
+7 Mind Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Insight
+2 Tomb-Raider Barbara
+1 Bellows Breath
+1 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Retreat
+1 Singularity

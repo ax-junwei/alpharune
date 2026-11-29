@@ -1,0 +1,51 @@
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Edge of Night
+3 Gutter Guardian
+3 Momentary Companion
+3 Reckless Innovator
+2 Ember Monk
+2 Hold 'Em
+2 Last Caress
+2 Punch First
+2 Rampage
+2 The Good Stuff
+1 Abandon
+1 Bedeviling Stranger
+1 Demon Shade
+1 Evelynn, Consuming
+1 Evelynn, Entrancing
+1 Evelynn, In Control
+1 Fizz, Trickster
+1 Gust
+1 Portable Portal
+1 Pyke, Returned
+1 Rengar, Trophy Hunter
+1 Sabotage
+1 Sivir, Mercenary
+1 Star-Crossed
+1 Switcheroo
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+2 Stalwart Goatherd
+1 Abandon
+1 Bone Skewer
+1 Graves, Blasting Through
+1 Gust
+1 Ocean Drake
+1 Siren's Song

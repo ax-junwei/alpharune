@@ -1,0 +1,42 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bilgewater Tracker
+3 Detonate
+3 Falling Star
+3 Noxus Hopeful
+3 Pack of Wonders
+3 The List
+3 Treasure Trove
+2 Ferrous Forerunner
+2 Fizz, Trickster
+2 Gust
+2 Seal of Rage
+2 Shimmering Swimmer
+2 Switcheroo
+2 Vex, Apathetic
+1 Detonation Amplifier
+
+Battlefields:
+1 Rakelstake
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Rage
+1 Abandon
+1 Baron Nashor
+1 Hexplosive Minefield
+1 Kha'Zix, Mutating Horror
+1 Mindsplitter
+1 Ziggs, Short-Fused

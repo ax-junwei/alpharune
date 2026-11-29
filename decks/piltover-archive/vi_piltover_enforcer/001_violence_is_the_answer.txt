@@ -1,0 +1,46 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Destructive
+
+MainDeck:
+3 Hextech Gauntlets
+3 Kayle, Justified
+3 Noxus Hopeful
+3 Rengar, Unseen
+3 Solari Sunhawk
+2 Angle Shot
+2 B.F. Sword
+2 Deathgrip
+2 Fiora, Victorious
+2 Hidden Blade
+2 Kennen, Keeper of Balance
+2 Pendulum Blade
+2 Trifarian Captain
+2 Unsung Hero
+1 Bilgewater Tracker
+1 Blighted Battleaxe
+1 Ki Barrier
+1 Seal of Rage
+1 Seal of Unity
+1 Tactical Retreat
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Sunken Temple
+1 Windswept Hillock
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Brittle Steel
+2 Forge of the Future
+1 Bilgewater Tracker
+1 Blighted Battleaxe
+1 Ki Barrier
+1 Salvage
+1 Tactical Retreat
+1 Vi, Hotheaded

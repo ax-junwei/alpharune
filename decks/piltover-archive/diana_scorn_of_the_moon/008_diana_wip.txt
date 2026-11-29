@@ -1,0 +1,45 @@
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+3 Gust
+3 Hwei, Brooding Painter
+3 Moonfall
+3 Ravenbloom Student
+3 Stupefy
+3 The Good Stuff
+3 Traveling Merchant
+2 Fizz, Trickster
+2 Reckless Innovator
+2 Ride the Wind
+2 Singularity
+2 Star-Crossed
+2 Vex, Apathetic
+1 An Offer You Can't Refuse
+1 Eclipse
+1 Hard Bargain
+1 Morbid Return
+1 Sprite Fountain
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Threshold of the Gray
+1 Treasure Hoard
+1 Rockfall Path
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Unchecked Power
+1 Baron Nashor
+1 Hard Bargain
+1 Rebuke
+1 Sprite Fountain
+1 The Harrowing
+1 Vex, Cheerless

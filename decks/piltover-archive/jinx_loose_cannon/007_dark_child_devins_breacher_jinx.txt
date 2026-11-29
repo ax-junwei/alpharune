@@ -1,0 +1,42 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Ezreal, Prodigy
+3 Immortal Phoenix
+3 Overzealous Fan
+3 Rek'Sai, Breacher
+3 Seal of Rage
+3 Traveling Merchant
+3 Treasure Hunter
+2 Abandon
+2 Blood Rush
+2 Falling Star
+2 Gust
+2 Hextech Ray
+2 Piercing Light
+2 Super Mega Death Rocket!
+2 Undying Legion
+1 Flame Chompers
+1 Rebuke
+
+Battlefields:
+1 Zaun Warrens
+1 Seat of Power
+1 The Candlelit Sanctum
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Acceptable Losses
+2 Hard Bargain
+2 Star-Crossed
+1 Against the Odds
+1 Brittle Steel
+1 Rebuke
+1 Thermo Beam

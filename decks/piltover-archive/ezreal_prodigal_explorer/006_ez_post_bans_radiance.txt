@@ -1,0 +1,44 @@
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Bellows Breath
+3 Bewitching Spirit
+3 Deadly Flourish
+3 Fizz, Trickster
+3 Gust
+3 Pack of Wonders
+3 Stupefy
+3 Wages of Pain
+2 Parallel Convergence
+2 Star-Crossed
+2 The List
+2 Thousand-Tailed Watcher
+2 Treasure Trove
+2 Vex, Apathetic
+1 An Offer You Can't Refuse
+1 Singularity
+1 Vex, Apathetic
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Vilemaw's Lair
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Abandon
+1 Angler Beast
+1 Kha'Zix, Mutating Horror
+1 Kha'Zix, Mutating Horror
+1 Pickpocket
+1 Ravenbloom Prefect
+1 Singularity
+1 Supernova

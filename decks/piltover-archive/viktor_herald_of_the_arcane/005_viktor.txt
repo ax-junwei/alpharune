@@ -1,0 +1,46 @@
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Leader
+
+MainDeck:
+3 Carrion Dredger
+3 Cull the Weak
+3 Imperial Decree
+3 Sprite Fountain
+3 Stupefy
+2 Bellows Breath
+2 Concert Poster
+2 Eclipse
+2 Escaped Grayback
+2 Hidden Blade
+2 Hunting Dog
+2 Shadow's Call
+2 Thousand-Tailed Watcher
+2 Wages of Pain
+1 B.F. Sword
+1 Kennen, Keeper of Balance
+1 Safety Inspector
+1 Salvage
+1 Singularity
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Sprite Burst
+1 Ashe, Focused
+1 Bellows Breath
+1 Dockside Lock-Up
+1 Pickpocket
+1 Safety Inspector
+1 Salvage

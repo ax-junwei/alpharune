@@ -1,0 +1,40 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Fiery
+
+MainDeck:
+3 Bushwhack Trap
+3 Fresh Beans
+3 Katarina, Reckless
+3 Momentary Companion
+3 Monster Harpoon
+3 Sudden Storm
+2 Bedeviling Stranger
+2 Black Market Broker
+2 Evelynn, Entrancing
+2 Gutter Guardian
+2 Hard Bargain
+2 Lotus Trap
+2 Mischievous Marai
+2 Switcheroo
+2 The Waters' Wage
+2 Twisted Fate, Gambler
+1 Pyke, Returned
+
+Battlefields:
+1 Bandle Tree
+1 Bandle Scouts' Academy
+1 Black Market
+
+Runes:
+12 Fury Rune
+
+Sideboard:
+2 Detonate
+2 Lost to the Sands
+2 Smite
+2 Vex, Apathetic
+1 Switcheroo
+1 Thermo Beam

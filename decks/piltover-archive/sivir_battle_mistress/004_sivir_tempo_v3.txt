@@ -1,0 +1,44 @@
+Legend:
+1 Sivir, Battle Mistress
+
+Champion:
+1 Sivir, Mercenary
+
+MainDeck:
+3 Carnivorous Snapvine
+3 Fizz, Trickster
+3 Kinkou Initiate
+3 Ride the Wind
+3 Star-Crossed
+3 Tideturner
+3 Treasure Hunter
+2 Here to Help
+2 Lunar Boon
+2 Overzealous Fan
+2 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+1 Challenge
+1 Deadbloom Predator
+1 Disposal Order
+1 Heedless Resurrection
+1 Last Rites
+1 Switcheroo
+
+Battlefields:
+1 Sigil of the Storm
+1 Sandswept Tomb
+1 Heisho, Shell of the World
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Disposal Order
+2 Hard Bargain
+2 Ravenbloom Prefect
+1 Acceptable Losses
+1 Punch First
+1 Rebuke
+1 Switcheroo

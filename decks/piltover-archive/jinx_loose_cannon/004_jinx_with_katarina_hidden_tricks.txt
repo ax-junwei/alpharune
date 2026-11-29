@@ -1,0 +1,47 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Katarina, Reckless
+3 Noxus Hopeful
+3 Tail-Cloaked Matriarch
+3 Traveling Merchant
+2 Bedeviling Stranger
+2 Falling Star
+2 Gust
+2 Momentary Companion
+2 Pyke, Returned
+2 Reckless Innovator
+2 Tornado Warrior
+2 Treasure Hunter
+1 Edge of Night
+1 Ekko, Revolutionary
+1 Ezreal, Prodigy
+1 Long Sword
+1 Perfect Execution
+1 Pyke, Dockside Butcher
+1 Ride the Wind
+1 Super Mega Death Rocket!
+1 Switcheroo
+1 Tideturner
+1 Up from the Deep
+
+Battlefields:
+1 Zaun Warrens
+1 Bandle Scouts' Academy
+1 Forbidding Waste
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+3 Decree of Rage
+2 Brittle Steel
+2 Vex, Apathetic
+1 Against the Odds
+1 Super Mega Death Rocket!
+1 Switcheroo

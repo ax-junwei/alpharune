@@ -1,0 +1,39 @@
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Charm
+3 Defy
+3 Emperor's Divide
+3 En Garde
+3 Faithful Manufactor
+3 Scuttle Crab
+3 Vi, Peacekeeper
+2 Brutalizer
+2 Carrion Dredger
+2 Cull the Weak
+2 Desert's Call
+2 Eye of the Herald
+2 Hand Hammer
+2 Hidden Blade
+2 Noxian Drummer
+2 Shadow's Call
+
+Battlefields:
+1 Hallowed Tomb
+1 Grove of the God-Willow
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+3 Forge of the Future
+3 Salvage
+2 Wind Wall
+1 Cull the Weak
+1 Shen, Kinkou

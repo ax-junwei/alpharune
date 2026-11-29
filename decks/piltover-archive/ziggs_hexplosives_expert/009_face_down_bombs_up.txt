@@ -1,0 +1,44 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bedeviling Stranger
+3 Gutter Guardian
+3 Pyke, Returned
+3 Seal of Rage
+2 Demon Shade
+2 Detonate
+2 Disintegrate
+2 Dunebreaker
+2 Edge of Night
+2 Ember Monk
+2 Mischievous Marai
+2 Sudden Storm
+2 Switcheroo
+2 Ziggs, Explosive
+1 Abandon
+1 Falling Star
+1 Star-Crossed
+1 Tideturner
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Acceptable Losses
+2 Gust
+2 Vex, Apathetic
+1 Decree of Rage
+1 Existential Dread
+1 Hexplosive Minefield
+1 Star-Crossed

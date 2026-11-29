@@ -1,0 +1,33 @@
+Legend:
+1 Ornn, Fire Below the Mountain
+
+Champion:
+1 Ornn, Forge God
+
+MainDeck:
+3 Bellows Breath
+3 Brutalizer
+3 Defy
+3 Discipline
+3 Guardian Angel
+3 Lonely Poro
+3 Plundering Poro
+3 Poro Snax
+3 Thousand-Tailed Watcher
+2 Apprentice Smith
+2 Charm
+2 Svellsongur
+2 World Atlas
+1 Azir, Ascendant
+1 Rabadon's Deathcrown
+1 Shurelya's Requiem
+1 Wind Wall
+
+Battlefields:
+1 Windswept Hillock
+1 Ornn's Forge
+1 Treasure Hoard
+
+Runes:
+6 Calm Rune
+6 Mind Rune

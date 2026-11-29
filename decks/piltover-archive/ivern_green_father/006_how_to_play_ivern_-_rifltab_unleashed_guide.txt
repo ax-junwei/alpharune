@@ -1,0 +1,39 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Friendship
+3 Frisky Hunter
+3 Mutated Mouser
+3 Ultrasoft Poro
+2 Alpha Wildclaw
+2 Charm
+2 Daisy!
+2 Deathgrip
+2 Hidden Blade
+2 Ivern, Friend to all
+2 Not So Fast
+2 Stalking Wolf
+2 Stalwart Poro
+2 Trusty Ramhound
+1 Flurry of Feathers
+
+Battlefields:
+1 Grove of the God-Willow
+1 The Candlelit Sanctum
+1 Forbidding Waste
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Back Off
+2 Blitzcrank, Impassive
+2 Vengeance

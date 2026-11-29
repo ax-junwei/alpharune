@@ -1,0 +1,40 @@
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+3 Glasc Mixologist
+3 Karthus, Eternal
+3 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+3 Soaring Scout
+2 B.F. Sword
+2 Black Rose Dignitary
+2 Deathgrip
+2 Galio, Indefatigable
+2 Kennen, Keeper of Balance
+2 Mirror Image
+2 Thousand-Tailed Watcher
+2 Vanguard Captain
+2 Vi, Peacekeeper
+2 Watchful Sentry
+1 Trifarian Captain
+
+Battlefields:
+1 Windswept Hillock
+1 Dusk Rose Lab
+1 Black Flame Altar
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Hidden Blade
+2 Shadow's Call
+2 Turn to Dust

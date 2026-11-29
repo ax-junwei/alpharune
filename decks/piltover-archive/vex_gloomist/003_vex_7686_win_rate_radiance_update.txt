@@ -1,0 +1,43 @@
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Bedeviling Stranger
+3 Defy
+3 Mutated Mouser
+3 Overzealous Fan
+3 Shadow
+3 Sona, Harmonious
+2 Back Off
+2 Charm
+2 Discipline
+2 Existential Dread
+2 Gust
+2 Not So Fast
+2 Star-Crossed
+2 Vex, Cheerless
+1 Ahri, Alluring
+1 Ride the Wind
+1 Siren's Song
+1 Switcheroo
+1 The Good Stuff
+
+Battlefields:
+1 Grove of the God-Willow
+1 Startipped Peak
+1 Bandle Scouts' Academy
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Abandon
+2 An Offer You Can't Refuse
+2 Decree of Discord
+2 Decree of Focus
+1 Baron Nashor
+1 Hush

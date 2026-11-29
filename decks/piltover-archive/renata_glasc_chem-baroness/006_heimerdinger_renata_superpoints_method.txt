@@ -1,0 +1,35 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Card Sharp
+3 Heimerdinger, Inventor
+3 Honest Broker
+3 Plundering Poro
+3 Thousand-Tailed Watcher
+2 Harnessed Dragon
+2 Hidden Blade
+2 Hostile Takeover
+2 Premonition
+2 Renata Glasc, Mastermind
+2 Seal of Insight
+2 Singularity
+2 Time Warp
+2 Unchecked Power
+2 Wages of Pain
+1 Cull the Weak
+1 Renata Glasc, Industrialist
+1 Salvage
+1 Soaring Scout
+
+Battlefields:
+1 Back-Alley Bar
+1 Power Nexus
+1 Rockfall Path
+
+Runes:
+8 Mind Rune
+4 Order Rune

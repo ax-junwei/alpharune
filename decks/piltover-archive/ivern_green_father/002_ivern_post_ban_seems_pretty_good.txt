@@ -1,0 +1,38 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Friend to all
+
+MainDeck:
+3 Block
+3 Daisy!
+3 Discipline
+3 En Garde
+3 Mutated Mouser
+3 Not So Fast
+3 Stalking Wolf
+3 Stalwart Poro
+2 Ashe, Focused
+2 Svellsongur
+2 Thwonk!
+2 Trusty Ramhound
+2 Ultrasoft Poro
+2 Vilemaw
+1 Defy
+1 Emperor's Divide
+1 Ivern, Friend to all
+
+Battlefields:
+1 Grove of the God-Willow
+1 Reckoner's Arena
+1 The Candlelit Sanctum
+
+Runes:
+9 Calm Rune
+3 Order Rune
+
+Sideboard:
+3 Janna, Savior
+3 Salvage
+2 Facebreaker

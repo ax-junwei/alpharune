@@ -1,0 +1,39 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 B.F. Sword
+3 Blighted Battleaxe
+3 Cleave
+3 Deathgrip
+3 Honest Broker
+3 Jhin, Murderous Artist
+3 Noxus Hopeful
+3 Pyke, Dockside Butcher
+3 Unsung Hero
+2 Blood Rush
+2 Carrion Dredger
+2 Faithful Manufactor
+2 Gem Jammer
+2 Kai'Sa, Survivor
+1 Falling Star
+1 Sacrifice
+
+Battlefields:
+1 Rockfall Path
+1 Seat of Power
+1 Sunken Temple
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Cull the Weak
+2 Falling Star
+2 Hidden Blade
+1 Blood Rush
+1 Vi, Peacekeeper

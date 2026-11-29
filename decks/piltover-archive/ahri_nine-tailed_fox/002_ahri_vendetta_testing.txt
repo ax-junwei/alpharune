@@ -1,0 +1,41 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Inquisitive
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Feral Strength
+3 Plundering Poro
+3 Ravenbloom Student
+3 Stupefy
+3 Thousand-Tailed Watcher
+2 Back Off
+2 Block
+2 Chakram Dancer
+2 Charm
+2 Diana, Lunari
+2 Nami, Headstrong
+2 Sona, Harmonious
+1 Alpha Wildclaw
+1 Eclipse
+1 Stalwart Poro
+1 Wages of Pain
+
+Battlefields:
+1 Grove of the God-Willow
+1 Ravenbloom Conservatory
+1 Abandoned Hall
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+3 Decree of Focus
+3 Decree of Insight
+2 Not So Fast
+1 Back Off
+1 Fox-Fire

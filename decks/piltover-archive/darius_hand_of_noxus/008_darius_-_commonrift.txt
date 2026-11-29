@@ -1,0 +1,30 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Banner of Conquest
+3 Cleave
+3 Cull the Weak
+3 Daring Poro
+3 Faithful Manufactor
+3 Hextech Ray
+3 Hidden Blade
+3 Noxus Hopeful
+3 Pouty Poro
+3 Trifarian Gloryseeker
+3 Vanguard Captain
+3 War Scout
+2 Bilgewater Tracker
+1 Scorched Earth
+
+Battlefields:
+1 Zaun Warrens
+1 Trifarian War Camp
+1 The Candlelit Sanctum
+
+Runes:
+6 Fury Rune
+6 Order Rune

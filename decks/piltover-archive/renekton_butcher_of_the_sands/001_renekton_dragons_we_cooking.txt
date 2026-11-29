@@ -1,0 +1,41 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 Blazing Scorcher
+3 Direwing
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Kadregrin the Infernal
+3 Rampage
+3 Show of Strength
+2 Eager Drakehound
+2 Endless Riches
+2 Falling Star
+2 Mobilize
+2 Raging Firebrand
+2 Seal of Rage
+2 Seal of Strength
+1 Dominus
+1 Eclipse Dragon
+1 Elder Dragon
+1 Void Seeker
+
+Battlefields:
+1 Hall of Legends
+1 Vilemaw's Lair
+1 Forgotten Monument
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Against the Odds
+2 Brittle Steel
+2 Sabotage
+1 Dominus
+1 Unyielding Spirit

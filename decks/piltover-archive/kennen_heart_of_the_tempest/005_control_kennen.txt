@@ -1,0 +1,39 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Cull the Weak
+3 Fizz, Trickster
+3 Lacerate
+3 Lightning Rush
+3 Pack of Wonders
+3 Seal of Unity
+3 The Good Stuff
+3 The Ruination
+3 Treasure Trove
+2 Annie, Stubborn
+2 Bewitching Spirit
+2 Blood Money
+2 Spectral Matron
+1 An Offer You Can't Refuse
+1 Baron Nashor
+1 Star-Crossed
+1 Vanguard Armory
+
+Battlefields:
+1 Sigil of the Storm
+1 Forgotten Monument
+1 Vilemaw's Lair
+
+Runes:
+7 Order Rune
+5 Chaos Rune
+
+Sideboard:
+3 Decree of Unity
+3 Gust Monk
+2 An Offer You Can't Refuse
+2 Forge of the Future

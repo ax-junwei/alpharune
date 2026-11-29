@@ -1,0 +1,42 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Scout
+
+MainDeck:
+3 Consult the Past
+3 Sprite Burst
+3 Sprite Call
+3 Sprite Fountain
+3 Stupefy
+3 Wages of Pain
+2 Chakram Dancer
+2 Guerilla Warfare
+2 Gust
+2 LeBlanc, Everywhere at Once
+2 Sprite Mother
+2 Sprite Queen
+2 Star-Crossed
+2 Switcheroo
+2 Vex, Apathetic
+1 Downwell
+1 Invert Timelines
+1 Unchecked Power
+
+Battlefields:
+1 Bandle Tree
+1 Dusk Rose Lab
+1 Black Flame Altar
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Acceptable Losses
+2 Mindsplitter
+1 Downwell
+1 Invert Timelines
+1 Singularity
+1 Unchecked Power

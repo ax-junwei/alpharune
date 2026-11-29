@@ -1,0 +1,39 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unmatched
+
+MainDeck:
+3 Brutalizer
+3 Counter Strike
+3 Defy
+3 Discipline
+3 First Mate
+3 Guardian Angel
+3 Lonely Poro
+3 Lucian, Merciless
+3 Rengar, Trophy Hunter
+2 Akshan, Mischievous
+2 Boneshiver
+2 Challenge
+2 Scuttle Crab
+1 Back Off
+1 Charm
+1 Doran's Blade
+1 Punch First
+
+Battlefields:
+1 Ornn's Forge
+1 Sunken Temple
+1 Zaun Warrens
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+3 Ruin Runner
+2 Nidalee, Cat Form
+2 Sabotage
+1 Disposal Order

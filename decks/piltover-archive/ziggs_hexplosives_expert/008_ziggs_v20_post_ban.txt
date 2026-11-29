@@ -1,0 +1,41 @@
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bewitching Spirit
+3 Bilgewater Tracker
+3 Detonate
+3 Falling Star
+3 Pack of Wonders
+3 Runeblade Anvil
+3 Seal of Rage
+3 Shimmering Swimmer
+3 Treasure Trove
+2 An Offer You Can't Refuse
+2 The List
+1 Acceptable Losses
+1 Fizz, Trickster
+1 Star-Crossed
+1 The Good Stuff
+1 Vex, Apathetic
+
+Battlefields:
+1 Void Gate
+1 Rakelstake
+1 Sigil of the Storm
+
+Runes:
+9 Fury Rune
+3 Chaos Rune
+
+Sideboard:
+2 Decree of Rage
+2 Gust
+2 Ravenbloom Prefect
+1 An Offer You Can't Refuse
+1 Angler Beast
+1 Vex, Apathetic

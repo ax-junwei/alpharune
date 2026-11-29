@@ -1,0 +1,39 @@
+Legend:
+1 Lee Sin, Blind Monk
+
+Champion:
+1 Lee Sin, Centered
+
+MainDeck:
+3 Challenge
+3 Charm
+3 Defy
+3 Discipline
+3 First Mate
+3 Guardian Angel
+3 Lonely Poro
+3 Lucian, Merciless
+3 Punch First
+3 Ruin Runner
+3 Trinity Force
+2 Doran's Blade
+2 Irelia, Fervent
+1 Emperor's Divide
+1 Sabotage
+
+Battlefields:
+1 Grove of the God-Willow
+1 Monastery of Hirana
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Sabotage
+1 Emperor's Divide
+1 Janna, Savior
+1 Not So Fast
+1 Wind Wall

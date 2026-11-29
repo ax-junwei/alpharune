@@ -1,0 +1,42 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 First Mate
+3 Inferna
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Punch First
+3 Rengar, Trophy Hunter
+2 Antagonistic Apparatus
+2 Cleave
+2 Kinkou Initiate
+2 Nidalee, Cat Form
+2 Pit Rookie
+2 Rampage
+2 Sabotage
+1 Darius, Trifarian
+1 Dominus
+1 Grim Apothecary
+1 Tools of Empire
+
+Battlefields:
+1 Seat of Power
+1 Forbidding Waste
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Decree of Rage
+2 Repulse
+2 Ruin Runner
+2 Unyielding Spirit
+1 Brittle Steel
+1 Decree of Strength

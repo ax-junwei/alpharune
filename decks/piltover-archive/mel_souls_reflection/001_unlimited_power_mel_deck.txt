@@ -1,0 +1,39 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Mesmerize
+3 Rebuttal
+2 Ahri, Inquisitive
+2 Applied Researchers
+2 Apprentice Mage
+2 Existential Dread
+2 Lunar Boon
+2 Mel, Defiant Soul
+2 Mel, Newly Awakened
+2 Questionable Tome
+2 Ravenbloom Student
+2 Smoke Screen
+2 Star-Crossed
+2 Stupefy
+1 Covert Informant
+1 Decree of Insight
+1 Falling Comet
+1 Kinkou Lifeblade
+1 Retreat
+1 Shadow Order Disciple
+1 Singularity
+1 Tail-Cloaked Matriarch
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Risen Altar
+1 Threshold of the Gray
+1 The Academy
+
+Runes:
+8 Mind Rune
+4 Chaos Rune

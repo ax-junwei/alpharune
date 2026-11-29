@@ -1,0 +1,30 @@
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Ascendant
+
+MainDeck:
+3 B.F. Sword
+3 Blade of the Ruined King
+3 Charm
+3 Defy
+3 Doran's Shield
+3 Feral Strength
+3 Guardian Angel
+3 Hidden Blade
+3 Honest Broker
+3 Sacred Shears
+3 Soaring Scout
+3 Sterak's Gage
+2 Grand Strategem
+1 Not So Fast
+
+Battlefields:
+1 Windswept Hillock
+1 Hallowed Tomb
+1 Treasure Hoard
+
+Runes:
+7 Calm Rune
+5 Order Rune

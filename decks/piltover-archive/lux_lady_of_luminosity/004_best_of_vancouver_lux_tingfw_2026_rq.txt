@@ -1,0 +1,42 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Honest Broker
+3 Jhin, Meticulous Killer
+3 Plundering Poro
+3 Progress Day
+3 Sprite Burst
+3 Stupefy
+3 Wages of Pain
+2 Cull the Weak
+2 Hidden Blade
+2 Seal of Insight
+2 Singularity
+2 Soaring Scout
+2 Sprite Fountain
+2 Time Warp
+1 The Ruination
+1 Thousand-Tailed Watcher
+1 Unchecked Power
+1 Zaun Punk
+
+Battlefields:
+1 Rockfall Path
+1 Treasure Hoard
+1 Vilemaw's Lair
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Zaun Punk
+1 Singularity
+1 The Ruination
+1 Turn to Dust
+1 Unchecked Power

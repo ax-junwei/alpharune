@@ -1,0 +1,44 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Demacian Diplomat
+3 First Mate
+3 Grim Resolve
+3 Master Yi, Tempered
+3 Punch First
+3 Rampage
+3 Shepherd's Heirloom
+2 Enthralling Protector
+2 Irresistible Faefolk
+2 Keeper's Verdict
+2 Kinkou Initiate
+2 Rengar, Trophy Hunter
+2 Sabotage
+2 Vi, Peacekeeper
+1 Challenge
+1 Kennen, Keeper of Balance
+1 Onslaught
+1 Repulse
+
+Battlefields:
+1 Gardens of Becoming
+1 Sandswept Tomb
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Ruin Runner
+1 Akshan, Mischievous
+1 Keeper's Verdict
+1 Repulse
+1 Sabotage
+1 Salvage
+1 Vi, Peacekeeper

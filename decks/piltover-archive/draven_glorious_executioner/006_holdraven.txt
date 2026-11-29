@@ -1,0 +1,42 @@
+Legend:
+1 Draven, Glorious Executioner
+
+Champion:
+1 Draven, Showboat
+
+MainDeck:
+3 Gutter Guardian
+3 Jhin, Murderous Artist
+3 Pyke, Returned
+3 Reckless Innovator
+3 Spinning Axe
+3 The Good Stuff
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Evelynn, Entrancing
+2 Ferrous Forerunner
+2 Pouty Poro
+2 Rebuke
+2 Ride the Wind
+2 Tideturner
+2 Vex, Apathetic
+1 Baron Nashor
+1 Blood Rush
+1 Falling Star
+
+Battlefields:
+1 Startipped Peak
+1 Rakelstake
+1 Bandle Scouts' Academy
+
+Runes:
+8 Chaos Rune
+4 Fury Rune
+
+Sideboard:
+1 Abandon
+1 Baron Nashor
+1 Falling Star
+1 Ferrous Forerunner
+1 Rebuke
+1 Vex, Apathetic

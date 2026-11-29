@@ -1,0 +1,40 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unmatched
+
+MainDeck:
+3 Brutalizer
+3 Counter Strike
+3 Defy
+3 Discipline
+3 Doran's Blade
+3 First Mate
+3 Guardian Angel
+3 Lonely Poro
+3 Rampage
+2 Lucian, Merciless
+2 Orianna, Exquisite
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Scuttle Crab
+1 Ambessa, The Wolf
+1 Irelia, Fervent
+
+Battlefields:
+1 Ornn's Forge
+1 Targon's Peak
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Graves, Blasting Through
+2 Not So Fast
+2 Ruin Runner
+1 Hush
+1 Sabotage

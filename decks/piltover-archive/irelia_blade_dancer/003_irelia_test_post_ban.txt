@@ -1,0 +1,46 @@
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+3 Defiant Dance
+3 Defy
+3 Discipline
+3 Reckless Innovator
+3 Scuttle Crab
+3 Tideturner
+2 Boots of Swiftness
+2 Edge of Night
+2 Guardian Angel
+2 Star-Crossed
+2 The Good Stuff
+2 Treasure Hunter
+2 Vex, Apathetic
+1 Battle Preparations
+1 En Garde
+1 Not So Fast
+1 Rebuke
+1 Ride the Wind
+1 Switcheroo
+1 Twilight Shroud
+
+Battlefields:
+1 Targon's Peak
+1 Abandoned Hall
+1 Sunken Temple
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Adaptatron
+2 Angler Beast
+1 Abandon
+1 Akali, Silent
+1 An Offer You Can't Refuse
+1 Decree of Focus
+1 Hush
+1 Not So Fast

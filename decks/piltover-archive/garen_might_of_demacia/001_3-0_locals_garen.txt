@@ -1,0 +1,39 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Rugged
+
+MainDeck:
+3 Call to Glory
+3 Cithria of Cloudfield
+3 Faithful Manufactor
+3 Hidden Blade
+3 Noxian Drummer
+3 Pit Rookie
+3 Recruit the Vanguard
+3 Sett, Kingpin
+3 Trifarian Gloryseeker
+3 Vanguard Captain
+2 Grand Strategem
+2 Sabotage
+1 Facebreaker
+1 Imperial Decree
+1 Pakaa Cub
+1 Primal Strength
+1 Vengeance
+
+Battlefields:
+1 Altar to Unity
+1 The Grand Plaza
+1 Trifarian War Camp
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+3 Unyielding Spirit
+1 Divine Judgment
+1 Sabotage

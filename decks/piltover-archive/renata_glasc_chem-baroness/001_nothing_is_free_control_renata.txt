@@ -1,0 +1,38 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Card Sharp
+3 Frigid Touch
+3 Hidden Blade
+3 Honest Broker
+3 Plundering Poro
+3 Ravenbloom Student
+3 Shen, Kinkou
+3 Smoke Screen
+3 Stupefy
+3 Thousand-Tailed Watcher
+3 Wages of Pain
+2 Hostile Takeover
+2 Ornn, Forge God
+2 Time Warp
+
+Battlefields:
+1 Grove of the God-Willow
+1 Ravenbloom Conservatory
+1 Startipped Peak
+
+Runes:
+8 Mind Rune
+4 Order Rune
+
+Sideboard:
+2 Retreat
+2 Salvage
+1 Drag Under
+1 Hostile Takeover
+1 Time Warp
+1 Unchecked Power

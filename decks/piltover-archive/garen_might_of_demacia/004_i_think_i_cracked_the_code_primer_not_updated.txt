@@ -1,0 +1,40 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Commander
+
+MainDeck:
+3 Confront
+3 Determined Sentry
+3 Noxian Emissary
+3 Seal of Unity
+3 Soaring Scout
+3 Trifarian Captain
+3 Vanguard Captain
+3 Xin Zhao, Vigilant
+2 B.F. Sword
+2 Cull the Weak
+2 Eye of the Herald
+2 Galio, Indefatigable
+2 Hidden Blade
+2 Spectral Matron
+1 Corina Veraza
+1 Portable Portal
+1 Raucous Anthem
+
+Battlefields:
+1 Trifarian War Camp
+1 Dusk Rose Lab
+1 Mystic Vortex
+
+Runes:
+9 Order Rune
+3 Body Rune
+
+Sideboard:
+3 Imperial Decree
+2 Sabotage
+2 Salvage
+2 Unyielding Spirit
+1 Portable Portal

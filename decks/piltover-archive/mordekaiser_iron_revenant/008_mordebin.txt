@@ -1,0 +1,43 @@
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Carrion Dredger
+3 Honest Broker
+3 Realm of Death
+3 Spectral Matron
+3 Trifarian Captain
+2 Bilgewater Tracker
+2 Jhin, Murderous Artist
+2 Long Sword
+2 Pyke, Dockside Butcher
+2 Rek'Sai, Breacher
+2 Rengar, Unseen
+2 Sacrifice
+2 Shadow's Call
+2 Shen, Kinkou
+2 Vi, Peacekeeper
+1 Deathgrip
+1 Ferrous Forerunner
+1 Imperial Decree
+1 Kennen, Keeper of Balance
+
+Battlefields:
+1 Zaun Warrens
+1 Vilemaw's Lair
+1 Packed Amphitheater
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Falling Star
+2 Safety Inspector
+2 Salvage
+2 Vanguard Captain
+1 Decree of Unity
+1 Fallen Feline

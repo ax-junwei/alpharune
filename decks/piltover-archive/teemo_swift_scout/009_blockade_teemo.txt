@@ -1,0 +1,38 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Strategist
+
+MainDeck:
+3 Blastcone Fae
+3 Consult the Past
+3 Evelynn, Entrancing
+3 Sprite Call
+3 Sprite Fountain
+3 Switcheroo
+3 Teemo, Scout
+3 Temporal Breach
+3 Wages of Pain
+2 Guerilla Warfare
+2 Pyke, Returned
+2 Sneaky Deckhand
+2 Teemo, Strategist
+2 Tideturner
+2 Windsinger
+
+Battlefields:
+1 Grove of the God-Willow
+1 Bandle Tree
+1 Heisho, Shell of the World
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+3 Hard Bargain
+3 Rebuke
+2 Acceptable Losses
+1 Baron Nashor
+1 Ravenbloom Prefect

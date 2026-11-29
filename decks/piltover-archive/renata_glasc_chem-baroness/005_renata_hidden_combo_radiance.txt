@@ -1,0 +1,40 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Industrialist
+
+MainDeck:
+3 Concert Poster
+3 Consult the Past
+3 Hidden Blade
+3 Jayce, Man of Progress
+3 Patched Porobot
+3 Sprite Call
+3 Teemo, Strategist
+3 Temporal Breach
+3 Vanguard Armory
+3 Wages of Pain
+2 Ava Achiever
+2 Gravity Field
+2 Hostile Takeover
+2 Malzahar, Fanatic
+1 Shard of Undoing
+
+Battlefields:
+1 Power Nexus
+1 Bandle Scouts' Academy
+1 Black Market
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Pickpocket
+2 Rocket Barrage
+1 Decree of Insight
+1 Decree of Unity
+1 Imperial Decree
+1 The Ruination

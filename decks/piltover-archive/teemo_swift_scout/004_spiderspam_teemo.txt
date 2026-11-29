@@ -1,0 +1,34 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Scout
+
+MainDeck:
+19 Spiderling
+3 Consult the Past
+3 Mushroom Pouch
+3 Sprite Call
+3 Temporal Breach
+2 Eclipse
+2 Teemo, Strategist
+2 Thousand-Tailed Watcher
+1 Singularity
+1 Teemo, Strategist
+
+Battlefields:
+1 Bandle Tree
+1 Trifarian War Camp
+1 The Grand Plaza
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Acceptable Losses
+2 Dredge Up
+2 Questionable Tome
+2 Switcheroo
+1 Flash
+1 Progress Day

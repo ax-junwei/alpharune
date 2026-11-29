@@ -1,0 +1,31 @@
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Murderous Artist
+
+MainDeck:
+3 Curtain Call
+3 Deadly Flourish
+3 Downstage Dramatics
+3 Ferrous Forerunner
+3 Jhin, Meticulous Killer
+3 Piercing Light
+3 Plundering Poro
+3 Ravenbloom Student
+3 Singularity
+3 Sprite Burst
+3 Stupefy
+2 Diana, Lunari
+2 Frigid Touch
+1 Rocket Barrage
+1 Unchecked Power
+
+Battlefields:
+1 Void Gate
+1 Ravenbloom Conservatory
+1 Forgotten Library
+
+Runes:
+7 Mind Rune
+5 Fury Rune

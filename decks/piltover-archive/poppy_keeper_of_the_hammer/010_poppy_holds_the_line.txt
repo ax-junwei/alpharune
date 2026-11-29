@@ -1,0 +1,43 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Enthralling Protector
+3 Gemhand Hunter
+3 Grim Resolve
+3 Pakaa Cub
+3 Voracious Gromp
+2 Challenge
+2 Galio, Indefatigable
+2 Heroic Charge
+2 Keeper's Verdict
+2 Poppy, Defender of the Meek
+2 Punch First
+2 Ruin Runner
+2 Shepherd's Heirloom
+2 Trinity Force
+2 Vi, Peacekeeper
+1 Blood Money
+1 Here to Help
+1 Repulse
+1 Vengeance
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Altar to Unity
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Stare Down
+1 Challenge
+1 Keeper's Verdict
+1 Nidalee, Cat Form
+1 Ruin Runner
+1 Unyielding Spirit

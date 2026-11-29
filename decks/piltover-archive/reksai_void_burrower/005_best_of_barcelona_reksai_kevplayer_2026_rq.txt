@@ -1,0 +1,40 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Blood Rush
+3 Carrion Dredger
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+3 Honest Broker
+3 Noxian Emissary
+3 Noxus Hopeful
+3 Undertitan
+3 Void Rush
+2 Cleave
+2 Inferna
+2 Vanguard Captain
+1 Hidden Blade
+1 Rage Amplifier
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forbidding Waste
+1 The Candlelit Sanctum
+1 Trifarian War Camp
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+3 Forge of the Future
+2 Brittle Steel
+2 Kennen, Keeper of Balance
+1 Against the Odds
+1 Decree of Unity
+1 Ferrous Forerunner

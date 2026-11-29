@@ -1,0 +1,41 @@
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+3 Gust
+3 Hwei, Brooding Painter
+3 Moonfall
+3 Ravenbloom Student
+3 Sprite Fountain
+3 Stupefy
+3 Tideturner
+3 Vex, Apathetic
+2 Eclipse
+2 Edge of Night
+2 Hard Bargain
+2 Ride the Wind
+2 Star-Crossed
+2 Traveling Merchant
+1 Fizz, Trickster
+1 Flash
+1 Smoke Screen
+
+Battlefields:
+1 Targon's Peak
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+3 Decree of Insight
+2 An Offer You Can't Refuse
+2 Up from the Deep
+1 Fizz, Trickster
+1 Singularity
+1 Star-Crossed

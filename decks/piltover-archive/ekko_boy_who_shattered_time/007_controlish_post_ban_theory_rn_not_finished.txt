@@ -1,0 +1,42 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Bilgewater Tracker
+3 Blast Corps Cadet
+3 Piltovan Guidebot
+3 Plundering Poro
+3 Shock Blast
+3 Stupefy
+3 Temporal Breach
+2 Blood Rush
+2 Chronobreak
+2 Ekko, Revolutionary
+2 Falling Star
+2 Legion Rearguard
+2 The Empyrean
+2 Thousand-Tailed Watcher
+1 Bellows Breath
+1 Frigid Touch
+1 Lecturing Yordle
+1 Lost to the Sands
+
+Battlefields:
+1 Void Gate
+1 Rockfall Path
+1 Firelights' Hideout
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+2 Minotaur Reckoner
+1 Time Warp
+1 Unchecked Power

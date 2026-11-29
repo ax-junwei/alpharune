@@ -1,0 +1,41 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 Dragonsoul Sage
+3 Endless Riches
+3 Flame Chompers
+3 Kai'Sa, Survivor
+3 Mischievous Marai
+3 Noxus Hopeful
+3 Punching Poro
+3 Seal of Rage
+3 Void Drone
+2 Kinkou Initiate
+2 Nidalee, Cat Form
+2 Punch First
+2 Zed, From the Shadows
+1 Dominus
+1 Long Sword
+1 Shakedown
+1 Yone, Blademaster
+
+Battlefields:
+1 Seat of Power
+1 Protective Sands
+1 Zaun Warrens
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+3 Akshan, Mischievous
+2 Ferrous Forerunner
+2 Gangplank, Naval
+1 Dominus
+1 Thermo Beam
+1 Void Seeker

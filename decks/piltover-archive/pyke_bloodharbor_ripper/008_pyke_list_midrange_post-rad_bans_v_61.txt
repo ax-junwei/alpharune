@@ -1,0 +1,47 @@
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Falling Star
+3 Reckless Innovator
+3 Shimmering Swimmer
+3 The List
+2 Bewitching Spirit
+2 Bilgewater Tracker
+2 Cleave
+2 Ezreal, Prodigy
+2 Ferrous Forerunner
+2 Fizz, Trickster
+2 Gust
+2 Inferna
+2 Lost to the Sands
+2 Pack of Wonders
+2 Vex, Apathetic
+1 Hard Bargain
+1 Morgana, Vindictive
+1 Rebuke
+1 Rengar, Pouncing
+1 Star-Crossed
+
+Battlefields:
+1 Void Gate
+1 Frozen Fortress
+1 Ripper's Bay
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 Kha'Zix, Mutating Horror
+1 Bewitching Spirit
+1 Bilgewater Tracker
+1 Blighted Battleaxe
+1 Brittle Steel
+1 Downwell
+1 Piercing Light
+1 Star-Crossed
+1 Vex, Apathetic

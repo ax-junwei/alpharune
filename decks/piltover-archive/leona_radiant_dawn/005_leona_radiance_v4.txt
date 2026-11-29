@@ -1,0 +1,42 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+3 Back Off
+3 Defy
+3 Discipline
+3 Fiora, Victorious
+3 Nami, Headstrong
+3 Neeko, Blending In
+3 Scuttle Crab
+3 Vex, Mocking
+3 Vi, Peacekeeper
+2 Call to Glory
+2 Guardian Angel
+2 Leona, Zealot
+2 Rune Prison
+2 Sterak's Gage
+2 Zenith Blade
+
+Battlefields:
+1 Grove of the God-Willow
+1 Packed Amphitheater
+1 Sigil of the Storm
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+3 Ahri, Alluring
+3 Hidden Blade
+2 Adaptatron
+2 Blitzcrank, Impassive
+
+Neeko:
+1 Draven, Glorious Executioner
+1 Sett, The Boss
+1 Miss Fortune, Bounty Hunter

@@ -1,0 +1,44 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Strategist
+
+MainDeck:
+3 Consult the Past
+3 Pyke, Returned
+3 Sprite Call
+3 Sprite Fountain
+3 Switcheroo
+3 Teemo, Scout
+3 Temporal Breach
+2 Bedeviling Stranger
+2 Smoke Screen
+2 Sneaky Deckhand
+2 The Good Stuff
+2 Tideturner
+2 Vex, Apathetic
+1 Abandon
+1 Gust
+1 Singularity
+1 Star-Crossed
+1 Teemo, Strategist
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Packed Amphitheater
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Crescent Strike
+2 Decree of Insight
+1 Abandon
+1 Gust
+1 Star-Crossed
+1 Unchecked Power

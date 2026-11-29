@@ -1,0 +1,43 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 B.F. Sword
+3 Call to Glory
+3 Pit Rookie
+3 Rift Herald
+3 Sacrifice
+3 Sea Monkey
+3 Unsung Hero
+2 Akshan, Mischievous
+2 Challenge
+2 First Mate
+2 Harnessed Dragon
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Riposte
+1 Elder Dragon
+1 Poppy, Paragon
+1 Sett, Brawler
+1 Shepherd's Heirloom
+
+Battlefields:
+1 Monastery of Hirana
+1 Sunken Temple
+1 Valley of Idols
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Salvage
+1 Akshan, Mischievous
+1 Challenge
+1 Fiora, Peerless
+1 Riposte
+1 Unyielding Spirit
+1 Vi, Peacekeeper

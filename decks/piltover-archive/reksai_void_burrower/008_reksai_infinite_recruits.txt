@@ -1,0 +1,39 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Swarm Queen
+
+MainDeck:
+3 Blood Rush
+3 Cleave
+3 Eye of the Herald
+3 Honest Broker
+3 Undertitan
+3 Void Hatchling
+3 Void Rush
+2 Carrion Dredger
+2 Cull the Weak
+2 Facebreaker
+2 Fiora, Worthy
+2 Hidden Blade
+2 Jhin, Murderous Artist
+2 Noxus Hopeful
+2 Sharkling
+2 Vanguard Captain
+
+Battlefields:
+1 Trifarian War Camp
+1 The Candlelit Sanctum
+1 The Grand Plaza
+
+Runes:
+7 Order Rune
+5 Fury Rune
+
+Sideboard:
+3 Serrated Dirk
+2 Azir, Sovereign
+1 Facebreaker
+1 Fiora, Worthy
+1 Jhin, Murderous Artist

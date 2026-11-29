@@ -1,0 +1,43 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Applied Researchers
+3 Bellows Breath
+3 Cull the Weak
+3 Falling Comet
+3 Imperial Decree
+3 Jayce, Man of Progress
+3 Plundering Poro
+3 Shock Blast
+3 Vanguard Armory
+2 Drag Under
+2 Recruit the Vanguard
+2 Singularity
+2 Wages of Pain
+1 Progress Day
+1 Raucous Anthem
+1 Salvage
+1 The Ruination
+
+Battlefields:
+1 Sigil of the Storm
+1 Forgotten Monument
+1 Rockfall Path
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Salvage
+1 Garbage Grabber
+1 Progress Day
+1 Raucous Anthem
+1 Riptide Rex
+1 Singularity
+1 The Ruination
+1 Time Warp

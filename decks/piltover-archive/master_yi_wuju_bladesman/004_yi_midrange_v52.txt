@@ -1,0 +1,47 @@
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Lonely Poro
+3 Punch First
+3 Rengar, Trophy Hunter
+2 Charm
+2 First Mate
+2 Guardian Angel
+2 K'Sante, Courageous
+2 Pit Rookie
+2 Rampage
+2 Scuttle Crab
+2 Trinity Force
+1 Alpha Strike
+1 En Garde
+1 Irelia, Fervent
+1 Not So Fast
+1 Onslaught
+1 Ruin Runner
+1 Stalwart Poro
+1 Twilight Shroud
+
+Battlefields:
+1 Grove of the God-Willow
+1 Forge of the Fluft
+1 Startipped Peak
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Tomb-Raider Barbara
+1 Akshan, Mischievous
+1 Alpha Strike
+1 Decree of Strength
+1 Hush
+1 Ruin Runner
+1 Sabotage

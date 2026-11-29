@@ -1,0 +1,31 @@
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Innovator
+
+MainDeck:
+3 Bellows Breath
+3 Blood Money
+3 Cull the Weak
+3 Hidden Blade
+3 Imperial Decree
+3 Singularity
+3 Stupefy
+3 Vanguard Armory
+3 Wages of Pain
+3 Xin Zhao, Vigilant
+2 Consult the Past
+2 Drag Under
+2 Facebreaker
+2 Jayce, Man of Progress
+1 Chemtech Cask
+
+Battlefields:
+1 Targon's Peak
+1 Vilemaw's Lair
+1 Ravenbloom Conservatory
+
+Runes:
+6 Mind Rune
+6 Order Rune

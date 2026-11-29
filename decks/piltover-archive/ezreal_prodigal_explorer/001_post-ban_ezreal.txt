@@ -1,0 +1,36 @@
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Bellows Breath
+3 Bewitching Spirit
+3 Deadly Flourish
+3 Fizz, Trickster
+3 Gust
+3 Orb of Regret
+3 Pack of Wonders
+3 Stupefy
+3 The List
+3 Treasure Trove
+3 Vex, Apathetic
+3 Wages of Pain
+2 Star-Crossed
+1 An Offer You Can't Refuse
+
+Battlefields:
+1 Sigil of the Storm
+1 Void Gate
+1 Frozen Fortress
+
+Runes:
+8 Chaos Rune
+4 Mind Rune
+
+Sideboard:
+3 Abandon
+3 Whirlwind
+2 An Offer You Can't Refuse
+2 The Good Stuff

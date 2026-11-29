@@ -1,0 +1,45 @@
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+3 Astral Heron
+3 Back Off
+3 Blossoming Dreamroot
+3 Discipline
+3 Mournful Witness
+2 Battle Preparations
+2 Blitzcrank, Impassive
+2 Call to Glory
+2 Defy
+2 Kayle, Justified
+2 Nami, Headstrong
+2 Not So Fast
+2 Scuttle Crab
+2 Sona, Harmonious
+2 Zenith Blade
+1 Blood Money
+1 Leona, Zealot
+1 Sterak's Gage
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forgotten Monument
+1 Amateur Recital
+1 Packed Amphitheater
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+2 Charm
+2 Tomb-Raider Barbara
+1 Akali, Silent
+1 Defy
+1 Leona, Zealot
+1 Not So Fast
+1 Vi, Peacekeeper
+1 Vilemaw

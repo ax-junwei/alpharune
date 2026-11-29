@@ -1,0 +1,37 @@
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Brawler
+
+MainDeck:
+3 Call to Glory
+3 Cithria of Cloudfield
+3 Fiora, Worthy
+3 First Mate
+3 Hidden Blade
+3 Honest Broker
+3 Pit Rookie
+3 Qiyana, Victorious
+3 Showstopper
+2 Boneshiver
+2 Challenge
+2 Sett, Brawler
+2 Trinity Force
+2 Warmog's Armor
+1 Punch First
+1 Ruin Runner
+
+Battlefields:
+1 Grove of the God-Willow
+1 Windswept Hillock
+1 Monastery of Hirana
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+3 Akshan, Mischievous
+3 Sabotage
+2 Salvage

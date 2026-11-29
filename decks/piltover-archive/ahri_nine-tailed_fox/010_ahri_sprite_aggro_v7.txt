@@ -1,0 +1,43 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Inquisitive
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Plundering Poro
+3 Ravenbloom Student
+3 Sprite Burst
+3 Sprite Call
+3 Sprite Fountain
+3 Stupefy
+3 Thousand-Tailed Watcher
+2 Back Off
+2 En Garde
+2 Scuttle Crab
+1 Charm
+1 Eclipse
+1 Meditation
+1 Retreat
+1 Sprite Mother
+1 Time Warp
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Rockfall Path
+1 Targon's Peak
+
+Runes:
+7 Mind Rune
+5 Calm Rune
+
+Sideboard:
+2 Bellows Breath
+2 Singularity
+2 Turn to Dust
+1 Back Off
+1 Charm
+1 En Garde
+1 Thwonk!

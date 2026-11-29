@@ -1,0 +1,39 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Destructive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Battering Ram
+3 Detonate
+3 Falling Star
+3 Hextech Gauntlets
+3 Kai'Sa, Survivor
+3 Runeblade Anvil
+3 Seal of Rage
+3 Trifarian Captain
+2 Bushwhack
+2 Gem Jammer
+2 Hidden Blade
+2 Noxus Hopeful
+2 Shimmering Swimmer
+2 Vanguard Captain
+
+Battlefields:
+1 Forge of the Fluft
+1 Ornn's Forge
+1 The Candlelit Sanctum
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Salvage
+2 Shakedown
+2 Zaun Punk
+1 Dockside Lock-Up
+1 Rally the Troops

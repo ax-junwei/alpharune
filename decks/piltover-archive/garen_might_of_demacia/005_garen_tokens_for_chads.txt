@@ -1,0 +1,39 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Commander
+
+MainDeck:
+3 Azir, Sovereign
+3 Forge of the Future
+3 Sett, Kingpin
+3 Soaring Scout
+3 Vanguard Armory
+3 Vanguard Captain
+2 Blood Money
+2 Confront
+2 Cull the Weak
+2 Decisive Strike
+2 Hidden Blade
+2 Imperial Decree
+2 Overt Operation
+2 Peak Guardian
+2 Rally the Troops
+2 Soraka, Wanderer
+1 Seal of Unity
+
+Battlefields:
+1 Trifarian War Camp
+1 Treasure Hoard
+1 Monastery of Hirana
+
+Runes:
+7 Order Rune
+5 Body Rune
+
+Sideboard:
+2 Cannon Barrage
+2 Recruit the Vanguard
+2 Salvage
+2 Unyielding Spirit

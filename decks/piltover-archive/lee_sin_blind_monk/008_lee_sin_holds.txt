@@ -1,0 +1,44 @@
+Legend:
+1 Lee Sin, Blind Monk
+
+Champion:
+1 Lee Sin, Ascetic
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Find Your Center
+3 First Mate
+3 Mobilize
+3 Pit Rookie
+3 Punch First
+3 Trinity Force
+2 Guardian Angel
+2 Not So Fast
+2 Rampage
+2 Sabotage
+2 Stand United
+1 Back Off
+1 Charm
+1 Emperor's Divide
+1 Helm of Suppression
+1 Ruin Runner
+
+Battlefields:
+1 Grove of the God-Willow
+1 Monastery of Hirana
+1 Forgotten Monument
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Disarming Rake
+1 Cataclysmic Duel
+1 Not So Fast
+1 Onslaught
+1 Ruin Runner
+1 Sabotage
+1 Unyielding Spirit

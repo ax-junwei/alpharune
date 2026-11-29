@@ -1,0 +1,30 @@
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Brute
+
+MainDeck:
+3 Arena Kingpin
+3 Dominus
+3 Falling Star
+3 Immortal Phoenix
+3 Onslaught
+3 Pouty Poro
+3 Punch First
+3 Sabotage
+3 Seal of Rage
+3 Seal of Strength
+3 Twilight Reveler
+2 Blighted Battleaxe
+2 Long Sword
+2 Spoils of War
+
+Battlefields:
+1 Minefield
+1 Protective Sands
+1 Mystic Vortex
+
+Runes:
+6 Body Rune
+6 Fury Rune

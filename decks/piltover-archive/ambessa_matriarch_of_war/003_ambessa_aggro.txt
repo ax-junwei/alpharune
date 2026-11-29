@@ -1,0 +1,42 @@
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Ambessa, Respected and Feared
+3 Honest Broker
+3 Kayle, Justified
+3 Sabotage
+2 Confront
+2 Gangplank, Naval
+2 Guttural Roar
+2 Hidden Blade
+2 Irresistible Faefolk
+2 Jayce, Hammer in Hand
+2 Kennen, Keeper of Balance
+2 Public Execution
+2 Rampage
+2 Soaring Scout
+2 Tactical Retreat
+2 Vi, Peacekeeper
+1 Ambessa, The Wolf
+1 Ki Barrier
+1 Rift Herald
+
+Battlefields:
+1 Windswept Hillock
+1 Risen Altar
+1 Firelights' Hideout
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+2 Disposal Order
+2 Glowstone
+2 Salvage

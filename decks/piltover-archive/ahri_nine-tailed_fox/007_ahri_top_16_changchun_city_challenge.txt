@@ -1,0 +1,33 @@
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Alluring
+
+MainDeck:
+3 Block
+3 Discipline
+3 Jeweled Colossus
+3 Ravenbloom Student
+3 Rune Prison
+3 Stalwart Poro
+3 Sunlit Guardian
+3 Thousand-Tailed Watcher
+2 Charm
+2 Clockwork Keeper
+2 Defy
+2 Lecturing Yordle
+2 Sona, Harmonious
+2 Wind Wall
+1 Taric, Protector
+1 Wielder of Water
+1 Yi, Meditative
+
+Battlefields:
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Mind Rune

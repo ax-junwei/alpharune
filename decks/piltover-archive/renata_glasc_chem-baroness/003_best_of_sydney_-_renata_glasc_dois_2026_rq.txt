@@ -1,0 +1,41 @@
+Legend:
+1 Renata Glasc, Chem-Baroness
+
+Champion:
+1 Renata Glasc, Mastermind
+
+MainDeck:
+3 Card Sharp
+3 Hidden Blade
+3 Hostile Takeover
+3 Jayce, Man of Progress
+3 Plundering Poro
+3 Sprite Fountain
+3 Stupefy
+3 Vanguard Armory
+3 Watchful Sentry
+2 Cull the Weak
+2 Wages of Pain
+2 World Atlas
+1 B.F. Sword
+1 Cloth Armor
+1 Progress Day
+1 Seal of Insight
+1 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Vilemaw's Lair
+1 The Papertree
+1 Treasure Hoard
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+2 Deathgrip
+2 Salvage
+2 Singularity
+1 B.F. Sword
+1 Cull the Weak

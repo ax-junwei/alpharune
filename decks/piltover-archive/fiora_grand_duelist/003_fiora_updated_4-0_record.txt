@@ -1,0 +1,40 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+3 B.F. Sword
+3 Fiora, Victorious
+3 First Mate
+3 Hidden Blade
+3 Pit Rookie
+3 Punch First
+3 Riposte
+3 Sabotage
+2 Doran's Blade
+2 Facebreaker
+2 Lucian, Merciless
+2 Nidalee, Cat Form
+2 Rengar, Trophy Hunter
+2 Sett, Brawler
+2 Unsung Hero
+1 Rampage
+
+Battlefields:
+1 Sunken Temple
+1 Monastery of Hirana
+1 Veiled Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+3 Challenge
+2 Rampage
+2 Salvage
+1 Onslaught
+1 Primal Strength
+1 Tactical Retreat

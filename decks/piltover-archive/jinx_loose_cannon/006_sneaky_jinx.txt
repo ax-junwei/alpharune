@@ -1,0 +1,35 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Bedeviling Stranger
+3 Coalesced Energy
+3 Momentary Companion
+3 Noxus Hopeful
+3 Pyke, Dockside Butcher
+3 Runeblade Anvil
+3 Seal of Rage
+3 Teemo, Scout
+3 Tideturner
+3 Traveling Merchant
+3 Vi, Destructive
+2 Detonate
+2 Gutter Guardian
+2 Pyke, Returned
+
+Battlefields:
+1 Zaun Warrens
+1 Bandle Scouts' Academy
+1 Ruined Monastery
+
+Runes:
+12 Fury Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+3 Falling Star
+3 Switcheroo
+1 Detonate

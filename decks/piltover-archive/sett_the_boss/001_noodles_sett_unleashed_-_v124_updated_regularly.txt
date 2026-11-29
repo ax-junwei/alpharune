@@ -1,0 +1,44 @@
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Brawler
+
+MainDeck:
+3 Call to Glory
+3 Irresistible Faefolk
+3 Pit Rookie
+3 Sacrifice
+3 Showstopper
+2 Arena Bar
+2 Challenge
+2 Fiora, Victorious
+2 Grim Resolve
+2 Lucian, Merciless
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Sabotage
+2 Vi, Peacekeeper
+1 Akshan, Mischievous
+1 First Mate
+1 Hidden Blade
+1 Punch First
+1 Ruin Runner
+1 Warmog's Armor
+
+Battlefields:
+1 Monastery of Hirana
+1 Valley of Idols
+1 Amateur Recital
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Disposal Order
+2 Unyielding Spirit
+1 Repulse
+1 Ruin Runner
+1 Salvage
+1 Stare Down

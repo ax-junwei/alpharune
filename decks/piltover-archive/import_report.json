@@ -1,0 +1,1440 @@
+{
+  "total_legends": 58,
+  "total_imported": 580,
+  "total_skipped": 76,
+  "legends": {
+    "Kai'Sa, Daughter of the Void": {
+      "imported": 10,
+      "skipped": 5
+    },
+    "Volibear, Relentless Storm": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Jinx, Loose Cannon": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Darius, Hand of Noxus": {
+      "imported": 10,
+      "skipped": 4
+    },
+    "Ahri, Nine-Tailed Fox": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Lee Sin, Blind Monk": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Yasuo, Unforgiven": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Leona, Radiant Dawn": {
+      "imported": 9,
+      "skipped": 2,
+      "note": "Only 9 legal decks found"
+    },
+    "Teemo, Swift Scout": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Viktor, Herald of the Arcane": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Miss Fortune, Bounty Hunter": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Sett, The Boss": {
+      "imported": 10,
+      "skipped": 15
+    },
+    "Annie, Dark Child": {
+      "imported": 10,
+      "skipped": 3
+    },
+    "Master Yi, Wuju Bladesman": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Lux, Lady of Luminosity": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Garen, Might of Demacia": {
+      "imported": 10,
+      "skipped": 6
+    },
+    "Rumble, Mechanized Menace": {
+      "imported": 10,
+      "skipped": 5
+    },
+    "Lucian, Purifier": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Draven, Glorious Executioner": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Rek'Sai, Void Burrower": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Ornn, Fire Below the Mountain": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Jax, Grandmaster at Arms": {
+      "imported": 10,
+      "skipped": 3
+    },
+    "Irelia, Blade Dancer": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Azir, Emperor of the Sands": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Ezreal, Prodigal Explorer": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Renata Glasc, Chem-Baroness": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Sivir, Battle Mistress": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Fiora, Grand Duelist": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Jhin, Virtuoso": {
+      "imported": 10,
+      "skipped": 2
+    },
+    "Rengar, Pridestalker": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Pyke, Bloodharbor Ripper": {
+      "imported": 7,
+      "skipped": 0,
+      "note": "Only 7 legal decks found"
+    },
+    "Vi, Piltover Enforcer": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Lillia, Bashful Bloom": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Master Yi, Wuju Master": {
+      "imported": 3,
+      "skipped": 2,
+      "note": "Only 3 legal decks found"
+    },
+    "Vex, Gloomist": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Ivern, Green Father": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Diana, Scorn of the Moon": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "LeBlanc, Deceiver": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Kha'Zix, Voidreaver": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Poppy, Keeper of the Hammer": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Akali, Rogue Assassin": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Renekton, Butcher of the Sands": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Zed, Master of Shadows": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Nasus, Curator of the Sands": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Shen, Eye of Twilight": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Jayce, Defender of Tomorrow": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Mel, Soul's Reflection": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Ambessa, Matriarch of War": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Kennen, Heart of the Tempest": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Ekko, Boy Who Shattered Time": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Ziggs, Hexplosives Expert": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Mordekaiser, Iron Revenant": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Orianna, Lady of Clockwork": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "K'Sante, Pride of Nazumah": {
+      "imported": 10,
+      "skipped": 1
+    },
+    "Riven, The Exile": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Seraphine, Starry-Eyed Songstress": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Evelynn, Agony's Embrace": {
+      "imported": 10,
+      "skipped": 0
+    },
+    "Jarvan IV, Exemplar of Demacia": {
+      "imported": 10,
+      "skipped": 1
+    }
+  },
+  "skipped_decks": [
+    {
+      "legend": "Kai'Sa, Daughter of the Void",
+      "deck_id": "cfba6410-0018-4579-94f4-ee86a76e44f0",
+      "deck_name": "Chongqing Regional open - 1st Place",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Kai'Sa, Daughter of the Void",
+      "deck_id": "ade1b373-bce6-436c-aa6b-8949dfc6aa13",
+      "deck_name": "Moyen Kaisa | 1st seed Riftlab Trials (7-0)",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Kai'Sa, Daughter of the Void",
+      "deck_id": "3df509c4-7fe5-4a71-9892-8f3e82cc0cee",
+      "deck_name": "Riftbound France Cup Season 0 #1 - 7th Place by KiriLeJungler",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Kai'Sa, Daughter of the Void",
+      "deck_id": "2b5e3d44-c4a2-4e7d-88f7-fec46734a4d2",
+      "deck_name": "Aug 2nd RMW 8th place kaisa",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Kai'Sa, Daughter of the Void",
+      "deck_id": "28657f29-95ca-4933-abb6-e56160843813",
+      "deck_name": "Season 1Regional Open-Chongqing Division - #1",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Jinx, Loose Cannon",
+      "deck_id": "b2c00003-0098-482d-b7c1-2ba8a8bc5d3a",
+      "deck_name": "Chaos Reloaded",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Darius, Hand of Noxus",
+      "deck_id": "90cc7f24-dcc2-4223-b469-8dabb5cf0c92",
+      "deck_name": "Darius - Red Rage (Mono-Red Control-Aggro)",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Darius, Hand of Noxus",
+      "deck_id": "3a2114c4-2ef3-494a-ba97-1b652c73c939",
+      "deck_name": "MaxTapera tournament Aebonrock 3-2 8th place",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Darius, Hand of Noxus",
+      "deck_id": "6bbf358b-9ae4-4eae-a72a-0c584c296248",
+      "deck_name": "Death by my Hand (Midrange Darius)",
+      "reason": "Invalid main deck size: 35 (expected 40)"
+    },
+    {
+      "legend": "Darius, Hand of Noxus",
+      "deck_id": "a29c6e45-ff11-44b5-b57f-ab8495260c7e",
+      "deck_name": "Nece's Darius FOR NOXUS",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Lee Sin, Blind Monk",
+      "deck_id": "b604e6ec-14d1-4256-a298-4e6e9f9c07de",
+      "deck_name": "Lee Sin + Udyr",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Yasuo, Unforgiven",
+      "deck_id": "22489bb0-9fec-40e5-aa02-b3f005d1b737",
+      "deck_name": "Yasuo Control",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Yasuo, Unforgiven",
+      "deck_id": "8c2ff90f-1fbf-43e1-90fd-34cc0e1f3ce3",
+      "deck_name": "HOLD IT!",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Leona, Radiant Dawn",
+      "deck_id": "765f8626-c24c-4716-b379-2e4ddb1f1408",
+      "deck_name": "Leona Caitlyn Fort",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Leona, Radiant Dawn",
+      "deck_id": "59297618-4b0f-46cb-9c0e-f9f1e9498de8",
+      "deck_name": "Stun Focus",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Teemo, Swift Scout",
+      "deck_id": "e04cc1fb-fb6a-4334-b4de-c8c22f18fafa",
+      "deck_name": "Teemo1",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "73e76230-b0e4-4f39-bfce-e78fdc078902",
+      "deck_name": "China National Open Top 32",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "473dbc57-4b53-4f8e-9367-b84c00d9c9bd",
+      "deck_name": "4th place group B (Ascension League - Stage 6) - 27/10/2025",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "b3c7ae2f-fee1-4d1b-9c3e-02ff376ed103",
+      "deck_name": "PPG Summit Orlando Saturday $10k - 3rd Place - Collin Kaiser",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "57a558b7-149b-4915-808b-f1930ced8c67",
+      "deck_name": "3rd place (Ascension League - Top Cut) - 09/11/2025",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "b67d8bf5-62c2-4838-8e80-cfe566d625ff",
+      "deck_name": "Hangzhou Regional Open - 5th Place",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "70aee109-d346-42ef-9ad4-7f171958aa0e",
+      "deck_name": "1st place group A (Ascension League - Stage 5) - 20/10/2025",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "5caf691f-87b8-487d-aff6-95dad60922b7",
+      "deck_name": "Riftlab Trials I Winner",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "7576de94-b4a6-45c8-af09-5d5b8566f9a2",
+      "deck_name": "1st place group B (Ascension League - Stage 3) - 06/10/2025",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "fac23cc3-66cc-4078-b7cb-bb3953b162a7",
+      "deck_name": "Sett - 5-8th - Hangzhou Regionals Tournament (Sep 2025)",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "b12844de-97dd-4870-8476-cd36c4b13864",
+      "deck_name": "Savjz - SCGCON Vegas Riftbound 10K - Top 8",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "44ccd08d-714f-4487-bd25-68a3818706f2",
+      "deck_name": "THE BOSS (Aggro/Midrange Sett)",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "4090de13-ebe1-480a-be1c-da4c71290050",
+      "deck_name": "1st Place Lisboa - Nexus Night Constructed Week #1 @ Templars Arena",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "f1743a40-a890-41cb-8072-b417937ae020",
+      "deck_name": "Runes and Rift 700$ Cash Cup - 3rd: samdsherman - Sett",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "44adef61-843d-4c4c-ae28-9a9eed3a419b",
+      "deck_name": "Hangzhou Regional Open - 6th Place",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Sett, The Boss",
+      "deck_id": "b8da8ccf-166f-4356-a450-c67572d65635",
+      "deck_name": "Saturday $10,000 Riftbound: Leage of Legends TCG Tournament Collin Kaiser",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Annie, Dark Child",
+      "deck_id": "3817e49b-a69c-43ba-ac0d-99a5bc1c0fb6",
+      "deck_name": "Proving Grounds - Annie",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Annie, Dark Child",
+      "deck_id": "7dc02da5-debf-4d2f-809d-19cda067470c",
+      "deck_name": "Annie Burn Control - 01/07/25 - WIP",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Annie, Dark Child",
+      "deck_id": "46c74068-ff0c-4eca-a8bb-dd82ee98e3df",
+      "deck_name": "Annie Proving grounds",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Master Yi, Wuju Bladesman",
+      "deck_id": "0741d662-e31b-4999-b1f8-96d89d085423",
+      "deck_name": "Proving Grounds - Master Yi",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Master Yi, Wuju Bladesman",
+      "deck_id": "1bf71e14-dd2e-4a08-aff6-2376e8fe6d2d",
+      "deck_name": "Proving Grounds - YI",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Lux, Lady of Luminosity",
+      "deck_id": "f6b5a385-0821-4bfe-bda4-d9d78ada26d7",
+      "deck_name": "Proving Grounds - Lux",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "fd6ebb97-f048-4a53-bcb8-ee5c514e4960",
+      "deck_name": "Garen Go-Wide Midrange - 30/06/25 - WIP",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "585e1902-ed63-4cdb-b105-a43699c60d2c",
+      "deck_name": "Proving Grounds- Garen",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "36082782-40dd-48e8-9e7e-e9a6ca473687",
+      "deck_name": "Garen Go Wide",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "ebbe5e65-9be0-4dcf-bc18-ba54bb4c5be0",
+      "deck_name": "GAREN MINION BETTER THAN VIKTOR?",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "6dbb04f1-98b6-4584-b214-4019059383a0",
+      "deck_name": "Starter Deck Garen",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Garen, Might of Demacia",
+      "deck_id": "f8f1f0f2-7057-4f83-9d20-eef9012ff51c",
+      "deck_name": "Proving Grounds - Garen",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Rumble, Mechanized Menace",
+      "deck_id": "5ff27e1f-2984-4a8a-b2a2-2cb8c237d7ee",
+      "deck_name": "RUMBLEEEEE",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Rumble, Mechanized Menace",
+      "deck_id": "f237c902-99cb-42e2-9f0a-35eb4145fd5a",
+      "deck_name": "Rumble - Spiritforged: Champion Deck",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Rumble, Mechanized Menace",
+      "deck_id": "3930b323-c3fe-4cc2-aef2-8ee04f42eeb4",
+      "deck_name": "Starter Deck Rumble ",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Rumble, Mechanized Menace",
+      "deck_id": "aaca7869-ef20-42a5-a076-b28303ed06c2",
+      "deck_name": "Rumble Keyword Mechs!",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Rumble, Mechanized Menace",
+      "deck_id": "869cbd65-8eb1-4f17-b9ba-f312ec91fb7e",
+      "deck_name": "Scrapyard Aggro",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Lucian, Purifier",
+      "deck_id": "093ceca5-1ee7-45b0-96d4-427e9875fb40",
+      "deck_name": "Lucian Skyfall Combo",
+      "reason": "Invalid main deck size: 36 (expected 40)"
+    },
+    {
+      "legend": "Lucian, Purifier",
+      "deck_id": "413731a2-d787-46d8-8b91-4c73df1cd313",
+      "deck_name": "Lucian Aggro V1",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Rek'Sai, Void Burrower",
+      "deck_id": "de0b9569-d720-48eb-87f4-4592188b7f4b",
+      "deck_name": "Mother",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Ornn, Fire Below the Mountain",
+      "deck_id": "c1d32b35-2cbe-429a-82e8-54acbf0fb666",
+      "deck_name": "Ornnn",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Ornn, Fire Below the Mountain",
+      "deck_id": "c93f412f-25eb-45e6-b5c7-e5416ff9983b",
+      "deck_name": "Slamming Ornn and watching...",
+      "reason": "Invalid main deck size: 37 (expected 40)"
+    },
+    {
+      "legend": "Jax, Grandmaster at Arms",
+      "deck_id": "fe20dd55-0b52-4205-ab4e-e8f859e29848",
+      "deck_name": "Midrange Aggro Jax - Full description",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Jax, Grandmaster at Arms",
+      "deck_id": "3954f148-2213-4e02-9550-c6ac766a77cd",
+      "deck_name": "Jaxatron",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Jax, Grandmaster at Arms",
+      "deck_id": "f26ec5fa-5167-48dc-8d3c-5146006f5e78",
+      "deck_name": "Who wants a piece of the Champ? ",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Renata Glasc, Chem-Baroness",
+      "deck_id": "15cfafca-b37a-422e-9eb6-8f1ff5834dab",
+      "deck_name": "Mono Blue War Crimes",
+      "reason": "Invalid main deck size: 38 (expected 40)"
+    },
+    {
+      "legend": "Sivir, Battle Mistress",
+      "deck_id": "17c319a6-2be3-4f41-8a7d-215b6f55ca8b",
+      "deck_name": "Sivir 2power Explorer",
+      "reason": "Invalid main deck size: 35 (expected 40)"
+    },
+    {
+      "legend": "Fiora, Grand Duelist",
+      "deck_id": "2b0e62e3-0a02-4841-87b0-cc64c733e59c",
+      "deck_name": "Fiora - Spiritforged: Champion Deck",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Fiora, Grand Duelist",
+      "deck_id": "ccd9237f-bb8c-4a2c-b5d7-75a778b30e63",
+      "deck_name": "Fiora starter deck",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Jhin, Virtuoso",
+      "deck_id": "8cb41467-706a-49e9-8238-19ca783551a1",
+      "deck_name": "Jhin ChallengerTCG Dziden",
+      "reason": "Invalid main deck size: 39 (expected 40)"
+    },
+    {
+      "legend": "Jhin, Virtuoso",
+      "deck_id": "6ba0057b-8323-4af3-93c7-fbb653835a95",
+      "deck_name": "Jhin Pre-Rift base deck for Unleashed",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Vi, Piltover Enforcer",
+      "deck_id": "901ff293-6e31-4fb4-a0f2-04f45dd3b55a",
+      "deck_name": "Vi Pre-Rift base deck for Unleashed",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Master Yi, Wuju Master",
+      "deck_id": "9cfc3f92-86ff-47ff-b1af-57cbd4b6b531",
+      "deck_name": "Yi on the Hunt",
+      "reason": "Failed to fetch deck detail: HTTP Error 404: Not Found"
+    },
+    {
+      "legend": "Master Yi, Wuju Master",
+      "deck_id": "2772f39c-7350-4a37-800d-191575d621aa",
+      "deck_name": "Master Yi Pre-Rift base deck for Unleashed",
+      "reason": "Missing champion"
+    },
+    {
+      "legend": "Kha'Zix, Voidreaver",
+      "deck_id": "173618fc-be32-4c21-bb66-4b0531c376b4",
+      "deck_name": "Kha'Zix Pre-Rift base deck for Unleashed",
+      "reason": "Missing champion"
+    },
+    {
+      "legend": "Akali, Rogue Assassin",
+      "deck_id": "4ca1d7ca-adf4-49dc-a0f5-c2d28a591c36",
+      "deck_name": "Vendetta Pre-Rift kit - Akali",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Renekton, Butcher of the Sands",
+      "deck_id": "e697360d-4e65-4ea9-acfc-cf45acb26aa1",
+      "deck_name": "Vendetta Pre-Rift kit - Renekton",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Zed, Master of Shadows",
+      "deck_id": "6efdef68-d530-4c50-89a7-677a4d7147c3",
+      "deck_name": "Vendetta Pre-Rift kit - Zed",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Shen, Eye of Twilight",
+      "deck_id": "7342cb92-0bf1-4655-96f8-4a0e9fd493ad",
+      "deck_name": "Shen- Prerift",
+      "reason": "Missing champion"
+    },
+    {
+      "legend": "Ekko, Boy Who Shattered Time",
+      "deck_id": "be5ffeba-ba77-479e-a667-17682e1433da",
+      "deck_name": "Ekko - Radiance Pre Rift Kit",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Ziggs, Hexplosives Expert",
+      "deck_id": "5da6bee0-75c4-427b-bfc8-a7918e84a43d",
+      "deck_name": "Best-of",
+      "reason": "Missing champion"
+    },
+    {
+      "legend": "Mordekaiser, Iron Revenant",
+      "deck_id": "d0e35eea-a71f-416c-b3f5-937fa5302c1b",
+      "deck_name": "Mordekaiser - Radiance Pre Rift Kit",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Orianna, Lady of Clockwork",
+      "deck_id": "2b6dce02-289f-4a03-8298-b8375d8a2888",
+      "deck_name": "Orianna - Radiance Pre Rift Kit",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "K'Sante, Pride of Nazumah",
+      "deck_id": "490a5b8b-68ab-4834-9305-efe51ee9576b",
+      "deck_name": "K'Sante - Pre Rift Kit",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    },
+    {
+      "legend": "Jarvan IV, Exemplar of Demacia",
+      "deck_id": "60a952f9-9ef7-4809-9236-d3291d40daa0",
+      "deck_name": "Jarvan IV - Radiance Pre Rift Kit",
+      "reason": "Invalid main deck size: 13 (expected 40)"
+    }
+  ],
+  "repair": {
+    "remapped_files": 7,
+    "refreshed_legends": [
+      {
+        "legend": "Riven, The Exile",
+        "imported": 10,
+        "skipped": [],
+        "files": [
+          {
+            "file": "001_best_of_riven_guaranteed_priven_orientedpost_bans.txt",
+            "id": "493c5f53-dac5-4385-aca1-e353f5182e9d",
+            "name": "Best of riven guaranteed Priven Oriented(Post Bans)",
+            "views": 22535
+          },
+          {
+            "file": "002_post_ban_riven.txt",
+            "id": "2686d59f-3f6d-497f-a747-b137f97a8920",
+            "name": "Post Ban Riven",
+            "views": 2656
+          },
+          {
+            "file": "003_around_the_riven_bend.txt",
+            "id": "0947158e-58cc-405d-86f0-281c897e3a41",
+            "name": "Around the Riven Bend",
+            "views": 1166
+          },
+          {
+            "file": "004_riven_post_ban.txt",
+            "id": "9ba4a23d-498b-454d-b69e-42db1b4f522c",
+            "name": "rIVEN POST BAN?",
+            "views": 1148
+          },
+          {
+            "file": "005_rivem_test_post_ban.txt",
+            "id": "985eef1f-9c54-4856-b20e-eef651566094",
+            "name": "rivem test post ban",
+            "views": 836
+          },
+          {
+            "file": "006_the_best_riven_post_ban.txt",
+            "id": "eea474f7-ba0a-4993-ace6-d49795304580",
+            "name": "\u3010THE BEST RIVEN\u3011\ud83d\udfe2\ud83d\udfe3 Post Ban",
+            "views": 753
+          },
+          {
+            "file": "007_ready_or_not_devins_heron-less_riven.txt",
+            "id": "e0304da1-877b-4470-8642-c1eebb98e088",
+            "name": "Ready Or Not (Devin's Heron-Less Riven)",
+            "views": 717
+          },
+          {
+            "file": "008_f_heron_embrace_baron.txt",
+            "id": "b58fbb4a-2a6e-4f02-aee5-c126c2fec289",
+            "name": "F*** Heron Embrace Baron",
+            "views": 640
+          },
+          {
+            "file": "009_riven_deserter_-_post_ban.txt",
+            "id": "838d1a42-c6f3-4bcb-95f3-e5c17dc4a2ba",
+            "name": "Riven Deserter - Post Ban",
+            "views": 633
+          },
+          {
+            "file": "010_riven.txt",
+            "id": "92858f27-36d8-4ddc-9f8d-fe0e0d81dbab",
+            "name": "Riven",
+            "views": 574
+          }
+        ]
+      },
+      {
+        "legend": "Master Yi, Wuju Master",
+        "imported": 3,
+        "skipped": [
+          {
+            "name": "Yi on the Hunt",
+            "reason": "fetch 404"
+          },
+          {
+            "name": "Master Yi Pre-Rift base deck for Unleashed",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_master_yi_-_updated_frequently.txt",
+            "id": "144f03d9-575d-45d8-8a72-b8378cdbeb9a",
+            "name": "Master Yi - Updated Frequently",
+            "views": 1073
+          },
+          {
+            "file": "002_yi_xp_-_9th_place_summoner_skirmish.txt",
+            "id": "890e6a07-175b-46c7-88dd-26f634d72840",
+            "name": "YI XP - 9th Place Summoner Skirmish",
+            "views": 877
+          },
+          {
+            "file": "003_unleashed_exp_yi.txt",
+            "id": "8eb03fa3-e96f-48a0-9b92-e4ef7efbc549",
+            "name": "Unleashed EXP Yi",
+            "views": 656
+          }
+        ]
+      },
+      {
+        "legend": "Ahri, Nine-Tailed Fox",
+        "imported": 10,
+        "skipped": [],
+        "files": [
+          {
+            "file": "001_ahri_-_updated_frequently.txt",
+            "id": "92128dc6-6f2f-4d74-ac78-4930ad728409",
+            "name": "Ahri - Updated Frequently",
+            "views": 6596
+          },
+          {
+            "file": "002_ahri_vendetta_testing.txt",
+            "id": "640a5a95-8574-446f-aa07-bb91e6679c57",
+            "name": "Ahri Vendetta Testing",
+            "views": 4641
+          },
+          {
+            "file": "003_ahri_medarda.txt",
+            "id": "1c2c2785-a4ca-4c18-869d-332af5ed9820",
+            "name": "Ahri medarda",
+            "views": 3975
+          },
+          {
+            "file": "004_ahri_-_hold_unleashed.txt",
+            "id": "973f5591-c8e8-4b9e-ac86-837e72e64fe5",
+            "name": "Ahri - Hold Unleashed",
+            "views": 3594
+          },
+          {
+            "file": "005_gb_ahri_10k.txt",
+            "id": "baf03698-06ec-4352-acc7-7afa5f185aad",
+            "name": "GB ahri 10k",
+            "views": 3119
+          },
+          {
+            "file": "006_what_does_the_fox_say.txt",
+            "id": "4f12bd53-82e0-4b0d-8e62-d78124ac6e4a",
+            "name": "What does the Fox say?",
+            "views": 2728
+          },
+          {
+            "file": "007_ahri_top_16_changchun_city_challenge.txt",
+            "id": "1b7ae605-0028-4f0d-b0fd-f7e41c90cd9f",
+            "name": "Ahri Top 16 Changchun City Challenge",
+            "views": 2265
+          },
+          {
+            "file": "008_alluring_fox_ahri_post_ban.txt",
+            "id": "cb337dec-bea9-43f4-97a7-14d91102333d",
+            "name": "Alluring Fox (Ahri) POST BAN",
+            "views": 1931
+          },
+          {
+            "file": "009_ahri.txt",
+            "id": "fc6efde8-3dbd-46e0-aa34-79ef2470308b",
+            "name": "Ahri",
+            "views": 1883
+          },
+          {
+            "file": "010_ahri_sprite_aggro_v7.txt",
+            "id": "c3853f1d-b290-4b25-97f5-29d56b18a6a7",
+            "name": "Ahri Sprite Aggro V7",
+            "views": 1820
+          }
+        ]
+      },
+      {
+        "legend": "K'Sante, Pride of Nazumah",
+        "imported": 10,
+        "skipped": [
+          {
+            "name": "K'Sante - Pre Rift Kit",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_ksante_midrange_post_ban_update.txt",
+            "id": "586c0291-2dc5-4a47-855a-7c8f66a25cd4",
+            "name": "K'Sante Midrange (Post Ban Update)",
+            "views": 10391
+          },
+          {
+            "file": "002_ksante.txt",
+            "id": "4a8740cb-9818-4d0c-817e-48eefb3e4136",
+            "name": "K\u2018SANTE",
+            "views": 3525
+          },
+          {
+            "file": "003_ksante4700_hp329_armor201_mr_unstoppablea_shield_g.txt",
+            "id": "6ac24a13-cca8-440d-9ab3-7cb3978a5162",
+            "name": "K'Sante\ud83d\udc644,700 HP\ud83d\udcaa329 Armor\ud83e\udd37\u200d\u2642\ufe0f201 MR\ud83d\udca6 Unstoppable\ud83d\udeabA Shield \ud83d\udee1  Goes over walls\ud83e\uddf1Has Airborne\ud83c\udf2aCooldown is only\u261dsecond too\ud83d\udd50 It costs 15 Mana\ud83e\uddd9\u200d\u2642\ufe0f",
+            "views": 1449
+          },
+          {
+            "file": "004_ksante_first_40_calm_body_tank.txt",
+            "id": "aca0d3d6-0b59-4547-8e5d-0fa32a29b217",
+            "name": "K'Sante First 40: Calm Body Tank",
+            "views": 883
+          },
+          {
+            "file": "005_ksante_but_if_i_was_bald_v8.txt",
+            "id": "6fdc9cd1-b75c-498a-9702-b7e942719645",
+            "name": "K\u2019sante but if I was BALD v8",
+            "views": 863
+          },
+          {
+            "file": "006_i_will_not_yield.txt",
+            "id": "05071702-3f26-4c5d-a120-cd9c3944d8a3",
+            "name": "I WILL NOT YIELD",
+            "views": 752
+          },
+          {
+            "file": "007_ksante.txt",
+            "id": "914df1f2-7a42-484f-94ef-15e8eb5f62c1",
+            "name": "Ksante",
+            "views": 547
+          },
+          {
+            "file": "008_ksante_cook.txt",
+            "id": "318def2d-b8ec-44d7-8558-27bea6860464",
+            "name": "K'sante Cook",
+            "views": 536
+          },
+          {
+            "file": "009_big_holds_with_ksante.txt",
+            "id": "f64d84ac-61de-457c-8bbc-0999e78ed5e2",
+            "name": "Big Holds With K'Sante",
+            "views": 462
+          },
+          {
+            "file": "010_anti_kennen_ksante_play_this_to_win_rc.txt",
+            "id": "a643a0d7-7ac8-4203-98a6-eba73dda9613",
+            "name": "ANTI KENNEN KSANTE PLAY THIS TO WIN RC",
+            "views": 452
+          }
+        ]
+      },
+      {
+        "legend": "Leona, Radiant Dawn",
+        "imported": 9,
+        "skipped": [
+          {
+            "name": "Leona Caitlyn Fort",
+            "reason": "structure/neeko/resolve"
+          },
+          {
+            "name": "Stun Focus",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_leona_movement_-_full_guide.txt",
+            "id": "aa96c907-7a93-459d-b62c-086b09cec2c0",
+            "name": "Leona Movement - Full Guide",
+            "views": 5128
+          },
+          {
+            "file": "002_leona_midrange_stun_set_2.txt",
+            "id": "dd6d1068-55bc-41e2-9e18-4ada1d40e392",
+            "name": "Leona Midrange stun (set 2)",
+            "views": 2963
+          },
+          {
+            "file": "003_leona_aggro_radiance_post_ban_update.txt",
+            "id": "44a8350b-0d33-4896-bcdd-ee4222e09edb",
+            "name": "Leona Aggro (Radiance Post Ban Update)",
+            "views": 2718
+          },
+          {
+            "file": "004_leona_radiance_ejequalslast.txt",
+            "id": "710d8783-0cc8-4339-8e65-4d1a3846bcec",
+            "name": "Leona Radiance EJequalsLast",
+            "views": 1616
+          },
+          {
+            "file": "005_leona_radiance_v4.txt",
+            "id": "2b8dff1a-ea01-4c20-ad68-8a4f0f9d9fe8",
+            "name": "Leona Radiance v4",
+            "views": 1427
+          },
+          {
+            "file": "006_leona_midrange.txt",
+            "id": "5648d6a6-9705-4b93-8c11-3a98d2bed329",
+            "name": "Leona Midrange",
+            "views": 1396
+          },
+          {
+            "file": "007_leona_movement.txt",
+            "id": "8db17262-5c96-49a4-aa0f-7ef3de79a10a",
+            "name": "Leona Movement",
+            "views": 1332
+          },
+          {
+            "file": "008_leona_support_diff.txt",
+            "id": "99c35fd0-9cce-407e-95ad-8b1d83c11372",
+            "name": "Leona Support Diff",
+            "views": 1120
+          },
+          {
+            "file": "009_leona_by_omm.txt",
+            "id": "e81641aa-67a9-4d97-9800-fc8aed58e9d0",
+            "name": "Leona by OMM",
+            "views": 1075
+          }
+        ]
+      },
+      {
+        "legend": "Fiora, Grand Duelist",
+        "imported": 10,
+        "skipped": [
+          {
+            "name": "Fiora - Spiritforged: Champion Deck",
+            "reason": "structure/neeko/resolve"
+          },
+          {
+            "name": "Fiora starter deck",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_fiora_midrange_-_radiance_update.txt",
+            "id": "af5cf263-2584-4e1c-aaf0-ed3042f24767",
+            "name": "Fiora Midrange - Radiance Update",
+            "views": 10311
+          },
+          {
+            "file": "002_bologna_best_of_fiora_vendetta.txt",
+            "id": "fb1e92e3-95e6-4550-86a7-996eebc37309",
+            "name": "Bologna Best of Fiora Vendetta",
+            "views": 10158
+          },
+          {
+            "file": "003_fiora_updated_4-0_record.txt",
+            "id": "0cab953d-449d-4810-9b5b-3278ba21b1e9",
+            "name": "Fiora Updated 4-0 record",
+            "views": 9785
+          },
+          {
+            "file": "004_set_2_fiora.txt",
+            "id": "bd89f1b4-9548-4a96-82b3-10da1b9824f9",
+            "name": "[Set 2] Fiora",
+            "views": 8363
+          },
+          {
+            "file": "005_weapon_fiora_-_bruma_leggera.txt",
+            "id": "722809d3-151f-489f-924d-c7771cd29546",
+            "name": "Weapon Fiora - Bruma Leggera ",
+            "views": 8089
+          },
+          {
+            "file": "006_fiora_top8_-_cowcowcup_80_players.txt",
+            "id": "ccdfbc84-6a9e-4eec-8f8c-6ab5d55f94db",
+            "name": "Fiora Top8 - CowCowCup (80 players)",
+            "views": 6757
+          },
+          {
+            "file": "007_kayles_judgement_fiora_post_ban.txt",
+            "id": "98c7efad-f875-4b89-b8ab-0a7eca74d122",
+            "name": "Kayle's Judgement (Fiora) POST BAN",
+            "views": 6280
+          },
+          {
+            "file": "008_bologna_best_of_fiora.txt",
+            "id": "683c80ed-071b-461f-a38b-7c3909b62275",
+            "name": "Bologna Best of Fiora",
+            "views": 5711
+          },
+          {
+            "file": "009_boba_riftbound_evil_big_fiora.txt",
+            "id": "b4bb066c-6847-4541-9731-b35fdff09440",
+            "name": "Boba Riftbound Evil (Big) Fiora",
+            "views": 5138
+          },
+          {
+            "file": "010_souledout_-_runes_rift_invitational.txt",
+            "id": "323b368d-e65d-42f2-a3fe-a82967795d9d",
+            "name": "SouledOut - Runes & Rift Invitational",
+            "views": 4073
+          }
+        ]
+      },
+      {
+        "legend": "Jayce, Defender of Tomorrow",
+        "imported": 10,
+        "skipped": [],
+        "files": [
+          {
+            "file": "001_gearslop_jayce.txt",
+            "id": "92944a1e-44ac-496f-ac29-22de09cbd95b",
+            "name": "Gearslop jayce",
+            "views": 9393
+          },
+          {
+            "file": "002_patchy_jayce.txt",
+            "id": "4ab8612e-c2cb-4dce-a4ae-411f12b092bd",
+            "name": "\u2699\ufe0f Patchy & Jayce \ud83d\udd28",
+            "views": 5701
+          },
+          {
+            "file": "003_combat_control_-_full_guide.txt",
+            "id": "01200e47-da91-445c-ba95-9bfd6970a035",
+            "name": "Combat Control - Full Guide",
+            "views": 2711
+          },
+          {
+            "file": "004_jayce_mech.txt",
+            "id": "24f55a27-ef95-43db-8a1e-edac4cc37541",
+            "name": "jayce mech",
+            "views": 2416
+          },
+          {
+            "file": "005_garbage_caviar_-_jayce_otk.txt",
+            "id": "32e5007e-1266-4963-889d-8e5fcf1f1fa0",
+            "name": "Garbage Caviar - Jayce OTK",
+            "views": 2395
+          },
+          {
+            "file": "006_jayce.txt",
+            "id": "9ec6ce6d-d9f2-4e2e-8771-5f00155a2318",
+            "name": "Jayce",
+            "views": 2050
+          },
+          {
+            "file": "007_playing_with_my_8_inch_worm_i_mean_8_might_worm.txt",
+            "id": "f13e37aa-f27f-46ca-8cca-9f579df8cae2",
+            "name": "playing with my 8 inch worm i mean 8 might worm",
+            "views": 1935
+          },
+          {
+            "file": "008_jayce_tempo.txt",
+            "id": "b9d01acc-0f2f-40df-9f90-4324d6d2d44d",
+            "name": "Jayce Tempo",
+            "views": 1738
+          },
+          {
+            "file": "009_tempo_jayce.txt",
+            "id": "860bb81e-8c01-4e37-bcc1-d871caf86f0a",
+            "name": "Tempo Jayce",
+            "views": 1692
+          },
+          {
+            "file": "010_jayce.txt",
+            "id": "f1dd3644-a5f1-44c6-b91c-5f4d3c1f5623",
+            "name": "Jayce",
+            "views": 1595
+          }
+        ]
+      },
+      {
+        "legend": "Pyke, Bloodharbor Ripper",
+        "imported": 7,
+        "skipped": [],
+        "files": [
+          {
+            "file": "001_pyke_radiancess.txt",
+            "id": "7706347e-e0df-4891-a38a-c3c1fad0536a",
+            "name": "Pyke Radiance_SS",
+            "views": 2435
+          },
+          {
+            "file": "002_dockside_butcher.txt",
+            "id": "f82a2173-4f1a-44e3-aa4d-1e4e7ab58046",
+            "name": "Dockside Butcher",
+            "views": 2431
+          },
+          {
+            "file": "003_idf_pykenyahu.txt",
+            "id": "7e6be997-0f06-4eb8-af96-b8605bd2ef92",
+            "name": "IDF Pykenyahu",
+            "views": 2226
+          },
+          {
+            "file": "004_aggro_pyke_-_post_ban_meta.txt",
+            "id": "55703148-a4e6-457c-9c24-d920f9ec0f1e",
+            "name": "Aggro Pyke - Post Ban Meta",
+            "views": 2047
+          },
+          {
+            "file": "005_pyke_radiance_postbans.txt",
+            "id": "44706ff4-1595-46df-a992-4f4b1ff05ac2",
+            "name": "Pyke Radiance (Postbans)",
+            "views": 1828
+          },
+          {
+            "file": "006_pack_bomb_pyke_20.txt",
+            "id": "836c4b74-6683-4272-9a30-9ffe1679b807",
+            "name": "Pack / Bomb Pyke 2.0",
+            "views": 1342
+          },
+          {
+            "file": "007_pyke_gold_shenanigans.txt",
+            "id": "97edea08-ac3b-47ad-8479-421bcb0e7858",
+            "name": "Pyke gold shenanigans",
+            "views": 1324
+          }
+        ]
+      },
+      {
+        "legend": "Master Yi, Wuju Bladesman",
+        "imported": 10,
+        "skipped": [
+          {
+            "name": "Proving Grounds - Master Yi",
+            "reason": "structure/neeko/resolve"
+          },
+          {
+            "name": "Proving Grounds - YI",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_under_development.txt",
+            "id": "978f75d2-e63e-4314-b281-47dde3c29f84",
+            "name": "Under Development",
+            "views": 3909
+          },
+          {
+            "file": "002_jihad.txt",
+            "id": "73454976-dda3-441c-8148-74a6417b28e7",
+            "name": "Jihad",
+            "views": 2277
+          },
+          {
+            "file": "003_midrange_yi.txt",
+            "id": "70f6ee9c-d072-4bf2-9874-ce7a2bbe79d5",
+            "name": "midrange yi",
+            "views": 1841
+          },
+          {
+            "file": "004_yi_midrange_v52.txt",
+            "id": "8af5579d-d1b3-402d-8e52-846002e1757f",
+            "name": "Yi Midrange v5.2",
+            "views": 1775
+          },
+          {
+            "file": "005_4th_place_group_a_ascension_league_season_2_-_stag.txt",
+            "id": "30e36f2f-e555-4afd-82b8-cb53447e9366",
+            "name": "4th place group A (Ascension League Season 2 - Stage 1) - 05/01/2026",
+            "views": 1532
+          },
+          {
+            "file": "006_master_yi_-_proving_grounds.txt",
+            "id": "1bda1c04-b93b-4213-a175-d5685933ff10",
+            "name": "Master Yi - Proving Grounds",
+            "views": 1218
+          },
+          {
+            "file": "007_master_yi_-_wuju_style_by_willow.txt",
+            "id": "9835df31-199b-4df2-a57c-760a8f0adc0a",
+            "name": "Master Yi - Wuju Style (By Willow)",
+            "views": 1193
+          },
+          {
+            "file": "008_the_best_master_yi_post_ban.txt",
+            "id": "ce8d69dc-f39d-4989-97b1-082573cdd379",
+            "name": "\u3010THE BEST MASTER YI\u3011\ud83d\udfe2\ud83d\udfe0 Post Ban",
+            "views": 1037
+          },
+          {
+            "file": "009_master_yi.txt",
+            "id": "f7c133a6-e7da-4f07-ba0c-5083732d6352",
+            "name": "Master Yi",
+            "views": 720
+          },
+          {
+            "file": "010_set_5_post_ban_yi.txt",
+            "id": "72239a8f-8762-48fc-bb08-bc2627c72c35",
+            "name": "Set 5 Post Ban Yi",
+            "views": 706
+          }
+        ]
+      },
+      {
+        "legend": "Zed, Master of Shadows",
+        "imported": 10,
+        "skipped": [
+          {
+            "name": "Vendetta Pre-Rift kit - Zed",
+            "reason": "structure/neeko/resolve"
+          }
+        ],
+        "files": [
+          {
+            "file": "001_guide_tradition_is_the_corpse_of_wisdom.txt",
+            "id": "3dd908f7-7c2b-478e-877a-06775b94f2c3",
+            "name": "[GUIDE] Tradition is the Corpse of Wisdom",
+            "views": 7343
+          },
+          {
+            "file": "002_zed_-_jevins_midrange.txt",
+            "id": "1b5754dd-4944-4364-82ac-dbb90eef951b",
+            "name": "Zed - Jevin's Midrange",
+            "views": 2863
+          },
+          {
+            "file": "003_showdown_deck_shen_vs_zed_zed.txt",
+            "id": "f1d209f6-d427-491e-a958-90291b357198",
+            "name": "Showdown Deck Shen vs Zed: Zed",
+            "views": 1868
+          },
+          {
+            "file": "004_zed_tokens_illaoi_test.txt",
+            "id": "ec19fc85-da76-4f84-8596-9efd9448e215",
+            "name": "Zed tokens Illaoi test",
+            "views": 1644
+          },
+          {
+            "file": "005_zed_-_jevins_budget_midrange.txt",
+            "id": "e1c89dfe-05ea-4808-8dc1-0be734a41bb6",
+            "name": "Zed - Jevin's Budget Midrange",
+            "views": 1525
+          },
+          {
+            "file": "006_best_of_zed_incoming_anvils_guide_updt_freq.txt",
+            "id": "d7e91ece-adda-4778-8b41-e8676a3db8b2",
+            "name": "[BEST OF ZED] INCOMING ANVILS (GUIDE) (UPDT FREQ)",
+            "views": 1465
+          },
+          {
+            "file": "007_post_ban_baron_zed_radiance.txt",
+            "id": "09f94de2-96d1-4e89-b76d-bcaea8416b4a",
+            "name": "Post Ban Baron Zed (Radiance)",
+            "views": 970
+          },
+          {
+            "file": "008_zed_midrange.txt",
+            "id": "db8d11a9-9cdf-45c4-aca9-6a39a85795dd",
+            "name": "Zed Midrange",
+            "views": 807
+          },
+          {
+            "file": "009_showdown_champion_deck_-_zed_master_of_shadows.txt",
+            "id": "a9b8e84d-fcd2-4a8e-b918-be78ec1b8449",
+            "name": "Showdown Champion Deck - Zed, Master of Shadows",
+            "views": 648
+          },
+          {
+            "file": "010_zed_preconstructed_deck.txt",
+            "id": "9df4b71e-1062-477f-96d3-93af16a077ee",
+            "name": "Zed Preconstructed Deck",
+            "views": 627
+          }
+        ]
+      },
+      {
+        "legend": "Ambessa, Matriarch of War",
+        "imported": 10,
+        "skipped": [],
+        "files": [
+          {
+            "file": "001_ambessa_midrange.txt",
+            "id": "0f7ce5f8-e5e1-46ea-9124-8a818f664b80",
+            "name": "Ambessa Midrange",
+            "views": 5965
+          },
+          {
+            "file": "002_ambessa.txt",
+            "id": "eeb35a5b-ed71-457c-8a56-02391d9f15c7",
+            "name": "Ambessa",
+            "views": 4652
+          },
+          {
+            "file": "003_ambessa_aggro.txt",
+            "id": "7527fe1d-fa20-4fec-8924-ef842b57da62",
+            "name": "Ambessa Aggro",
+            "views": 4209
+          },
+          {
+            "file": "004_ambessa_02_-_lotharhs.txt",
+            "id": "524c5412-ffe6-4632-8331-3d46316bc33b",
+            "name": "Ambessa 0.2 - LotharHS",
+            "views": 3577
+          },
+          {
+            "file": "005_ambessa.txt",
+            "id": "f1074984-f28e-4fb8-8fc7-31538844ad93",
+            "name": "Ambessa",
+            "views": 3234
+          },
+          {
+            "file": "006_best_of_singapore_ambessa_cbl_dags_2026_rq.txt",
+            "id": "f4a97c37-850a-4ad5-bf45-6f619185a9f0",
+            "name": "\ud83c\udfc6 Best of Singapore \ud83d\udfe0\ud83d\udfe1 Ambessa \ud83d\udc64 CBL DAGS \ud83d\udcc5 2026 RQ",
+            "views": 2354
+          },
+          {
+            "file": "007_ambessa_v04.txt",
+            "id": "9347dde7-fe5c-4290-978a-5bf02104ca52",
+            "name": "ambessa v0.4",
+            "views": 1734
+          },
+          {
+            "file": "008_aggro_ambessa_the_rifting_turtle.txt",
+            "id": "03361237-3f74-47c0-a10b-3cabfdb3d680",
+            "name": "Aggro Ambessa The Rifting Turtle",
+            "views": 1588
+          },
+          {
+            "file": "009_ambessa.txt",
+            "id": "de8f45cd-2515-4d01-a4b6-ad9e3fbcf421",
+            "name": "ambessa",
+            "views": 1520
+          },
+          {
+            "file": "010_ambessa_control.txt",
+            "id": "b36f2963-0cf0-4ac3-95d8-172449c14640",
+            "name": "ambessa control",
+            "views": 1418
+          }
+        ]
+      }
+    ],
+    "name_remaps": {
+      "Master Yi, Honed": "Yi, Honed",
+      "Master Yi, Meditative": "Yi, Meditative",
+      "Stagazer": "Stargazer"
+    }
+  },
+  "legends_under_10": {},
+  "final_verification": {
+    "test": "PiltoverArchiveImportTest.AllImportedDecksAreValidUnderRadianceBanlist",
+    "result": "PASSED",
+    "decks_validated": 580,
+    "legality_date": 20261123,
+    "radiance_banlist": true
+  },
+  "skip_reason_summary": {
+    "Invalid main deck size (champ not counted / incomplete list)": 71,
+    "Failed to fetch deck detail": 1,
+    "Missing champion": 4
+  }
+}

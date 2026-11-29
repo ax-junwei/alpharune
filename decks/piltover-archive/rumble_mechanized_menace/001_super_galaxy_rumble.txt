@@ -1,0 +1,43 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Scrapper
+
+MainDeck:
+3 Bubble Bot
+3 Forecaster
+3 Gem Jammer
+3 Incorrigible Construct
+3 Stupefy
+2 Antagonistic Apparatus
+2 Clanging Sentry
+2 Cleave
+2 Danger Zone
+2 Falling Star
+2 Long Sword
+2 Lost to the Sands
+2 Patched Porobot
+2 Perfect Execution
+1 Blighted Battleaxe
+1 Brawl
+1 Cloth Armor
+1 Ferrous Forerunner
+1 Gravity Field
+1 Rumble, Hotheaded
+
+Battlefields:
+1 Trifarian War Camp
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Against the Odds
+2 Bellows Breath
+2 Decree of Insight
+2 Ferrous Forerunner
+2 Sprite Fountain

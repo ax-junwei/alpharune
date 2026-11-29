@@ -1,0 +1,37 @@
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Blood Rose
+3 Challenge
+3 Determined Sentry
+3 Gemhand Hunter
+3 Hidden Blade
+3 Hunter's Machete
+3 Keeper's Verdict
+3 Nidalee, Cat Form
+3 Sabotage
+3 Seal of Strength
+2 Enthralling Protector
+2 Kha'Zix, Evolving Hunter
+2 Nilah, Joyful Ascetic
+2 Qiyana, Victorious
+1 Punch First
+
+Battlefields:
+1 Targon's Peak
+1 Gardens of Becoming
+1 Grove of the God-Willow
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Repulse
+2 Salvage
+2 Unyielding Spirit

@@ -1,0 +1,39 @@
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+3 Deadly Flourish
+3 Glasc Mixologist
+3 Honest Broker
+3 Karthus, Eternal
+3 Plundering Poro
+3 Ruined Rex
+3 Sacrifice
+3 Shadow's Call
+3 Soaring Scout
+2 Cull the Weak
+2 Deathgrip
+2 Hidden Blade
+2 Mirror Image
+2 Retreat
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Black Flame Altar
+1 Windswept Hillock
+1 Dusk Rose Lab
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 LeBlanc, Fragmented
+2 Salvage
+1 Cull the Weak
+1 LeBlanc, Everywhere at Once
+1 Retreat
+1 Unchecked Power

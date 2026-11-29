@@ -1,0 +1,45 @@
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Lonely Poro
+3 Mournful Witness
+3 Shuriken Flip
+2 Charm
+2 Falling Star
+2 Guardian Angel
+2 Hunker Down
+2 Irelia, Fervent
+2 Iridescent Avian
+2 Kai'Sa, Survivor
+2 Long Sword
+2 Pendulum Blade
+1 Ahri, Confident
+1 Akali, Silent
+1 Caitlyn, Patrolling
+1 Perfect Execution
+1 Riven, Shattered
+1 Twilight Shroud
+
+Battlefields:
+1 Void Gate
+1 Back-Alley Bar
+1 Packed Amphitheater
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Rage
+2 Tomb-Raider Barbara
+1 Emperor's Divide
+1 Hush
+1 Not So Fast
+1 Thermo Beam

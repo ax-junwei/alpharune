@@ -1,0 +1,41 @@
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Brawler
+
+MainDeck:
+3 Call to Glory
+3 Challenge
+3 Fiora, Victorious
+3 Fiora, Worthy
+3 Lucian, Merciless
+3 Pit Rookie
+3 Punch First
+3 Showstopper
+2 Akshan, Mischievous
+2 Doran's Blade
+2 First Mate
+2 Seal of Strength
+2 Warmog's Armor
+1 Boneshiver
+1 Fae Dragon
+1 Hidden Blade
+1 Ruin Runner
+1 Yone, Blademaster
+
+Battlefields:
+1 Windswept Hillock
+1 Sunken Temple
+1 Monastery of Hirana
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Hidden Blade
+2 Ruin Runner
+2 Unyielding Spirit
+1 Akshan, Mischievous
+1 Sabotage

@@ -1,0 +1,45 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Carrion Dredger
+3 Concert Poster
+3 Encore
+3 Stupefy
+3 Vanguard Captain
+2 Bellows Breath
+2 Hidden Blade
+2 Imperial Decree
+2 Plundering Poro
+2 Rally the Troops
+2 Seal of Unity
+2 Vi, Peacekeeper
+2 Wages of Pain
+2 Xin Zhao, Vigilant
+1 Facebreaker
+1 Kennen, Keeper of Balance
+1 Raucous Anthem
+1 Shadow's Call
+1 Sprite Fountain
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Vilemaw's Lair
+1 Trifarian War Camp
+1 Rockfall Path
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Salvage
+1 Imperial Decree
+1 Singularity
+1 Thousand-Tailed Watcher
+1 Unchecked Power

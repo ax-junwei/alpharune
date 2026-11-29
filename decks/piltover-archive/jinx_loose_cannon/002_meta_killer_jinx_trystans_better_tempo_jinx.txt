@@ -1,0 +1,46 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Chemtech Enforcer
+3 Flame Chompers
+3 Punching Poro
+3 Traveling Merchant
+2 Cleave
+2 Dunebreaker
+2 Ekko, Revolutionary
+2 Gust
+2 Long Sword
+2 Rebuke
+2 Reckless Innovator
+2 Seal of Rage
+2 Vex, Apathetic
+2 Vi, Destructive
+1 Brittle Steel
+1 Falling Star
+1 Flash
+1 Perfect Execution
+1 Shimmering Swimmer
+1 Star-Crossed
+1 Zed, From the Shadows
+
+Battlefields:
+1 Zaun Warrens
+1 Ruined Monastery
+1 Rockfall Path
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 Abandon
+2 Brittle Steel
+2 Decree of Rage
+1 Banner of Conquest
+1 Jinx, Rebel
+1 Piercing Light
+1 Star-Crossed

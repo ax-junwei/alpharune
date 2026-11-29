@@ -1,0 +1,38 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Concert Poster
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+3 Inferna
+3 Noxus Hopeful
+3 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Trifarian Captain
+3 Undertitan
+1 Grim Apothecary
+1 Hunting Dog
+1 Long Sword
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Ruined Monastery
+1 Hunters' Circle
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+3 Ashe, Focused
+2 Decree of Rage
+2 Decree of Unity
+2 Mordekaiser, Dominating
+1 Brittle Steel

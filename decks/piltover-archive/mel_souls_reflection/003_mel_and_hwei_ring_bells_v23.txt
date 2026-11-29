@@ -1,0 +1,45 @@
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Apprentice Mage
+3 Hwei, Brooding Painter
+3 Plundering Poro
+3 Rebuttal
+3 Reckless Innovator
+3 Shock Blast
+3 Stupefy
+3 Traveling Merchant
+2 Questionable Tome
+2 Ravenbloom Student
+2 Ride the Wind
+2 Tail-Cloaked Matriarch
+2 Tornado Warrior
+1 Bellows Breath
+1 Fizz, Trickster
+1 Star-Crossed
+1 Thousand-Tailed Watcher
+1 Vex, Apathetic
+
+Battlefields:
+1 Zaun Warrens
+1 Vilemaw's Lair
+1 Hall of Legends
+
+Runes:
+7 Mind Rune
+5 Chaos Rune
+
+Sideboard:
+2 Ravenbloom Prefect
+1 Bellows Breath
+1 Fizz, Trickster
+1 Kha'Zix, Mutating Horror
+1 Mel, Newly Awakened
+1 Singularity
+1 Star-Crossed
+1 Thousand-Tailed Watcher
+1 Vex, Apathetic

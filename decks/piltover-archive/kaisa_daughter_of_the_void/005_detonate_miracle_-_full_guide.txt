@@ -1,0 +1,38 @@
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+3 Amateur Demolitionist
+3 Battering Ram
+3 Detonate
+3 Falling Star
+3 Hextech Ray
+3 Noxus Hopeful
+3 Pickpocket
+3 Plundering Poro
+3 Runeblade Anvil
+3 Sprite Fountain
+3 Stupefy
+2 Kai'Sa, Survivor
+2 Premonition
+2 Singularity
+
+Battlefields:
+1 Zaun Warrens
+1 Seat of Power
+1 The Candlelit Sanctum
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Bilgewater Tracker
+2 Rocket Barrage
+2 Thousand-Tailed Watcher
+1 Singularity
+1 Thermo Beam

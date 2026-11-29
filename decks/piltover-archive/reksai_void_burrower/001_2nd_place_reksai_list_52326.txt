@@ -1,0 +1,35 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Blood Rush
+3 Deathgrip
+3 Divining Shells
+3 Fiora, Worthy
+3 Honest Broker
+3 Jhin, Murderous Artist
+3 Laurent Duelist
+3 Sacrifice
+3 Sharkling
+3 Soaring Scout
+3 Undertitan
+3 Vayne, Hunter
+3 Void Rush
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Vilemaw's Lair
+1 Hall of Legends
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Tactical Retreat
+2 Thermo Beam
+2 Vault Breaker

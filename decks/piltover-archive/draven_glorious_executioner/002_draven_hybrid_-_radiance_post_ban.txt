@@ -1,0 +1,44 @@
+Legend:
+1 Draven, Glorious Executioner
+
+Champion:
+1 Draven, Showboat
+
+MainDeck:
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Spinning Axe
+3 Tideturner
+3 Vex, Apathetic
+2 Bedeviling Stranger
+2 Cleave
+2 Edge of Night
+2 Evelynn, Entrancing
+2 Falling Star
+2 Ferrous Forerunner
+2 Gust
+2 Overzealous Fan
+2 Pyke, Returned
+2 Rebuke
+2 Reckless Innovator
+1 Darius, Trifarian
+1 Switcheroo
+
+Battlefields:
+1 Forge of the Fluft
+1 Amateur Recital
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+1 Abandon
+1 Against the Odds
+1 Ferrous Forerunner
+1 Invert Timelines
+1 Last Rites
+1 Star-Crossed
+1 Switcheroo

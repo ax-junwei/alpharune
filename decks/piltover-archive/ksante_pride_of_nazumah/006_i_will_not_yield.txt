@@ -1,0 +1,43 @@
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+3 Discipline
+3 Mutated Mouser
+3 Ntofo Strikes
+3 Orianna, Exquisite
+3 Punch First
+3 Rengar, Trophy Hunter
+3 Stalwart Poro
+2 Defy
+2 Guardian Angel
+2 Kinkou Initiate
+2 Nazuman Ntofo
+2 Pit Rookie
+2 Rampage
+2 Ruin Runner
+1 Charm
+1 Hunting Blind
+1 Pillaged Armory
+1 Sterak's Gage
+
+Battlefields:
+1 Grove of the God-Willow
+1 Amateur Recital
+1 Packed Amphitheater
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+2 Sabotage
+2 Stalwart Goatherd
+1 Decree of Strength
+1 Defy
+1 Graves, Blasting Through
+1 Ruin Runner

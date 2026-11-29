@@ -1,0 +1,43 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unmatched
+
+MainDeck:
+3 Brutalizer
+3 Counter Strike
+3 Defy
+3 Discipline
+3 Guardian Angel
+3 Portable Portal
+3 Steel Paws
+3 Trinity Force
+2 Apprentice Smith
+2 Boneshiver
+2 Lonely Poro
+2 Repulse
+1 First Mate
+1 Graves, Blasting Through
+1 Not So Fast
+1 Orianna, Exquisite
+1 Punch First
+1 Qiyana, Victorious
+1 Ruin Runner
+
+Battlefields:
+1 Reckoner's Arena
+1 Ornn's Forge
+1 Forgotten Monument
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+3 Stalwart Goatherd
+2 Decree of Strength
+2 Sabotage
+1 Hush
+1 Onslaught
+1 Ruin Runner

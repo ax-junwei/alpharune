@@ -1,0 +1,39 @@
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+3 Kinkou Initiate
+3 Legion Marauder
+3 Nidalee, Cat Form
+3 Pillaged Armory
+3 Pit Rookie
+3 Punch First
+3 Rampage
+3 Skystrike Squadron
+2 Concert Poster
+2 Demacian Standard
+2 Dockside Lock-Up
+2 Hidden Blade
+2 Rengar, Trophy Hunter
+2 Sneaky Zeebles
+
+Battlefields:
+1 Monastery of Hirana
+1 Hunters' Circle
+1 Ornn's Forge
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Ruin Runner
+2 Unyielding Spirit
+1 Ashe, Focused
+1 Dockside Lock-Up
+1 Sabotage

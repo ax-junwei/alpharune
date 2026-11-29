@@ -1,0 +1,46 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Fiery
+
+MainDeck:
+3 Amateur Demolitionist
+3 Detonate
+3 Falling Star
+3 Iron Ballista
+3 Mischievous Marai
+3 Piercing Light
+3 Treasure Hunter
+3 Void Seeker
+2 Bilgewater Tracker
+2 Satchel Charge
+2 Shimmering Swimmer
+2 Ziggs, Explosive
+1 Abandon
+1 Annie, Fiery
+1 Flash
+1 Kai'Sa, Survivor
+1 Lotus Trap
+1 Star-Crossed
+1 Tibbers
+
+Battlefields:
+1 Void Gate
+1 Zaun Warrens
+1 Frozen Fortress
+
+Runes:
+7 Fury Rune
+5 Chaos Rune
+
+Sideboard:
+2 Jhin, Murderous Artist
+1 Bilgewater Tracker
+1 Blind Fury
+1 Darius, Trifarian
+1 Fizz, Trickster
+1 Rebuke
+1 Rengar, Pouncing
+1 Ride the Wind
+1 Satchel Charge

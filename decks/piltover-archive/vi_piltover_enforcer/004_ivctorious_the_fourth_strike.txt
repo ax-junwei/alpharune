@@ -1,0 +1,42 @@
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+3 Falling Star
+3 Hextech Gauntlets
+3 Jhin, Murderous Artist
+3 Sacrifice
+3 Trifarian Captain
+3 Unsung Hero
+2 Banner of Conquest
+2 Hidden Blade
+2 Kayle, Justified
+2 Long Sword
+2 Pendulum Blade
+2 Pouty Poro
+2 Pyke, Dockside Butcher
+2 Tactical Retreat
+1 Inferna
+1 Rengar, Unseen
+1 Salvage
+1 Vault Breaker
+1 Vengeance
+
+Battlefields:
+1 Sunken Temple
+1 Firelights' Hideout
+1 Zaun Warrens
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Bilgewater Tracker
+2 Decree of Rage
+2 Decree of Unity
+2 Salvage

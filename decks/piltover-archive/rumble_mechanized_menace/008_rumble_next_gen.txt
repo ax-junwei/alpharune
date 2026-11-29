@@ -1,0 +1,41 @@
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Scrapper
+
+MainDeck:
+3 Bubble Bot
+3 Cleave
+3 Falling Star
+3 Ferrous Forerunner
+3 Forecaster
+3 Gem Jammer
+3 Incorrigible Construct
+3 Rumble, Hotheaded
+3 Stupefy
+2 Patched Porobot
+2 Singularity
+2 Thousand-Tailed Watcher
+1 Antagonistic Apparatus
+1 Clanging Sentry
+1 Danger Zone
+1 Lost to the Sands
+1 Smoke Screen
+1 Temporal Breach
+
+Battlefields:
+1 Rockfall Path
+1 Vilemaw's Lair
+1 Fortified Position
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+3 Decree of Insight
+3 Pickpocket
+2 Temporal Breach
+1 Decree of Rage
+1 Lost to the Sands

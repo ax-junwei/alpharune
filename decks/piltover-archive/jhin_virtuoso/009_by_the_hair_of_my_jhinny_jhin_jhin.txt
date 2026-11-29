@@ -1,0 +1,40 @@
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Coalesced Energy
+3 Curtain Call
+3 Deadly Flourish
+3 Plundering Poro
+3 Sprite Burst
+3 Strigian Oracle
+2 Consult the Past
+2 Downstage Dramatics
+2 Falling Comet
+2 Hextech Anomaly
+2 Riptide Rex
+2 Rocket Barrage
+2 Scorched Earth
+2 Singularity
+2 The Empyrean
+2 Thousand-Tailed Watcher
+1 Progress Day
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Frozen Fortress
+1 Forgotten Monument
+
+Runes:
+7 Mind Rune
+5 Fury Rune
+
+Sideboard:
+3 Promising Future
+2 Decree of Insight
+2 Square Up
+2 Upstage Comedy
+1 Jhin, Murderous Artist

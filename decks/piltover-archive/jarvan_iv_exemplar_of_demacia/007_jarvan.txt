@@ -1,0 +1,38 @@
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Royal Heir
+
+MainDeck:
+3 Concert Poster
+3 Demacian Standard
+3 Kinkou Initiate
+3 Overloaded Traveler
+3 Pillaged Armory
+3 Punch First
+3 Skystrike Squadron
+3 Trifarian Captain
+2 Challenge
+2 Dockside Lock-Up
+2 K'Sante, Courageous
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Sacrifice
+2 Salvage
+1 Portable Portal
+
+Battlefields:
+1 Hunters' Circle
+1 Grove of the God-Willow
+1 Monastery of Hirana
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+3 Repulse
+3 Unyielding Spirit
+2 Cataclysm
+2 Decree of Unity

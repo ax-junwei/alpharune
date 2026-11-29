@@ -1,0 +1,42 @@
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+3 Lightning Rush
+3 Seal of Discord
+3 Shadow Order Disciple
+3 Tornado Warrior
+3 Traveling Merchant
+2 Edge of Night
+2 Existential Dread
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+2 Kharox
+2 Last Rites
+2 Ride the Wind
+2 Star-Crossed
+2 Switcheroo
+2 Tail-Cloaked Matriarch
+2 Zed, Without a Sound
+
+Battlefields:
+1 Zaun Warrens
+1 Minefield
+1 Ruined Monastery
+
+Runes:
+8 Chaos Rune
+4 Order Rune
+
+Sideboard:
+2 Hard Bargain
+2 Ravenbloom Prefect
+2 Rebuke
+1 Burn Away
+1 Fizz, Trickster
+1 Hidden Blade
+1 Tail-Cloaked Matriarch

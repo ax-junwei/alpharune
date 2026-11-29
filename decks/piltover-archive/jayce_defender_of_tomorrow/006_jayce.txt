@@ -1,0 +1,35 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Hammer in Hand
+
+MainDeck:
+3 Acceleration Gate
+3 Patched Porobot
+3 Plundering Poro
+2 Dredge Up
+2 Dropboarder
+2 Heimerdinger, Inventor
+2 Hextech Disc
+2 Hextech Formula
+2 Iterative Design
+2 Jayce, Brilliant Inventor
+2 Pirate's Haven
+2 Pit Crew
+2 Platewyrm Egg
+2 Punch First
+2 Questionable Tome
+2 Sabotage
+2 Tools of Empire
+1 Jayce, Hammer in Hand
+1 Swain, Visionary
+
+Battlefields:
+1 Piltovan Forge
+1 Veiled Temple
+1 Ornn's Forge
+
+Runes:
+8 Body Rune
+4 Mind Rune

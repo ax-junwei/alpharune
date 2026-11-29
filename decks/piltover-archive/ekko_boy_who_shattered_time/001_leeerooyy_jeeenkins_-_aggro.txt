@@ -1,0 +1,42 @@
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Revolutionary
+
+MainDeck:
+3 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Plundering Poro
+3 Sharkling
+3 Shock Blast
+3 Stupefy
+3 Watchful Sentry
+2 Bilgewater Tracker
+2 Blood Rush
+2 Darius, Trifarian
+2 Falling Star
+2 Pouty Poro
+2 Thousand-Tailed Watcher
+2 Vayne, Hunter
+1 Blighted Battleaxe
+1 Eclipse
+1 Parallel Convergence
+1 Pyke, Dockside Butcher
+
+Battlefields:
+1 Seat of Power
+1 Rockfall Path
+1 Forbidding Waste
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+2 Pickpocket
+1 Noxus Saboteur
+1 Unchecked Power

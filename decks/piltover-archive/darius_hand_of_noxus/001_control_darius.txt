@@ -1,0 +1,42 @@
+Legend:
+1 Darius, Hand of Noxus
+
+Champion:
+1 Darius, Trifarian
+
+MainDeck:
+3 Falling Star
+3 Hidden Blade
+3 Honest Broker
+3 Immortal Phoenix
+3 Rek'Sai, Breacher
+3 Shadow's Call
+3 Soaring Scout
+2 Cull the Weak
+2 Ferrous Forerunner
+2 Noxian Guillotine
+2 Noxus Hopeful
+2 Piercing Light
+2 Seal of Rage
+2 Undying Legion
+1 Carrion Dredger
+1 Deathgrip
+1 Kai'Sa, Survivor
+1 Sun Disc
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Treasure Hoard
+1 Zaun Warrens
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Salvage
+2 Smite
+1 Cull the Weak
+1 Noxian Guillotine
+1 Noxus Hopeful
+1 Piercing Light

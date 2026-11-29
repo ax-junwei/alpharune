@@ -1,0 +1,39 @@
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Carrion Dredger
+3 Cull the Weak
+3 Falling Star
+3 Honest Broker
+3 Immortal Phoenix
+3 Noxus Hopeful
+3 Ruthless Strike
+3 Seal of Rage
+3 Soaring Scout
+3 Void Rush
+3 Zed, From the Shadows
+2 Dragon Form
+1 Lacerate
+1 Perfect Execution
+1 Sun Disc
+1 Undying Legion
+
+Battlefields:
+1 Void Gate
+1 Zaun Warrens
+1 Threshold of the Gray
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Unity
+2 Ferrous Forerunner
+2 Imperial Decree
+2 Solari Sunhawk

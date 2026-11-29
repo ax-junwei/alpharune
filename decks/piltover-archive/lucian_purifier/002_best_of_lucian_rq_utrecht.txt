@@ -1,0 +1,40 @@
+Legend:
+1 Lucian, Purifier
+
+Champion:
+1 Lucian, Merciless
+
+MainDeck:
+3 Doran's Blade
+3 First Mate
+3 Kai'Sa, Survivor
+3 Relentless Pursuit
+3 Ruin Runner
+3 Skyfall of Areion
+3 Trinity Force
+2 Cleave
+2 Grim Resolve
+2 Kinkou Initiate
+2 Punch First
+2 Red Brambleback
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Sabotage
+1 Akshan, Mischievous
+1 Unyielding Spirit
+
+Battlefields:
+1 Sunken Temple
+1 The Candlelit Sanctum
+1 Zaun Warrens
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Falling Star
+2 Unyielding Spirit
+1 Repulse
+1 Sabotage

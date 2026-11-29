@@ -1,0 +1,37 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unrelenting
+
+MainDeck:
+3 Charm
+3 Counter Strike
+3 Defy
+3 Doran's Blade
+3 Lonely Poro
+3 Sona, Harmonious
+3 Stalwart Poro
+3 Thwonk!
+3 Trinity Force
+2 Akshan, Mischievous
+2 Guardian Angel
+2 Not So Fast
+2 Ornn, Blacksmith
+2 Punch First
+2 Sabotage
+
+Battlefields:
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+1 Ornn's Forge
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+3 Yone, Blademaster
+2 Boneshiver
+2 Lucian, Merciless
+1 Brutalizer

@@ -1,0 +1,37 @@
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Man of Progress
+
+MainDeck:
+3 Hextech Disc
+3 Hextech Formula
+3 Patched Porobot
+3 Plaza Guardian
+3 Plundering Poro
+3 Punch First
+3 Stupefy
+2 Ambessa, The Wolf
+2 Breakneck Mech
+2 Consult the Past
+2 Forecaster
+2 Questionable Tome
+2 Rumble, Scrapper
+2 Sabotage
+2 Tools of Empire
+2 Wages of Pain
+
+Battlefields:
+1 Ornn's Forge
+1 Vilemaw's Lair
+1 Hall of Legends
+
+Runes:
+6 Body Rune
+6 Mind Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Lucian, Merciless
+1 Unchecked Power

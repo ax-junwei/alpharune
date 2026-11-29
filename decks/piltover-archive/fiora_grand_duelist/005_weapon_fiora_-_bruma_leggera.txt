@@ -1,0 +1,41 @@
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Peerless
+
+MainDeck:
+3 Akshan, Mischievous
+3 B.F. Sword
+3 Doran's Blade
+3 Fiora, Worthy
+3 Hexdrinker
+3 Jax, Unrelenting
+3 Punch First
+3 Riposte
+3 Show of Strength
+2 Confront
+2 Hidden Blade
+2 Lucian, Merciless
+1 Salvage
+1 Seal of Strength
+1 Seal of Unity
+1 Shen, Kinkou
+1 Strike Down
+1 Trinity Force
+
+Battlefields:
+1 Sunken Temple
+1 Ornn's Forge
+1 Veiled Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Divine Judgment
+2 Salvage
+2 Vengeance
+1 Fiora, Victorious
+1 Hidden Blade

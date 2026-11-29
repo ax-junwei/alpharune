@@ -1,0 +1,41 @@
+Legend:
+1 Yasuo, Unforgiven
+
+Champion:
+1 Yasuo, Windrider
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Gust
+3 Ride the Wind
+2 Abandon
+2 An Offer You Can't Refuse
+2 Back Off
+2 Charm
+2 Downwell
+2 Fizz, Trickster
+2 Flash
+2 Not So Fast
+2 Party Favors
+2 Rebuke
+2 Siren's Song
+2 Star-Crossed
+2 Vex, Apathetic
+1 Akali, Silent
+
+Battlefields:
+1 Reckoner's Arena
+1 Targon's Peak
+1 Amateur Recital
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+3 Angler Beast
+2 Hard Bargain
+2 Heartening Soul
+2 Hush
+1 Star-Crossed

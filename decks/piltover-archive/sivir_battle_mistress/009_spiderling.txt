@@ -1,0 +1,26 @@
+Legend:
+1 Sivir, Battle Mistress
+
+Champion:
+1 Sivir, Mercenary
+
+MainDeck:
+25 Spiderling
+3 Scryer's Bloom
+3 Show of Strength
+2 Challenge
+2 Confront
+2 On the Hunt
+2 Punch First
+
+Battlefields:
+1 Sigil of the Storm
+1 The Candlelit Sanctum
+1 Forbidding Waste
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+8 Spiderling

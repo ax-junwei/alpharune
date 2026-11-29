@@ -1,0 +1,42 @@
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+3 Gust Monk
+3 Noxus Hopeful
+3 Overzealous Fan
+3 Reckless Innovator
+3 Runeblade Anvil
+3 Tail-Cloaked Matriarch
+3 Up from the Deep
+2 Bedeviling Stranger
+2 Falling Star
+2 Gust
+2 Illaoi, Prophet of the Great Kraken
+2 Ride the Wind
+2 Switcheroo
+2 The Good Stuff
+2 Vex, Apathetic
+1 Perfect Execution
+1 Star-Crossed
+
+Battlefields:
+1 Zaun Warrens
+1 Rockfall Path
+1 Forbidding Waste
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+2 Abandon
+2 An Offer You Can't Refuse
+2 Ferrous Forerunner
+1 Hard Bargain
+1 Rebuke
+1 Star-Crossed
+1 Thermo Beam

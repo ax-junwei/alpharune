@@ -1,0 +1,46 @@
+Legend:
+1 Miss Fortune, Bounty Hunter
+
+Champion:
+1 Miss Fortune, Captain
+
+MainDeck:
+3 First Mate
+3 Pit Rookie
+3 Punch First
+3 Traveling Merchant
+2 Baccai Witherclaw
+2 Doran's Blade
+2 Ezreal, Prodigy
+2 Pyke, Returned
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Sabotage
+2 Spirit Wheel
+2 Switcheroo
+2 Vex, Apathetic
+1 Edge of Night
+1 Hard Bargain
+1 Onslaught
+1 Overzealous Fan
+1 Rebuke
+1 Star-Crossed
+1 Tideturner
+
+Battlefields:
+1 Back-Alley Bar
+1 Zaun Warrens
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+2 Gust
+2 Ravenbloom Prefect
+1 Decree of Discord
+1 Hard Bargain
+1 Rebuke
+1 Star-Crossed

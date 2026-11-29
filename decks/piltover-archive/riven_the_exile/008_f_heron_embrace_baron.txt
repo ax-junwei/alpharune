@@ -1,0 +1,48 @@
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Blitzcrank, Impassive
+3 Discipline
+3 Reckless Innovator
+2 Battle Preparations
+2 Blade of the Exile
+2 Defy
+2 Gust
+2 Scuttle Crab
+2 The Good Stuff
+2 Tideturner
+2 Treasure Hunter
+2 Vex, Apathetic
+1 Akali, Silent
+1 Baron Nashor
+1 Bedeviling Stranger
+1 Boots of Swiftness
+1 Edge of Night
+1 En Garde
+1 Irelia, Fervent
+1 Pyke, Returned
+1 Ride the Wind
+1 Star-Crossed
+1 Switcheroo
+1 Teemo, Scout
+
+Battlefields:
+1 Hunters' Circle
+1 Forge of the Fluft
+1 Rakelstake
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+2 Decree of Focus
+2 Hush
+1 Not So Fast
+1 Rebuke
+1 Star-Crossed

@@ -1,0 +1,46 @@
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Strategist
+
+MainDeck:
+3 Bedeviling Stranger
+3 Bushwhack Trap
+3 Consult the Past
+3 Kha'Zix, Mutating Horror
+3 Sneaky Deckhand
+3 Sprite Call
+3 Temporal Breach
+2 Edge of Night
+2 Ember Monk
+2 Guerilla Warfare
+2 Stupefy
+2 Windsinger
+1 Boots of Swiftness
+1 Premonition
+1 Singularity
+1 Switcheroo
+1 Teemo, Scout
+1 Teemo, Scout
+1 Teemo, Strategist
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Bandle Tree
+1 Grove of the God-Willow
+1 Bandle Scouts' Academy
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Gust
+2 Hard Bargain
+1 Ancient Warmonger
+1 Baron Nashor
+1 Ravenbloom Prefect
+1 Rocket Barrage
+1 Switcheroo
+1 Turn to Dust

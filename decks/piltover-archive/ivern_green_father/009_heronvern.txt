@@ -1,0 +1,44 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Astral Heron
+3 Defy
+3 Discipline
+3 Fallen Feline
+3 Mutated Mouser
+3 Trusty Ramhound
+2 Azir, Sovereign
+2 Back Off
+2 Emperor's Divide
+2 Frostcoat Mother
+2 Ki Barrier
+2 Solari Sunhawk
+2 Stalwart Poro
+2 Ultrasoft Poro
+1 Call to Glory
+1 Daisy!
+1 Friendship
+1 Ivern, Nurturer
+1 Steel Paws
+
+Battlefields:
+1 Rockfall Path
+1 Vilemaw's Lair
+1 Forbidding Waste
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Disarming Rake
+2 Flurry of Feathers
+2 Janna, Savior
+1 Decree of Focus
+1 Emperor's Divide
+1 Tianna Crownguard
+1 Vilemaw

@@ -1,0 +1,43 @@
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+3 Bedeviling Stranger
+3 Flash
+3 Inferna
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Noxus Hopeful
+3 Rengar, Pouncing
+3 Traveling Merchant
+2 Cleave
+2 Gust
+2 Reckless Innovator
+2 Star-Crossed
+2 Vex, Apathetic
+1 Ferrous Forerunner
+1 Hard Bargain
+1 Rebuke
+1 Switcheroo
+1 The Good Stuff
+
+Battlefields:
+1 Zaun Warrens
+1 Seat of Power
+1 Forbidding Waste
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Decree of Rage
+2 Kha'Zix, Mutating Horror
+1 An Offer You Can't Refuse
+1 Falling Star
+1 Ferrous Forerunner
+1 Thermo Beam

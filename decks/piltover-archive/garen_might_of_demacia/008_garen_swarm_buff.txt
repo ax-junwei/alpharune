@@ -1,0 +1,37 @@
+Legend:
+1 Garen, Might of Demacia
+
+Champion:
+1 Garen, Commander
+
+MainDeck:
+3 Cithria of Cloudfield
+3 Faithful Manufactor
+3 Noxian Drummer
+3 Peak Guardian
+3 Pit Rookie
+3 Soaring Scout
+3 Trifarian Gloryseeker
+3 Vanguard Captain
+3 Vanguard Helm
+2 Confront
+2 Cull the Weak
+2 Fiora, Victorious
+2 Flurry of Blades
+2 Imperial Decree
+2 Recruit the Vanguard
+
+Battlefields:
+1 Altar to Unity
+1 The Grand Plaza
+1 Trifarian War Camp
+
+Runes:
+8 Order Rune
+4 Body Rune
+
+Sideboard:
+3 King's Edict
+2 Overt Operation
+2 Salvage
+1 Blast of Power

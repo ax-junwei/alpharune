@@ -1,0 +1,42 @@
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Applied Researchers
+3 Bellows Breath
+3 Honest Broker
+3 Ravenbloom Student
+3 Shock Blast
+3 Stupefy
+2 Concert Poster
+2 Cull the Weak
+2 Drag Under
+2 Dredge Up
+2 Imperial Decree
+2 Sprite Burst
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Falling Comet
+1 Singularity
+1 Smoke Screen
+1 The Empyrean
+1 Wages of Pain
+
+Battlefields:
+1 Void Gate
+1 Ravenbloom Conservatory
+1 Rockfall Path
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+3 Salvage
+2 Decree of Insight
+2 Ki Barrier
+1 Singularity
+1 Smoke Screen

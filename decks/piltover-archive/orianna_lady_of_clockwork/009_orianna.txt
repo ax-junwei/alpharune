@@ -1,0 +1,42 @@
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Mechanical Marvel
+
+MainDeck:
+3 Battle Preparations
+3 Defy
+3 Discipline
+3 Frigid Jewel
+3 Guardian Angel
+3 Mask of Foresight
+3 The Ball
+2 Gravity Field
+2 Hunker Down
+2 Irelia, Fervent
+2 Orianna, Exquisite
+2 Patched Porobot
+2 Rocket Barrage
+2 Scuttle Crab
+1 Back Off
+1 Not So Fast
+1 Resplendent Rostrum
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Ornn's Forge
+1 Veiled Temple
+1 Hunters' Circle
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Not So Fast
+2 Pickpocket
+2 Unchecked Power
+1 Invigorating Bloom
+1 Rocket Barrage

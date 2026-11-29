@@ -1,0 +1,42 @@
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Bedeviling Stranger
+3 Gust
+3 Last Caress
+3 Reckless Innovator
+3 Star-Crossed
+3 The Good Stuff
+2 Boots of Swiftness
+2 Existential Dread
+2 Gutter Guardian
+2 Momentary Companion
+2 Pyke, Returned
+2 Riven, Deserter
+2 Ruin Runner
+2 Switcheroo
+2 Vex, Apathetic
+1 Evelynn, In Control
+1 Factory Recall
+1 Punch First
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Forbidding Waste
+
+Runes:
+8 Chaos Rune
+4 Body Rune
+
+Sideboard:
+2 Evelynn, In Control
+2 Factory Recall
+2 Rebuke
+2 Siren's Song
+1 Portable Portal
+1 Ruin Runner

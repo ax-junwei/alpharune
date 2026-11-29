@@ -1,0 +1,42 @@
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Rebel
+
+MainDeck:
+3 Flame Chompers
+3 Immortal Phoenix
+3 Inferna
+3 Punching Poro
+3 Ruthless Strike
+3 Seal of Rage
+3 Super Mega Death Rocket!
+3 Traveling Merchant
+2 Dunebreaker
+2 Evershade Stalker
+2 Falling Star
+2 Rek'Sai, Breacher
+2 Star-Crossed
+1 Brittle Steel
+1 Ekko, Revolutionary
+1 Jinx, Rebel
+1 Lost to the Sands
+1 Piercing Light
+
+Battlefields:
+1 Zaun Warrens
+1 Ruined Monastery
+1 Heisho, Shell of the World
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+3 Gust
+2 Lost to the Sands
+2 Ravenbloom Prefect
+1 Piercing Light
+1 Star-Crossed
+1 Thermo Beam

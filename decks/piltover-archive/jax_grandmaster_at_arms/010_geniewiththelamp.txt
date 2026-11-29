@@ -1,0 +1,35 @@
+Legend:
+1 Jax, Grandmaster at Arms
+
+Champion:
+1 Jax, Unrelenting
+
+MainDeck:
+3 Boneshiver
+3 Brutalizer
+3 Confront
+3 Counter Strike
+3 Defy
+3 Discipline
+3 Doran's Blade
+3 Guardian Angel
+3 Lonely Poro
+3 Lucian, Merciless
+3 Punch First
+2 Challenge
+2 First Mate
+2 Yone, Blademaster
+
+Battlefields:
+1 Windswept Hillock
+1 Sunken Temple
+1 Ornn's Forge
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+3 Ruin Runner
+3 Thwonk!
+2 Unyielding Spirit

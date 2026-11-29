@@ -1,0 +1,42 @@
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Concert Poster
+3 Faithful Manufactor
+3 Jayce, Man of Progress
+3 Patched Porobot
+3 Plundering Poro
+3 Shadow's Call
+3 Vanguard Armory
+3 Vanguard Captain
+2 Bellows Breath
+2 Encore
+2 Hidden Blade
+2 Imperial Decree
+2 Rally the Troops
+2 Sprite Burst
+1 Dragon Form
+1 Raucous Anthem
+1 Soraka, Wanderer
+
+Battlefields:
+1 Trifarian War Camp
+1 Veiled Temple
+1 Treasure Hoard
+
+Runes:
+7 Order Rune
+5 Mind Rune
+
+Sideboard:
+3 Cull the Weak
+2 Rocket Barrage
+1 Raucous Anthem
+1 Seraphine, Not Alone
+1 Singularity
+1 Soraka, Wanderer
+1 Sprite Burst

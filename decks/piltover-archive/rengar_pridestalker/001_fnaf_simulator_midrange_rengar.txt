@@ -1,0 +1,36 @@
+Legend:
+1 Rengar, Pridestalker
+
+Champion:
+1 Rengar, Trophy Hunter
+
+MainDeck:
+3 Challenge
+3 Darius, Trifarian
+3 First Mate
+3 Gem Jammer
+3 Inferna
+3 Kai'Sa, Survivor
+3 Mischievous Marai
+3 Nidalee, Cat Form
+3 Noxus Hopeful
+3 Pakaa Cub
+3 Thrill of the Hunt
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Sabotage
+
+Battlefields:
+1 Treasure Hoard
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+3 Ferrous Forerunner
+2 Akshan, Mischievous
+2 Thermo Beam
+1 Sabotage

@@ -1,0 +1,46 @@
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Defy
+3 Discipline
+3 Friendship
+3 Mutated Mouser
+3 Stalwart Poro
+3 Trusty Ramhound
+2 Affectionate Poro
+2 Emperor's Divide
+2 Fallen Feline
+2 Frisky Hunter
+2 Grand Strategem
+2 Solari Sunhawk
+2 Undying Loyalty
+1 Back Off
+1 Daisy!
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+1 Not So Fast
+1 Stalking Wolf
+1 Vilemaw
+
+Battlefields:
+1 Vilemaw's Lair
+1 Rockfall Path
+1 Forbidding Waste
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Charm
+2 Disarming Rake
+1 Back Off
+1 Decree of Unity
+1 Flurry of Feathers
+1 Ivern, Friend to all
+1 Janna, Savior
+1 Svellsongur

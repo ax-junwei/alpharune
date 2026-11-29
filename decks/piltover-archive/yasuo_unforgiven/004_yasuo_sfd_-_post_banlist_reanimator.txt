@@ -1,0 +1,44 @@
+Legend:
+1 Yasuo, Unforgiven
+
+Champion:
+1 Yasuo, Remorseful
+
+MainDeck:
+3 Discipline
+3 En Garde
+3 Traveling Merchant
+3 Treasure Hunter
+3 Vex, Cheerless
+2 Defy
+2 Last Rites
+2 Mask of Foresight
+2 Miss Fortune, Buccaneer
+2 Not So Fast
+2 Overzealous Fan
+2 Rebuke
+2 Ride the Wind
+2 Tideturner
+1 Beast Below
+1 Charm
+1 Ezreal, Prodigy
+1 Factory Recall
+1 Fizz, Trickster
+1 Gust
+
+Battlefields:
+1 Zaun Warrens
+1 The Candlelit Sanctum
+1 Minefield
+
+Runes:
+7 Chaos Rune
+5 Calm Rune
+
+Sideboard:
+2 Last Stand
+2 Morbid Return
+1 Factory Recall
+1 Fizz, Trickster
+1 Gust
+1 Invert Timelines
