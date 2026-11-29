@@ -31,7 +31,28 @@ EFFECT = ["onResolve(", "onTrigger(", "onActivate(", "onEquip(", "applyPassiveAu
           "minTurnToScore(", "canBeChosenByEnemy(", "playableAsReactionToAttack(",
           "requiresLegion(", "restrictsPlayLocations(", "getPlayLocations(",
           "ambushToEnemyBattlefields(", "suppressesTemporaryTriggersHere(",
-          "alternativePlayCost(", "optionalAdditionalCost("]
+          "alternativePlayCost(", "optionalAdditionalCost(",
+          # Battlefield-specific implementations:
+          "victoryScoreModifier(", "blocksMoveToBase(", "blocksUnitPlay(",
+          # Gear-specific implementations:
+          "copiesBearerText(", "hasEquipAbility(", "equipCost(",
+          # Play permission overrides:
+          "extraPlayLocations(", "trashPlayCost(",
+          # Additional cost implementations:
+          "additionalPlayCost(", "payAdditionalPlayCost(",
+          # Might-dependent effects:
+          "hasMightDependentAura(", "applyMightDependentAura(",
+          # Replacement and replacement-related:
+          "replacesBeingSeenOnTop(", "seenOnTopOfDeck(",
+          "replaceHostileEffect(", "replacePlayedUnitToken(",
+          # Combat-related:
+          "combatDamageModifier(", "requiresFriendlyGearForCombatDamage(",
+          # Grants:
+          "grantsAccelerateTo(",
+          # Play restrictions and optional spell cost:
+          "canBePlayed(", "optionalSpellEnergyOff(", "takeOptionalSpellEnergyOff(",
+          # Empower:
+          "empowerSpec("]
 # A card whose entire effect is realized by the engine (ability_text substring
 # matching / a keyword) carries no card code. Such files mark themselves with a
 # `// COVERAGE-OK:` comment (citing the engine path) so the structural classifier
