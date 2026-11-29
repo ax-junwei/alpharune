@@ -1,0 +1,57 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 12th place
+# player: 熊猫菌丶玩符文战场从来也不开心
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 修改了
+# source: https://riftdecks.com/riftbound-metagame/deck-xiu-gai-le-364560
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Plundering Poro
+2 Faithful Manufactor
+2 Jayce, Man of Progress
+1 Vi, Peacekeeper
+3 Concert Poster
+2 Forge of the Future
+3 Vanguard Armory
+2 Bellows Breath
+3 Stupefy
+3 Cull the Weak
+2 Hidden Blade
+2 Eclipse
+2 Encore
+2 Deadly Flourish
+3 Imperial Decree
+2 Sprite Burst
+2 Singularity
+
+Battlefields:
+1 Treasure Hoard
+1 Trifarian War Camp
+1 Veiled Temple
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+1 Lacerate
+2 Salvage
+1 Encore
+1 Heimerdinger, Academy Instructor
+2 Thousand-Tailed Watcher
+1 The Ruination

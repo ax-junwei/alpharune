@@ -1,0 +1,57 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 16th place
+# player: 优极客-知屋慧慧子
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 挖挖
+# source: https://riftdecks.com/riftbound-metagame/deck-wa-wa-364580
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: source spells this card Reksai, Void Burrower; written as Rek'Sai, Void Burrower
+# note: RiftDecks does not name a printing; Pouty Poro loads #13 (also #776)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Carrion Dredger
+3 Honest Broker
+2 Inferna
+3 Legion Rearguard
+1 Noxian Emissary
+2 Pouty Poro
+3 Faithful Manufactor
+3 Noxus Hopeful
+2 Vi, Peacekeeper
+3 Undertitan
+2 Blood Rush
+3 Cleave
+2 Cull the Weak
+3 Falling Star
+1 Hidden Blade
+3 Void Rush
+
+Battlefields:
+1 Mystic Vortex
+1 The Candlelit Sanctum
+1 Trifarian War Camp
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Blood Rush
+1 Decree of Rage
+1 Cull the Weak
+3 Forge of the Future
+2 Salvage
+2 Ferrous Forerunner

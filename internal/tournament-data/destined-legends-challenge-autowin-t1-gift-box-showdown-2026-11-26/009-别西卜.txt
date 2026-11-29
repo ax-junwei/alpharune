@@ -1,0 +1,48 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 9th place
+# player: 别西卜
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 铁皮
+# source: https://riftdecks.com/riftbound-metagame/deck-tie-pi-364557
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23). Sideboard incomplete on RiftDecks source
+# note: incomplete_on_source: RiftDecks reports 56 cards (main=39, battlefields=3, runes=12, sideboard=0)
+# note: sideboard empty on source
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Akali, Deadly Weapon
+3 Galio, Indefatigable
+2 Kayle, Justified
+3 Xin Zhao, Vigilant
+3 Sett, Kingpin
+3 Zed, From the Shadows
+3 Ekko, Revolutionary
+3 Morgana, Vindictive
+3 Seraphine, Not Alone
+3 Ziggs, Short-Fused
+3 Renekton, Rage Fueled
+3 Jarvan IV, Royal Heir
+2 Mordekaiser, Twice Slain
+2 Mordekaiser, Dominating
+
+Battlefields:
+1 Black Market
+1 Cosmic Vista
+1 Hunters' Circle
+
+Runes:
+12 Fury Rune
+
+Sideboard:

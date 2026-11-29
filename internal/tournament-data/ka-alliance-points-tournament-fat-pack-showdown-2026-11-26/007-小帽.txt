@@ -1,0 +1,61 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 7th place
+# player: 小帽
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 我寡QE秒了
+# source: https://riftdecks.com/riftbound-metagame/deck-wo-guaqe-miao-le-364571
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+1 Fizz, Trickster
+3 Gutter Guardian
+3 Pyke, Returned
+2 Reckless Innovator
+2 Momentary Companion
+2 Vex, Apathetic
+1 Graves, Blasting Through
+2 K'Sante, Courageous
+2 Rengar, Trophy Hunter
+1 Baron Nashor
+2 Boots of Swiftness
+2 Edge of Night
+2 The Good Stuff
+1 Gust
+2 Punch First
+2 Switcheroo
+3 Hold 'Em
+2 Rampage
+2 Star-Crossed
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Rakelstake
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:
+1 Decree of Strength
+1 Gust
+1 Sabotage
+1 Unyielding Spirit
+1 Abandon
+2 An Offer You Can't Refuse
+1 Rampage
+2 Ruin Runner

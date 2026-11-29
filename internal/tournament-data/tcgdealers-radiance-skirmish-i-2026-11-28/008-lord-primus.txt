@@ -1,0 +1,61 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 8th place
+# player: Lord Primus
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Evelynn
+# source: https://riftdecks.com/riftbound-metagame/deck-evelynn-366473
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+1 Fizz, Trickster
+2 Gutter Guardian
+2 Pyke, Returned
+2 Reckless Innovator
+3 Vex, Apathetic
+2 K'Sante, Courageous
+2 Rengar, Trophy Hunter
+2 Elnuk Herd
+2 Ruin Runner
+1 Baron Nashor
+2 Boots of Swiftness
+3 Edge of Night
+2 The Good Stuff
+2 Gust
+2 Punch First
+2 Switcheroo
+2 Hold 'Em
+2 Rampage
+1 Star-Crossed
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+1 Factory Recall
+1 Sabotage
+1 Abandon
+2 An Offer You Can't Refuse
+1 Hard Bargain
+1 Graves, Blasting Through
+1 Rengar, Trophy Hunter

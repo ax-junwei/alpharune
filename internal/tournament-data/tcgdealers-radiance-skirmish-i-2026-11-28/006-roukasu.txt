@@ -1,0 +1,54 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 6th place
+# player: Roukаsu
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Jarvan
+# source: https://riftdecks.com/riftbound-metagame/deck-jarvan-366476
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: source spells this card Jarvaniv, Exemplar of Demacia; written as Jarvan IV, Exemplar of Demacia
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Overloaded Traveler
+2 Pit Rookie
+3 Trifarian Captain
+3 Kinkou Initiate
+3 Lucian, Merciless
+2 Nidalee, Cat Form
+2 Rengar, Trophy Hunter
+2 Vi, Peacekeeper
+3 Concert Poster
+3 Pillaged Armory
+3 Demacian Standard
+2 Punch First
+2 Repulse
+3 Call to Glory
+3 Rampage
+
+Battlefields:
+1 Hunters' Circle
+1 Ornn's Forge
+1 Zaun Warrens
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Sabotage
+2 Decree of Unity
+2 Salvage
+2 Ruin Runner

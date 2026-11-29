@@ -1,0 +1,54 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 8th place
+# player: HBG.但為君故
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 快乐游戏
+# source: https://riftdecks.com/riftbound-metagame/deck-kuai-le-you-xi-364556
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23). Sideboard incomplete on RiftDecks source
+# note: incomplete_on_source: RiftDecks reports 62 cards (main=39, battlefields=3, runes=12, sideboard=6)
+# note: sideboard short on source (6 cards)
+
+Legend:
+1 Teemo, Swift Scout
+
+Champion:
+1 Teemo, Strategist
+
+MainDeck:
+3 Bedeviling Stranger
+2 Teemo, Scout
+2 Teemo, Strategist
+2 Tideturner
+2 Windsinger
+3 Sneaky Deckhand
+3 Momentary Companion
+2 Vex, Apathetic
+1 Thousand-Tailed Watcher
+1 Bushwhack Trap
+3 Sprite Fountain
+2 Edge of Night
+2 Guerilla Warfare
+3 Switcheroo
+3 Temporal Breach
+3 Sprite Call
+2 Consult the Past
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Grove of the God-Willow
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+3 Abandon
+3 An Offer You Can't Refuse

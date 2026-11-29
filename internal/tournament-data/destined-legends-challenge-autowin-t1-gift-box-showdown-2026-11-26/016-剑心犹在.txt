@@ -1,0 +1,55 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 16th place
+# player: 剑心犹在
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 111
+# source: https://riftdecks.com/riftbound-metagame/deck-111-364564
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Trifarian Captain
+1 Pickpocket
+2 Jayce, Man of Progress
+2 The Empyrean
+2 Mordekaiser, Dominating
+2 Seal of Unity
+3 Concert Poster
+2 Forge of the Future
+2 Shady Spectacles
+3 Vanguard Armory
+3 Hidden Blade
+2 Shadow's Call
+3 Encore
+3 Fanfare
+1 For Demacia!
+3 Imperial Decree
+2 Grand Strategem
+
+Battlefields:
+1 Dusk Rose Lab
+1 The Grand Plaza
+1 Trifarian War Camp
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Salvage
+2 Pickpocket
+2 Seraphine, Inspiring
+1 Seraphine, Not Alone
+2 Dockside Lock-Up

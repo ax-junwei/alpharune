@@ -1,6 +1,6 @@
 # Tournament lists
 
-1,358 constructed deck lists from 15 completed events.
+1,409 constructed deck lists from 20 completed events.
 
 1,283 are from [Riftwatch](https://riftwatch.gg/tournaments/), pulled at
 12:28 PM ET on November 19, 2026. 64 more are from
@@ -9,36 +9,26 @@ the published lists for the S5 Shanghai City Challenge, pulled at 2:54 PM ET
 the same day. A second Riftwatch pull at 1:34 AM ET on November 29, 2026
 added 11 lists from two events played November 21–22: Gen.G Los Angeles
 Showdown (3 published lists) and Demacia League Bologna (8 published lists).
-RiftDecks returned HTTP 403 on that pull, so Shanghai was not refreshed. The
-Piltover Archive tournament page (`https://piltoverarchive.com/tournaments`)
-still had column headers and no event rows. Showdown Budapest (November 28–29)
-was on day 2 of 2, with no results page and no live payload
-(`https://riftwatch.gg/api/live?event=showdown-budapest` returned 404).
 
-## November 29, 2026 Audit Update
+## November 29, 2026 import (Radiance banlist)
 
-A comprehensive audit of RiftDecks on November 29, 2026 at ~07:00 UTC found
-**20+ events** from November 25–28, 2026 that were played under the November 23
-Radiance banlist. However, Cloudflare security blocks access to individual deck
-pages from cloud/datacenter IPs, returning "Sorry, you have been blocked" errors.
+A full RiftDecks audit of **72 events** dated **2026-11-21 through 2026-11-29**
+catalogued 5,261 players, 3,383 standing rows, and 2,418 published deck URLs.
+Individual `/riftbound-metagame/deck-*` pages are Cloudflare-blocked from cloud
+IPs; 51 full lists across **5 complete post-Nov-23 events** were obtained via a
+non-blocked WebFetch route and imported here:
 
-**Key findings:**
-- **Budapest Showdown Main Event** (Nov 28): Standings visible (9 pages), but
-  no deck lists published yet on RiftDecks
-- **Riftbound Showdown Manila 2026** (Nov 27): Standings visible, no deck lists
-  published yet
-- **~250+ deck links** found across smaller events (Saikou Weekly Cup, KA Alliance,
-  TCGDealers Skirmish, etc.) but all individual deck pages are Cloudflare-blocked
-- **S5 Shanghai (ID 20003)**: New tournament page (different from existing 19014),
-  100+ deck links, all blocked
+| Event | Date | Region | Lists | DeckValidator 2026-11-23 |
+| --- | --- | --- | ---: | --- |
+| [TCGDealers Radiance Skirmish I](https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013) | 2026-11-28 | EU | 9 | 9 legal (1 incomplete sideboard on source) |
+| [Saturday Afternoon Summoner Skirmish – November](https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971) | 2026-11-28 | EU | 9 | 9 legal |
+| [Shuffle Radiance Nexus Night #4](https://riftdecks.com/riftbound-tournaments/shuffle-radiance-nexus-night-4-tournament-decks-20024) | 2026-11-28 | APAC | 1 | 1 legal |
+| [KA Alliance Fat Pack Showdown](https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852) | 2026-11-26 | APAC | 16 | 16 legal (4 incomplete sideboards on source) |
+| [Destined Legends AuToWin T1 Gift Box](https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851) | 2026-11-26 | APAC | 16 | 16 legal (4 incomplete sideboards on source) |
 
-**To import these events:** Fetch from a desktop browser with residential IP,
-or wait for Riftwatch to publish them. See `AUDIT-2026-11-29.md` for full
-details and the exact schema for manual data entry.
-
-The window is a start date on or after the Radiance release (2026-10-23)
-through November 22, 2026 for existing data; events under the November 23
-Radiance banlist remain unfetched due to Cloudflare blocking.
+See `AUDIT-2026-11-29.md` for Budapest/Manila in-progress status, the remaining
+~2,367 catalogued-but-unfetched lists (including S5 Ningbo 19513 with 1,280 and
+S5 Shanghai 20003 with 128), and validation details.
 
 Each deck is one `.txt` file in the engine's deck format. A path works as
 `--deck1`, `--deck2`, or `--deck-breakdown`. See the repository `README.md`
@@ -54,11 +44,12 @@ Sideboard:
 ```
 
 Lines that start with `#` are the event, the date, the place, the player, the
-record, and the source URL. The loader skips them. The sideboard stays out of
-`MainDeck`. `Name #id` is used only when the first printing of that name is a
-different card (`Pouty Poro #776` in 11 lists). A header that names a promo
-code the engine does not have (`VEN-SP3`, `VEN-SP4`) kept the card under the
-name the loader already resolves.
+record, the region (on the Nov 29 RiftDecks import), and the source URL. The
+loader skips them. The sideboard stays out of `MainDeck`. `Name #id` is used
+only when the first printing of that name is a different card (`Pouty Poro
+#776` in 11 lists). A header that names a promo code the engine does not have
+(`VEN-SP3`, `VEN-SP4`) kept the card under the name the loader already
+resolves.
 
 The November 19 files still contain cards banned on November 23, 2026, and
 each of those files names the ones it contains. The two Los Angeles Kennen
@@ -69,25 +60,35 @@ the event used the ban list announced on November 13, 2026, two days before
 it took effect. On and after November 23 a game rejects the banned cards
 unless you pass `--wild`. `--deck-breakdown` does not apply the ban check.
 
+The 51 lists imported on November 29 were checked with DeckValidator on
+legality date `20261123`: all 51 are legal. Nine have an incomplete sideboard
+on the RiftDecks source (empty or short); that is noted in the file header.
+
 `Master Yi, Wuju Bladesman` is the engine's name for the Proving Grounds
 starter. `Master Yi, Wuju Master` is the Unleashed legend.
 
 No list in the November 19 pull was marked illegal by its source. Riftwatch
 marks the two Los Angeles Kennen lists not legal on the November 29 pull.
 Every saved list is the constructed shape: 1 legend, 1 champion, 39
-main-deck cards, 3 battlefields, 12 runes, and a sideboard of at most 10. One Orlando list (190th, cheeserdude) has no record
-on the page. Place numbers that are missing were not published: Stuttgart has
-no 6th, and Melbourne has no 3rd through 7th. Shanghai's pages do not state a
-win-loss record. One Shanghai list (42nd, 懒狗) has the 8 sideboard cards the
-page published. The 36th-place legend is printed "Jarvaniv, Exemplar of
-Demacia" there and written as Jarvan IV, Exemplar of Demacia. RiftDecks does
-not name a printing, so a shared name loads the first one and the header says
-which id that is.
+main-deck cards, 3 battlefields, 12 runes, and a sideboard of at most 10. One
+Orlando list (190th, cheeserdude) has no record on the page. Place numbers
+that are missing were not published: Stuttgart has no 6th, and Melbourne has
+no 3rd through 7th. Shanghai's pages do not state a win-loss record. One
+Shanghai list (42nd, 懒狗) has the 8 sideboard cards the page published. The
+36th-place legend is printed "Jarvaniv, Exemplar of Demacia" there and
+written as Jarvan IV, Exemplar of Demacia. RiftDecks does not name a
+printing, so a shared name loads the first one and the header says which id
+that is.
 
 ## Events
 
 | Event | Date | Lists | Top cut |
 | --- | --- | --- | --- |
+| [TCGDealers Radiance Skirmish I](https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013) | 2026-11-28 | 9 | not published |
+| [Saturday Afternoon Summoner Skirmish – November](https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971) | 2026-11-28 | 9 | not published |
+| [Shuffle Radiance Nexus Night #4](https://riftdecks.com/riftbound-tournaments/shuffle-radiance-nexus-night-4-tournament-decks-20024) | 2026-11-28 | 1 | not published |
+| [KA Alliance Fat Pack Showdown](https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852) | 2026-11-26 | 16 | not published |
+| [Destined Legends AuToWin T1 Gift Box](https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851) | 2026-11-26 | 16 | not published |
 | [Gen.G Los Angeles Showdown](https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/) | 2026-11-21 | 3 | `gen-g-los-angeles-showdown-2026-11-21/matchups.txt` (7 matches) |
 | [Demacia League Bologna](https://riftwatch.gg/tournaments/demacia-league-bologna-2026-11-21/) | 2026-11-21 | 8 | not published |
 | [S5 Shanghai City Challenge](https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014) | 2026-11-15 | 64 | not published |
@@ -117,7 +118,8 @@ games then opponent's games, and the deck path when that player published a
 list. Swiss rounds are not in those payloads. The other Riftwatch events
 publish standings and lists only. Shanghai's RiftDecks stats tab is a
 legend-presence table. It does not say who beat whom, so that folder has no
-`matchups.txt`. Bologna's page does not either.
+`matchups.txt`. Bologna's page does not either. None of the five Nov 26–28
+RiftDecks imports publish matchups.
 
 Los Angeles published 3 of the Top 8 lists (1st, 5th, and 6th). Places 2, 3,
 4, 7, and 8 have a legend on the standings page and no deck file. The live

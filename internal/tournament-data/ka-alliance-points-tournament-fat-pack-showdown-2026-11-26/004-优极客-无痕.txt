@@ -1,0 +1,58 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 4th place
+# player: 优极客.无痕
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 寡妇 1
+# source: https://riftdecks.com/riftbound-metagame/deck-gua-fu-1-364568
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23). Sideboard incomplete on RiftDecks source
+# note: incomplete_on_source: RiftDecks reports 56 cards (main=39, battlefields=3, runes=12, sideboard=0)
+# note: sideboard empty on source
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+1 Windsinger
+3 Pyke, Returned
+1 Reckless Innovator
+2 Ambessa, The Wolf
+2 Ember Monk
+1 Evelynn, In Control
+1 Momentary Companion
+1 Vex, Apathetic
+2 Graves, Blasting Through
+1 K'Sante, Courageous
+3 Elnuk Herd
+1 Nazuman Ntofo
+2 The Good Stuff
+2 Gust
+3 Punch First
+2 Repulse
+1 Last Caress
+2 Ride the Wind
+2 Switcheroo
+1 Demon Shade
+1 Rampage
+2 Onslaught
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Packed Amphitheater
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:

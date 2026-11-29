@@ -712,6 +712,13 @@ target_link_libraries(deck_fuzz PRIVATE riftbound_core Threads::Threads)
 target_include_directories(deck_fuzz PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 riftbound_enable_warnings(deck_fuzz)
 
+# tools/validate_tournament_decks.cpp: DeckValidator over .txt lists on a
+# pinned legality date (default 20261123). Not part of `all`.
+add_executable(validate_tournament_decks EXCLUDE_FROM_ALL
+    tools/validate_tournament_decks.cpp)
+target_link_libraries(validate_tournament_decks PRIVATE riftbound_core)
+riftbound_enable_warnings(validate_tournament_decks)
+
 # V3 training (src/config, src/training, src/ml/v3_model.*) is built only
 # with -DRIFTBOUND_BUILD_LIBTORCH=ON, as riftbound_train above. V2 and the
 # later nets are not in this tree.

@@ -1,0 +1,59 @@
+# event: Saturday Afternoon Summoner Skirmish - November
+# date: November 28, 2026
+# placement: 8th place
+# player: Lolrox
+# record: 1-2-0
+# region: EU
+# country: IT
+# deck name: Kai'sa
+# source: https://riftdecks.com/riftbound-metagame/deck-kai-sa-365795
+# results: https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: Ongame Trani
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: source spells this card Kai'sa, Daughter of the Void; written as Kai'Sa, Daughter of the Void
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+3 Plundering Poro
+2 Bilgewater Tracker
+2 Lecturing Yordle
+3 Noxus Hopeful
+1 Ferrous Forerunner
+3 Thousand-Tailed Watcher
+3 The Empyrean
+2 Bellows Breath
+3 Hextech Ray
+3 Stupefy
+3 Falling Star
+2 Smoke Screen
+2 Temporal Breach
+1 Perfect Execution
+1 Void Seeker
+1 Icathian Rain
+2 Sky Splitter
+2 Time Warp
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Insight
+1 Brittle Steel
+2 Noxus Saboteur
+1 Thermo Beam
+2 Ferrous Forerunner
+1 Progress Day

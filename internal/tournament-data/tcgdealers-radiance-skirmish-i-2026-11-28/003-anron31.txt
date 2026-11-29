@@ -1,0 +1,59 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 3rd place
+# player: аnron31
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Evelynn
+# source: https://riftdecks.com/riftbound-metagame/deck-evelynn-366468
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Fizz, Trickster
+3 Gutter Guardian
+2 Pyke, Returned
+2 Reckless Innovator
+2 Momentary Companion
+3 Vex, Apathetic
+2 K'Sante, Courageous
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+2 Boots of Swiftness
+3 Edge of Night
+2 The Good Stuff
+2 Gust
+2 Punch First
+1 Hard Bargain
+2 Switcheroo
+3 Hold 'Em
+2 Rampage
+1 Star-Crossed
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Rakelstake
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+2 Sabotage
+2 An Offer You Can't Refuse
+1 Rampage
+1 Star-Crossed
+1 Graves, Blasting Through
+1 Ruin Runner

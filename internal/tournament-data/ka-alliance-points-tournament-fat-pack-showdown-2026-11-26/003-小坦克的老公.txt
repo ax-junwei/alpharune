@@ -1,0 +1,59 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 3rd place
+# player: 小坦克的老公
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 梅尔
+# source: https://riftdecks.com/riftbound-metagame/deck-mei-er-364567
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Ravenbloom Student
+3 Tideturner
+2 Treasure Hunter
+1 Apprentice Mage
+1 Fizz, Trickster
+2 Applied Researchers
+2 Vex, Apathetic
+2 Hwei, Brooding Painter
+2 Thousand-Tailed Watcher
+2 Bellows Breath
+1 Mesmerize
+3 Rebuttal
+3 Stupefy
+3 Ride the Wind
+1 Temporal Breach
+3 Shock Blast
+2 Star-Crossed
+1 Consult the Past
+2 Singularity
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Ravenbloom Conservatory
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Acceptable Losses
+1 Decree of Insight
+2 Abandon
+2 Ravenbloom Prefect
+1 Kha'Zix, Mutating Horror
+1 Angler Beast
+1 Mel, Defiant Soul

@@ -1,0 +1,57 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 6th place
+# player: TXG·万舞寒天
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 发条
+# source: https://riftdecks.com/riftbound-metagame/deck-fa-tiao-364554
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Lonely Poro
+3 Patched Porobot
+3 Pit Crew
+2 Tomb-Raider Barbara
+2 Cloth Armor
+2 Blossoming Dreamroot
+3 Brutalizer
+3 Mask of Foresight
+3 Sprite Fountain
+2 Sterak's Gage
+3 Charm
+2 Defy
+3 Discipline
+1 Smoke Screen
+1 Last Stand
+2 Sprite Burst
+1 Unchecked Power
+
+Battlefields:
+1 Rockfall Path
+1 Treasure Hoard
+1 Veiled Temple
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+3 Decree of Focus
+2 Decree of Insight
+2 Hush
+1 Pickpocket
+1 Royal Entourage
+1 Unchecked Power

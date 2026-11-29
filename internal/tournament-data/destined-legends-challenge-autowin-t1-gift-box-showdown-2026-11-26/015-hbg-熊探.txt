@@ -1,0 +1,53 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 15th place
+# player: HBG.熊探
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 炸弹人
+# source: https://riftdecks.com/riftbound-metagame/deck-zha-dan-ren-364563
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Bewitching Spirit
+3 Bilgewater Tracker
+3 Fizz, Trickster
+3 Shimmering Swimmer
+2 Vex, Apathetic
+3 Seal of Rage
+3 Runeblade Anvil
+2 The List
+3 Pack of Wonders
+3 Treasure Trove
+3 Detonate
+3 Falling Star
+2 Piercing Light
+1 Star-Crossed
+2 Void Seeker
+
+Battlefields:
+1 Rockfall Path
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+4 Chaos Rune
+8 Fury Rune
+
+Sideboard:
+3 Decree of Rage
+2 An Offer You Can't Refuse
+2 Star-Crossed
+2 Whirlwind
+1 Vex, Apathetic

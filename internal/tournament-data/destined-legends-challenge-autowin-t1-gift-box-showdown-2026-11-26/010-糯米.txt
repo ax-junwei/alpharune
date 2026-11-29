@@ -1,0 +1,56 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 10th place
+# player: 糯米
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: slf
+# source: https://riftdecks.com/riftbound-metagame/deck-slf-364558
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Honest Broker
+3 Strigian Oracle
+2 Jayce, Man of Progress
+2 Heimerdinger, Academy Instructor
+2 Thousand-Tailed Watcher
+3 Concert Poster
+3 Vanguard Armory
+2 Bellows Breath
+3 Stupefy
+2 Hidden Blade
+3 Encore
+2 Fanfare
+2 Wages of Pain
+1 Deadly Flourish
+2 Imperial Decree
+1 Rousing Display
+3 Raucous Anthem
+
+Battlefields:
+1 Treasure Hoard
+1 Trifarian War Camp
+1 Void Gate
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Salvage
+1 For Demacia!
+2 Singularity
+1 Unchecked Power

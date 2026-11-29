@@ -1,0 +1,58 @@
+# event: Saturday Afternoon Summoner Skirmish - November
+# date: November 28, 2026
+# placement: 6th place
+# player: Spooky Bаcon
+# record: 2-2-0
+# region: EU
+# country: IT
+# deck name: Fiora
+# source: https://riftdecks.com/riftbound-metagame/deck-fiora-367652
+# results: https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: Ongame Trani
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+2 Pit Rookie
+3 Unsung Hero
+3 Kayle, Justified
+2 Kinkou Initiate
+2 Akshan, Mischievous
+1 Poppy, Paragon
+2 Rengar, Trophy Hunter
+3 Rift Herald
+2 Mordekaiser, Dominating
+2 Elder Dragon
+2 Portable Portal
+3 Shepherd's Heirloom
+2 B.F. Sword
+2 Punch First
+2 Sacrifice
+1 Deathgrip
+2 Riposte
+3 Rampage
+
+Battlefields:
+1 Black Market
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Flurry of Blades
+1 Punch First
+2 Repulse
+1 Sabotage
+1 Unyielding Spirit
+2 Salvage

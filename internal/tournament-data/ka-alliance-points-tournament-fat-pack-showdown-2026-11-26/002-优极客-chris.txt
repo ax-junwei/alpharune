@@ -1,0 +1,58 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 2nd place
+# player: 优极客-Chris
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 伊芙琳
+# source: https://riftdecks.com/riftbound-metagame/deck-yi-fu-lin-364566
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Tideturner
+3 Gutter Guardian
+3 Pyke, Returned
+1 Sneaky Deckhand
+3 Tornado Warrior
+2 Ambessa, The Wolf
+3 Ember Monk
+3 Vex, Apathetic
+3 Rengar, Trophy Hunter
+1 Ocean Drake
+1 The Good Stuff
+1 Acceptable Losses
+2 Gust
+2 Punch First
+1 Sabotage
+1 Hard Bargain
+3 Hold 'Em
+3 Rampage
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Packed Amphitheater
+
+Runes:
+8 Body Rune
+4 Chaos Rune
+
+Sideboard:
+2 Decree of Strength
+1 Gust
+2 Unyielding Spirit
+1 Ravenbloom Prefect
+1 Sneaky Deckhand
+1 Star-Crossed
+2 Stalwart Goatherd

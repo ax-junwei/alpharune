@@ -1,0 +1,61 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 14th place
+# player: 世界上最帅的大人
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 阿狸
+# source: https://riftdecks.com/riftbound-metagame/deck-a-li-364578
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Confident
+
+MainDeck:
+3 Lonely Poro
+2 Plundering Poro
+3 Ravenbloom Student
+2 Diana, Lunari
+3 Sona, Harmonious
+1 Tomb-Raider Barbara
+2 Blitzcrank, Impassive
+1 Vex, Mocking
+3 Thousand-Tailed Watcher
+3 Defy
+2 Ki Burst
+3 Stupefy
+1 Block
+3 Discipline
+1 Temporal Breach
+3 Back Off
+1 Eclipse
+1 Singularity
+1 Time Warp
+
+Battlefields:
+1 Grove of the God-Willow
+1 Packed Amphitheater
+1 Ravenbloom Conservatory
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Charm
+1 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Twilight Shroud
+1 Not So Fast
+2 Tomb-Raider Barbara
+1 Ahri, Alluring

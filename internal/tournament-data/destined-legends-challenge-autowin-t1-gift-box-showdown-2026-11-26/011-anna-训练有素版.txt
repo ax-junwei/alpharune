@@ -1,0 +1,49 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 11th place
+# player: Annа（训练有素版
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 牛逼
+# source: https://riftdecks.com/riftbound-metagame/deck-niu-bi-364559
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23). Sideboard incomplete on RiftDecks source
+# note: incomplete_on_source: RiftDecks reports 56 cards (main=39, battlefields=3, runes=12, sideboard=0)
+# note: sideboard empty on source
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Ekko, Ingenious
+2 Galio, Indefatigable
+2 Xin Zhao, Vigilant
+3 Ezreal, Dashing
+3 Nasus, Guardian of Knowledge
+2 Orianna, Mechanical Marvel
+3 Seraphine, Not Alone
+3 Mordekaiser, Dominating
+3 Decree of Insight
+2 Mesmerize
+3 Parallel Convergence
+3 For Demacia!
+1 High Note
+3 Raucous Anthem
+3 Remember the Fallen
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Black Market
+1 Black Rose Sanctum
+
+Runes:
+12 Mind Rune
+
+Sideboard:

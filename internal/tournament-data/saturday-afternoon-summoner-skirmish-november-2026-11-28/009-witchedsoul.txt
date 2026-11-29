@@ -1,0 +1,55 @@
+# event: Saturday Afternoon Summoner Skirmish - November
+# date: November 28, 2026
+# placement: 9th place
+# player: WitchedSoul
+# record: 1-2-0
+# region: EU
+# country: IT
+# deck name: Mordekaiser
+# source: https://riftdecks.com/riftbound-metagame/deck-mordekaiser-367654
+# results: https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: Ongame Trani
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Carrion Dredger
+3 Honest Broker
+2 Soaring Scout
+2 Bilgewater Tracker
+3 Immortal Phoenix
+3 Karthus, Eternal
+1 Rengar, Pouncing
+1 Shen, Kinkou
+3 Glasc Mixologist
+2 Ferrous Forerunner
+3 Vanguard Armory
+3 Sacrifice
+2 Falling Star
+2 Hidden Blade
+3 Realm of Death
+3 The Ruination
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Unity
+1 Falling Star
+2 Salvage
+3 Ashe, Focused
+1 Dockside Lock-Up
+1 Mordekaiser, Dominating
