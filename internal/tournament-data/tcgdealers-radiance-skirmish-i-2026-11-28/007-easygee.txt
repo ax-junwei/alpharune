@@ -1,0 +1,59 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 7th place
+# player: EаsyGEE
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Rumble
+# source: https://riftdecks.com/riftbound-metagame/deck-rumble-366469
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rumble, Mechanized Menace
+
+Champion:
+1 Rumble, Hotheaded
+
+MainDeck:
+2 Forecaster
+3 Gem Jammer
+3 Bubble Bot
+3 Clanging Sentry
+2 Rumble, Hotheaded
+2 Rumble, Scrapper
+3 Ferrous Forerunner
+2 Breakneck Mech
+2 Detonation Amplifier
+1 Rage Amplifier
+2 Danger Zone
+2 Retreat
+3 Stupefy
+1 Against the Odds
+2 Bushwhack
+2 Dredge Up
+3 Consult the Past
+1 Unchecked Power
+
+Battlefields:
+1 Grove of the God-Willow
+1 Reckoner's Arena
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+1 Cleave
+2 Decree of Insight
+1 Against the Odds
+2 Brittle Steel
+1 Whirling Twirligig
+1 Thermo Beam
+1 Progress Day
+1 Singularity

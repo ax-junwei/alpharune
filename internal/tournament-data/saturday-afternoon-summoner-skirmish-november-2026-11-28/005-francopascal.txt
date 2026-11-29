@@ -1,0 +1,57 @@
+# event: Saturday Afternoon Summoner Skirmish - November
+# date: November 28, 2026
+# placement: 5th place
+# player: Frаncopаscаl
+# record: 2-2-0
+# region: EU
+# country: IT
+# deck name: Mel
+# source: https://riftdecks.com/riftbound-metagame/deck-mel-367651
+# results: https://riftdecks.com/riftbound-tournaments/saturday-afternoon-summoner-skirmish-november-tournament-decks-19971
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: Ongame Trani
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Patched Porobot
+3 Ravenbloom Student
+2 Reckless Innovator
+3 Hwei, Brooding Painter
+2 Swain, Visionary
+2 Thousand-Tailed Watcher
+2 Frigid Jewel
+3 Questionable Tome
+1 Bellows Breath
+2 Gust
+3 Rebuttal
+3 Stupefy
+1 An Offer You Can't Refuse
+3 Ride the Wind
+2 Temporal Breach
+3 Shock Blast
+1 Wind and Ghosts
+
+Battlefields:
+1 Frozen Fortress
+1 Ravenbloom Conservatory
+1 Rockfall Path
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Discord
+2 Mesmerize
+1 Abandon
+1 Switcheroo
+2 Kha'Zix, Mutating Horror
+1 Mel, Newly Awakened
+1 Singularity

@@ -1,0 +1,60 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 2nd place
+# player: LNZ eddehobi
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Big Woof
+# source: https://riftdecks.com/riftbound-metagame/deck-big-woof-366470
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Steel Paws
+3 Ravenbloom Student
+3 Scuttle Crab
+1 Tomb-Raider Barbara
+2 Astral Heron
+3 Thousand-Tailed Watcher
+2 The Empyrean
+3 Bellows Breath
+3 Defy
+1 Hush
+2 Life from Stone
+2 Stupefy
+3 Discipline
+3 Temporal Breach
+1 Back Off
+2 Find Your Center
+1 Siphoning Strike
+2 Time Warp
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Twilight Shroud
+1 Not So Fast
+1 Tomb-Raider Barbara
+1 Singularity
+1 Unchecked Power
+1 Vilemaw

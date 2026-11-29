@@ -1,0 +1,52 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 9th place
+# player: Veedаn
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Mel
+# source: https://riftdecks.com/riftbound-metagame/deck-mel-366477
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Plundering Poro
+3 Tideturner
+3 Traveling Merchant
+3 Covert Informant
+3 Reckless Innovator
+3 Applied Researchers
+3 Hwei, Brooding Painter
+3 Rebuttal
+2 Flash
+3 Ride the Wind
+2 Smoke Screen
+3 Shock Blast
+3 Wages of Pain
+2 Singularity
+
+Battlefields:
+1 Forbidding Waste
+1 Risen Altar
+1 Targon's Peak
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Abandon
+2 An Offer You Can't Refuse
+2 Vex, Apathetic

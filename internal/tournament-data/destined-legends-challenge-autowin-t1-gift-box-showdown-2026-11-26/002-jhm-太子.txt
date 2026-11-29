@@ -1,0 +1,61 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 2nd place
+# player: JHM.太子
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 我爱玩露娜
+# source: https://riftdecks.com/riftbound-metagame/deck-wo-ai-wan-lu-na-364550
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+3 Ravenbloom Student
+3 Tideturner
+2 Traveling Merchant
+1 Fizz, Trickster
+1 Kha'Zix, Mutating Horror
+2 Vex, Apathetic
+3 Hwei, Brooding Painter
+1 The Good Stuff
+1 Acceptable Losses
+3 Gust
+1 Retreat
+3 Stupefy
+1 Flash
+2 Hard Bargain
+1 Rebuke
+3 Ride the Wind
+1 Smoke Screen
+1 Switcheroo
+1 Eclipse
+3 Moonfall
+2 Star-Crossed
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 Acceptable Losses
+2 Decree of Insight
+2 Sprite Fountain
+1 Fizz, Trickster
+1 Star-Crossed
+1 Vex, Apathetic
+1 Unchecked Power

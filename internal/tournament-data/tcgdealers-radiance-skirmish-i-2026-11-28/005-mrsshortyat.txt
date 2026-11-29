@@ -1,0 +1,53 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 5th place
+# player: MrsShortyAT
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Annie
+# source: https://riftdecks.com/riftbound-metagame/deck-annie-366475
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23). Sideboard incomplete on RiftDecks source
+# note: incomplete_on_source: RiftDecks reports 56 cards (main=39, battlefields=3, runes=12, sideboard=0)
+# note: sideboard empty on source
+
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+3 Bedeviling Stranger
+2 Evelynn, Entrancing
+1 Tideturner
+3 Traveling Merchant
+2 Pyke, Returned
+3 Reckless Innovator
+3 Rengar, Pouncing
+2 Kai'Sa, Survivor
+2 Kha'Zix, Mutating Horror
+3 Noxus Hopeful
+2 Vex, Apathetic
+3 Ferrous Forerunner
+1 Beast Below
+2 Long Sword
+2 Falling Star
+3 Flash
+1 Rebuke
+1 Switcheroo
+
+Battlefields:
+1 Grove of the God-Willow
+1 Hunters' Circle
+1 Seat of Power
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:

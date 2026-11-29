@@ -1,0 +1,58 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 13th place
+# player: 雷霆大铁牛
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 剑姬
+# source: https://riftdecks.com/riftbound-metagame/deck-jian-ji-364577
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+3 Pit Rookie
+3 Trifarian Captain
+3 Kayle, Justified
+2 Kinkou Initiate
+2 Poppy, Paragon
+3 Rengar, Trophy Hunter
+2 Sett, Brawler
+1 Skystrike Squadron
+2 Mordekaiser, Dominating
+2 Portable Portal
+3 Shepherd's Heirloom
+3 Punch First
+1 Repulse
+1 Sabotage
+2 Sacrifice
+3 Riposte
+3 Rampage
+
+Battlefields:
+1 Packed Amphitheater
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Sabotage
+1 Decree of Unity
+1 Salvage
+1 Akshan, Mischievous
+1 Fiora, Victorious
+2 Rift Herald
+1 Elder Dragon

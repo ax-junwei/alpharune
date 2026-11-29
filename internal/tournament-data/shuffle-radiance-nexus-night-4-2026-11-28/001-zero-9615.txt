@@ -1,0 +1,63 @@
+# event: Shuffle Radiance Nexus Night #4
+# date: November 28, 2026
+# placement: 1st place
+# player: ZERO#9615
+# record: 3-0-0
+# region: APAC
+# country: MY
+# deck name: Vex, Gloomist
+# source: https://riftdecks.com/riftbound-metagame/deck-vex-gloomist-366558
+# results: https://riftdecks.com/riftbound-tournaments/shuffle-radiance-nexus-night-4-tournament-decks-20024
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: Shuffle by Snacks & Ladders
+# players: 6
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Steel Paws
+2 Bedeviling Stranger
+2 Evelynn, Entrancing
+1 Scuttle Crab
+2 Allay, Eager Admirer
+1 Pyke, Returned
+1 Reckless Innovator
+3 Tornado Warrior
+1 Blitzcrank, Impassive
+1 Kharox
+2 Astral Heron
+1 Vilemaw
+1 Baron Nashor
+2 Boots of Swiftness
+2 Edge of Night
+1 The Good Stuff
+3 Defy
+3 Discipline
+1 Not So Fast
+1 Rebuke
+2 Switcheroo
+2 Back Off
+1 Star-Crossed
+
+Battlefields:
+1 Amateur Recital
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Discord
+2 Decree of Focus
+1 Hush
+2 An Offer You Can't Refuse
+1 Helm of Suppression
+1 Tomb-Raider Barbara
+1 Angler Beast

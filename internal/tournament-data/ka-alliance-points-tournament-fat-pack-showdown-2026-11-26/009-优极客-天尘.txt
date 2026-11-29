@@ -1,0 +1,62 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 9th place
+# player: 优极客-天尘
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 属于艾克的完美时间线
+# source: https://riftdecks.com/riftbound-metagame/deck-shu-yu-ai-ke-de-wan-mei-shi-jian-xian-364573
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+2 Forecaster
+1 Inferna
+3 Plundering Poro
+2 Ravenbloom Student
+3 Bilgewater Tracker
+2 Noxus Hopeful
+1 Rengar, Unseen
+2 Antagonistic Apparatus
+3 Thousand-Tailed Watcher
+3 The Empyrean
+2 Bellows Breath
+2 Cleave
+1 Retreat
+3 Stupefy
+1 Brittle Steel
+2 Chronobreak
+2 Falling Star
+1 Smoke Screen
+1 Temporal Breach
+1 Lost to the Sands
+1 Shock Blast
+
+Battlefields:
+1 Ripper's Bay
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+1 Retreat
+2 Temporal Breach
+1 Lost to the Sands
+1 Kai'Sa, Survivor
+2 Akali, Brash
+1 Ferrous Forerunner
+1 Singularity
+1 Time Warp

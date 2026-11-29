@@ -1,0 +1,59 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 1st place
+# player: LNZ Uhuchimаru
+# record: not stated
+# region: EU
+# country: AT
+# deck name: Die Kennen wir aus dem Trash ausgraben 💜💛
+# source: https://riftdecks.com/riftbound-metagame/deck-die-kennen-wir-aus-dem-trash-ausgraben-366472
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+2 Honest Broker
+3 Tideturner
+3 Treasure Hunter
+1 Fizz, Trickster
+3 Reckless Innovator
+2 Vex, Apathetic
+2 Glasc Mixologist
+3 Rift Herald
+2 Mordekaiser, Dominating
+2 Baron Nashor
+3 Gust
+3 Lightning Rush
+2 Sacrifice
+2 Deathgrip
+1 Hidden Blade
+2 Ride the Wind
+1 Star-Crossed
+2 The Harrowing
+
+Battlefields:
+1 Dusk Rose Lab
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+8 Chaos Rune
+4 Order Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+2 Decree of Unity
+1 Star-Crossed
+1 Vex, Apathetic
+1 Angler Beast
+1 Soulgorger
+1 The Ruination

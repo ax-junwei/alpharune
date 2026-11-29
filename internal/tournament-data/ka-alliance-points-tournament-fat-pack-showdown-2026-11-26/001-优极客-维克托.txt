@@ -1,0 +1,53 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 1st place
+# player: 优极客-维克托
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: jinx1.0
+# source: https://riftdecks.com/riftbound-metagame/deck-jinx1-0-364565
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jinx, Loose Cannon
+
+Champion:
+1 Jinx, Demolitionist
+
+MainDeck:
+3 Chemtech Enforcer
+3 Inferna
+3 Shadow Order Disciple
+3 Traveling Merchant
+1 Rek'Sai, Breacher
+2 Void Drone
+3 Noxus Hopeful
+3 Battering Ram
+3 Seal of Rage
+3 Runeblade Anvil
+3 Endless Riches
+2 Blood Rush
+2 Cleave
+2 Detonate
+3 Falling Star
+
+Battlefields:
+1 Minefield
+1 Shadow Temple
+1 Zaun Warrens
+
+Runes:
+12 Fury Rune
+
+Sideboard:
+2 Decree of Rage
+2 Gust
+2 Brittle Steel
+2 Hard Bargain
+1 Vex, Apathetic
+1 Angler Beast

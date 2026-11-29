@@ -1,0 +1,59 @@
+# event: KA Alliance Points Tournament - Fat Pack Showdown
+# date: November 26, 2026
+# placement: 12th place
+# player: 优极客-俩柒
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 魔偶
+# source: https://riftdecks.com/riftbound-metagame/deck-mo-ou-364576
+# results: https://riftdecks.com/riftbound-tournaments/ka-alliance-points-tournament-fat-pack-showdown-tournament-decks-19852
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: 优极客卡牌（虹口店）
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+2 Seal of Focus
+3 Cloth Armor
+2 Blossoming Dreamroot
+3 Brutalizer
+3 Frigid Jewel
+1 Guardian Angel
+3 Mask of Foresight
+2 Ephemeral Ward
+3 The Ball
+2 Charm
+3 Defy
+3 Stupefy
+2 Battle Preparations
+3 Discipline
+1 Not So Fast
+2 Consult the Past
+1 Rocket Barrage
+
+Battlefields:
+1 Ornn's Forge
+1 Sunken Temple
+1 Veiled Temple
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Decree of Focus
+1 Decree of Insight
+1 Hush
+1 Not So Fast
+1 Temporal Breach
+2 Pickpocket
+1 Rocket Barrage
+1 Tomb-Raider Barbara

@@ -1,0 +1,55 @@
+# event: TCGDealers Radiance Skirmish I
+# date: November 28, 2026
+# placement: 4th place
+# player: Tripz
+# record: not stated
+# region: EU
+# country: AT
+# deck name: K'Sante
+# source: https://riftdecks.com/riftbound-metagame/deck-k-sante-366478
+# results: https://riftdecks.com/riftbound-tournaments/tcgdealers-radiance-skirmish-i-tournament-decks-20013
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: TCG Dealers
+# players: 9
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: source spells this card Ksante, Pride of Nazumah; written as K'Sante, Pride of Nazumah
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+1 Irresistible Faefolk
+3 Mutated Mouser
+3 Staunch Survivor
+3 First Mate
+3 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Stoic Ferryman
+2 Blitzcrank, Impassive
+3 Graves, Blasting Through
+2 Armored Tusker
+3 Nazuman Ntofo
+2 Portable Portal
+2 Charm
+3 Defy
+3 Ntofo Strikes
+
+Battlefields:
+1 Fortified Position
+1 Grove of the God-Willow
+1 Hunters' Circle
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Charm
+2 Hush
+2 Punch First
+1 Nami, Headstrong
+2 Stalwart Goatherd
+2 Ruin Runner

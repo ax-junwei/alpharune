@@ -1,0 +1,57 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 1st place
+# player: Mаch马赫
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: o
+# source: https://riftdecks.com/riftbound-metagame/deck-o-364549
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Gem Jammer
+3 Honest Broker
+3 Meticulous Restorationist
+3 Twilight Reveler
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+2 Vi, Peacekeeper
+2 Ferrous Forerunner
+3 Jarvan IV, Royal Heir
+2 Harnessed Dragon
+1 Magma Wurm
+3 Rift Herald
+1 Kadregrin the Infernal
+2 Sacrifice
+1 Deathgrip
+3 Realm of Death
+1 Perfect Execution
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Falling Star
+1 Salvage
+2 Bilgewater Tracker
+1 Brawl
+2 Ashe, Focused
+1 Thermo Beam
+1 The Ruination

@@ -1,0 +1,58 @@
+# event: Destined Legends Challenge: AuToWin T1 Gift Box Showdown
+# date: November 26, 2026
+# placement: 7th place
+# player: 酷猫.磕磕狗
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: Eze
+# source: https://riftdecks.com/riftbound-metagame/deck-eze-364555
+# results: https://riftdecks.com/riftbound-tournaments/destined-legends-challenge-autowin-t1-gift-box-showdown-tournament-decks-19851
+# pulled: 2026-11-29T02:40:51-05:00
+# organizer: AuToWin爱淘玩
+# players: 16
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Bewitching Spirit
+3 Fizz, Trickster
+3 Vex, Apathetic
+2 Thousand-Tailed Watcher
+2 The List
+3 Pack of Wonders
+1 Sprite Fountain
+1 Treasure Trove
+3 Bellows Breath
+3 Gust
+3 Stupefy
+2 An Offer You Can't Refuse
+1 Hard Bargain
+2 Star-Crossed
+3 Wages of Pain
+3 Deadly Flourish
+1 Singularity
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Vilemaw's Lair
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Hard Bargain
+2 Turn to Dust
+1 Pickpocket
+2 Ravenbloom Prefect
+1 Star-Crossed
+1 Kha'Zix, Mutating Horror
+1 Angler Beast
+1 Mindsplitter
