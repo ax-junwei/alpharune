@@ -221,21 +221,26 @@ and `pymupdf`, which are not engine dependencies.
 
 `internal/tournament-data/` holds one file per deck from the completed
 constructed events with a start date from the Radiance release (2026-10-23)
-through 2026-11-19. Riftwatch is 12 events and 1,283 lists, pulled at 12:28
-PM ET on November 19, 2026. RiftDecks adds the S5 Shanghai City Challenge,
-64 lists, pulled at 2:54 PM ET the same day. Thirteen events, 1,347 lists.
-The folder's `README.md` is the event table, the source URLs, and where the
-published top-cut scores are. Shanghai does not publish who beat whom.
+through 2026-11-22. Riftwatch is 12 events and 1,283 lists, pulled at 12:28
+PM ET on November 19, 2026, plus Gen.G Los Angeles Showdown (3 lists) and
+Demacia League Bologna (8 lists), pulled at 1:34 AM ET on November 29, 2026.
+RiftDecks adds the S5 Shanghai City Challenge, 64 lists, pulled at 2:54 PM ET
+on November 19. That source returned HTTP 403 on November 29, so Shanghai was
+not refreshed. Fifteen events, 1,358 lists. The folder's `README.md` is the
+event table, the source URLs, and where the published top-cut scores are.
+Shanghai and Bologna do not publish who beat whom.
 
 A path works as `--deck1`, `--deck2`, or `--deck-breakdown`. `matchups.txt`
-is the published top cut for Stuttgart and Orlando. It is not a deck file.
-Do not pass it as one.
+is the published top cut for Stuttgart, Orlando, and Los Angeles. It is not
+a deck file. Do not pass it as one.
 
 A header comment names the event, the date, the place, the player, the
-record, and the source URL. The November 23, 2026 bans are still in the
-list, and the header names each one that file contains. On and after that
-date a normal game rejects those cards. `--wild` plays the list anyway.
-`--deck-breakdown` does not apply the ban check.
+record, and the source URL. The November 19 files still contain cards banned
+on November 23, 2026, and the header names each one that file contains. The
+two Los Angeles Kennen lists do too. Riftwatch marks those two not legal, and
+marks the Los Angeles Vi list and the eight Bologna lists legal. On and after
+that date a normal game rejects the banned cards. `--wild` plays the list
+anyway. `--deck-breakdown` does not apply the ban check.
 
 `Master Yi, Wuju Bladesman` is the engine name for the Proving Grounds
 starter. `Master Yi, Wuju Master` is the Unleashed legend. A line written
