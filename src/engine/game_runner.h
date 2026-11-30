@@ -8,6 +8,7 @@
 #include "core/card_db.h"
 #include "cards/card_registry.h"
 #include "core/events.h"
+#include "engine/card_telemetry.h"
 #include "engine/game_engine.h"
 #include "rules/deck_validator.h"
 
@@ -17,6 +18,7 @@
 #include <memory>
 #include <mutex>
 #include <string>
+#include <vector>
 
 namespace riftbound {
 
@@ -43,6 +45,17 @@ struct GameConfig {
     /// mode, or its mirror of the game diverges at the setup.
     MatchFormat match_format = MatchFormat::BestOf1;
 
+    /// Optional per-card telemetry sink for THIS game (engine/card_telemetry.h),
+    /// passed to GameEngine::runGame. BatchRunner sets a per-game local
+    /// collector here and merges it into the batch's collector afterwards.
+    /// Null (the default): no telemetry.
+    CardTelemetryCollector* telemetry = nullptr;
+
+    /// No console output from the batch (no play-by-play block, no progress
+    /// line, no "Running N games" banner). For tools that print their own
+    /// report (deck_explorer --json). Errors are still thrown.
+    bool quiet = false;
+
     /// Optional agent factory — when set, replaces GameRunner's built-in
     /// "random-only" factory. The seat index is 0 for P1 and 1 for P2.
     /// `game_seed` is the engine RNG seed for THIS game; the factory
@@ -59,6 +72,16 @@ struct GameConfig {
         agent_factory;
 };
 
+/// One game of a batch, as AggregateResults::games records it.
+struct GameRecord {
+    bool done = false;            // the game finished (no exception)
+    uint64_t seed = 0;            // the engine seed it ran with
+    PlayerId winner = PlayerId::None;
+    int turns = 0;
+    bool timeout = false;         // ended on the turn limit without a winner
+    std::string reason;           // GameResult::termination_reason
+};
+
 struct AggregateResults {
     std::atomic<int> p1_wins{0};
     std::atomic<int> p2_wins{0};
@@ -71,6 +94,12 @@ struct AggregateResults {
     std::mutex console_mutex;
     // Last wall-clock time we printed a progress line (under console_mutex).
     std::chrono::steady_clock::time_point last_progress_time = start_time;
+
+    /// Per-game records. When `record_games` is set before runBatch, runBatch
+    /// sizes `games` to the batch and each game writes its own slot (indexed
+    /// by game_index; no lock needed). Used for paired-seed comparisons.
+    bool record_games = false;
+    std::vector<GameRecord> games;
 };
 
 class GameRunner {

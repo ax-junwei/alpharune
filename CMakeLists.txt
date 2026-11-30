@@ -472,7 +472,9 @@ add_library(riftbound_core
     src/rules/deck_model.cpp
     src/rules/meta_deck_search.cpp
     src/rules/region_filter.cpp
+    src/rules/deck_explorer.cpp
     src/engine/game_engine.cpp
+    src/engine/card_telemetry.cpp
     src/engine/chain_manager.cpp
     src/engine/effect_executor.cpp
     src/engine/trigger_manager.cpp
@@ -882,3 +884,26 @@ target_link_libraries(balance PRIVATE
 )
 target_include_directories(balance PRIVATE ${open_spiel_SOURCE_DIR})
 riftbound_enable_warnings(balance)
+
+# tools/deck_explorer.cpp: candidate decks for a legend (legacy / ranked /
+# sleeper variants) through a 3-stage successive-halving gauntlet with
+# paired-seed seat swaps, Wilson 95% promotion gates and per-card telemetry
+# (PR 3). The logic is in src/rules/deck_explorer.cpp (riftbound_core); this
+# binary seats the search agents. Not part of `all`:
+#   cmake --build build --target deck_explorer
+add_executable(deck_explorer EXCLUDE_FROM_ALL
+    tools/deck_explorer.cpp
+    src/agents/mcts_agent.cpp
+    src/openspiel/riftbound_game.cpp
+    src/openspiel/riftbound_state.cpp
+    $<TARGET_OBJECTS:algorithms>
+    $<TARGET_OBJECTS:game_transforms>
+    $<TARGET_OBJECTS:utils>
+)
+target_link_libraries(deck_explorer PRIVATE
+    riftbound_core open_spiel_core Threads::Threads
+    absl::algorithm absl::flags absl::flags_parse absl::flat_hash_map
+    absl::optional absl::random_random absl::str_format absl::strings absl::time
+)
+target_include_directories(deck_explorer PRIVATE ${open_spiel_SOURCE_DIR})
+riftbound_enable_warnings(deck_explorer)

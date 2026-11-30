@@ -1093,11 +1093,11 @@ std::string deckListText(const CardDB& db, const RandomDeckBuilder& random, cons
 
 /// The legend's saved lists under `roots` that `regions` keeps and that are
 /// a constructed list for it: a champion unit with the legend's champion
-/// tag inside its identity, not banned on 20261123, and 39 unit / spell /
+/// tag inside its identity, not banned on `legality_date`, and 39 unit / spell /
 /// gear cards. Sorted by path.
 std::vector<SavedList> legendLists(const CardDB& db, const CardDef& legend,
                                    const std::vector<std::string>& roots,
-                                   const RegionFilter& regions) {
+                                   const RegionFilter& regions, int legality_date) {
     std::vector<SavedList> lists = loadSavedLists(db, legend.id, roots, regions);
     const std::string& champion_tag = legend.legendChampionTag();
     lists.erase(std::remove_if(lists.begin(), lists.end(),
@@ -1108,7 +1108,7 @@ std::vector<SavedList> legendLists(const CardDB& db, const CardDef& legend,
                                        return true;
                                    if (!champion.hasTag(champion_tag) || !domainsInside(champion, legend))
                                        return true;
-                                   if (champion.bannedOn(kLegalityDate) || champion.isTokenCard()) return true;
+                                   if (champion.bannedOn(legality_date) || champion.isTokenCard()) return true;
                                    int units = 0;
                                    int spells = 0;
                                    int gear = 0;
@@ -1127,10 +1127,11 @@ std::vector<SavedList> legendLists(const CardDB& db, const CardDef& legend,
 }
 
 /// The legacy build. `keep`, when set, keeps only the saved lists with those
-/// display paths (an archetype cluster).
+/// display paths (an archetype cluster). `list_date` is the date saved lists' champions
+/// are judged on (legendLists): the meta build passes options.legality_date.
 DeckBuild buildLegacyDeck(const CardDB& db, const std::string& legend_query,
                           const std::vector<std::string>& list_roots, const RegionFilter& regions,
-                          const std::set<std::string>* keep) {
+                          const std::set<std::string>* keep, int list_date = kLegalityDate) {
     // Every legality question below is asked on kLegalityDate explicitly; the
     // process-wide date (setLegalityDate) is neither read nor changed, so
     // decks can be built on several threads at once.
@@ -1168,7 +1169,7 @@ DeckBuild buildLegacyDeck(const CardDB& db, const std::string& legend_query,
                !(neeko && card.id == neeko->id);
     };
 
-    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions);
+    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions, list_date);
     if (keep)
         lists.erase(std::remove_if(lists.begin(), lists.end(),
                                    [&](const SavedList& list) { return keep->count(list.display) == 0; }),
@@ -1748,7 +1749,7 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     const CardDefId legend = found->id;
     const std::string& champion_tag = found->legendChampionTag();
 
-    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions);
+    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions, date);
     std::stable_sort(lists.begin(), lists.end(),
                      [](const SavedList& a, const SavedList& b) { return a.display < b.display; });
 
@@ -1780,7 +1781,7 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
         const ArchetypeCluster& chosen = clusters[static_cast<std::size_t>(k)];
         std::set<std::string> keep;
         for (int m : chosen.members) keep.insert(displays[static_cast<std::size_t>(m)]);
-        built = buildLegacyDeck(db, query, list_roots, regions, &keep);
+        built = buildLegacyDeck(db, query, list_roots, regions, &keep, date);
         built.cluster_count = static_cast<int>(clusters.size());
         built.archetype_index = k;
         built.cluster_size = static_cast<int>(chosen.members.size());
@@ -1939,9 +1940,18 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
         }
         for (int b = 0; b < kSearchEnergyBands; ++b)
             targets.bands[static_cast<std::size_t>(b)] = medianRounded(band_counts[static_cast<std::size_t>(b)]);
-        targets.units = built.median_units;
-        targets.spells = built.median_spells;
-        targets.gear = built.median_gear;
+        // The 39-card split the shell was asked to fill (median split after
+        // the legacy builder's adjustment to sum to 39), not the raw medians
+        // (which need not sum to 39 and would bias TypeDev).
+        if (built.asked_units + built.asked_spells + built.asked_gear == kMainDeckCards) {
+            targets.units = built.asked_units;
+            targets.spells = built.asked_spells;
+            targets.gear = built.asked_gear;
+        } else {  // no split was asked (should not happen with members): raw medians
+            targets.units = built.median_units;
+            targets.spells = built.median_spells;
+            targets.gear = built.median_gear;
+        }
     } else {
         for (CardDefId id : anchor_main) {
             const SearchCard& c = ensure(id);
@@ -1951,6 +1961,9 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
             else if (c.type == CardType::Gear) ++targets.gear;
         }
     }
+    built.type_target_units = targets.units;
+    built.type_target_spells = targets.spells;
+    built.type_target_gear = targets.gear;
 
     std::vector<const CardScoreBreakdown*> by_utility;
     for (const CardScoreBreakdown& s : ranked)

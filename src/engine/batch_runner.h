@@ -20,12 +20,20 @@ public:
     /// Results are written to the provided AggregateResults object.
     /// If a game throws, games not yet started are skipped and the first
     /// exception is rethrown here once the running ones have finished.
+    ///
+    /// `telemetry`, when not null, receives every finished game's per-card
+    /// telemetry: each game fills its own local collector (the engine takes
+    /// no lock) which is merged in under a mutex once the game ends. The
+    /// merge only adds counters, so the totals do not depend on scheduling.
+    /// Its seat tracking (setTracked) is honoured. `results.record_games`
+    /// asks for one GameRecord per game in `results.games`.
     void runBatch(
         const DeckSubmission& deck1,
         const DeckSubmission& deck2,
         int num_games,
         const GameConfig& config_template,
-        AggregateResults& results);
+        AggregateResults& results,
+        CardTelemetryCollector* telemetry = nullptr);
 
 private:
     const CardDB& card_db_;

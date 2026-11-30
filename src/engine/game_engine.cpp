@@ -6,6 +6,7 @@
 #include "engine/play_permissions.h"
 #include "engine/trash_replacement.h"
 #include "game_engine.h"
+#include "engine/card_telemetry.h"
 #include "engine/keyword_abilities.h"
 #include "engine/knowledge_tracker.h"
 #include "cards/card.h"
@@ -395,9 +396,18 @@ GameResult GameEngine::runGame(
     const DeckSubmission& deck2,
     AgentInterface& agent1,
     AgentInterface& agent2,
-    uint64_t seed) {
+    uint64_t seed,
+    CardTelemetryCollector* telemetry) {
 
     rng_.seed(seed == 0 ? std::random_device{}() : seed);
+    // Per-card telemetry: only when asked. The recorder lives for this game.
+    telemetry_game_.reset();
+    struct TelemetryReset {
+        std::unique_ptr<CardTelemetryGame>& slot;
+        ~TelemetryReset() { slot.reset(); }
+    } telemetry_reset{telemetry_game_};
+    boost::signals2::scoped_connection telemetry_plays;
+    if (telemetry) telemetry_game_ = std::make_unique<CardTelemetryGame>(*telemetry, card_db_);
     agents_[0] = &agent1;
     agents_[1] = &agent2;
 
@@ -409,13 +419,21 @@ GameResult GameEngine::runGame(
     initSubsystems();
 
     setupGame(deck1, deck2);
+    if (telemetry_game_) {
+        telemetry_game_->begin(state_);
+        telemetry_plays = events_.on_card_played.connect([this](const CardPlayedEvent& e) {
+            if (telemetry_game_) telemetry_game_->onCardPlayed(state_, e);
+        });
+    }
     drawOpeningHands();
     runMulligans();
+    if (telemetry_game_) telemetry_game_->markOpeningHands(state_);
 
     events_.emit(PhaseChangedEvent{TurnPhase::Setup, TurnPhase::AwakenPhase,
                                     state_.turn.turn_player});
 
     runTurnLoop();
+    if (telemetry_game_) telemetry_game_->finish(state_);
 
     GameResult result;
     result.winner = state_.winner;
@@ -11499,6 +11517,7 @@ Intent GameEngine::askAgentAbout(PlayerId player, const std::vector<Intent>& leg
         }
     }
 
+    if (telemetry_game_) [[unlikely]] telemetry_game_->observeHands(state_);
     Intent chosen = getAgent(player).decide(state_, legal, *parked_prompt_);
     parked_legal_ = nullptr;
     // (A card's prompt: priority and Focus decisions are the chance to break

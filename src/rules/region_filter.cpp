@@ -83,10 +83,17 @@ std::vector<std::string> readListRegions(const std::filesystem::path& path) {
             const auto colon = body.find(':');
             if (colon == std::string::npos) continue;
             if (lowerStr(trimmed(body.substr(0, colon))) != "region") continue;
-            return parseRegionHeader(body.substr(colon + 1));
+            // A header that names no canonical code ("# region: Worlds",
+            // "# region: TBD") says nothing usable: fall through to a sibling
+            // event.json, the same as no header, rather than pinning UNKNOWN.
+            bool mapped = false;
+            for (const std::string& token : splitOn(body.substr(colon + 1), ",|/;"))
+                if (canonicalRegion(token)) mapped = true;
+            if (mapped) return parseRegionHeader(body.substr(colon + 1));
+            break;
         }
     }
-    // No header: an event.json beside the list may name the event's region.
+    // No (usable) header: an event.json beside the list may name the event's region.
     const std::filesystem::path event = path.parent_path() / "event.json";
     std::error_code ec;
     if (std::filesystem::is_regular_file(event, ec)) {

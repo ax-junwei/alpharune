@@ -126,6 +126,12 @@ struct DeckBuild {
     int sleeper_copies = 0;
     int anchor_sleeper_copies = 0;
     /// F(D_0) and F(D) of the anchor and the final Main Deck.
+    // The U/S/G targets TypeDev measured against (ranked / sleeper): the
+    // cluster's adjusted 39-card split (asked_*), or the anchor's own split
+    // when there is no saved list.
+    int type_target_units = 0;
+    int type_target_spells = 0;
+    int type_target_gear = 0;
     double objective_anchor = 0.0;
     double objective_final = 0.0;
 };

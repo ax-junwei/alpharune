@@ -424,6 +424,7 @@ int main(int argc, char* argv[]) {
         "      (score Standard-legal cards by value efficiency and list sleepers, then exit)\n"
         "  ./riftbound --build-deck \"Champion, Title\" [--build-mode legacy|ranked|sleeper]\n"
         "      [--region NA,EU] [--swap-budget N] [--archetype N]\n"
+        "      [--max-sleeper-copies N] [--legality-date YYYYMMDD]\n"
         "      (a constructed deck for that legend, then a playbook, then exit)\n"
         "  ./riftbound --deck1 D1.txt --deck2 D2.txt\n"
         "      (default: random vs random, one game, stdout only)\n"

@@ -32,6 +32,9 @@
 
 namespace riftbound {
 
+class CardTelemetryCollector;
+class CardTelemetryGame;
+
 /// Result of running a single game.
 struct GameResult {
     PlayerId winner = PlayerId::None;
@@ -84,12 +87,18 @@ public:
     GameEngine& operator=(const GameEngine&) = delete;
 
     /// Run a complete game. Returns the result.
+    ///
+    /// `telemetry`, when not null, receives this game's per-card telemetry
+    /// (engine/card_telemetry.h): deck / opening hand / drawn / played /
+    /// stuck presence and outcome per seat, plus play-efficiency sums. With
+    /// nullptr (the default) the engine does no telemetry work at all.
     GameResult runGame(
         const DeckSubmission& deck1,
         const DeckSubmission& deck2,
         AgentInterface& agent1,
         AgentInterface& agent2,
-        uint64_t seed = 0
+        uint64_t seed = 0,
+        CardTelemetryCollector* telemetry = nullptr
     );
 
     // ── Step machine API ─────────────────────────────────────────────────────
@@ -397,6 +406,9 @@ private:
     const CardDB& card_db_;
     EventBus& events_;
     GameState state_;
+    // The running game's telemetry recorder (runGame with a collector);
+    // null otherwise, and then askAgent does no telemetry work.
+    std::unique_ptr<CardTelemetryGame> telemetry_game_;
     // The location a play is being costed for (Hunters' Circle). Set around
     // canAfford and payCardCost; empty means a location-scoped discount does
     // not apply. Mutable so a const generator can scope one check.

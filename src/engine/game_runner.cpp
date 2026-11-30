@@ -159,7 +159,7 @@ GameResult GameRunner::run() {
     account.agent2 = config_.agent2_spec.empty() ? std::string("random") : config_.agent2_spec;
     // A batch of 20 is the size a 100-game sample is split into, so a larger
     // batch keeps the progress line and does not print a block per game.
-    const bool list_this_game = config_.total_games <= 20;
+    const bool list_this_game = !config_.quiet && config_.total_games <= 20;
     auto reportThrow = [&](const std::string& error) {
         if (!list_this_game) return;
         std::lock_guard<std::mutex> lock(results_.console_mutex);
@@ -193,7 +193,7 @@ GameResult GameRunner::run() {
 
     GameResult result;
     try {
-        result = engine.runGame(deck1_, deck2_, *agent1, *agent2, game_seed);
+        result = engine.runGame(deck1_, deck2_, *agent1, *agent2, game_seed, config_.telemetry);
     } catch (const std::exception& e) {
         if (list_this_game) {
             std::lock_guard<std::mutex> lock(results_.console_mutex);
@@ -220,6 +220,17 @@ GameResult GameRunner::run() {
         results_.p2_wins.fetch_add(1);
     else
         results_.draws.fetch_add(1);
+    if (results_.record_games && config_.game_index >= 0 &&
+        static_cast<std::size_t>(config_.game_index) < results_.games.size()) {
+        GameRecord& rec = results_.games[static_cast<std::size_t>(config_.game_index)];
+        rec.done = true;
+        rec.seed = game_seed;
+        rec.winner = result.winner;
+        rec.turns = result.total_turns;
+        rec.timeout = result.winner == PlayerId::None &&
+                      result.termination_reason == "Max turns reached";
+        rec.reason = result.termination_reason;
+    }
     results_.total_turns.fetch_add(result.total_turns);
     results_.total_decisions.fetch_add(result.total_decisions);
     int completed = results_.games_completed.fetch_add(1) + 1;
@@ -246,7 +257,7 @@ GameResult GameRunner::run() {
         //   - every 100 games (good signal at very high gps)
         //   - at least once per second of wall time
         //   - at completion
-        if (config_.total_games > 20) {
+        if (!config_.quiet && config_.total_games > 20) {
             auto now = std::chrono::steady_clock::now();
             double since_last = std::chrono::duration<double>(
                 now - results_.last_progress_time).count();

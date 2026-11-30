@@ -65,8 +65,27 @@ so any tree-search algorithm (MCTS, ISMCTS, CFR, …) can plug straight in.
   reads only saved lists from those regions: `NA`, `EU`, `APAC`, `AU`,
   `ONLINE`, `UNKNOWN`, any case, comma-separated; default `ALL`. A list's
   region is its `# region: <CODE>` header, else a `region` key in an
-  `event.json` beside it, else `UNKNOWN`. `ONLINE` and `UNKNOWN` lists count
+  `event.json` beside it, else `UNKNOWN`. A header naming no known code
+  (`# region: Worlds`) is ignored in favour of `event.json`. `ONLINE` and `UNKNOWN` lists count
   only under `ALL` or when named. An unknown code is an error.
+- **Deck explorer.** `build/deck_explorer --legend "Champion, Title"`
+  (`cmake --build build --target deck_explorer`) builds up to 8 candidate
+  decks (`anchor` = ranked medoid with no swaps, `legacy`, `ranked_b3`,
+  `ranked_b6`, `sleeper_b4`, `sleeper_b6`, `sleeper_agg`, `alt_archetype`),
+  drops duplicate 40-card lists, and runs a 3-stage successive-halving
+  gauntlet with paired-seed seat swaps (pair p uses seed `--seed + p`, played
+  once from each seat against every opponent). Stage 1 (`random-player:pass=0`,
+  10 pairs) keeps `max(2, ceil(K/2))`, stage 2 (`alpha:sims=25`, 15 pairs)
+  keeps 2, stage 3 (`alpha:sims=50`, 25 pairs) adds the anchor and records
+  per-card telemetry. Ranking: WR, then Wilson 95% low, timeout rate, the
+  build objective F, name. Promotion gate: at least 40 decided games and at
+  most 10% without a winner, then Wilson 95% low > 0.50 head-to-head, or
+  WR at least 3 points over the anchor with a positive paired-delta lower
+  bound against a gauntlet; otherwise `INCONCLUSIVE` (ahead) or
+  `KEEP_BASELINE`. Telemetry per card: `delta_drawn_wr`, `delta_played_wr`,
+  `stuck_rate`, `avg_discount_realized` (low-sample rows are flagged). See
+  the deck explorer section of the flag table below and
+  `src/rules/deck_explorer.h` / `src/engine/card_telemetry.h`.
 - **Play-by-play.** After a single game, and after each game of a batch of
   20 or fewer, the runner prints a short account: seed, both decks, both
   agents, how the game ended, the score, the mulligan, what each play paid,
@@ -361,12 +380,40 @@ Other modes: `--agent1 mcts:sims=50 --agent2 human` to play as P2,
 taking turns), and `--web on` with two AI seats to spectate. The
 underlying WebSocket protocol is in [`docs/play-api.md`](docs/play-api.md).
 
+### deck_explorer flags
+
+| Flag | Default | Meaning |
+|---|---|---|
+| `--legend NAME` | (required) | Target legend. |
+| `--region CODES` | `ALL` | Saved lists from these regions only (candidates and the meta gauntlet). |
+| `--legality-date YYYYMMDD` | `20261123` | Legality date for builds and gauntlet decks; `0` = today (UTC). |
+| `--gauntlet SPEC` / `--opponents SPEC` | `anchor` | `anchor`: head-to-head against the anchor candidate. `meta[:N]`: the ranked anchors of the N legends (default 4) with the most legal saved lists. Otherwise deck list files or directories, comma-separated. |
+| `--list-root DIR` | discovered | Saved-list root (repeatable). |
+| `--threads N` | `1` | Worker threads per batch (results do not depend on it). |
+| `--seed S` | `1` | Base seed (>= 1); pair p uses seed S + p. |
+| `--stage1-pairs` / `--stage2-pairs` / `--stage3-pairs` | `10` / `15` / `25` | Seed pairs per opponent (2 games each). |
+| `--stage1-agent` / `--stage2-agent` / `--stage3-agent` | `random-player:pass=0` / `alpha:sims=25` / `alpha:sims=50` | Agent in both seats for that stage (`random`, `random-player[:pass=P]`, `alpha[:sims=N]`, `ismcts:sims=N`, `mcts:sims=N`). |
+| `--stage2-sims N` / `--stage3-sims N` | | Shorthand for `--stageK-agent alpha:sims=N`. |
+| `--telemetry-top N` | `15` | Telemetry rows per candidate in the table (swap-ins always shown). |
+| `--json` | off | Print the report as JSON instead of the table. |
+| `--out-deck FILE` | | Write the recommended deck list. |
+| `--out-dir DIR` | | Write `candidates/`, `promoted/`, `recommended.txt`, `report.txt`, `report.json`. |
+
+Example (a quick, deterministic run):
+
+```
+./build/deck_explorer --legend "Kai'Sa, Daughter of the Void" \
+    --stage1-pairs 2 --stage2-pairs 2 --stage3-pairs 3 \
+    --stage2-agent random-player:pass=0 --stage3-agent alpha:sims=4 --threads 4
+```
+
 ## Binaries
 
 | Binary | Purpose |
 |---|---|
 | `build/riftbound` | Unified game runner. Single game, batch, web UI, spectator, `--deck-breakdown`, agents (`random` / `random-player` / `human` / `mcts:sims=N` / `ismcts:sims=N` / `alpha`), HTML replay, play-by-play, trace/debug logging — all driven by CLI flags. |
 | `build/riftbound_tests` | Google Test suite. |
+| `build/deck_explorer` | Candidate decks for a legend through a successive-halving, paired-seed gauntlet with promotion gates and per-card telemetry (`--target deck_explorer`). |
 | `build/src/openspiel/riftbound_clone_equiv_test` | Validates Clone() correctness — clones mid-game, runs the same actions on original + clone, asserts identical terminal state. |
 | `build/src/openspiel/riftbound_clone_microbench` | Microbenchmark — times Clone() throughput. |
 | `build/src/openspiel/riftbound_parity_baseline` | Diagnostic — confirms OpenSpiel wrapper produces statistically identical results to the raw engine. |
