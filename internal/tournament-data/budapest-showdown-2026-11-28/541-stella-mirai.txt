@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 541st place
+# player: Stella Mirai
+# record: 0-5-0
+# region: EU
+# country: HU
+# deck name: Rengar, Pridestalker
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-541/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rengar, Pridestalker
+
+Champion:
+1 Rengar, Trophy Hunter
+
+MainDeck:
+2 Elnuk Herd
+2 First Mate
+2 Graves, Blasting Through
+3 Grim Apothecary
+1 Here to Help
+3 Inferna
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+2 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Noxus Hopeful
+3 Pit Rookie
+3 Punch First
+3 Rampage
+3 Thrill of the Hunt
+
+Battlefields:
+1 Rakelstake
+1 Sandswept Tomb
+1 Seat of Power
+
+Runes:
+8 Body Rune
+4 Fury Rune
+
+Sideboard:
+1 Decree of Strength
+1 Falling Star
+2 Ferrous Forerunner
+1 Rengar, Trophy Hunter
+1 Repulse
+2 Sabotage
+2 Stalwart Goatherd

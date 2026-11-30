@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 476th place
+# player: Kelemen Zsigmond Vilmos
+# record: 1-5-1
+# region: EU
+# country: HU
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-476/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+1 Bilgewater Tracker
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+1 Falling Star
+3 Forecaster
+1 Frigid Touch
+3 Noxus Hopeful
+3 Plundering Poro
+1 Progress Day
+2 Rocket Barrage
+2 Singularity
+3 Sprite Burst
+3 Stupefy
+2 The Empyrean
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+5 Fury Rune
+7 Mind Rune
+
+Sideboard:
+1 Bilgewater Tracker
+1 Decree of Insight
+2 Ferrous Forerunner
+2 Sprite Fountain
+2 Temporal Breach
+2 Thermo Beam

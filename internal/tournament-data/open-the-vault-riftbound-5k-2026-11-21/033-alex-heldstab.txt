@@ -1,0 +1,60 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 33rd place
+# player: Alex Heldstab
+# record: 1-4-0
+# region: NA
+# country: US
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-33/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+3 Astral Heron
+3 Back Off
+1 Blitzcrank, Impassive
+3 Call to Glory
+1 Daisy!
+3 Defy
+3 Discipline
+1 Fallen Feline
+2 Friendship
+2 Hunting Blind
+2 Hunting Dog
+3 Iridescent Avian
+1 Janna, Savior
+1 Kennen, Keeper of Balance
+3 Mutated Mouser
+1 Raucous Anthem
+3 Stalwart Poro
+2 Trusty Ramhound
+1 Vilemaw
+
+Battlefields:
+1 Rockfall Path
+1 The Grand Plaza
+1 Vilemaw's Lair
+
+Runes:
+8 Calm Rune
+4 Order Rune
+
+Sideboard:
+1 Allay, Eager Admirer
+1 Decree of Focus
+1 Decree of Unity
+2 Disarming Rake
+2 Hidden Blade
+1 Hush
+1 Ivern, Friend to All
+1 Not So Fast

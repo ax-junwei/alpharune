@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 448th place
+# player: Rafael George Filasol
+# record: 1-3-2
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-448/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Falling Star
+1 Hidden Blade
+2 Honest Broker
+2 Hunting Dog
+2 Imperial Decree
+3 Kai'Sa, Survivor
+1 Long Sword
+3 Noxus Hopeful
+2 Realm of Death
+2 Rek'Sai, Breacher
+3 Runeblade Anvil
+2 Shadow's Call
+2 Shimmering Swimmer
+3 Trifarian Captain
+3 Vanguard Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forbidding Waste
+1 Seat of Power
+1 Zaun Warrens
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Ferrous Forerunner
+2 Lost to the Sands
+1 Mordekaiser, Twice Slain
+3 Pyke, Dockside Butcher

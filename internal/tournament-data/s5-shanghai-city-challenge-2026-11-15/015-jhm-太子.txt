@@ -3,6 +3,7 @@
 # placement: 15th place
 # player: JHM.太子
 # record: not stated
+# region: APAC
 # deck name: 我爱玩露娜
 # source: https://riftdecks.com/riftbound-metagame/deck-wo-ai-wan-lu-na-354164
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,50 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 26th place
+# player: Felix Taitai
+# record: 0-2-0
+# region: NA
+# country: US
+# deck name: Ornn, Fire Below the Mountain
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-26/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ornn, Fire Below the Mountain
+
+Champion:
+1 Ornn, Forge God
+
+MainDeck:
+3 Charm
+2 Defy
+2 Discipline
+2 Guardian Angel
+2 Hush
+2 Invigorating Bloom
+2 Mask of Foresight
+2 Not So Fast
+2 Ornn, Forge God
+3 Patched Porobot
+3 Pit Crew
+3 Resource Extractor
+2 Scuttle Crab
+2 Seal of Focus
+3 Sprite Fountain
+2 Svellsongur
+2 World Atlas
+
+Battlefields:
+1 Hunters' Circle
+1 Power Nexus
+1 Veiled Temple
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:

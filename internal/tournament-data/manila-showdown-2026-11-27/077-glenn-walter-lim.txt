@@ -1,0 +1,64 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 77th place
+# player: Glenn Walter Lim
+# record: 6-4-1
+# region: APAC
+# country: PH
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-77/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+1 An Offer You Can't Refuse
+3 Astral Heron
+1 Back Off
+3 Bedeviling Stranger
+2 Boots of Swiftness
+1 Charm
+2 Defy
+1 Discipline
+2 Edge of Night
+3 Evelynn, Entrancing
+1 Existential Dread
+2 Gust
+1 Hunting Blind
+1 Hush
+3 Mutated Mouser
+2 Star-Crossed
+3 Steel Paws
+2 Switcheroo
+1 The Good Stuff
+3 Tornado Warrior
+1 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Fortified Position
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Akali, Silent
+1 An Offer You Can't Refuse
+1 Decree of Focus
+1 Defy
+1 Emperor's Divide
+1 Hush
+1 Kha'Zix, Mutating Horror
+1 Kharox
+1 Not So Fast
+1 Rebuke

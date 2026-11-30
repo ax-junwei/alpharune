@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 435th place
+# player: AKB Thana
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-435/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Brash
+
+MainDeck:
+2 Battle Preparations
+2 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+2 Falling Star
+2 Guardian Angel
+2 Irelia, Fervent
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Lonely Poro
+3 Long Sword
+1 Lost to the Sands
+1 Not So Fast
+1 Orianna, Exquisite
+3 Scuttle Crab
+3 Shuriken Flip
+2 Sterak's Gage
+
+Battlefields:
+1 Packed Amphitheater
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Akali, Silent
+1 Decree of Focus
+1 Decree of Rage
+1 Falling Star
+1 Hush
+1 Not So Fast
+1 Orianna, Exquisite
+1 Tomb-Raider Barbara
+2 Twilight Shroud

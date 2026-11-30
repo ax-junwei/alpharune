@@ -1,0 +1,60 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 17th place
+# player: FG.Rаpcаt ⚜️
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 刀妹 城市赛
+# source: https://riftdecks.com/riftbound-metagame/deck-dao-mei-cheng-shi-sai-366273
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+3 Scuttle Crab
+3 Tideturner
+3 Reckless Innovator
+2 Vex, Apathetic
+1 Irelia, Fervent
+1 Riven, Deserter
+2 Guardian Angel
+2 Boots of Swiftness
+1 The Good Stuff
+3 Defiant Dance
+3 Defy
+2 Gust
+1 Hunker Down
+1 Hush
+1 Twilight Shroud
+2 Battle Preparations
+3 Discipline
+2 Ride the Wind
+1 Switcheroo
+2 Star-Crossed
+
+Battlefields:
+1 Abandoned Hall
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Decree of Focus
+1 Gust
+2 An Offer You Can't Refuse
+1 Not So Fast
+1 Star-Crossed
+2 Disposal Expert
+1 Tomb-Raider Barbara

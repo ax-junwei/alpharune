@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 330th place
+# player: Raymond Anthony Alvarez
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-330/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Man of Progress
+
+MainDeck:
+3 Bellows Breath
+3 Cloud Drake
+2 Confront
+2 Direwing
+3 Dragonsoul Sage
+3 Dune Drake
+3 Elder Dragon
+2 Flurry of Blades
+3 Gentle Gemdragon
+3 Herald of Scales
+2 Mobilize
+3 Platewyrm Egg
+1 Repulse
+3 Show of Strength
+3 The Empyrean
+
+Battlefields:
+1 Dragon Roost
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+1 Avalanche
+1 Corrupted Dragon
+1 Eclipse
+1 Rampage
+2 Sabotage
+1 Temporal Breach
+1 Thousand-Tailed Watcher
+2 Unyielding Spirit

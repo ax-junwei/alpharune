@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 303rd place
+# player: Ján Samuel Šemoda
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-303/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+2 Amateur Demolitionist
+1 Baron Nashor
+3 Battering Ram
+3 Bewitching Spirit
+2 Bilgewater Tracker
+2 Detonate
+3 Falling Star
+1 Fizz, Trickster
+2 Gust
+2 Inferna
+3 Noxus Hopeful
+3 Pack of Wonders
+2 Runeblade Anvil
+1 Shimmering Swimmer
+2 Star-Crossed
+2 The List
+3 Traveling Merchant
+2 Treasure Trove
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Death from Below
+2 Decree of Rage
+1 Fizz, Trickster
+2 Invert Timelines
+2 Vex, Apathetic

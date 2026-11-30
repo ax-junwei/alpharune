@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 327th place
+# player: Christian.majoran
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Vi, Piltover Enforcer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-327/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+3 Bilgewater Tracker
+2 Cleave
+2 Deathgrip
+2 Falling Star
+2 Ferrous Forerunner
+3 Gem Jammer
+3 Hextech Gauntlets
+2 Hidden Blade
+3 Honest Broker
+2 Hunting Dog
+3 Kai'Sa, Survivor
+2 Kennen, Keeper of Balance
+1 Ki Barrier
+2 Long Sword
+3 Noxus Hopeful
+3 Trifarian Captain
+1 Vault Breaker
+
+Battlefields:
+1 Forbidding Waste
+1 Forge of the Fluft
+1 Targon's Peak
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Against the Odds
+1 Decree of Rage
+1 Decree of Unity
+1 Ferrous Forerunner
+1 Pyke, Dockside Butcher
+1 Rek'Sai, Breacher
+1 Salvage
+3 Thermo Beam

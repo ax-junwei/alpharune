@@ -1,0 +1,66 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 26th place
+# player: 芥菜
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 城市
+# source: https://riftdecks.com/riftbound-metagame/deck-cheng-shi-366282
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Steel Paws
+2 Bedeviling Stranger
+2 Evelynn, Entrancing
+1 Scuttle Crab
+1 Tideturner
+1 Gutter Guardian
+3 Tornado Warrior
+1 Kha'Zix, Mutating Horror
+1 Vex, Apathetic
+1 Irelia, Fervent
+1 Astral Heron
+1 Vilemaw
+1 Pack of Wonders
+3 Boots of Swiftness
+1 Edge of Night
+2 The Good Stuff
+1 Charm
+2 Defy
+2 Battle Preparations
+3 Discipline
+1 Not So Fast
+1 Rebuke
+3 Switcheroo
+1 Star-Crossed
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Startipped Peak
+1 Trifarian War Camp
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Charm
+2 Decree of Focus
+1 Defy
+1 Hush
+1 Abandon
+1 Emperor's Divide
+1 Star-Crossed
+1 Hunting Blind
+1 Angler Beast

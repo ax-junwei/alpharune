@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 109th place
+# player: Richmond Santos
+# record: 5-4-1
+# region: APAC
+# country: PH
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-109/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Revolutionary
+
+MainDeck:
+2 Antagonistic Apparatus
+2 Bellows Breath
+3 Bilgewater Tracker
+2 Card Sharp
+2 Cleave
+1 Darius, Trifarian
+2 Falling Star
+1 Ferrous Forerunner
+3 Kai'Sa, Survivor
+3 Lecturing Yordle
+2 Pyke, Dockside Butcher
+3 Retreat
+2 Shock Blast
+3 Stupefy
+3 Temporal Breach
+1 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+1 Pickpocket
+1 Thermo Beam
+2 Unchecked Power

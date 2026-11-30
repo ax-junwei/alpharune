@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 284th place
+# player: Paz Ligu
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-284/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Challenge
+2 First Mate
+1 Grim Resolve
+2 Guttural Roar
+3 Irresistible Faefolk
+2 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Legion Marauder
+2 Lucian, Merciless
+2 Noxian Emissary
+2 Onslaught
+1 Pit Rookie
+1 Portable Portal
+1 Primal Strength
+1 Public Execution
+3 Punch First
+3 Rampage
+2 Ruin Runner
+2 Tactical Retreat
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Amateur Recital
+1 Risen Altar
+1 Sandswept Tomb
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Kayle, Justified
+1 Public Execution
+1 Repulse
+1 Ruin Runner
+1 Sabotage
+3 Stalwart Goatherd

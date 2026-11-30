@@ -1,0 +1,58 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 29th place
+# player: Jacob Nelson
+# record: 0-0-0
+# region: NA
+# country: US
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-29/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Carrion Dredger
+2 Cull the Weak
+2 Falling Star
+1 Ferrous Forerunner
+1 Harnessed Dragon
+2 Hidden Blade
+3 Honest Broker
+3 Kai'Sa, Survivor
+2 Long Sword
+3 Noxus Hopeful
+2 Pyke, Dockside Butcher
+3 Realm of Death
+2 Spectral Matron
+3 Trifarian Captain
+3 Vanguard Captain
+2 Vi, Peacekeeper
+2 Xin Zhao, Vigilant
+
+Battlefields:
+1 Seat of Power
+1 Trifarian War Camp
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Cull the Weak
+1 Falling Star
+1 Ferrous Forerunner
+1 Imperial Decree
+2 Salvage
+1 Thermo Beam
+1 Vi, Peacekeeper

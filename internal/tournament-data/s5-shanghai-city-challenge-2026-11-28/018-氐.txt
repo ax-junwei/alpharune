@@ -1,0 +1,56 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 18th place
+# player: 氐
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 御剑而行
+# source: https://riftdecks.com/riftbound-metagame/deck-yu-jian-er-xing-366274
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: source spells this card Jarvaniv, Exemplar of Demacia; written as Jarvan IV, Exemplar of Demacia
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Overloaded Traveler
+3 Trifarian Captain
+2 First Mate
+3 Nidalee, Cat Form
+3 Repair Specialist
+3 Fiora, Victorious
+3 Skystrike Squadron
+1 Vi, Peacekeeper
+3 Concert Poster
+3 Pillaged Armory
+3 Demacian Standard
+3 Punch First
+1 Tactical Retreat
+2 Call to Glory
+3 Hold 'Em
+
+Battlefields:
+1 Black Market
+1 Power Nexus
+1 Rakelstake
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Repulse
+1 Cannon Barrage
+2 Decree of Unity
+2 Salvage
+1 Tactical Retreat
+1 Jarvan IV, Royal Heir

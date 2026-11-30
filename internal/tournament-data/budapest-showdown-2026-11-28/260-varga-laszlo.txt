@@ -1,0 +1,65 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 260th place
+# player: Varga Laszlo
+# record: 3-3-1
+# region: EU
+# country: HU
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-260/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Leader of the Kinkou Order
+
+MainDeck:
+2 Astral Heron
+2 Back Off
+1 Blitzcrank, Impassive
+1 Block
+3 Defy
+1 Disciple of Shen
+3 Discipline
+2 Divining Shells
+2 Fiora, Victorious
+2 Guardian Angel
+1 Helm of Suppression
+1 Hidden Blade
+2 Irelia, Fervent
+3 Kayle, Justified
+1 Ki Barrier
+1 Lonely Poro
+3 Mournful Witness
+1 Not So Fast
+1 Salvage
+2 Scuttle Crab
+3 Shadow Dash
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Kinkou Temple
+1 Risen Altar
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Akali, Silent
+1 Decree of Focus
+1 Decree of Unity
+1 Divine Judgment
+1 Helm of Suppression
+1 Hush
+1 Kennen, Keeper of Balance
+1 Salvage
+1 Tomb-Raider Barbara

@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 193rd place
+# player: Marc Christian Patacsil
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-193/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Bilgewater Tracker
+1 Blood Rush
+3 Carrion Dredger
+1 Cleave
+2 Concert Poster
+1 Deathgrip
+2 Falling Star
+1 Ferrous Forerunner
+1 Imperial Decree
+2 Kai'Sa, Survivor
+3 Long Sword
+2 Mordekaiser, Twice Slain
+2 Pyke, Dockside Butcher
+3 Realm of Death
+2 Rengar, Pouncing
+2 Rengar, Unseen
+2 Shen, Kinkou
+3 Trifarian Captain
+2 Vanguard Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Against the Odds
+1 Cull the Weak
+2 Decree of Rage
+1 Decree of Unity
+1 Dockside Lock-Up
+1 Imperial Decree
+1 Lost to the Sands
+2 Salvage

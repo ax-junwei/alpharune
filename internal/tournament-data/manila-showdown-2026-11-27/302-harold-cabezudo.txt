@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 302nd place
+# player: Harold Cabezudo
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-302/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Ambessa, Respected and Feared
+1 Catalyst of Aeons
+1 Deathgrip
+2 Dragonsoul Sage
+3 Elder Dragon
+1 First Mate
+1 Flurry of Blades
+3 Gentle Gemdragon
+2 Guttural Roar
+3 Harnessed Dragon
+3 Herald of Scales
+2 Kayle, Justified
+3 Legion Marauder
+2 Mobilize
+2 Public Execution
+2 Rift Herald
+1 Sacrifice
+1 Seraphic Wyvern
+2 Show of Strength
+3 Soaring Scout
+
+Battlefields:
+1 Dragon Roost
+1 Risen Altar
+1 The Papertree
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Divine Judgment
+1 Mordekaiser, Dominating
+2 Repulse
+1 Sabotage
+1 Unyielding Spirit

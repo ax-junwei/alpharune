@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 426th place
+# player: Kolos G
+# record: 2-3-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-426/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+2 Bellows Breath
+1 Black Rose Dignitary
+1 Deathgrip
+3 Glasc Mixologist
+2 Harnessed Dragon
+2 Hidden Blade
+1 Honest Broker
+3 Karthus, Eternal
+2 Mirror Image
+3 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+2 Seal of Unity
+3 Soaring Scout
+3 Thousand-Tailed Watcher
+2 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Dusk Rose Lab
+1 Trifarian War Camp
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 Honest Broker
+1 LeBlanc, Everywhere at Once
+3 Salvage
+1 Sprite Fountain

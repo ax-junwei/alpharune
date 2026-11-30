@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 514th place
+# player: Nádai Lóránt
+# record: 1-6-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-514/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Applied Researchers
+3 Covert Informant
+2 Crescent Guardian
+3 Dredge Up
+2 Fizz, Trickster
+1 Hwei, Brooding Painter
+2 Kai'Sa, Evolutionary
+2 Mel, Defiant Soul
+3 Mesmerize
+3 Ravenbloom Student
+2 Rebuttal
+2 Singularity
+2 Star-Crossed
+2 Stupefy
+2 Temporal Breach
+2 Tornado Warrior
+3 Up from the Deep
+
+Battlefields:
+1 Forbidding Waste
+1 Ravenbloom Conservatory
+1 Risen Altar
+
+Runes:
+5 Chaos Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Discord
+2 Lunar Boon
+1 Mel, Newly Awakened
+1 Ravenbloom Prefect
+2 Shock Blast
+1 Sprite Burst
+2 Twilight Step

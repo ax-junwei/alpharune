@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 232nd place
+# player: Neo Christian Tingson
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-232/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Bellows Breath
+1 Charm
+3 Defy
+3 Discipline
+1 Eclipse
+2 Find Your Center
+2 Life from Stone
+1 Not So Fast
+2 Piltovan Guidebot
+3 Ravenbloom Student
+2 Scuttle Crab
+2 Sprite Queen
+3 Steel Paws
+2 Stupefy
+1 Tasty Faefolk
+3 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+1 Whiteflame Protector
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+2 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Vilemaw

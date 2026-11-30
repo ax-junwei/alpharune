@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 275th place
+# player: Gerard Vincent Lardizabal
+# record: 3-3-0
+# region: APAC
+# country: PH
+# deck name: Rek'Sai, Void Burrower
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-275/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+2 Bilgewater Tracker
+2 Blood Rush
+3 Carrion Dredger
+2 Cleave
+2 Concert Poster
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+2 Imperial Decree
+2 Inferna
+2 Long Sword
+1 Lost to the Sands
+2 Noxian Emissary
+3 Noxus Hopeful
+2 Rengar, Pouncing
+2 Safety Inspector
+3 Undertitan
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 The Candlelit Sanctum
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Rage
+2 Decree of Unity
+1 Mordekaiser, Dominating
+2 Noxus Saboteur
+2 Salvage
+1 Thermo Beam

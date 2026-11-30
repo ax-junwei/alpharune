@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 363rd place
+# player: Barnabás Janics
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Fiora, Grand Duelist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-363/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+2 B.F. Sword
+2 Call to Glory
+1 Deathgrip
+2 Divining Shells
+2 Fiora, Victorious
+2 First Mate
+1 Graves, Blasting Through
+2 Hidden Blade
+3 Kinkou Initiate
+3 Pit Rookie
+3 Punch First
+2 Rampage
+2 Riposte
+2 Sacrifice
+1 Seal of Strength
+3 Sett, Brawler
+3 Spectral Matron
+3 Unsung Hero
+
+Battlefields:
+1 Monastery of Hirana
+1 Sunken Temple
+1 Trifarian War Camp
+
+Runes:
+5 Body Rune
+7 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+1 Challenge
+1 Graves, Blasting Through
+1 Portable Portal
+1 Rampage
+1 Sabotage
+3 Salvage

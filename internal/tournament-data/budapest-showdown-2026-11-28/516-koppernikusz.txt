@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 516th place
+# player: Koppernikusz
+# record: 0-3-1
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-516/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+1 Acceptable Losses
+3 Applied Researchers
+1 Bellows Breath
+1 Bone Skewer
+3 Dredge Up
+1 Gust
+2 Ocean Drake
+2 Ravenbloom Student
+3 Rebuttal
+1 Ride the Wind
+3 Shock Blast
+1 Singularity
+1 Siren's Song
+1 Smoke Screen
+2 Star-Crossed
+3 Stupefy
+1 Switcheroo
+1 The Empyrean
+2 Thousand-Tailed Watcher
+2 Time Warp
+3 Traveling Merchant
+1 Windsinger
+
+Battlefields:
+1 Abandoned Hall
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Abandon
+1 Acceptable Losses
+2 Decree of Insight
+1 Mel, Newly Awakened
+3 Temporal Breach
+1 Unchecked Power
+1 Vex, Apathetic

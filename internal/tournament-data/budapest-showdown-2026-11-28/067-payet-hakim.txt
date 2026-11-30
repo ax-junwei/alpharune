@@ -1,0 +1,53 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 67th place
+# player: Payet Hakim
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-67/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Astral Heron
+2 Battle Preparations
+3 Bedeviling Stranger
+2 Boots of Swiftness
+3 Defy
+1 Guardian Angel
+3 Gust
+3 Gutter Guardian
+2 Rebuke
+3 Scuttle Crab
+2 Star-Crossed
+3 Steel Paws
+3 Switcheroo
+3 The Good Stuff
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+3 Decree of Focus
+1 Guardian Angel
+2 Hush
+1 Kha'Zix, Mutating Horror

@@ -1,0 +1,58 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 25th place
+# player: 冬恋
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 皎月
+# source: https://riftdecks.com/riftbound-metagame/deck-jiao-yue-366281
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+2 Patched Porobot
+3 Ravenbloom Student
+3 Tideturner
+2 Fizz, Trickster
+1 Vex, Apathetic
+3 Hwei, Brooding Painter
+2 The Empyrean
+2 Acceptable Losses
+3 Gust
+2 Retreat
+3 Stupefy
+1 Flash
+2 Hard Bargain
+3 Ride the Wind
+2 Eclipse
+3 Moonfall
+2 Star-Crossed
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+1 Decree of Insight
+1 Abandon
+2 Sprite Fountain
+1 Temporal Breach
+2 Wages of Pain
+1 Kha'Zix, Mutating Horror
+1 Vex, Apathetic
+1 Baron Nashor

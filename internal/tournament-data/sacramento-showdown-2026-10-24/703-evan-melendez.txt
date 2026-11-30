@@ -3,6 +3,7 @@
 # placement: 703rd place
 # player: Evan Melendez
 # record: 0-2-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-703/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

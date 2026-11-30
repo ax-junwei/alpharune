@@ -3,6 +3,7 @@
 # placement: 322nd place
 # player: Ian St Lawrence
 # record: 2-1-4
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-322/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

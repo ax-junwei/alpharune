@@ -1,0 +1,57 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 22nd place
+# player: Gabriel Benjamin
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-22/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Ambessa, The Wolf
+2 Aurok General
+2 Baccai Witherclaw
+1 Cataclysm
+2 Guttural Roar
+2 Hidden Blade
+3 Irresistible Faefolk
+3 Kayle, Justified
+3 Legion Marauder
+1 Public Execution
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Ruin Runner
+2 Sacrifice
+2 Sneaky Zeebles
+3 Solari Sunhawk
+
+Battlefields:
+1 Forbidding Waste
+1 Risen Altar
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Graves, Blasting Through
+2 Public Execution
+2 Sabotage
+2 Salvage
+1 Tactical Retreat

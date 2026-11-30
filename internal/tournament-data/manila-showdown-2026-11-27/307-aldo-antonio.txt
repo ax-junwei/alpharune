@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 307th place
+# player: Aldo Antonio
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-307/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+2 Alpha Strike
+2 Back Off
+2 Concentrate
+3 Defy
+3 Discipline
+2 Elnuk Herd
+2 Emperor's Divide
+3 Gemhand Hunter
+1 Graves, Blasting Through
+3 Grim Resolve
+2 Master Yi, Unstoppable
+1 Not So Fast
+2 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+1 Sabotage
+2 Scuttle Crab
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Hunters' Circle
+1 Reckoner's Arena
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Portable Portal
+1 Sabotage
+2 Tomb-Raider Barbara
+2 Unyielding Spirit

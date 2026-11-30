@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 5th place
+# player: 從龍.云开月明
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 你看见我的小熊了嘛
+# source: https://riftdecks.com/riftbound-metagame/deck-ni-kan-jian-wo-de-xiao-xiong-le-ma-366261
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Annie, Dark Child
+
+Champion:
+1 Annie, Stubborn
+
+MainDeck:
+2 Bedeviling Stranger
+2 Evelynn, Entrancing
+3 Inferna
+3 Bilgewater Tracker
+3 Reckless Innovator
+3 Rengar, Pouncing
+3 Kai'Sa, Survivor
+2 Kha'Zix, Mutating Horror
+3 Vex, Apathetic
+3 Ferrous Forerunner
+2 Banner of Conquest
+2 Long Sword
+1 Boots of Swiftness
+3 Gust
+1 Against the Odds
+2 Flash
+1 Rebuke
+
+Battlefields:
+1 Hunters' Circle
+1 Packed Amphitheater
+1 Seat of Power
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Decree of Rage
+1 Abandon
+1 Hard Bargain
+2 Switcheroo
+2 Star-Crossed
+1 The Good Stuff
+1 Thermo Beam

@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 224th place
+# player: Jure Mržek
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-224/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+1 Back Off
+3 Bellows Breath
+3 Defy
+3 Discipline
+1 Eclipse
+2 En Garde
+3 Find Your Center
+3 Lonely Poro
+1 Not So Fast
+3 Ravenbloom Student
+2 Scuttle Crab
+1 Smoke Screen
+3 Stupefy
+2 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Tomb-Raider Barbara
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Ravenbloom Conservatory
+1 Vilemaw's Lair
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Not So Fast
+2 Tomb-Raider Barbara
+2 Unchecked Power

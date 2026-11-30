@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 108th place
+# player: Mark Nicolas Vale
+# record: 5-5-1
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-108/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+1 Abandon
+3 Amateur Demolitionist
+1 An Offer You Can't Refuse
+1 Baron Nashor
+3 Bewitching Spirit
+3 Bilgewater Tracker
+1 Death from Below
+2 Detonate
+2 Ezreal, Prodigy
+2 Falling Star
+2 Fizz, Trickster
+2 Gust
+2 Lingering Animus
+1 Lost to the Sands
+2 Pack of Wonders
+1 Piercing Light
+3 Shimmering Swimmer
+2 Star-Crossed
+2 The List
+3 Treasure Trove
+
+Battlefields:
+1 Forbidding Waste
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Decree of Rage
+2 Downwell
+1 Star-Crossed
+1 Switcheroo
+2 Vex, Apathetic

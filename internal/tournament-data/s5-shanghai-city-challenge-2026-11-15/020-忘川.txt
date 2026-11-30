@@ -3,6 +3,7 @@
 # placement: 20th place
 # player: 忘川
 # record: not stated
+# region: APAC
 # deck name: 最后一舞吗
 # source: https://riftdecks.com/riftbound-metagame/deck-zui-hou-yi-wu-ma-354169
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

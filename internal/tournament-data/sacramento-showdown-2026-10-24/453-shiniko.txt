@@ -3,6 +3,7 @@
 # placement: 453rd place
 # player: Shiniko
 # record: 3-4-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-453/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

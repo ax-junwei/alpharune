@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 300th place
+# player: Ivalece
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Viktor, Herald of the Arcane
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-300/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Leader
+
+MainDeck:
+3 Bellows Breath
+1 Blood Money
+3 Carrion Dredger
+2 Concert Poster
+3 Cull the Weak
+1 Dragon Form
+3 Hidden Blade
+3 Imperial Decree
+1 Ki Barrier
+1 Salvage
+2 Shadow's Call
+3 Sprite Fountain
+3 Stupefy
+2 Thousand-Tailed Watcher
+2 Vi, Peacekeeper
+3 Wages of Pain
+3 Xin Zhao, Vigilant
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Treasure Hoard
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Deadly Flourish
+2 Decree of Insight
+2 Decree of Unity
+2 Forge of the Future
+2 Salvage

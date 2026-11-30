@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 332nd place
+# player: David Jurak
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-332/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Abandon
+1 Baron Nashor
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Edge of Night
+2 Gust
+3 Gutter Guardian
+1 Here to Help
+2 Hold 'Em
+2 K'Sante, Courageous
+1 Portable Portal
+3 Punch First
+2 Pyke, Returned
+1 Rampage
+2 Reckless Innovator
+3 Rengar, Trophy Hunter
+1 Sabotage
+2 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Rakelstake
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Strength
+1 Evelynn, In Control
+2 Ruin Runner
+1 Sabotage
+2 Stalwart Goatherd
+1 Unyielding Spirit

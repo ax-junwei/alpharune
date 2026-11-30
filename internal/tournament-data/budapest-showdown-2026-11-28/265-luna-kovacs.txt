@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 265th place
+# player: Luna Kovács
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-265/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Leader of the Kinkou Order
+
+MainDeck:
+2 Akali, Silent
+3 Astral Heron
+2 Back Off
+1 Blitzcrank, Impassive
+3 Defy
+1 Disciple of Shen
+3 Discipline
+2 Divining Shells
+1 Emperor's Divide
+2 Guardian Angel
+2 Hidden Blade
+2 Irelia, Fervent
+3 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Mournful Witness
+3 Shadow Dash
+3 Trifarian Captain
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Risen Altar
+1 The Papertree
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Akali, Silent
+2 Decree of Focus
+3 Disarming Rake
+1 Hush
+1 Mordekaiser, Dominating
+1 Not So Fast
+1 Shen, Kinkou

@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 359th place
+# player: PAK Jumborat
+# record: 2-3-1
+# region: APAC
+# country: PH
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-359/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Carrion Dredger
+3 Cull the Weak
+1 Deathgrip
+1 Dockside Lock-Up
+2 Elder Dragon
+2 Flurry of Blades
+1 Hidden Blade
+3 Hunting Dog
+2 Kayle, Justified
+2 Mobilize
+1 Mordekaiser, Dominating
+1 Onslaught
+2 Platewyrm Egg
+2 Punch First
+2 Rengar, Trophy Hunter
+3 Rift Herald
+1 Ruin Runner
+2 Sacrifice
+2 Shadow's Call
+3 Soaring Scout
+
+Battlefields:
+1 Risen Altar
+1 Sigil of the Storm
+1 The Papertree
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Ambessa, The Wolf
+1 Graves, Blasting Through
+1 Hidden Blade
+1 Kayle, Justified
+1 Punch First
+2 Repulse
+1 Ruin Runner
+1 Unyielding Spirit

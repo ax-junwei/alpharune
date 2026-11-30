@@ -1,0 +1,63 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 20th place
+# player: Jonas Kim
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: Irelia, Blade Dancer
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-20/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+2 Bedeviling Stranger
+3 Boots of Swiftness
+1 Charm
+3 Defiant Dance
+3 Defy
+3 Discipline
+1 Edge of Night
+2 En Garde
+1 Evelynn, Entrancing
+3 Guardian Angel
+2 Gust
+3 Lonely Poro
+1 Not So Fast
+3 Orianna, Exquisite
+1 Rebuke
+1 Ride the Wind
+2 The Good Stuff
+1 Tideturner
+1 Twilight Shroud
+2 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Abandon
+2 Adaptatron
+1 An Offer You Can't Refuse
+1 Angler Beast
+1 Charm
+1 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Switcheroo

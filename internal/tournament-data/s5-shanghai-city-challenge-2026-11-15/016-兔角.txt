@@ -3,6 +3,7 @@
 # placement: 16th place
 # player: 兔角
 # record: not stated
+# region: APAC
 # deck name: 兔角大王
 # source: https://riftdecks.com/riftbound-metagame/deck-tu-jiao-da-wang-354165
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

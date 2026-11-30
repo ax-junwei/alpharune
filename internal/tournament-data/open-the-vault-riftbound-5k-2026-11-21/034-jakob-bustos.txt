@@ -1,0 +1,57 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 34th place
+# player: Jakob Bustos
+# record: 1-3-0
+# region: NA
+# country: US
+# deck name: Kha'Zix, Voidreaver
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-34/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+1 Evelynn, Entrancing
+2 Fizz, Trickster
+3 Irresistible Faefolk
+1 Onslaught
+3 Punch First
+3 Rampage
+3 Reckless Innovator
+3 Rengar, Trophy Hunter
+2 Ride the Wind
+2 Sabotage
+2 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+2 Tideturner
+2 Traveling Merchant
+2 Vex, Apathetic
+3 Void Assault
+2 Zed, Without a Sound
+
+Battlefields:
+1 Forbidding Waste
+1 Packed Amphitheater
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Strength
+2 Graves, Blasting Through
+1 Hard Bargain
+2 Ruin Runner
+1 Unyielding Spirit

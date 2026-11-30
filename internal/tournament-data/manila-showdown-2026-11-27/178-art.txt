@@ -1,0 +1,53 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 178th place
+# player: Art
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-178/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Concert Poster
+2 Ferrous Forerunner
+2 Hidden Blade
+3 Imperial Decree
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Realm of Death
+3 Seal of Unity
+3 Trifarian Captain
+3 Vanguard Captain
+2 Vi, Peacekeeper
+3 Whirling Twirligig
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Rage
+2 Decree of Unity
+2 Harnessed Dragon
+1 Mordekaiser, Twice Slain
+2 Salvage
+1 Thermo Beam

@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 157th place
+# player: SKD Calvin
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-157/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Falling Star
+2 Ferrous Forerunner
+2 Hidden Blade
+3 Honest Broker
+2 Imperial Decree
+3 Kai'Sa, Survivor
+2 Long Sword
+3 Realm of Death
+2 Rek'Sai, Breacher
+1 Rengar, Pouncing
+1 Shen, Kinkou
+3 Spectral Matron
+3 Trifarian Captain
+3 Vanguard Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Against the Odds
+1 Bilgewater Tracker
+1 Ferrous Forerunner
+1 Hunting Dog
+1 Imperial Decree
+1 Mordekaiser, Dominating
+2 Noxus Saboteur
+2 Salvage

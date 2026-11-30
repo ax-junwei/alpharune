@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 82nd place
+# player: BVD Enbi
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-82/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Abandon
+1 Baron Nashor
+1 Bedeviling Stranger
+2 Boots of Swiftness
+2 Edge of Night
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+2 Gutter Guardian
+2 Hold 'Em
+1 Punch First
+2 Pyke, Returned
+2 Rampage
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Ruin Runner
+1 Star-Crossed
+2 Switcheroo
+3 Tail-Cloaked Matriarch
+3 Tornado Warrior
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+7 Body Rune
+5 Chaos Rune
+
+Sideboard:
+1 Bedeviling Stranger
+2 Decree of Strength
+1 Graves, Blasting Through
+1 Kha'Zix, Mutating Horror
+1 Rampage
+1 Ruin Runner
+2 Stalwart Goatherd
+1 Unyielding Spirit

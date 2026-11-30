@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 235th place
+# player: Kyouya
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-235/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Call to Glory
+1 Challenge
+2 First Mate
+1 Guttural Roar
+1 Hidden Blade
+3 Hold 'Em
+2 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Legion Marauder
+1 Mordekaiser, Dominating
+3 Nidalee, Cat Form
+3 Noxian Emissary
+2 Pit Rookie
+1 Public Execution
+3 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+1 Sabotage
+1 Salvage
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Packed Amphitheater
+1 Risen Altar
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Divine Judgment
+1 Mordekaiser, Dominating
+2 Repulse
+2 Ruin Runner
+1 Salvage
+1 Unyielding Spirit

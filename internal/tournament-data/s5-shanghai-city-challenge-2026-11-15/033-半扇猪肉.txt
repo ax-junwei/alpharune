@@ -3,6 +3,7 @@
 # placement: 33rd place
 # player: 半扇猪肉
 # record: not stated
+# region: APAC
 # deck name: 都没咋舞已是最后一舞
 # source: https://riftdecks.com/riftbound-metagame/deck-dou-mei-za-wu-yi-shi-zui-hou-yi-wu-354182
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 386th place
+# player: Peter
+# record: 2-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-386/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+2 Edge of Night
+1 Evelynn, Entrancing
+2 Existential Dread
+2 Graves, Blasting Through
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 K'Sante, Courageous
+2 Momentary Companion
+2 Portable Portal
+1 Punch First
+3 Pyke, Returned
+2 Rampage
+3 Rengar, Trophy Hunter
+1 Switcheroo
+2 The Good Stuff
+2 Tideturner
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Rakelstake
+
+Runes:
+7 Body Rune
+5 Chaos Rune
+
+Sideboard:
+3 An Offer You Can't Refuse
+3 Decree of Strength
+2 Hard Bargain
+2 Ruin Runner

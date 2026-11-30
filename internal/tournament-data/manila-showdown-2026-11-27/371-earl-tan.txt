@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 371st place
+# player: Earl Tan
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-371/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Unstoppable
+
+MainDeck:
+2 Alpha Strike
+1 Arachnoid Horror
+3 Back Off
+2 Concentrate
+3 Defy
+3 Discipline
+2 Elnuk Herd
+2 Emperor's Divide
+3 Gemhand Hunter
+3 Grim Resolve
+2 Herald of Spring
+2 Master Yi, Tempered
+1 Master Yi, Unstoppable
+1 Nilah, Joyful Ascetic
+2 Poppy, Paragon
+2 Punch First
+2 Scuttle Crab
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Targon's Peak
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+1 Decree of Strength
+2 Disarming Rake
+1 Hush
+1 Not So Fast
+1 Onslaught
+1 Rampage
+1 Twilight Shroud

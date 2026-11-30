@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 267th place
+# player: Earl Edison Ang
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-267/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+3 Back Off
+2 Bilgewater Tracker
+2 Blitzcrank, Impassive
+1 Darius, Trifarian
+3 Defy
+3 Discipline
+1 Falling Star
+2 Guardian Angel
+1 Irelia, Fervent
+2 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Lonely Poro
+2 Long Sword
+1 Mischievous Marai
+2 Mournful Witness
+3 Shuriken Flip
+1 Sterak's Gage
+2 Vilemaw
+2 Void Seeker
+
+Battlefields:
+1 The Candlelit Sanctum
+1 Void Gate
+1 Zaun Warrens
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+1 Charm
+1 Decree of Focus
+2 Ferrous Forerunner
+1 Hush
+2 Lost to the Sands
+1 Not So Fast

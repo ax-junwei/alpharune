@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 190th place
+# player: Gelousy
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-190/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+2 Boots of Swiftness
+3 Cull
+1 Kha'Zix, Mutating Horror
+2 Ornn, Forge God
+3 Patched Porobot
+3 Pit Crew
+2 Plaza Guardian
+2 Plundering Poro
+3 Rebuttal
+3 Reckless Innovator
+2 Ride the Wind
+1 Star-Crossed
+3 Stupefy
+1 The Good Stuff
+2 Thousand-Tailed Watcher
+3 Treasure Hunter
+1 Vex, Apathetic
+2 Wages of Pain
+
+Battlefields:
+1 Rockfall Path
+1 Treasure Hoard
+1 Veiled Temple
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Acceptable Losses
+2 Decree of Insight
+2 Gust
+1 Kha'Zix, Mutating Horror
+1 Rebuke
+1 Retreat
+1 Singularity
+1 Turn to Dust

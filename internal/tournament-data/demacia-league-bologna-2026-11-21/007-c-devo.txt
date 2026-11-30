@@ -3,6 +3,7 @@
 # placement: Top 8
 # player: C. Devo
 # record: not stated
+# region: EU
 # source: https://riftwatch.gg/decks/demacia-league-bologna-2026-11-21-7/
 # results: https://riftwatch.gg/tournaments/demacia-league-bologna-2026-11-21/
 # pulled: 1:34 AM ET on November 29, 2026

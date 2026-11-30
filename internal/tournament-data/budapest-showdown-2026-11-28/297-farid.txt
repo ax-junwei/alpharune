@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 297th place
+# player: Farid
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-297/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+2 Baron Nashor
+1 Battle Preparations
+2 Bedeviling Stranger
+3 Blade of the Exile
+3 Defy
+3 Discipline
+2 En Garde
+3 Gust
+2 Ki Burst
+3 Reckless Innovator
+3 Scuttle Crab
+3 Sneaky Deckhand
+2 Star-Crossed
+2 Switcheroo
+3 Traveling Merchant
+2 Up from the Deep
+
+Battlefields:
+1 Hunters' Circle
+1 Rakelstake
+1 Zaun Warrens
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+1 Akali, Silent
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Ravenbloom Prefect
+1 Vex, Apathetic

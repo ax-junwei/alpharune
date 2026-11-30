@@ -3,6 +3,7 @@
 # placement: 10th place
 # player: 留丿香
 # record: not stated
+# region: APAC
 # deck name: 虚空之女
 # source: https://riftdecks.com/riftbound-metagame/deck-xu-kong-zhi-nu-354159
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

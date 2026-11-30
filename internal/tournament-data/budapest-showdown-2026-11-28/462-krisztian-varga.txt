@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 462nd place
+# player: Krisztian Varga
+# record: 1-2-1
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-462/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+3 Bewitching Spirit
+2 Burn Away
+3 Cull the Weak
+2 Fizz, Trickster
+2 Lacerate
+3 Lightning Rush
+3 Pack of Wonders
+2 Remember the Fallen
+1 Salvage
+3 Seal of Unity
+2 Sneaky Deckhand
+2 Star-Crossed
+2 The Good Stuff
+3 The Ruination
+3 Treasure Trove
+3 Trifarian Captain
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Unity
+2 Forge of the Future
+2 Gust Monk
+1 Hard Bargain
+2 Salvage

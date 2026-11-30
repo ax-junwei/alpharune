@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 270th place
+# player: Manny Villon
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Vi, Piltover Enforcer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-270/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+2 Against the Odds
+2 Cleave
+1 Deathgrip
+3 Gem Jammer
+3 Hextech Gauntlets
+2 Hidden Blade
+3 Honest Broker
+3 Jhin, Murderous Artist
+2 Kai'Sa, Survivor
+2 Kayle, Justified
+2 Kennen, Keeper of Balance
+2 Ki Barrier
+2 Long Sword
+2 Lost to the Sands
+2 Rek'Sai, Breacher
+2 Rengar, Unseen
+1 Shen, Kinkou
+3 Trifarian Captain
+
+Battlefields:
+1 Sunken Temple
+1 Trapping Grounds
+1 Vilemaw's Lair
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+2 Bilgewater Tracker
+1 Decree of Rage
+2 Decree of Unity
+3 Noxus Saboteur
+1 Salvage

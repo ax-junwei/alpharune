@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 483rd place
+# player: Ceasar John Asehan III
+# record: 0-4-3
+# region: APAC
+# country: PH
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-483/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Leader of the Kinkou Order
+
+MainDeck:
+1 Astral Heron
+1 Back Off
+1 Blitzcrank, Impassive
+3 Charm
+2 Defy
+1 Disarming Rake
+1 Disciple of Shen
+3 Discipline
+1 Divine Judgment
+1 Divining Shells
+3 Fiora, Victorious
+1 Guardian Angel
+1 Hidden Blade
+1 Invigorating Bloom
+3 Mournful Witness
+3 Nami, Headstrong
+2 Not So Fast
+1 Shadow Dash
+3 Shepherd's Heirloom
+3 Trifarian Captain
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Kinkou Temple
+1 Packed Amphitheater
+1 Trifarian War Camp
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Akali, Silent
+1 Ashe, Focused
+1 Decree of Focus
+2 Decree of Unity
+1 Disarming Rake
+1 Hush
+1 Salvage
+1 Vilemaw

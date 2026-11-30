@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 443rd place
+# player: Bonn Andrei Revilleza
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-443/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+2 Cull the Weak
+3 Encore
+2 Fanfare
+1 For Demacia!
+2 Heimerdinger, Academy Instructor
+3 Hidden Blade
+2 Honest Broker
+2 Imperial Decree
+2 Jayce, Man of Progress
+2 Raucous Anthem
+1 Rousing Display
+1 Seraphine, Not Alone
+2 Sprite Burst
+2 Strigian Oracle
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+2 Wages of Pain
+
+Battlefields:
+1 Forbidding Waste
+1 Trifarian War Camp
+1 Vilemaw's Lair
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Insight
+1 Decree of Unity
+2 Pickpocket
+2 Singularity
+2 Turn to Dust

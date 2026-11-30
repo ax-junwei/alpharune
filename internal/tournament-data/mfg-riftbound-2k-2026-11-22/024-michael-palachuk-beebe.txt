@@ -1,0 +1,54 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 24th place
+# player: Michael Palachuk-Beebe
+# record: 1-4-0
+# region: NA
+# country: US
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-24/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+2 Carrion Dredger
+2 Concert Poster
+2 Ferrous Forerunner
+3 Hidden Blade
+2 Honest Broker
+3 Kai'Sa, Survivor
+2 Kayle, Justified
+3 Long Sword
+3 Mordekaiser, Dominating
+1 Mordekaiser, Twice Slain
+3 Noxus Hopeful
+3 Realm of Death
+2 Rengar, Pouncing
+3 Shen, Kinkou
+2 Spectral Matron
+3 Trifarian Captain
+
+Battlefields:
+1 Black Rose Sanctum
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Cull the Weak
+2 Decree of Rage
+2 Decree of Unity
+2 Salvage
+2 Vi, Peacekeeper

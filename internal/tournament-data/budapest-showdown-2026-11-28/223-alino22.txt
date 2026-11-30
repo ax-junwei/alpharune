@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 223rd place
+# player: Alino22
+# record: 3-3-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-223/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Concert Poster
+3 Darius, Trifarian
+1 Dockside Lock-Up
+3 Falling Star
+3 Flame Chompers
+3 Immortal Phoenix
+3 Kai'Sa, Survivor
+2 Ki Barrier
+3 Legion Rearguard
+2 Perfect Execution
+3 Realm of Death
+3 Ruthless Strike
+1 Shady Spectacles
+3 Trifarian Captain
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Against the Odds
+2 Decree of Unity
+2 Dockside Lock-Up
+1 Shady Spectacles
+1 The Ruination
+2 Thermo Beam

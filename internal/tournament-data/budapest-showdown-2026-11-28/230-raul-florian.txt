@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 230th place
+# player: Raul Florian
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Kha'Zix, Voidreaver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-230/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+1 An Offer You Can't Refuse
+2 Bedeviling Stranger
+2 Evelynn, Entrancing
+3 Fizz, Trickster
+1 Hard Bargain
+3 Irresistible Faefolk
+1 Onslaught
+3 Punch First
+2 Rampage
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Ride the Wind
+1 Sabotage
+2 Shadow Order Disciple
+2 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+2 Vex, Apathetic
+3 Void Assault
+2 Zed, Without a Sound
+
+Battlefields:
+1 Forbidding Waste
+1 Packed Amphitheater
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Avalanche
+2 Decree of Strength
+2 Ruin Runner
+1 Sabotage
+2 Unyielding Spirit

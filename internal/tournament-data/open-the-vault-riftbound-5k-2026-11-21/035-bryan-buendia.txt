@@ -1,0 +1,59 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 35th place
+# player: Bryan Buendia
+# record: 1-3-0
+# region: NA
+# country: US
+# deck name: Kai'Sa, Daughter of the Void
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-35/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Pouty Poro loads #13 (also #776)
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+1 Bellows Breath
+3 Bilgewater Tracker
+1 Brittle Steel
+3 Falling Star
+3 Hextech Ray
+1 Icathian Rain
+3 Lecturing Yordle
+3 Noxus Hopeful
+2 Plundering Poro
+2 Pouty Poro
+2 Smoke Screen
+3 Stupefy
+2 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+2 Watchful Sentry
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+1 Ferrous Forerunner
+1 Icathian Rain
+1 Singularity
+1 Sky Splitter

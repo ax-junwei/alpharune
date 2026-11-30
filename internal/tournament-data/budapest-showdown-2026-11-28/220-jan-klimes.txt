@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 220th place
+# player: Jan Klimes
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-220/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Astral Heron
+1 Back Off
+1 Battle Preparations
+2 Blitzcrank, Impassive
+3 Cloth Armor
+3 Consult the Past
+3 Defy
+3 Discipline
+3 Eclipse
+3 Frigid Jewel
+3 Ravenbloom Student
+2 Resplendent Rostrum
+3 Stupefy
+3 The Ball
+2 Thousand-Tailed Watcher
+1 Vilemaw
+
+Battlefields:
+1 Hunters' Circle
+1 Ornn's Forge
+1 Veiled Temple
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+3 Decree of Insight
+2 Hush
+1 Singularity
+2 Tomb-Raider Barbara

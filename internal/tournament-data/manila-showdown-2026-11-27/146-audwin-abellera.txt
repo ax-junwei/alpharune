@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 146th place
+# player: audwin abellera
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-146/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+3 Black Rose Dignitary
+1 Chakram Dancer
+1 Deathgrip
+3 Glasc Mixologist
+2 Harnessed Dragon
+2 Hidden Blade
+1 Honest Broker
+3 Karthus, Eternal
+2 Mirror Image
+1 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+1 Salvage
+1 Shadow's Call
+1 Singularity
+3 Soaring Scout
+2 Thousand-Tailed Watcher
+3 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Amateur Recital
+1 Dusk Rose Lab
+1 Windswept Hillock
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+2 Bellows Breath
+2 Cull the Weak
+2 Decree of Unity
+1 Kennen, Keeper of Balance
+1 LeBlanc, Everywhere at Once
+1 Salvage
+1 Singularity

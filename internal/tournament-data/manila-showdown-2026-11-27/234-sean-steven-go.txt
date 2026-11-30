@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 234th place
+# player: Sean Steven Go
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-234/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Bilgewater Tracker
+1 Blighted Battleaxe
+1 Brittle Steel
+2 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+3 Falling Star
+3 Ferrous Forerunner
+1 Frigid Touch
+3 Noxus Hopeful
+1 Orb of Regret
+3 Plundering Poro
+2 Singularity
+3 Sprite Burst
+3 Stupefy
+2 Thousand-Tailed Watcher
+1 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+1 Decree of Rage
+2 Falling Comet
+3 The Empyrean

@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 76th place
+# player: Flavio Serafini
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-76/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Everywhere at Once
+
+MainDeck:
+2 Altar of Memories
+2 Bellows Breath
+2 Chakram Dancer
+2 Clocktower Guardian
+1 Deathgrip
+3 Honest Broker
+1 Mirror Image
+1 Progress Day
+2 Ruined Rex
+1 Sacrifice
+3 Seal of Insight
+3 Soaring Scout
+2 Stupefy
+1 Temporal Breach
+3 The Empyrean
+2 Thousand-Tailed Watcher
+3 Time Warp
+2 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Dusk Rose Lab
+1 Forbidding Waste
+1 Windswept Hillock
+
+Runes:
+9 Mind Rune
+3 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+1 Bellows Breath
+1 Decree of Insight
+1 Decree of Unity
+1 Imperial Decree
+2 Mel, Newly Awakened
+1 Mordekaiser, Dominating
+1 Singularity
+1 Unchecked Power

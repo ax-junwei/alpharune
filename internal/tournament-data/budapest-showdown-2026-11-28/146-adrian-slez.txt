@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 146th place
+# player: Adrian Slez
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Vi, Piltover Enforcer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-146/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+1 Deathgrip
+2 Falling Star
+2 Ferrous Forerunner
+1 Fiora, Victorious
+3 Gem Jammer
+3 Hextech Gauntlets
+3 Hidden Blade
+3 Inferna
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+2 Kennen, Keeper of Balance
+2 Long Sword
+1 Pyke, Dockside Butcher
+3 Rek'Sai, Breacher
+1 Rengar, Pouncing
+1 Salvage
+3 Trifarian Captain
+2 Vault Breaker
+
+Battlefields:
+1 Packed Amphitheater
+1 Risen Altar
+1 Vilemaw's Lair
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Unity
+1 Falling Star
+1 Ferrous Forerunner
+3 Kayle, Justified
+1 Ki Barrier
+1 Long Sword
+1 Salvage

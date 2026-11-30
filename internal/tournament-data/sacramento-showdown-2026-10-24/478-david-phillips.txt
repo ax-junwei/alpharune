@@ -3,6 +3,7 @@
 # placement: 478th place
 # player: David Phillips
 # record: 2-1-1
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-478/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

@@ -3,6 +3,7 @@
 # placement: 28th place
 # player: 优极客-狼叔
 # record: not stated
+# region: APAC
 # deck name: 莎姐
 # source: https://riftdecks.com/riftbound-metagame/deck-sha-jie-354177
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

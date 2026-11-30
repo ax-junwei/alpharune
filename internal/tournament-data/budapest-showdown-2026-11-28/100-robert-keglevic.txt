@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 100th place
+# player: Robert Keglevic
+# record: 6-5-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-100/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+2 Deadly Flourish
+3 Encore
+2 Faithful Manufactor
+1 Forge of the Future
+2 Imperial Decree
+3 Jayce, Man of Progress
+3 Plundering Poro
+2 Raucous Anthem
+2 Rousing Display
+2 Shadow's Call
+1 Sprite Burst
+3 Stupefy
+1 The Empyrean
+1 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+3 Vanguard Armory
+
+Battlefields:
+1 Forbidding Waste
+1 The Grand Plaza
+1 Trifarian War Camp
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+1 Cull the Weak
+2 Decree of Insight
+2 Dune Devourer
+2 Kennen, Keeper of Balance
+1 Salvage
+1 Unchecked Power
+1 Zaun Punk

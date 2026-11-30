@@ -3,6 +3,7 @@
 # placement: 144th place
 # player: Ed Elton Devera Acepcion
 # record: 5-3-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-144/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

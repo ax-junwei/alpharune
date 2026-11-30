@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 144th place
+# player: Genico Boy
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-144/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Bellows Breath
+3 Defy
+3 Discipline
+3 Find Your Center
+3 Lonely Poro
+1 Not So Fast
+3 Ravenbloom Student
+2 Scuttle Crab
+2 Sprite Queen
+3 Stupefy
+2 Tasty Faefolk
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+4 Calm Rune
+8 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Not So Fast
+1 Riptide Rex
+1 Singularity
+1 Tomb-Raider Barbara
+1 Twilight Shroud

@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 435th place
+# player: Ivan Čurić
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-435/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+3 Call to Glory
+2 First Mate
+1 Hidden Blade
+3 Kayle, Justified
+1 Kennen, Keeper of Balance
+3 Kinkou Initiate
+3 Legion Marauder
+2 Mordekaiser, Dominating
+3 Pillaged Armory
+3 Pit Rookie
+1 Portable Portal
+3 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+1 Repulse
+1 Sabotage
+3 Trifarian Captain
+
+Battlefields:
+1 Amateur Recital
+1 Mystic Vortex
+1 Risen Altar
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Public Execution
+2 Ruin Runner
+2 Stalwart Goatherd
+1 Stare Down

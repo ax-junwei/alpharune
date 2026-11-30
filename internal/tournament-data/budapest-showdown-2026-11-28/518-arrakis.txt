@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 518th place
+# player: Arrakis
+# record: 0-6-1
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-518/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Applied Researchers
+2 Apprentice Mage
+2 Crescent Strike
+2 Dredge Up
+3 Fizz, Trickster
+3 Gust
+2 Mel, Defiant Soul
+1 Mel, Newly Awakened
+2 Mesmerize
+2 Ravenbloom Student
+3 Rebuttal
+2 Reckless Innovator
+2 Shock Blast
+3 Smoke Screen
+3 Stupefy
+2 Temporal Breach
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Ravenbloom Conservatory
+1 Threshold of the Gray
+1 Void Gate
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Bewitching Spirit
+2 Siren's Song
+2 Star-Crossed
+2 Tail-Cloaked Matriarch

@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 43rd place
+# player: AKB EIDAGON/EIDETIKER
+# record: 7-3-1
+# region: APAC
+# country: PH
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-43/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+3 Bedeviling Stranger
+3 Boots of Swiftness
+3 Edge of Night
+3 Ember Monk
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+3 K'Sante, Courageous
+1 Punch First
+3 Pyke, Returned
+2 Rampage
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Switcheroo
+2 The Good Stuff
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Fortified Position
+1 Packed Amphitheater
+
+Runes:
+4 Body Rune
+8 Chaos Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Graves, Blasting Through
+1 Onslaught
+1 Punch First
+2 Ruin Runner
+2 Stalwart Goatherd
+1 Star-Crossed

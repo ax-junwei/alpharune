@@ -3,6 +3,7 @@
 # placement: 60th place
 # player: Tristan Baltazar
 # record: 7-2-2
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-60/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

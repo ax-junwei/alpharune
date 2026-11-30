@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 66th place
+# player: Michael Dave Que
+# record: 7-4-0
+# region: APAC
+# country: PH
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-66/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Applied Researchers
+3 Dredge Up
+1 Explosimian
+1 Fizz, Trickster
+2 Gust
+3 Hwei, Brooding Painter
+2 Patched Porobot
+3 Rebuttal
+3 Ride the Wind
+2 Shock Blast
+1 Smoke Screen
+1 Star-Crossed
+3 Stupefy
+1 Switcheroo
+1 The Empyrean
+3 Tideturner
+2 Time Warp
+3 Traveling Merchant
+1 Vex, Apathetic
+
+Battlefields:
+1 Rockfall Path
+1 Targon's Peak
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Bellows Breath
+2 Decree of Insight
+1 Mel, Newly Awakened
+1 Singularity
+1 Star-Crossed
+1 The Empyrean
+1 Unchecked Power

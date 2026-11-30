@@ -1,0 +1,55 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 485th place
+# player: Sean Andrei de Luna
+# record: 1-6-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-485/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Concert Poster
+2 Cull the Weak
+1 Dockside Lock-Up
+3 Encore
+2 Faithful Manufactor
+2 Hidden Blade
+3 Imperial Decree
+3 Jayce, Man of Progress
+3 Plundering Poro
+2 Raucous Anthem
+2 Shadow's Call
+2 Sprite Burst
+3 Sprite Fountain
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Trifarian War Camp
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Escaped Grayback
+1 Faithful Manufactor
+2 Salvage
+1 Shadow's Call
+3 Trifarian Captain
+1 Unchecked Power

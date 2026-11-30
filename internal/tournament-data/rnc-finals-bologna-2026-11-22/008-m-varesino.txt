@@ -1,0 +1,56 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 8th place
+# player: M. Varesino
+# record: not stated
+# region: EU
+# country: IT
+# deck name: Ornn, Fire Below the Mountain
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-6/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ornn, Fire Below the Mountain
+
+Champion:
+1 Ornn, Blacksmith
+
+MainDeck:
+3 Clockwork Keeper
+3 Patched Porobot
+3 Scuttle Crab
+1 Aspiring Engineer
+3 Pit Crew
+3 Seal of Focus
+1 Cloth Armor
+3 Poro Snax
+3 Brutalizer
+2 Guardian Angel
+3 Sprite Fountain
+2 Invigorating Bloom
+3 Sterak's Gage
+2 Charm
+2 Defy
+1 Twilight Shroud
+1 Not So Fast
+
+Battlefields:
+1 Ornn's Forge
+1 Seat of Power
+1 Veiled Temple
+
+Runes:
+9 Calm Rune
+3 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Twilight Shroud
+1 Disarming Rake
+2 Pickpocket

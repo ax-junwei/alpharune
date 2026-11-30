@@ -1,0 +1,58 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 21st place
+# player: HBG.windmаn
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 莎
+# source: https://riftdecks.com/riftbound-metagame/deck-sha-366277
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+3 Plundering Poro
+3 Bilgewater Tracker
+3 Lecturing Yordle
+3 Noxus Hopeful
+2 Ferrous Forerunner
+3 Thousand-Tailed Watcher
+2 The Empyrean
+1 Bellows Breath
+3 Hextech Ray
+3 Stupefy
+3 Falling Star
+2 Smoke Screen
+1 Temporal Breach
+1 Perfect Execution
+2 Void Seeker
+1 Singularity
+1 Sky Splitter
+2 Time Warp
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Insight
+2 Brittle Steel
+2 Sprite Fountain
+1 Ferrous Forerunner
+1 Singularity
+1 The Empyrean

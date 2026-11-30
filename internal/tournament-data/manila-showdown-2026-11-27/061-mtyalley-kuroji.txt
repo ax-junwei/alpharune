@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 61st place
+# player: MTYAlley Kuroji
+# record: 7-4-0
+# region: APAC
+# country: PH
+# deck name: Kha'Zix, Voidreaver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-61/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+2 Baron Nashor
+2 Bedeviling Stranger
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+1 Here to Help
+3 Illaoi, Prophet of the Great Kraken
+3 Irresistible Faefolk
+3 Mister Root
+2 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+2 Star-Crossed
+1 Switcheroo
+3 Up from the Deep
+3 Void Assault
+2 Zed, Without a Sound
+
+Battlefields:
+1 Forbidding Waste
+1 Packed Amphitheater
+1 Sandswept Tomb
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:
+1 Onslaught
+1 Ride the Wind
+2 Ruin Runner
+2 Sabotage
+2 Unyielding Spirit
+2 Vex, Apathetic

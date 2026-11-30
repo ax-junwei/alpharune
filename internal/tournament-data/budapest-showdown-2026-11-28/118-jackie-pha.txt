@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 118th place
+# player: Jackie Pha
+# record: 4-2-1
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-118/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Falling Star
+2 Glasc Mixologist
+1 Hidden Blade
+3 Hunting Dog
+3 Imperial Decree
+3 Inferna
+3 Kai'Sa, Survivor
+3 Long Sword
+1 Pyke, Dockside Butcher
+2 Realm of Death
+2 Rek'Sai, Breacher
+1 Shadow's Call
+2 Shen, Kinkou
+3 Trifarian Captain
+1 Undying Legion
+
+Battlefields:
+1 Minefield
+1 Shadow Temple
+1 Zaun Warrens
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Ferrous Forerunner
+1 Mordekaiser, Dominating
+1 Realm of Death
+2 Salvage
+1 Shen, Kinkou
+1 Undying Legion

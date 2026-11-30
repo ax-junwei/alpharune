@@ -1,0 +1,65 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 517th place
+# player: Tamko
+# record: 0-6-1
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-517/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+2 Back Off
+3 Bedeviling Stranger
+1 Blitzcrank, Impassive
+2 Boots of Swiftness
+1 Charm
+2 Consult the Heavens
+3 Defy
+3 Discipline
+2 Evelynn, Entrancing
+2 Evelynn, In Control
+1 Janna, Savior
+1 Kha'Zix, Mutating Horror
+1 Not So Fast
+1 Rebuke
+3 Sneaky Deckhand
+2 Sona, Harmonious
+1 Star-Crossed
+2 Sunlit Guardian
+2 Switcheroo
+1 The Good Stuff
+2 Tideturner
+1 Vilemaw
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 The Papertree
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+1 Angler Beast
+1 Decree of Focus
+1 Disarming Rake
+1 Edge of Night
+1 Gust
+1 Hush
+1 Not So Fast
+1 Star-Crossed
+1 Tomb-Raider Barbara

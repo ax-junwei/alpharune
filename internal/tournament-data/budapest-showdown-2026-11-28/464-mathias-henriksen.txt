@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 464th place
+# player: Mathias Henriksen
+# record: 1-3-1
+# region: EU
+# country: HU
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-464/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Back Off
+3 Concentrate
+3 Defy
+3 Discipline
+2 Elnuk Herd
+1 Emperor's Divide
+3 Gemhand Hunter
+2 Grim Resolve
+2 Herald of Spring
+3 Master Yi, Unstoppable
+2 Punch First
+2 Rampage
+3 Scuttle Crab
+2 Skyward Strike
+2 Voracious Gromp
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Trifarian War Camp
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Alpha Strike
+2 Decree of Focus
+2 Disarming Rake
+2 Not So Fast
+2 Unyielding Spirit

@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 513th place
+# player: Tamás Kecskeméti
+# record: 1-6-0
+# region: EU
+# country: HU
+# deck name: Zed, Master of Shadows
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-513/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+1 An Offer You Can't Refuse
+3 Baron Nashor
+3 Blood Rush
+2 Boots of Swiftness
+2 Cleave
+2 Ezreal, Prodigy
+2 Flash
+2 Gust Monk
+1 Hard Bargain
+3 Kai'Sa, Survivor
+1 Long Sword
+2 Noxus Hopeful
+2 Ride the Wind
+2 Siren's Song
+1 Switcheroo
+2 The Harrowing
+1 Tideturner
+3 Traveling Merchant
+2 Treasure Hunter
+2 Vex, Apathetic
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Zaun Warrens
+
+Runes:
+9 Chaos Rune
+3 Fury Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Falling Star
+1 Ferrous Forerunner
+1 Kha'Zix, Mutating Horror
+1 Star-Crossed
+1 Switcheroo
+1 Thermo Beam
+2 Up from the Deep

@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 196th place
+# player: HektorTcg
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-196/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+1 An Offer You Can't Refuse
+3 Applied Researchers
+1 Fizz, Trickster
+1 Gust
+3 Hwei, Brooding Painter
+3 Ravenbloom Student
+3 Rebuttal
+2 Ride the Wind
+3 Shock Blast
+2 Smoke Screen
+1 Star-Crossed
+3 Stupefy
+1 Switcheroo
+2 The Good Stuff
+1 Thousand-Tailed Watcher
+3 Tideturner
+2 Time Warp
+2 Traveling Merchant
+2 Up from the Deep
+
+Battlefields:
+1 Abandoned Hall
+1 Frozen Fortress
+1 Targon's Peak
+
+Runes:
+5 Chaos Rune
+7 Mind Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Decree of Insight
+1 Kha'Zix, Mutating Horror
+2 Sprite Fountain
+1 Star-Crossed
+1 Unchecked Power
+2 Vex, Apathetic

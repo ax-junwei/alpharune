@@ -1,0 +1,57 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 38th place
+# player: Blake Burns
+# record: 1-2-0
+# region: NA
+# country: US
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-38/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+1 Back Off
+2 Charm
+3 Defy
+3 Discipline
+1 En Garde
+2 First Mate
+3 Lonely Poro
+3 Mask of Foresight
+1 Onslaught
+3 Pit Rookie
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+3 Ruin Runner
+2 Sabotage
+3 Scuttle Crab
+1 Whiteflame Protector
+
+Battlefields:
+1 Grove of the God-Willow
+1 Seat of Power
+1 Vilemaw's Lair
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Akali, Silent
+1 Blitzcrank, Impassive
+2 Decree of Focus
+2 Hush
+1 Sabotage
+2 Tomb-Raider Barbara

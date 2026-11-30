@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 505th place
+# player: Kellner Csongor
+# record: 1-6-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-505/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Enthralling Protector
+2 Fallen Feline
+2 First Mate
+3 Grim Resolve
+2 Hold 'Em
+2 Keeper's Verdict
+1 Lacerate
+2 Nidalee, Cat Form
+2 Portable Portal
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Ruin Runner
+1 Sabotage
+1 Salvage
+3 Seal of Strength
+3 Trifarian Captain
+1 Yordle Explorer
+
+Battlefields:
+1 Black Market
+1 Hunters' Circle
+1 Sunken Temple
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+2 Avalanche
+2 Decree of Unity
+2 Disposal Order
+1 Lacerate
+1 Salvage
+2 Unyielding Spirit

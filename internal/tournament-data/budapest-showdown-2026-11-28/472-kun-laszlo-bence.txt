@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 472nd place
+# player: Kun László Bence
+# record: 1-5-1
+# region: EU
+# country: HU
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-472/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Dauntless
+
+MainDeck:
+1 Armored Tusker
+2 Back Off
+3 Defy
+2 Discipline
+1 First Mate
+2 Graves, Blasting Through
+1 Guardian Angel
+2 K'Sante, Courageous
+3 Mutated Mouser
+1 Navori Scout
+2 Nazuman Ntofo
+1 Not So Fast
+2 Ntofo Strikes
+1 Portable Portal
+2 Punch First
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+1 Sabotage
+2 Scuttle Crab
+3 Serene Ascetic
+1 Stalwart Poro
+1 Trinity Force
+1 Wrath of the Freljord
+
+Battlefields:
+1 Fortified Position
+1 Grove of the God-Willow
+1 Ravenbloom Conservatory
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Avalanche
+1 Block
+2 Charm
+2 Decree of Focus
+1 Decree of Strength
+2 Disarming Rake
+1 Stalwart Poro

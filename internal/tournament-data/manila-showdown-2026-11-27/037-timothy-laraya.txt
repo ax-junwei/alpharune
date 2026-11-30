@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 37th place
+# player: Timothy Laraya
+# record: 7-1-3
+# region: APAC
+# country: PH
+# deck name: Diana, Scorn of the Moon
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-37/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+1 An Offer You Can't Refuse
+1 Eclipse
+1 Fizz, Trickster
+3 Gust
+2 Hard Bargain
+3 Hwei, Brooding Painter
+3 Moonfall
+3 Ravenbloom Student
+1 Rebuke
+3 Ride the Wind
+1 Smoke Screen
+2 Sprite Fountain
+2 Star-Crossed
+3 Stupefy
+1 Switcheroo
+1 The Good Stuff
+3 Tideturner
+2 Traveling Merchant
+3 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Insight
+1 Fizz, Trickster
+1 Star-Crossed
+1 Tail-Cloaked Matriarch
+1 Thousand-Tailed Watcher
+1 Unchecked Power

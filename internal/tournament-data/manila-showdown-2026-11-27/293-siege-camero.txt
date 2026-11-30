@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 293rd place
+# player: Siege Camero
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-293/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Everywhere at Once
+
+MainDeck:
+2 Bellows Breath
+2 Deathgrip
+3 Dredge Up
+1 Eclipse
+1 Hidden Blade
+3 Hwei, Brooding Painter
+1 Imperial Decree
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+3 Lillia, Fae Fawn
+2 Mirror Image
+2 Petal Pixie
+1 Salvage
+3 Smoke and Mirrors
+3 Soaring Scout
+1 Sprite Fountain
+3 Stupefy
+2 Thousand-Tailed Watcher
+1 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Amateur Recital
+1 Packed Amphitheater
+1 Windswept Hillock
+
+Runes:
+8 Mind Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 Dr. Mundo, Expert
+2 Frigid Jewel
+1 Imperial Decree
+1 Salvage
+1 Sprite Fountain

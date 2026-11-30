@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 474th place
+# player: Yesha
+# record: 1-6-0
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-474/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+1 Alpha Strike
+3 Back Off
+2 Concentrate
+3 Defy
+3 Discipline
+1 Elnuk Herd
+1 Emperor's Divide
+3 Gemhand Hunter
+1 Graves, Blasting Through
+2 Grim Resolve
+1 Herald of Spring
+1 Master Yi, Tempered
+2 Master Yi, Unstoppable
+2 Mosstomper
+1 Not So Fast
+1 Poppy, Paragon
+1 Portable Portal
+3 Punch First
+1 Rampage
+2 Scuttle Crab
+2 Voracious Gromp
+2 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Hunters' Circle
+1 Reckoner's Arena
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Arachnoid Horror
+2 Decree of Focus
+2 Decree of Strength
+2 Disarming Rake
+1 Hush
+1 Sabotage
+1 Unyielding Spirit

@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 416th place
+# player: Lukasz
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-416/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+2 Acceleration Gate
+2 Catalyst of Aeons
+1 Clairvoyance
+3 Cloud Drake
+3 Dredge Up
+3 Dune Drake
+1 Elder Dragon
+2 Energy Conduit
+1 Garbage Grabber
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Platewyrm Egg
+1 Premonition
+2 Retreat
+1 Sabotage
+2 Show of Strength
+3 Temporal Breach
+3 The Empyrean
+
+Battlefields:
+1 Forgotten Monument
+1 Sigil of the Storm
+1 The Papertree
+
+Runes:
+6 Body Rune
+6 Mind Rune
+
+Sideboard:
+1 Catalyst of Aeons
+1 Garbage Grabber
+1 Progress Day
+1 Renata Glasc, Mastermind
+2 Sabotage
+2 Time Warp
+2 Unyielding Spirit

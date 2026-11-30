@@ -1,0 +1,64 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 539th place
+# player: Mark Baranyai
+# record: 0-4-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-539/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Astral Heron
+2 Battle Preparations
+1 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+3 Falling Star
+1 Ferrous Forerunner
+2 Find Your Center
+2 Guardian Angel
+1 Janna, Savior
+1 Jhin, Murderous Artist
+2 Kai'Sa, Survivor
+3 Lonely Poro
+2 Long Sword
+1 Lost to the Sands
+1 Not So Fast
+1 Pendulum Blade
+3 Scuttle Crab
+3 Shuriken Flip
+1 Sterak's Gage
+1 Twilight Shroud
+
+Battlefields:
+1 Rockfall Path
+1 Targon's Peak
+1 Threshold of the Gray
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+1 Charm
+1 Decree of Focus
+2 Decree of Rage
+1 Hush
+1 Not So Fast
+1 Thermo Beam
+1 Tomb-Raider Barbara

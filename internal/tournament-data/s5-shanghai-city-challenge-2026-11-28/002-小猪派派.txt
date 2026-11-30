@@ -1,0 +1,59 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 2nd place
+# player: 小猪派派
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 秘术冲拳包C
+# source: https://riftdecks.com/riftbound-metagame/deck-mi-shu-chong-quan-baoc-366258
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+1 Meticulous Restorationist
+3 Pit Rookie
+3 Kayle, Justified
+2 Kinkou Initiate
+2 Poppy, Paragon
+3 Rengar, Trophy Hunter
+1 Vi, Peacekeeper
+3 Rift Herald
+2 Mordekaiser, Dominating
+3 Elder Dragon
+2 Portable Portal
+3 Shepherd's Heirloom
+3 Punch First
+3 Sacrifice
+1 Grim Resolve
+2 Riposte
+2 Rampage
+
+Battlefields:
+1 Amateur Recital
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Repulse
+1 Sabotage
+1 Riposte
+1 Salvage
+1 Rampage
+1 Akshan, Mischievous
+1 Fiora, Victorious
+1 Ashe, Focused

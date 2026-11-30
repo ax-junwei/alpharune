@@ -3,6 +3,7 @@
 # placement: 32nd place
 # player: Cristian Flores
 # record: 0-2-0
+# region: NA
 # source: https://riftwatch.gg/decks/ldxp-sacramento-riftbound-challenge-2026-10-25-32/
 # results: https://riftwatch.gg/tournaments/ldxp-sacramento-riftbound-challenge-2026-10-25/
 # pulled: 12:28 PM ET on November 19, 2026

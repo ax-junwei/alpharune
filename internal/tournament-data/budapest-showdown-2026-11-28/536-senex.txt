@@ -1,0 +1,64 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 536th place
+# player: Senex
+# record: 0-5-0
+# region: EU
+# country: HU
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-536/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+1 Blastcone Fae
+1 Brittle Steel
+3 Consult the Past
+1 Crescent Strike
+1 Dancing Grenade
+1 Deadly Flourish
+3 Downstage Dramatics
+2 Dr. Mundo, Expert
+1 Hwei, Brooding Painter
+2 Inferna
+3 Jhin, Murderous Artist
+3 Mischievous Marai
+2 Production Surge
+2 Progress Day
+1 Rocket Barrage
+2 Sprite Burst
+1 Sprite Queen
+3 Stupefy
+2 Thousand-Tailed Watcher
+1 Time Warp
+1 Upstage Comedy
+2 Watchful Sentry
+
+Battlefields:
+1 Dusk Rose Lab
+1 Seat of Power
+1 Treasure Hoard
+
+Runes:
+4 Fury Rune
+8 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Brittle Steel
+1 Dredge Up
+1 Lotus Trap
+1 Progress Day
+1 Smite
+1 Sprite Queen
+1 Supernova
+1 Upstage Comedy

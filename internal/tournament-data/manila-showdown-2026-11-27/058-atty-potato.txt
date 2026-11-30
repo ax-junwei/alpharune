@@ -1,0 +1,64 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 58th place
+# player: Atty. Potato
+# record: 7-4-0
+# region: APAC
+# country: PH
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-58/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+1 Abandon
+3 Astral Heron
+1 Back Off
+1 Baron Nashor
+3 Bedeviling Stranger
+1 Blitzcrank, Impassive
+2 Boots of Swiftness
+2 Defy
+1 Discipline
+1 Evelynn, Entrancing
+1 Gust
+1 Janna, Savior
+1 Kharox
+1 Pack of Wonders
+1 Pyke, Returned
+1 Rebuke
+2 Scuttle Crab
+3 Sneaky Deckhand
+1 Star-Crossed
+3 Steel Paws
+3 Switcheroo
+2 The Good Stuff
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Focus
+1 Gust
+1 Hush
+1 Not So Fast
+1 Star-Crossed
+2 Tomb-Raider Barbara
+1 Vilemaw

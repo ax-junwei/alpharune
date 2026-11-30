@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 526th place
+# player: Max Binder
+# record: 0-3-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-526/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+2 Demacian Diplomat
+3 First Mate
+3 Grim Resolve
+3 Irresistible Faefolk
+2 Keeper's Verdict
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+3 Kinkou Initiate
+2 Master Yi, Tempered
+1 Onslaught
+1 Portable Portal
+3 Punch First
+3 Rampage
+1 Rengar, Trophy Hunter
+1 Sabotage
+3 Shepherd's Heirloom
+1 Stalwart Goatherd
+3 Trifarian Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Amateur Recital
+1 Gardens of Becoming
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Graves, Blasting Through
+2 Repulse
+2 Ruin Runner
+1 Sabotage
+1 Stalwart Goatherd

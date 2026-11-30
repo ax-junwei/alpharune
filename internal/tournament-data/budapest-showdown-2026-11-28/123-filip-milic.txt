@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 123rd place
+# player: Filip Milić
+# record: 4-2-1
+# region: EU
+# country: HU
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-123/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+1 Akali, Silent
+3 Astral Heron
+1 Baron Nashor
+2 Battle Preparations
+2 Bedeviling Stranger
+3 Blade of the Exile
+2 Blitzcrank, Impassive
+3 Defy
+2 Discipline
+2 Edge of Night
+1 Gust
+1 Not So Fast
+1 Rebuke
+3 Reckless Innovator
+1 Scuttle Crab
+1 Star-Crossed
+1 Switcheroo
+1 Teemo, Scout
+2 The Good Stuff
+2 Tideturner
+2 Traveling Merchant
+2 Vex, Apathetic
+
+Battlefields:
+1 Back-Alley Bar
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Akali, Silent
+2 An Offer You Can't Refuse
+1 Baron Nashor
+2 Decree of Focus
+1 Disarming Rake
+1 Hush
+1 Star-Crossed
+1 Twilight Shroud

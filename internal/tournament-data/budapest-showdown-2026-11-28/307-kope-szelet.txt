@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 307th place
+# player: Kópé Szelet
+# record: 3-3-0
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-307/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Bellows Breath
+1 Charm
+3 Defy
+3 Discipline
+2 En Garde
+2 Find Your Center
+3 Lonely Poro
+2 Nami, Headstrong
+3 Ravenbloom Student
+3 Scuttle Crab
+2 Siphoning Strike
+3 Sprite Queen
+3 Stupefy
+2 Tasty Faefolk
+3 Temporal Breach
+1 Thousand-Tailed Watcher
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Power Nexus
+1 Ravenbloom Conservatory
+1 Rockfall Path
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Back Off
+1 Bellows Breath
+2 Decree of Focus
+2 Decree of Insight
+1 Siphoning Strike
+1 Tomb-Raider Barbara
+1 Vilemaw

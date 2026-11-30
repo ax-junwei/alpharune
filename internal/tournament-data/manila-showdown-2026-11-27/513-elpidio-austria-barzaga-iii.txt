@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 513th place
+# player: Elpidio Austria Barzaga III
+# record: 0-0-0
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-513/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Amateur Demolitionist
+1 Baron Nashor
+1 Bedeviling Stranger
+3 Bewitching Spirit
+3 Bilgewater Tracker
+2 Blighted Battleaxe
+2 Ezreal, Prodigy
+3 Falling Star
+2 Fizz, Trickster
+2 Gust
+1 Hard Bargain
+1 Lingering Animus
+2 Lost to the Sands
+3 Noxus Hopeful
+3 Pack of Wonders
+2 Star-Crossed
+2 Treasure Trove
+2 Vex, Apathetic
+1 Windsinger
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 Baron Nashor
+1 Death from Below
+1 Downwell
+2 Ferrous Forerunner
+1 Lost to the Sands
+1 Star-Crossed
+1 Switcheroo
+1 The Good Stuff
+1 Vex, Apathetic

@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 451st place
+# player: Juan Miguel C. Pangan
+# record: 1-4-1
+# region: APAC
+# country: PH
+# deck name: Diana, Scorn of the Moon
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-451/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+1 Acceptable Losses
+1 Eclipse
+1 Fizz, Trickster
+1 Flash
+3 Gust
+2 Hard Bargain
+3 Hwei, Brooding Painter
+3 Moonfall
+2 Patched Porobot
+3 Ravenbloom Student
+1 Rebuke
+1 Retreat
+3 Ride the Wind
+1 Smoke Screen
+2 Sprite Fountain
+1 Star-Crossed
+3 Stupefy
+1 The Empyrean
+1 The Good Stuff
+3 Tideturner
+2 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Baron Nashor
+2 Decree of Insight
+1 Fizz, Trickster
+1 Switcheroo
+1 Vex, Apathetic

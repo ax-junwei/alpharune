@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 152nd place
+# player: PAK Orkus
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-152/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+2 Applied Researchers
+1 Baron Nashor
+1 Bedeviling Stranger
+2 Dredge Up
+1 Fizz, Trickster
+1 Garbage Grabber
+2 Gust
+3 Illaoi, Prophet of the Great Kraken
+1 Rebuttal
+2 Reckless Innovator
+2 Ride the Wind
+2 Shock Blast
+2 Star-Crossed
+3 Strigian Oracle
+2 Stupefy
+1 Switcheroo
+2 The Good Stuff
+1 Thousand-Tailed Watcher
+2 Time Warp
+2 Treasure Hunter
+3 Up from the Deep
+1 Vex, Apathetic
+
+Battlefields:
+1 Ruined Monastery
+1 Shadow Temple
+1 Threshold of the Gray
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Insight
+1 Hard Bargain
+2 Pickpocket
+2 Rebuttal
+1 Switcheroo
+1 Vex, Apathetic

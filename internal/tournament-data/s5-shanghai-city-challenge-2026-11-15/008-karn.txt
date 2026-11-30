@@ -3,6 +3,7 @@
 # placement: 8th place
 # player: karn
 # record: not stated
+# region: APAC
 # deck name: kenne
 # source: https://riftdecks.com/riftbound-metagame/deck-kenne-354157
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,55 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 107th place
+# player: aron
+# record: 5-5-1
+# region: APAC
+# country: PH
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-107/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+3 Concert Poster
+2 Demacian Standard
+3 Irresistible Faefolk
+3 Kinkou Initiate
+3 Lucian, Merciless
+3 Pillaged Armory
+3 Pit Rookie
+3 Punch First
+2 Rampage
+1 Rengar, Trophy Hunter
+2 Sabotage
+3 Skystrike Squadron
+3 Trifarian Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Ornn's Forge
+1 Seat of Power
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Decree of Unity
+1 Dockside Lock-Up
+1 Onslaught
+2 Ruin Runner
+2 Salvage
+1 Unyielding Spirit

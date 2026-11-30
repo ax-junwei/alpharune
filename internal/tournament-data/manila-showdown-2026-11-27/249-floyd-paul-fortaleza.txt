@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 249th place
+# player: Floyd Paul Fortaleza
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-249/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Scourge of Shadows
+
+MainDeck:
+1 Affectionate Poro
+2 B.F. Sword
+3 Back Off
+1 Blitzcrank, Impassive
+1 Block
+2 Charm
+3 Defy
+3 Disciple of Shen
+3 Discipline
+1 Hidden Blade
+2 Hunting Blind
+2 Kennen, Keeper of Balance
+2 Ki Barrier
+2 Loyal Poro
+3 Mournful Witness
+2 Scuttle Crab
+3 Trevor Snoozebottom
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Durand Memorial
+1 Fortified Position
+1 Kinkou Temple
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Focus
+2 Decree of Unity
+1 Helm of Suppression
+2 Hush
+1 Not So Fast
+3 Salvage

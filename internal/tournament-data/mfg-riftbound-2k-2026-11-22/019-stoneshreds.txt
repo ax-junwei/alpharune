@@ -1,0 +1,57 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 19th place
+# player: StoneShreds
+# record: 2-3-0
+# region: NA
+# country: US
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-19/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+2 Concert Poster
+3 Demacian Standard
+2 Dockside Lock-Up
+1 Graves, Blasting Through
+2 Hold 'Em
+3 Irresistible Faefolk
+3 Lucian, Merciless
+3 Nidalee, Cat Form
+2 Pillaged Armory
+2 Pit Rookie
+2 Portable Portal
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Sabotage
+2 Seal of Strength
+3 Skystrike Squadron
+
+Battlefields:
+1 Hunters' Circle
+1 Rakelstake
+1 Treasure Hoard
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Bloodscent Swarm
+2 Call to Glory
+1 Decree of Strength
+2 Decree of Unity
+1 Hold 'Em
+1 Pillaged Armory
+1 Rampage

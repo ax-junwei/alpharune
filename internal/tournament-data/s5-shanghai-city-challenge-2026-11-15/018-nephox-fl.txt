@@ -3,6 +3,7 @@
 # placement: 18th place
 # player: Nephox FL
 # record: not stated
+# region: APAC
 # deck name: hwd
 # source: https://riftdecks.com/riftbound-metagame/deck-hwd-354167
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

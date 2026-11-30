@@ -1,0 +1,63 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 499th place
+# player: Carl Jacob
+# record: 0-4-0
+# region: APAC
+# country: PH
+# deck name: Irelia, Blade Dancer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-499/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+1 Battle Preparations
+2 Boots of Swiftness
+1 Charm
+3 Defiant Dance
+3 Defy
+3 Discipline
+2 Edge of Night
+1 En Garde
+2 Guardian Angel
+1 Gust
+1 Hunker Down
+1 Not So Fast
+3 Orianna, Exquisite
+3 Reckless Innovator
+1 Ride the Wind
+3 Scuttle Crab
+1 Star-Crossed
+2 The Good Stuff
+3 Tideturner
+1 Twilight Shroud
+1 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Adaptatron
+1 Akali, Silent
+1 Angler Beast
+1 Decree of Focus
+1 Gust
+1 Hush
+1 Star-Crossed
+1 Twilight Shroud
+1 Vex, Apathetic

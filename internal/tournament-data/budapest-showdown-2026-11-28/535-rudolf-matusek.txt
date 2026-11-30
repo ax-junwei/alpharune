@@ -1,0 +1,69 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 535th place
+# player: Rudolf Matusek
+# record: 0-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-535/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, In Control
+
+MainDeck:
+1 Abandon
+1 Bedeviling Stranger
+1 Brutal Hunter
+1 Draven, Audacious
+2 Edge of Night
+1 Evelynn, Entrancing
+1 Ezreal, Prodigy
+3 Fizz, Trickster
+1 Graves, Blasting Through
+1 Here to Help
+3 Hold 'Em
+1 Kharox
+1 Last Caress
+1 Miss Fortune, Buccaneer
+1 Miss Fortune, Captain
+1 Momentary Companion
+1 Portable Portal
+1 Punch First
+3 Pyke, Returned
+1 Rampage
+2 Rengar, Trophy Hunter
+2 Sabotage
+1 Sivir, Mercenary
+1 Switcheroo
+1 Teemo, Scout
+1 The Waters' Wage
+2 Tornado Warrior
+1 Up from the Deep
+1 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+1 Baron Nashor
+2 Decree of Strength
+1 Portable Portal
+2 Ruin Runner
+1 Sabotage
+2 Stalwart Goatherd
+1 Vex, Apathetic

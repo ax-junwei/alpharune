@@ -1,0 +1,52 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 23rd place
+# player: Logan Collins
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: Viktor, Herald of the Arcane
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-23/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Viktor, Herald of the Arcane
+
+Champion:
+1 Viktor, Leader
+
+MainDeck:
+3 Bellows Breath
+3 Carrion Dredger
+2 Concert Poster
+3 Cull the Weak
+2 Eclipse
+3 Hidden Blade
+2 Hunting Dog
+3 Imperial Decree
+2 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+2 Thousand-Tailed Watcher
+2 Vi, Peacekeeper
+3 Wages of Pain
+3 Xin Zhao, Vigilant
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+3 Pickpocket
+2 Salvage
+3 Temporal Breach

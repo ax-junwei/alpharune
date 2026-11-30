@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 1st place
+# player: XXT.叶吕泡Cypher
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 五虎仅剩一人，谁敢…
+# source: https://riftdecks.com/riftbound-metagame/deck-wu-hu-jin-sheng-yi-ren-shei-gan-366257
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Steel Paws
+3 Ravenbloom Student
+3 Scuttle Crab
+3 Thousand-Tailed Watcher
+3 The Empyrean
+1 Whiteflame Protector
+3 Bellows Breath
+3 Defy
+1 Life from Stone
+3 Retreat
+2 Stupefy
+3 Discipline
+3 Temporal Breach
+1 Back Off
+3 Find Your Center
+1 Time Warp
+
+Battlefields:
+1 Ripper's Bay
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+1 Decree of Insight
+1 Hush
+1 Twilight Shroud
+1 Not So Fast
+2 Tomb-Raider Barbara
+2 Sprite Burst
+1 Vilemaw

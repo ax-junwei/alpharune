@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 459th place
+# player: UC NaGa
+# record: 1-4-2
+# region: EU
+# country: HU
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-459/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+2 Bewitching Spirit
+3 Bilgewater Tracker
+3 Detonate
+3 Falling Star
+1 Fizz, Trickster
+1 Lost to the Sands
+3 Pack of Wonders
+3 Runeblade Anvil
+3 Seal of Rage
+3 Shimmering Swimmer
+2 Star-Crossed
+2 The Good Stuff
+2 The List
+2 Treasure Trove
+2 Vex, Apathetic
+1 Void Seeker
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Rakelstake
+1 Void Gate
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+1 Bewitching Spirit
+2 Decree of Rage
+2 Kha'Zix, Mutating Horror
+2 Lost to the Sands
+1 Void Seeker
+2 Whirlwind

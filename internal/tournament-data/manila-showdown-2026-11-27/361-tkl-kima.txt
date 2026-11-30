@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 361st place
+# player: TKL.Kima
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-361/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+1 Abandon
+2 Back Off
+2 Boots of Swiftness
+2 Defy
+3 Discipline
+2 Edge of Night
+2 Evelynn, Entrancing
+1 Janna, Savior
+1 Kharox
+2 Mutated Mouser
+1 Not So Fast
+2 Overzealous Fan
+2 Pyke, Returned
+1 Ride the Wind
+3 Sneaky Deckhand
+3 Sona, Harmonious
+1 Star-Crossed
+3 Steel Paws
+2 Switcheroo
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Akali, Silent
+2 Disarming Rake
+2 Gust
+1 Helm of Suppression
+1 Hush
+2 Not So Fast

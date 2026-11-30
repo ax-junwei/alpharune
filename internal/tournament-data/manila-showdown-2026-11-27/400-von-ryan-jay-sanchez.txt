@@ -1,0 +1,53 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 400th place
+# player: Von ryan jay sanchez
+# record: 2-4-0
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-400/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+3 Downstage Dramatics
+2 Energy Conduit
+1 Falling Comet
+3 Gutter Palace
+2 Hextech Anomaly
+3 Keeper of Masks
+3 Progress Day
+3 Promising Future
+3 Seal of Insight
+3 Singularity
+1 Sprite Burst
+3 Time Warp
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Forgotten Monument
+1 Veiled Temple
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Falling Comet
+2 Sprite Burst
+1 Thousand-Tailed Watcher
+2 Unchecked Power
+1 Vi, Destructive

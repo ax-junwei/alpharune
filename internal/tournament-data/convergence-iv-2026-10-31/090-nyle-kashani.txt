@@ -3,6 +3,7 @@
 # placement: 90th place
 # player: Nyle Kashani
 # record: 3-2-0
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-90/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

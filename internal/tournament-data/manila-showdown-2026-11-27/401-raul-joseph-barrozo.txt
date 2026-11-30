@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 401st place
+# player: Raul Joseph Barrozo
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-401/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Bellows Breath
+2 Charm
+3 Defy
+3 Discipline
+2 Eclipse
+2 En Garde
+3 Find Your Center
+1 Frostcoat Mother
+3 Lonely Poro
+1 Not So Fast
+2 Ravenbloom Student
+2 Scuttle Crab
+3 Sprite Queen
+2 Steel Paws
+3 Stupefy
+2 The Empyrean
+3 Thousand-Tailed Watcher
+
+Battlefields:
+1 Abandoned Hall
+1 Sigil of the Storm
+1 Sunken Temple
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Decree of Focus
+1 Decree of Insight
+1 Hush
+1 Singularity
+2 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unchecked Power
+1 Vilemaw

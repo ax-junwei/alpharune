@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 75th place
+# player: Jazz Massive
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-75/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+2 Battle Preparations
+2 Brutalizer
+2 Charm
+2 Defy
+3 Discipline
+2 En Garde
+2 Life from Stone
+3 Mask of Foresight
+3 Ravenbloom Student
+3 Scuttle Crab
+2 Smoke and Mirrors
+3 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+2 Twilight Shroud
+2 Unchecked Power
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+1 Akali, Silent
+1 Charm
+2 Decree of Focus
+1 Defy
+1 Janna, Savior
+1 Lilting Lullaby
+1 Smoke and Mirrors
+2 Tomb-Raider Barbara

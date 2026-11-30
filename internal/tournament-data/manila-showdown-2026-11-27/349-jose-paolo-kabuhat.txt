@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 349th place
+# player: Jose Paolo Kabuhat
+# record: 2-3-2
+# region: APAC
+# country: PH
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-349/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 An Offer You Can't Refuse
+2 Boots of Swiftness
+3 Edge of Night
+3 Ember Monk
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 Ocean Drake
+3 Pyke, Returned
+2 Rampage
+3 Reckless Innovator
+3 Rengar, Trophy Hunter
+1 Stalwart Goatherd
+2 Switcheroo
+2 Teemo, Scout
+1 The Good Stuff
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+4 Body Rune
+8 Chaos Rune
+
+Sideboard:
+1 Abandon
+2 Decree of Strength
+1 Hard Bargain
+2 Punch First
+2 Ruin Runner
+1 Stalwart Goatherd
+1 Star-Crossed

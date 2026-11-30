@@ -3,6 +3,7 @@
 # placement: 115th place
 # player: Max Noman
 # record: 6-4-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-115/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

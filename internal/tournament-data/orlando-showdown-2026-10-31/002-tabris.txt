@@ -3,6 +3,7 @@
 # placement: 2nd place
 # player: Tabris
 # record: 11-1-2
+# region: NA
 # source: https://riftwatch.gg/decks/orlando-showdown-2026-2/
 # results: https://riftwatch.gg/tournaments/orlando-showdown-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

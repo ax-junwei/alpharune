@@ -1,0 +1,65 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 509th place
+# player: KARL DARREN RESURRECCION
+# record: 0-3-0
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-509/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+1 Baron Nashor
+2 Bedeviling Stranger
+2 Bewitching Spirit
+2 Cleave
+2 Darius, Trifarian
+1 Death from Below
+2 Ekko, Revolutionary
+2 Ezreal, Prodigy
+2 Falling Star
+1 Ferrous Forerunner
+1 Fizz, Trickster
+2 Gust
+3 Gust Monk
+2 Kai'Sa, Survivor
+2 Long Sword
+1 Lost to the Sands
+1 Rebuke
+2 Reckless Innovator
+1 Ride the Wind
+2 Sharkling
+1 Switcheroo
+1 The Good Stuff
+1 Tideturner
+2 Vex, Apathetic
+
+Battlefields:
+1 Forbidding Waste
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 Angler Beast
+2 Bilgewater Tracker
+1 Brittle Steel
+1 Death from Below
+1 Downwell
+1 Pyke, Returned
+1 Thermo Beam
+2 Void Seeker

@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 321st place
+# player: Barnabás Pásztor
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-321/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+1 Alpha Strike
+1 Arachnoid Horror
+2 Back Off
+1 Blitzcrank, Impassive
+2 Concentrate
+3 Defy
+3 Discipline
+2 Emperor's Divide
+3 Gemhand Hunter
+2 Grim Resolve
+2 Herald of Spring
+1 Master Yi, Tempered
+2 Master Yi, Unstoppable
+3 Punch First
+2 Rampage
+1 Sabotage
+2 Scuttle Crab
+3 Voracious Gromp
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Targon's Peak
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+1 Alpha Strike
+1 Decree of Focus
+2 Decree of Strength
+1 Disarming Rake
+2 Tomb-Raider Barbara
+2 Unyielding Spirit
+1 Yone, Blademaster

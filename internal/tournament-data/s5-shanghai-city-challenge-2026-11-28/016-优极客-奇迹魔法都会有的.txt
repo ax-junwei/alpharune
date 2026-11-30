@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 16th place
+# player: 优极客-奇迹魔法都会有的
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 垃圾卡组
+# source: https://riftdecks.com/riftbound-metagame/deck-la-ji-ka-zu-366272
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Steel Paws
+3 Ravenbloom Student
+3 Scuttle Crab
+1 Tomb-Raider Barbara
+3 Thousand-Tailed Watcher
+3 The Empyrean
+3 Bellows Breath
+3 Defy
+1 Life from Stone
+3 Retreat
+3 Stupefy
+3 Discipline
+3 Temporal Breach
+3 Find Your Center
+1 Time Warp
+
+Battlefields:
+1 Ripper's Bay
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+1 Hush
+2 Twilight Shroud
+1 Back Off
+1 Pickpocket
+1 Tomb-Raider Barbara
+1 Sprite Burst
+1 Unchecked Power
+1 Whiteflame Protector

@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 105th place
+# player: Ranier S. Maglantay
+# record: 5-5-1
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-105/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+1 Alpha Strike
+3 Charm
+3 Defy
+3 Discipline
+1 En Garde
+2 First Mate
+3 Legion Marauder
+3 Lonely Poro
+1 Not So Fast
+1 Onslaught
+3 Pit Rookie
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+3 Sabotage
+2 Tomb-Raider Barbara
+
+Battlefields:
+1 Grove of the God-Willow
+1 Packed Amphitheater
+1 Seat of Power
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+1 Alpha Strike
+2 Decree of Focus
+2 Decree of Strength
+1 Graves, Blasting Through
+1 Hush
+1 Rampage
+1 Ruin Runner
+1 Tomb-Raider Barbara

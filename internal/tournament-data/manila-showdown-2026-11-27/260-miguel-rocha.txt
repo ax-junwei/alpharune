@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 260th place
+# player: Miguel Rocha
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-260/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Bellows Breath
+3 Dragonsoul Sage
+2 Dredge Up
+3 Elder Dragon
+3 Gentle Gemdragon
+3 Herald of Scales
+1 Here to Help
+3 Mobilize
+3 Platewyrm Egg
+2 Rampage
+1 Repulse
+2 Seraphic Wyvern
+2 Show of Strength
+1 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+6 Body Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Strength
+1 Flurry of Blades
+1 Repulse
+2 Rocket Barrage
+2 Sabotage

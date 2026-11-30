@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 358th place
+# player: Joseph Anthony Vitug
+# record: 2-3-1
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-358/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Charm
+3 Defy
+3 Discipline
+3 En Garde
+1 Fiora, Peerless
+2 First Mate
+1 Guardian Angel
+1 Irelia, Fervent
+3 Lonely Poro
+1 Onslaught
+3 Pit Rookie
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+2 Sabotage
+3 Scuttle Crab
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Fortified Position
+1 Grove of the God-Willow
+1 Targon's Peak
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Alpha Strike
+2 Decree of Strength
+1 Disarming Rake
+1 Graves, Blasting Through
+1 Hush
+1 Not So Fast
+1 Repulse
+1 Ruin Runner
+1 Wind Wall

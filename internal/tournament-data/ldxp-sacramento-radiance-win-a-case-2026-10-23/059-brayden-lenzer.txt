@@ -3,6 +3,7 @@
 # placement: 59th place
 # player: Brayden Lenzer
 # record: 0-1-0
+# region: NA
 # source: https://riftwatch.gg/decks/ldxp-sacramento-radiance-win-a-case-2026-10-23-59/
 # results: https://riftwatch.gg/tournaments/ldxp-sacramento-radiance-win-a-case-2026-10-23/
 # pulled: 12:28 PM ET on November 19, 2026

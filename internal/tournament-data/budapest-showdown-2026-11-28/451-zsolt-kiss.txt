@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 451st place
+# player: Zsolt Kiss
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-451/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+2 Armored Tusker
+1 Block
+1 Charm
+2 Consult the Heavens
+3 Defy
+3 Discipline
+2 First Mate
+1 Hunting Blind
+2 Mutated Mouser
+2 Nazuman Ntofo
+3 Ntofo Strikes
+1 Portable Portal
+3 Punch First
+3 Ruin Runner
+3 Scuttle Crab
+1 Serene Ascetic
+1 Stalwart Goatherd
+3 Stalwart Poro
+2 Stoic Ferryman
+
+Battlefields:
+1 Amateur Recital
+1 Durand Memorial
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Decree of Focus
+1 Decree of Strength
+1 Graves, Blasting Through
+1 Hush
+1 K'Sante, Dauntless
+1 Not So Fast
+1 Onslaught
+1 Stalwart Goatherd
+2 Trinity Force

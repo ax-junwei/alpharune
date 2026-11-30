@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 263rd place
+# player: OhBeOff
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-263/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+2 Cull the Weak
+1 Encore
+3 Faithful Manufactor
+2 Imperial Decree
+3 Jayce, Man of Progress
+3 Patched Porobot
+2 Raucous Anthem
+2 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+2 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Treasure Hoard
+1 Trifarian War Camp
+1 Veiled Temple
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Insight
+1 Decree of Unity
+2 Hidden Blade
+1 Kennen, Keeper of Balance
+1 Lacerate
+1 Mordekaiser, Dominating
+2 Salvage

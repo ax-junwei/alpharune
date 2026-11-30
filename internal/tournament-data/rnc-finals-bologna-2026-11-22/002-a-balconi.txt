@@ -1,0 +1,56 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 2nd place
+# player: A. Balconi
+# record: not stated
+# region: EU
+# country: IT
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-2/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+3 Ravenbloom Student
+2 Scuttle Crab
+3 Irelia, Fervent
+3 Frigid Jewel
+2 Sprite Fountain
+1 Invigorating Bloom
+1 Charm
+2 Defy
+3 Hunker Down
+3 Life from Stone
+3 Stupefy
+1 Twilight Shroud
+3 Battle Preparations
+3 Discipline
+3 Smoke and Mirrors
+2 Consult the Past
+1 Sprite Burst
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Lilting Lullaby
+1 Not So Fast
+1 Back Off
+2 Tomb-Raider Barbara

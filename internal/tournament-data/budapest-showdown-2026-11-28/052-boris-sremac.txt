@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 52nd place
+# player: Boris Sremac
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-52/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Charm
+1 Darius, Trifarian
+3 Defy
+3 Discipline
+2 Emperor's Divide
+1 Ferrous Forerunner
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+2 Long Sword
+1 Lost to the Sands
+3 Mournful Witness
+3 Noxus Hopeful
+2 Pendulum Blade
+1 Perfect Execution
+3 Scuttle Crab
+3 Shuriken Flip
+2 Steel Paws
+1 Tryndamere, Barbarian
+
+Battlefields:
+1 Black Market
+1 Seat of Power
+1 Sunken Temple
+
+Runes:
+5 Calm Rune
+7 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+2 Brittle Steel
+2 Decree of Focus
+2 Ferrous Forerunner
+1 Twilight Shroud
+1 Yuumi, Magical Cat

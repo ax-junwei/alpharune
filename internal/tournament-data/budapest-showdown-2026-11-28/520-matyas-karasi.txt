@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 520th place
+# player: Mátyás Karasi
+# record: 0-1-0
+# region: EU
+# country: HU
+# deck name: Sett, The Boss
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-520/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Kingpin
+
+MainDeck:
+1 Arena Bar
+2 Call to Glory
+2 Challenge
+3 Cithria of Cloudfield
+3 Fiora, Victorious
+2 First Mate
+2 Hidden Blade
+1 Kinkou Monk
+1 Lee Sin, Centered
+3 Nidalee, Cat Form
+1 Pillaged Armory
+1 Pirate's Haven
+3 Pit Rookie
+3 Punch First
+1 Rengar, Trophy Hunter
+1 Repulse
+1 Sabotage
+2 Sea Monkey
+2 Sett, Brawler
+3 Showstopper
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Navori Fighting Pit
+1 Packed Amphitheater
+1 Valley of Idols
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+1 Challenge
+3 Decree of Unity
+1 Graves, Blasting Through
+1 Here to Help
+1 Sabotage
+1 Sett, Brawler
+2 Unyielding Spirit

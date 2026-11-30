@@ -1,0 +1,52 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 276th place
+# player: Irwin Arogo
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-276/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Concert Poster
+2 Cull the Weak
+3 Encore
+3 Fanfare
+2 Hidden Blade
+3 Imperial Decree
+3 Jayce, Man of Progress
+3 Patched Porobot
+3 Plundering Poro
+2 Raucous Anthem
+3 Seal of Unity
+3 Stupefy
+3 Vanguard Armory
+3 Vanguard Captain
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Treasure Hoard
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Decree of Unity
+2 Dockside Lock-Up
+2 Salvage

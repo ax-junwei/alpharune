@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 421st place
+# player: Dale Rebutica
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-421/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+3 Bellows Breath
+3 Concert Poster
+1 Eclipse
+3 Encore
+2 Fanfare
+3 Imperial Decree
+3 Jayce, Man of Progress
+2 Mordekaiser, Dominating
+3 Patched Porobot
+1 Pickpocket
+2 Raucous Anthem
+2 Seal of Unity
+1 Seraphine, Not Alone
+1 Shadow's Call
+2 Shady Spectacles
+1 Thousand-Tailed Watcher
+3 Trifarian Captain
+3 Vanguard Armory
+
+Battlefields:
+1 Dusk Rose Lab
+1 The Grand Plaza
+1 Trifarian War Camp
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+3 Decree of Insight
+3 Decree of Unity
+1 Pickpocket
+2 Salvage
+1 Unchecked Power

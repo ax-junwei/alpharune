@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 269th place
+# player: TDG PynHuynh#2322
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Vi, Piltover Enforcer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-269/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+1 Blood Rush
+1 Cleave
+2 Deathgrip
+2 Falling Star
+2 Ferrous Forerunner
+3 Gem Jammer
+3 Hextech Gauntlets
+2 Hidden Blade
+3 Honest Broker
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+2 Kennen, Keeper of Balance
+2 Long Sword
+2 Pyke, Dockside Butcher
+2 Rek'Sai, Breacher
+1 Rengar, Pouncing
+1 Rengar, Unseen
+1 Shen, Kinkou
+3 Trifarian Captain
+
+Battlefields:
+1 Forge of the Fluft
+1 Packed Amphitheater
+1 Vilemaw's Lair
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Brittle Steel
+1 Deathgrip
+2 Decree of Unity
+2 Imperial Decree
+2 Salvage

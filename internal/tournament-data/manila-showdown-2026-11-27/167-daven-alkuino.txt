@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 167th place
+# player: Daven Alkuino
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Kha'Zix, Voidreaver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-167/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+1 Edge of Night
+2 Evelynn, Entrancing
+2 Fizz, Trickster
+1 Graves, Blasting Through
+1 Grim Resolve
+1 Hard Bargain
+3 Irresistible Faefolk
+1 Kha'Zix, Mutating Horror
+1 Onslaught
+3 Punch First
+2 Rampage
+3 Reckless Innovator
+2 Rengar, Trophy Hunter
+2 Ride the Wind
+1 Sabotage
+2 Shadow Order Disciple
+2 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+1 Traveling Merchant
+2 Vex, Apathetic
+3 Void Assault
+
+Battlefields:
+1 Forbidding Waste
+1 Packed Amphitheater
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Strength
+1 Graves, Blasting Through
+2 Gust
+2 Ruin Runner
+1 Unyielding Spirit

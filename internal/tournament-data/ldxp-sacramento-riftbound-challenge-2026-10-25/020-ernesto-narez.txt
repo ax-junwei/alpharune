@@ -3,6 +3,7 @@
 # placement: 20th place
 # player: Ernesto Narez
 # record: 1-2-1
+# region: NA
 # source: https://riftwatch.gg/decks/ldxp-sacramento-riftbound-challenge-2026-10-25-20/
 # results: https://riftwatch.gg/tournaments/ldxp-sacramento-riftbound-challenge-2026-10-25/
 # pulled: 12:28 PM ET on November 19, 2026

@@ -3,6 +3,7 @@
 # placement: 35th place
 # player: XXT.墨陵inko
 # record: not stated
+# region: APAC
 # deck name: 天生自在，何须回顾
 # source: https://riftdecks.com/riftbound-metagame/deck-tian-sheng-zi-zai-he-xu-hui-gu-354184
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 143rd place
+# player: Oliver Tóth
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-143/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Deathgrip
+2 Ferrous Forerunner
+3 Kai'Sa, Survivor
+3 Long Sword
+2 Mordekaiser, Twice Slain
+3 Noxus Hopeful
+3 Realm of Death
+3 Rengar, Pouncing
+3 Rengar, Unseen
+3 Soaring Scout
+3 Trifarian Captain
+1 Vi, Peacekeeper
+3 Xin Zhao, Vigilant
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Burn Away
+2 Decree of Rage
+2 Decree of Unity
+1 Falling Star
+1 Ferrous Forerunner
+1 Rift Herald
+2 Salvage

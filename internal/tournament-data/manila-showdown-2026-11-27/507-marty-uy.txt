@@ -1,0 +1,66 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 507th place
+# player: Marty Uy
+# record: 0-7-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-507/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+1 Card Sharp
+3 Concert Poster
+3 Cull the Weak
+2 Encore
+1 Fanfare
+1 Heimerdinger, Academy Instructor
+1 Hidden Blade
+1 High Note
+1 Honest Broker
+1 Imperial Decree
+2 Jayce, Man of Progress
+1 Kennen, Keeper of Balance
+2 Noxian Emissary
+2 Plundering Poro
+1 Rally the Troops
+2 Raucous Anthem
+1 Rousing Display
+1 Shadow's Call
+2 Strigian Oracle
+1 Stupefy
+2 Thousand-Tailed Watcher
+2 Vanguard Armory
+2 Wages of Pain
+1 Xin Zhao, Vigilant
+
+Battlefields:
+1 Forbidding Waste
+1 Trifarian War Camp
+1 Veiled Temple
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+3 Decree of Insight
+1 Decree of Unity
+1 Dragon Form
+1 Encore
+1 Lacerate
+1 Salvage
+1 Seraphine, Not Alone
+1 Singularity

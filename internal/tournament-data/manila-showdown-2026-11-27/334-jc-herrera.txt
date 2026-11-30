@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 334th place
+# player: JC Herrera
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-334/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 Coalesced Energy
+2 Deadbloom Predator
+3 Dragonsoul Sage
+3 Falling Star
+3 Kai'Sa, Survivor
+3 Kinkou Initiate
+1 Long Sword
+2 Mischievous Marai
+1 Nidalee, Cat Form
+1 Portable Portal
+3 Punch First
+2 Pyke, Dockside Butcher
+3 Rampage
+2 Rengar, Trophy Hunter
+3 Ruin Runner
+1 Sabotage
+3 Yordle Explorer
+
+Battlefields:
+1 Altar of Blood
+1 Black Market
+1 Sigil of the Storm
+
+Runes:
+5 Body Rune
+7 Fury Rune
+
+Sideboard:
+1 Brittle Steel
+1 Decree of Rage
+1 Decree of Strength
+1 Drakehound Packmaster
+1 Elder Dragon
+1 Ferrous Forerunner
+1 Graves, Blasting Through
+1 Onslaught
+1 Revna the Lorekeeper
+1 Thermo Beam

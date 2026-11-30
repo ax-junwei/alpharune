@@ -1,0 +1,61 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 27th place
+# player: 集换社pro.HBG.W
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 只玩皎月
+# source: https://riftdecks.com/riftbound-metagame/deck-zhi-wan-jiao-yue-366283
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+3 Ravenbloom Student
+3 Tideturner
+2 Traveling Merchant
+2 Fizz, Trickster
+2 Vex, Apathetic
+3 Hwei, Brooding Painter
+1 The Empyrean
+1 Sprite Fountain
+1 Acceptable Losses
+3 Gust
+1 Retreat
+3 Stupefy
+2 Flash
+2 Hard Bargain
+3 Ride the Wind
+2 Eclipse
+3 Moonfall
+2 Star-Crossed
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+1 Acceptable Losses
+1 Decree of Insight
+1 Retreat
+1 Abandon
+1 An Offer You Can't Refuse
+1 Sprite Fountain
+1 Vex, Apathetic
+1 Singularity
+1 Unchecked Power
+1 Baron Nashor

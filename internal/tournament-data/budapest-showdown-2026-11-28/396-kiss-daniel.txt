@@ -1,0 +1,67 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 396th place
+# player: Kiss Dániel
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Leona, Radiant Dawn
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-396/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Leona, Radiant Dawn
+
+Champion:
+1 Leona, Determined
+
+MainDeck:
+1 Back Off
+1 Blitzcrank, Impassive
+2 Call to Glory
+3 Charm
+3 Defy
+3 Discipline
+2 En Garde
+1 Fiora, Worthy
+1 Guardian Angel
+1 Heroic Charge
+1 Hidden Blade
+2 Hush
+1 Jarvan IV, Royal Heir
+1 Kennen, Keeper of Balance
+1 Leona, Determined
+1 Leona, Zealot
+1 Mordekaiser, Dominating
+3 Nami, Headstrong
+2 Scuttle Crab
+1 Shen, Kinkou
+2 Solari Chief
+1 Solari Shieldbearer
+1 Vex, Mocking
+1 Vi, Peacekeeper
+2 Zenith Blade
+
+Battlefields:
+1 Altar of Blood
+1 Monastery of Hirana
+1 Packed Amphitheater
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Adaptatron
+1 Dockside Lock-Up
+1 Facebreaker
+1 Hush
+1 Janna, Savior
+1 Ki Burst
+1 Salvage
+2 Solari Shieldbearer
+1 Solari Shrine

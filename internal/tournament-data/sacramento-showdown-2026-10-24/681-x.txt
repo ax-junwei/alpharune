@@ -3,6 +3,7 @@
 # placement: 681st place
 # player: X
 # record: 1-5-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-681/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

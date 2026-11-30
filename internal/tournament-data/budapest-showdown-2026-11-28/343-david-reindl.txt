@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 343rd place
+# player: David Reindl
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-343/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Bewitching Spirit
+3 Bilgewater Tracker
+3 Detonate
+1 Ekko, Revolutionary
+3 Falling Star
+2 Fizz, Trickster
+3 Pack of Wonders
+1 Piercing Light
+3 Runeblade Anvil
+3 Seal of Rage
+3 Shimmering Swimmer
+1 Star-Crossed
+3 The List
+3 Treasure Trove
+2 Vex, Apathetic
+2 Void Seeker
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+4 Chaos Rune
+8 Fury Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Baron Nashor
+1 Ferrous Forerunner
+2 Kha'Zix, Mutating Horror
+1 Star-Crossed
+1 Vi, Destructive
+2 Whirlwind

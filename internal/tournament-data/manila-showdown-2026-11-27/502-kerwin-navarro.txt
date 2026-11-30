@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 502nd place
+# player: Kerwin Navarro
+# record: 0-2-0
+# region: APAC
+# country: PH
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-502/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Edge of Night
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+3 Gutter Guardian
+2 Hold 'Em
+2 Kharox
+3 Kinkou Initiate
+1 Onslaught
+3 Pyke, Returned
+3 Rampage
+1 Rebuke
+1 Rengar, Trophy Hunter
+1 Stalwart Goatherd
+1 Star-Crossed
+3 Tail-Cloaked Matriarch
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Bandle Tree
+1 Rakelstake
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Decree of Strength
+1 Elnuk Herd
+1 Rengar, Trophy Hunter
+2 Ruin Runner
+1 Stalwart Goatherd
+2 Switcheroo

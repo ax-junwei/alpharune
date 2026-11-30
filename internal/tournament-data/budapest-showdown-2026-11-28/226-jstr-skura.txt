@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 226th place
+# player: JSTR Skura
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-226/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+1 An Offer You Can't Refuse
+2 Bedeviling Stranger
+2 Eclipse
+2 Fizz, Trickster
+1 Flash
+2 Gust
+3 Hwei, Brooding Painter
+3 Ravenbloom Student
+3 Rebuttal
+3 Reckless Innovator
+3 Ride the Wind
+1 Smoke Screen
+2 Star-Crossed
+3 Stupefy
+1 Switcheroo
+3 Tideturner
+1 Traveling Merchant
+3 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+7 Chaos Rune
+5 Mind Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+1 Baron Nashor
+2 Decree of Insight
+1 Mel, Newly Awakened
+3 Sprite Fountain
+1 The Good Stuff
+1 Unchecked Power

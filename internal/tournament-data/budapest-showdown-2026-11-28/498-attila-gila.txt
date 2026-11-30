@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 498th place
+# player: Attila Gila
+# record: 1-5-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-498/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+3 Applied Researchers
+2 Dredge Up
+1 Fizz, Trickster
+1 Flash
+2 Gust
+3 Hwei, Brooding Painter
+2 Patched Porobot
+1 Questionable Tome
+3 Rebuttal
+3 Reckless Innovator
+2 Ride the Wind
+2 Shock Blast
+1 Smoke Screen
+2 Star-Crossed
+3 Stupefy
+1 Thousand-Tailed Watcher
+3 Tideturner
+1 Time Warp
+3 Traveling Merchant
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Rockfall Path
+
+Runes:
+5 Chaos Rune
+7 Mind Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Bellows Breath
+1 Decree of Insight
+1 Singularity
+1 Switcheroo
+1 Thousand-Tailed Watcher
+1 Time Warp

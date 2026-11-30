@@ -1,0 +1,59 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 8th place
+# player: G. Cortinovis
+# record: not stated
+# region: EU
+# country: IT
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-5/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Everywhere at Once
+
+MainDeck:
+3 Honest Broker
+3 Petal Pixie
+2 Watchful Sentry
+1 Kennen, Keeper of Balance
+3 Lillia, Fae Fawn
+1 Azir, Sovereign
+3 Hwei, Brooding Painter
+1 Vi, Peacekeeper
+2 Thousand-Tailed Watcher
+1 Frigid Jewel
+3 Stupefy
+2 Deathgrip
+3 Dredge Up
+1 Facebreaker
+2 Hidden Blade
+2 Ki Barrier
+1 Salvage
+3 Smoke and Mirrors
+2 Mirror Image
+
+Battlefields:
+1 Amateur Recital
+1 Packed Amphitheater
+1 Windswept Hillock
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 Frigid Jewel
+1 Salvage
+1 Eclipse
+2 Ashe, Focused
+1 Vi, Peacekeeper

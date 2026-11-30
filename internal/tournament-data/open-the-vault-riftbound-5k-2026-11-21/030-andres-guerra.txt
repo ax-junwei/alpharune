@@ -1,0 +1,64 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 30th place
+# player: Andres Guerra
+# record: 2-4-0
+# region: NA
+# country: US
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-30/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+2 Allay, Eager Admirer
+2 Astral Heron
+3 Back Off
+2 Bedeviling Stranger
+1 Blitzcrank, Impassive
+2 Charm
+2 Defy
+2 Discipline
+2 Draven, Audacious
+1 Edge of Night
+2 Emperor's Divide
+1 Evelynn, Entrancing
+1 Explosimian
+1 Not So Fast
+1 Rebuke
+2 Reckless Innovator
+2 Ride the Wind
+3 Scuttle Crab
+2 Sneaky Deckhand
+2 Sona, Harmonious
+1 Switcheroo
+1 The Good Stuff
+1 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+2 Ahri, Alluring
+1 An Offer You Can't Refuse
+2 Decree of Focus
+1 Evelynn, In Control
+1 Hush
+1 Not So Fast
+1 Ravenbloom Prefect
+1 Switcheroo

@@ -3,6 +3,7 @@
 # placement: 2nd place
 # player: HBG.windman
 # record: not stated
+# region: APAC
 # deck name: 锐雯最后一舞
 # source: https://riftdecks.com/riftbound-metagame/deck-rui-wen-zui-hou-yi-wu-354150
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

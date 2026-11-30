@@ -1,0 +1,65 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 129th place
+# player: Kenji
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Irelia, Blade Dancer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-129/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+3 Boots of Swiftness
+1 Charm
+3 Defiant Dance
+3 Defy
+3 Discipline
+2 En Garde
+3 Find Your Center
+1 Flash
+2 Guardian Angel
+1 Gust
+2 Lonely Poro
+1 Not So Fast
+2 Reckless Innovator
+2 Ride the Wind
+2 Scuttle Crab
+1 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+2 Tideturner
+1 Twilight Shroud
+1 Vex, Apathetic
+
+Battlefields:
+1 Abandoned Hall
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Adaptatron
+1 Akali, Silent
+1 An Offer You Can't Refuse
+1 Angler Beast
+1 Charm
+1 Decree of Focus
+1 Fizz, Trickster
+1 Hard Bargain
+1 Not So Fast
+1 Star-Crossed

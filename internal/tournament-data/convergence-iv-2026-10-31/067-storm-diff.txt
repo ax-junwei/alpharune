@@ -3,6 +3,7 @@
 # placement: 67th place
 # player: storm.diff
 # record: 3-2-1
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-67/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

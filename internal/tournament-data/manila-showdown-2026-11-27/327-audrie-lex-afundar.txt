@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 327th place
+# player: Audrie Lex Afundar
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-327/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Call to Glory
+2 Charm
+3 Defy
+3 Discipline
+1 Emperor's Divide
+1 Find Your Center
+1 For Demacia!
+2 Hidden Blade
+1 Hunting Blind
+3 Iridescent Avian
+3 Kayle, Justified
+1 Meditation
+2 One-Two Punch
+1 Raucous Anthem
+3 Scuttle Crab
+2 Sett, Kingpin
+2 Sona, Harmonious
+3 Stalwart Poro
+2 Tactical Retreat
+
+Battlefields:
+1 Grove of the God-Willow
+1 Kinkou Temple
+1 Navori Fighting Pit
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Blitzcrank, Impassive
+1 Hush
+1 Ki Barrier
+1 Not So Fast
+2 Salvage
+1 Shadow Dash
+1 Twilight Shroud
+1 Wind Wall

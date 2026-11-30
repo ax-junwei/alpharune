@@ -1,0 +1,64 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 59th place
+# player: An Qi Xu
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-59/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Baron Nashor
+1 Bedeviling Stranger
+1 Boots of Swiftness
+1 Demon Shade
+3 Edge of Night
+2 Ember Monk
+2 Gust
+3 Gutter Guardian
+1 Hard Bargain
+2 Hold 'Em
+1 Onslaught
+2 Punch First
+3 Pyke, Returned
+2 Rampage
+2 Reckless Innovator
+3 Rengar, Trophy Hunter
+2 Stalwart Goatherd
+1 Star-Crossed
+1 Switcheroo
+1 The Good Stuff
+2 Tideturner
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+7 Body Rune
+5 Chaos Rune
+
+Sideboard:
+1 Abandon
+1 Baron Nashor
+2 Decree of Strength
+1 Punch First
+1 Ruin Runner
+1 Stalwart Goatherd
+1 Star-Crossed
+1 Unyielding Spirit
+1 Vex, Apathetic

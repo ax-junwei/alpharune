@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 348th place
+# player: Samuil Kanev
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-348/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+2 Bilgewater Tracker
+1 Clocktower Guardian
+3 Curtain Call
+3 Deadly Flourish
+3 Ferrous Forerunner
+3 Forecaster
+2 Inferna
+3 Mischievous Marai
+3 Noxus Hopeful
+3 Promising Future
+2 Rocket Barrage
+1 Sprite Burst
+3 Stupefy
+3 Temporal Breach
+2 The Empyrean
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Hunters' Circle
+1 Rockfall Path
+1 The Candlelit Sanctum
+
+Runes:
+4 Fury Rune
+8 Mind Rune
+
+Sideboard:
+1 Bilgewater Tracker
+2 Decree of Insight
+2 Decree of Rage
+1 Singularity
+2 Sprite Burst
+2 Thermo Beam

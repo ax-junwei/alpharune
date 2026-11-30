@@ -3,6 +3,7 @@
 # placement: 731st place
 # player: Brayan Madrigal
 # record: 0-4-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-731/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

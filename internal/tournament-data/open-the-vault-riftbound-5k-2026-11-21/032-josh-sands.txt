@@ -1,0 +1,58 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 32nd place
+# player: Josh Sands
+# record: 1-2-1
+# region: NA
+# country: US
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-32/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Revolutionary
+
+MainDeck:
+2 Bellows Breath
+3 Bilgewater Tracker
+3 Blastcone Fae
+2 Card Sharp
+1 Cloth Armor
+2 Falling Star
+2 Ferrous Forerunner
+3 Kai'Sa, Survivor
+3 Lecturing Yordle
+1 Orb of Regret
+2 Pyke, Dockside Butcher
+3 Retreat
+1 Shimmering Swimmer
+2 Shock Blast
+3 Stupefy
+2 The Empyrean
+2 Thousand-Tailed Watcher
+2 Time Warp
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+1 Ferrous Forerunner
+1 Progress Day
+1 Thousand-Tailed Watcher
+1 Unchecked Power

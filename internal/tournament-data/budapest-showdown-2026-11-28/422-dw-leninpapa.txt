@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 422nd place
+# player: dW lEninpApA
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-422/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+3 Demacian Standard
+2 Hidden Blade
+2 Irresistible Faefolk
+1 Ki Barrier
+2 Kinkou Initiate
+2 Lucian, Merciless
+2 Nidalee, Cat Form
+1 Overloaded Traveler
+3 Pillaged Armory
+2 Pit Rookie
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+1 Ruin Runner
+1 Sabotage
+1 Shadow's Call
+2 Skystrike Squadron
+2 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Monastery of Hirana
+1 Seat of Power
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Akshan, Mischievous
+1 Decree of Strength
+2 Decree of Unity
+1 Mordekaiser, Dominating
+1 Repulse
+1 Ruin Runner
+1 Sabotage
+2 Unyielding Spirit

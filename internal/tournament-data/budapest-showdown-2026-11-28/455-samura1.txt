@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 455th place
+# player: Samura1
+# record: 2-3-0
+# region: EU
+# country: HU
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-455/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+1 Acceleration Gate
+2 Bellows Breath
+3 Catalyst of Aeons
+3 Cloud Drake
+3 Dredge Up
+3 Elder Dragon
+2 Flurry of Blades
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Mobilize
+3 Platewyrm Egg
+2 Show of Strength
+2 Sprite Burst
+2 Temporal Breach
+3 The Empyrean
+1 Thousand-Tailed Watcher
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 The Papertree
+
+Runes:
+9 Body Rune
+3 Mind Rune
+
+Sideboard:
+1 Clairvoyance
+2 Deadly Flourish
+1 Decree of Strength
+2 Direwing
+1 Repulse
+2 Sabotage
+1 Turn to Dust

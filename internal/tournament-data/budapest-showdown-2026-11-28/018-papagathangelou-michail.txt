@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 18th place
+# player: Papagathangelou Michail
+# record: 8-2-1
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-18/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+1 Antagonistic Apparatus
+1 Deathgrip
+1 Divining Shells
+2 Ferrous Forerunner
+1 Forbidden Technique
+2 Harnessed Dragon
+3 Honest Broker
+2 Jarvan IV, Royal Heir
+3 Kai'Sa, Survivor
+2 Long Sword
+2 Meticulous Restorationist
+3 Realm of Death
+2 Rek'Sai, Breacher
+2 Rengar, Unseen
+2 Rift Herald
+2 Sacrifice
+1 Shady Spectacles
+1 Shen, Kinkou
+3 Trifarian Captain
+1 Undying Legion
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Against the Odds
+1 Antagonistic Apparatus
+2 Bilgewater Tracker
+1 Decree of Unity
+1 Falling Star
+1 Imperial Decree
+2 Salvage

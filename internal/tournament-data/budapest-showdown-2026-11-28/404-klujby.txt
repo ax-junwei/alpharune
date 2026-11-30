@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 404th place
+# player: Klujby
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-404/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+3 Carrion Dredger
+2 Falling Star
+3 Ferrous Forerunner
+2 Glasc Mixologist
+2 Hidden Blade
+3 Honest Broker
+3 Immortal Phoenix
+3 Karthus, Eternal
+3 Realm of Death
+1 Rengar, Pouncing
+2 Sacrifice
+1 Shakedown
+2 Soaring Scout
+3 The Ruination
+3 Vanguard Armory
+3 Vanguard Captain
+
+Battlefields:
+1 Forbidding Waste
+1 Ruined Monastery
+1 Treasure Hoard
+
+Runes:
+5 Fury Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Rage
+2 Decree of Unity
+1 Imperial Decree
+2 Salvage
+1 Shadow's Call
+1 Shakedown
+1 Shen, Kinkou

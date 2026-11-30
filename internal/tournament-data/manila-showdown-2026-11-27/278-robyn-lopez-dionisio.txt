@@ -1,0 +1,63 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 278th place
+# player: Robyn Lopez Dionisio
+# record: 3-3-0
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-278/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+1 Downstage Dramatics
+1 Ekko, Revolutionary
+1 Falling Star
+2 Forecaster
+2 Lingering Animus
+3 Noxus Hopeful
+1 Orb of Regret
+1 Piercing Light
+2 Plundering Poro
+1 Rocket Barrage
+2 Singularity
+3 Sprite Burst
+1 Sprite Fountain
+2 Stupefy
+1 Temporal Breach
+2 The Empyrean
+2 Thousand-Tailed Watcher
+1 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Frozen Fortress
+1 Heisho, Shell of the World
+1 Rockfall Path
+
+Runes:
+5 Fury Rune
+7 Mind Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Brittle Steel
+2 Decree of Insight
+1 Ferrous Forerunner
+1 Singularity
+1 Sprite Fountain
+1 Temporal Breach
+1 Unchecked Power

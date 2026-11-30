@@ -3,6 +3,7 @@
 # placement: 6th place
 # player: 酷猫.顾守
 # record: not stated
+# region: APAC
 # deck name: 锐天帝鹭斩万锋
 # source: https://riftdecks.com/riftbound-metagame/deck-rui-tian-di-lu-zhan-wan-feng-354155
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

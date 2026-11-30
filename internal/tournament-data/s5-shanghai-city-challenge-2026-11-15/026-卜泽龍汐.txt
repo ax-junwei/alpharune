@@ -3,6 +3,7 @@
 # placement: 26th place
 # player: 卜泽龍汐
 # record: not stated
+# region: APAC
 # deck name: 修罗的牌浪
 # source: https://riftdecks.com/riftbound-metagame/deck-xiu-luo-de-pai-lang-354175
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

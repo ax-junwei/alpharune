@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 458th place
+# player: Zafnr.00
+# record: 1-5-1
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-458/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Astral Heron
+1 Back Off
+3 Bellows Breath
+2 Block
+3 Defy
+3 Find Your Center
+1 Not So Fast
+2 Retreat
+3 Scuttle Crab
+1 Siphoning Strike
+3 Steel Paws
+1 Tasty Faefolk
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+1 Tomb-Raider Barbara
+1 Unchecked Power
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Clocktower Guardian
+1 Esteemed Hierophant
+1 Hunker Down
+2 Hush
+1 Supernova
+1 Tomb-Raider Barbara
+2 Twilight Shroud

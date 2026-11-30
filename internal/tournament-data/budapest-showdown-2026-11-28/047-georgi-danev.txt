@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 47th place
+# player: Georgi Danev
+# record: 7-2-2
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-47/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Seal of Discord loads #204 (also #545)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+2 Bedeviling Stranger
+2 Edge of Night
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+1 Hidden Blade
+2 Kha'Zix, Mutating Horror
+1 Kharox
+3 Lightning Rush
+1 Rebuke
+2 Reckless Innovator
+3 Seal of Discord
+2 Shadow Order Disciple
+1 Shadows of the Past
+1 Star-Crossed
+2 Switcheroo
+3 Tail-Cloaked Matriarch
+1 Tideturner
+3 Tornado Warrior
+3 Trifarian Captain
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+10 Chaos Rune
+2 Order Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Baron Nashor
+1 Decree of Unity
+1 Gust
+1 Kharox
+1 Rebuke
+1 Reckless Innovator
+1 Vex, Apathetic
+1 Vi, Peacekeeper

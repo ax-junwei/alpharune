@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 11th place
+# player: YBE Chciwy
+# record: 9-2-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-11/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+1 Back Off
+3 Defy
+3 Discipline
+2 Falling Star
+2 Ferrous Forerunner
+1 Inferna
+2 Irelia, Fervent
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+3 Lonely Poro
+3 Long Sword
+1 Mask of Foresight
+1 Mournful Witness
+3 Noxus Hopeful
+1 Pendulum Blade
+2 Scuttle Crab
+3 Shuriken Flip
+1 Sterak's Gage
+1 Twilight Shroud
+
+Battlefields:
+1 Back-Alley Bar
+1 Void Gate
+1 Zaun Warrens
+
+Runes:
+5 Calm Rune
+7 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+1 Blitzcrank, Impassive
+1 Brittle Steel
+2 Decree of Focus
+1 Disarming Rake
+1 Ferrous Forerunner
+1 Not So Fast
+1 Twilight Shroud

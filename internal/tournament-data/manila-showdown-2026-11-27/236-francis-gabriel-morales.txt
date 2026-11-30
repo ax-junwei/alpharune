@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 236th place
+# player: Francis Gabriel Morales
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-236/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Pouty Poro loads #13 (also #776)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+2 Antagonistic Apparatus
+2 Bellows Breath
+2 Blood Rush
+2 Falling Star
+2 Grim Apothecary
+3 Kai'Sa, Survivor
+1 Mordekaiser, Twice Slain
+3 Noxus Hopeful
+3 Pouty Poro
+2 Pyke, Dockside Butcher
+3 Retreat
+3 Shock Blast
+3 Stupefy
+3 Thousand-Tailed Watcher
+2 Vayne, Hunter
+3 Watchful Sentry
+
+Battlefields:
+1 Ripper's Bay
+1 Rockfall Path
+1 Seat of Power
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Brittle Steel
+2 Decree of Insight
+1 Ekko, Revolutionary
+1 Falling Star
+2 Unchecked Power

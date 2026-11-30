@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 282nd place
+# player: Kyle Manuel
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-282/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+2 Alpha Strike
+2 Arachnoid Horror
+2 Back Off
+2 Concentrate
+3 Defy
+3 Discipline
+1 Emperor's Divide
+3 Gemhand Hunter
+2 Grim Resolve
+2 Herald of Spring
+2 Master Yi, Unstoppable
+2 Portable Portal
+2 Punch First
+2 Rampage
+2 Ruin Runner
+2 Scuttle Crab
+1 Twilight Shroud
+1 Voracious Gromp
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Rockfall Path
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+1 Not So Fast
+2 Poppy, Paragon
+2 Rengar, Trophy Hunter
+1 Stare Down
+1 Tomb-Raider Barbara
+1 Unyielding Spirit

@@ -1,0 +1,65 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 88th place
+# player: Andreas Kappacher
+# record: 6-5-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-88/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+1 B.F. Sword
+1 Bellows Breath
+2 Black Rose Dignitary
+1 Cull the Weak
+2 Deathgrip
+1 Dredge Up
+1 Escaped Grayback
+3 Glasc Mixologist
+1 Hidden Blade
+2 Honest Broker
+3 Karthus, Eternal
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+2 Mirror Image
+3 Ruined Rex
+1 Sacrifice
+1 Salvage
+3 Soaring Scout
+1 Stupefy
+1 Tactical Retreat
+2 Thousand-Tailed Watcher
+1 Unsung Hero
+2 Vi, Peacekeeper
+2 Watchful Sentry
+
+Battlefields:
+1 Forbidding Waste
+1 Trifarian War Camp
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+1 Bellows Breath
+1 Black Rose Dignitary
+1 Decree of Insight
+2 Decree of Unity
+1 LeBlanc, Everywhere at Once
+2 Salvage
+1 Singularity
+1 Thousand-Tailed Watcher

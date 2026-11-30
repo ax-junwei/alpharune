@@ -3,6 +3,7 @@
 # placement: 232nd place
 # player: Dean Ziliaskopoulos
 # record: 4-3-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-232/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

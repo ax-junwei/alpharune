@@ -3,6 +3,7 @@
 # placement: 734th place
 # player: Isekaichow
 # record: 0-7-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-734/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

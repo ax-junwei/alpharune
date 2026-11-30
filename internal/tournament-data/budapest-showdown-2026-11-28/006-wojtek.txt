@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 6th place
+# player: wojtek
+# record: 9-2-1
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-6/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+1 Back Off
+3 Bellows Breath
+1 Charm
+3 Defy
+3 Discipline
+3 Find Your Center
+3 Life from Stone
+3 Lonely Poro
+3 Retreat
+3 Scuttle Crab
+3 Steel Paws
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+4 Calm Rune
+8 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+1 Hush
+2 Not So Fast
+2 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unchecked Power
+1 Vilemaw

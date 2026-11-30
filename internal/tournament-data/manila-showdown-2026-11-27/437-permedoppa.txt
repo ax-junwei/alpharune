@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 437th place
+# player: PermedOppa
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-437/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Kinkou
+
+MainDeck:
+3 Akali, Silent
+2 Back Off
+1 Blitzcrank, Impassive
+1 Block
+2 Charm
+3 Defy
+1 Disciple of Shen
+3 Discipline
+1 Hidden Blade
+3 Kayle, Justified
+1 Kennen, Keeper of Balance
+1 Ki Barrier
+3 Life from Stone
+2 Lonely Poro
+2 Meditation
+3 Mournful Witness
+3 Mutated Mouser
+3 Sona, Harmonious
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Grove of the God-Willow
+1 Kinkou Temple
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Unity
+1 Disarming Rake
+1 For Demacia!
+2 Hush
+1 Janna, Savior
+2 Salvage
+1 Wind Wall

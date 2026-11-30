@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 57th place
+# player: Anthony Xander Lim
+# record: 7-4-0
+# region: APAC
+# country: PH
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-57/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+1 Azir, Sovereign
+2 Black Rose Dignitary
+1 Deathgrip
+3 Glasc Mixologist
+2 Hidden Blade
+3 Honest Broker
+3 Karthus, Eternal
+2 Mirror Image
+2 Mordekaiser, Dominating
+2 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+2 Smoke and Mirrors
+3 Soaring Scout
+2 Thousand-Tailed Watcher
+3 Vi, Peacekeeper
+2 Watchful Sentry
+
+Battlefields:
+1 Durand Memorial
+1 Dusk Rose Lab
+1 Windswept Hillock
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+2 Bellows Breath
+1 Deathgrip
+2 Decree of Unity
+2 Imperial Decree
+1 LeBlanc, Everywhere at Once
+2 Salvage

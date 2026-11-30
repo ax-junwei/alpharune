@@ -1,0 +1,54 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 504th place
+# player: Zachary Soares
+# record: 0-3-0
+# region: APAC
+# country: PH
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-504/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+2 Concert Poster
+3 Demacian Standard
+2 Hold 'Em
+2 Kinkou Initiate
+2 Lucian, Merciless
+2 Nidalee, Cat Form
+3 Pillaged Armory
+3 Pit Rookie
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+3 Skystrike Squadron
+3 Trifarian Captain
+1 Trinity Force
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Monastery of Hirana
+1 Rakelstake
+1 Seat of Power
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Graves, Blasting Through
+2 Repulse
+2 Ruin Runner
+2 Sabotage
+2 Salvage

@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 247th place
+# player: Nejc Štefanič
+# record: 3-2-1
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-247/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 An Offer You Can't Refuse
+2 Bedeviling Stranger
+2 Boots of Swiftness
+3 Edge of Night
+1 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 K'Sante, Courageous
+2 Mindsplitter
+3 Punch First
+3 Pyke, Returned
+1 Rampage
+1 Rebuke
+2 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Sabotage
+1 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:
+1 Abandon
+2 Decree of Strength
+1 Gust
+1 Rampage
+2 Ruin Runner
+2 Stalwart Goatherd
+1 Star-Crossed

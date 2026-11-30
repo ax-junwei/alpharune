@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 232nd place
+# player: Ivo Krešić
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-232/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Newly Awakened
+
+MainDeck:
+2 Bellows Breath
+2 Fizz, Trickster
+1 Flash
+2 Gust
+3 Hwei, Brooding Painter
+3 Patched Porobot
+2 Ravenbloom Student
+3 Rebuttal
+2 Reckless Innovator
+3 Ride the Wind
+2 Seal of Insight
+1 Singularity
+2 Star-Crossed
+3 Stupefy
+2 The Good Stuff
+2 Thousand-Tailed Watcher
+3 Tideturner
+1 Up from the Deep
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Targon's Peak
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+2 Decree of Insight
+1 Hard Bargain
+1 Switcheroo
+1 Unchecked Power
+2 Vex, Apathetic

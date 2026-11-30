@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 433rd place
+# player: Neep
+# record: 2-4-0
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-433/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Ava Achiever
+2 Bellows Breath
+3 Consult the Past
+3 Elnuk Herd
+1 First Mate
+1 Here to Help
+3 Patched Porobot
+3 Plundering Poro
+1 Portable Portal
+2 Punch First
+2 Rampage
+2 Ravenbloom Student
+2 Rengar, Trophy Hunter
+1 Repulse
+2 Stupefy
+1 Temporal Breach
+1 The Empyrean
+2 Thousand-Tailed Watcher
+2 Tools of Empire
+2 Wages of Pain
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Sunken Temple
+1 Veiled Temple
+
+Runes:
+6 Body Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Strength
+1 First Mate
+1 Repulse
+2 Ruin Runner
+2 Stalwart Goatherd

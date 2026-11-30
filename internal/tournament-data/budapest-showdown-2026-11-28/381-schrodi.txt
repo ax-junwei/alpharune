@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 381st place
+# player: Schrödi
+# record: 2-4-1
+# region: EU
+# country: HU
+# deck name: Zed, Master of Shadows
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-381/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+1 Baron Nashor
+1 Blood Rush
+2 Darius, Trifarian
+1 Detonate
+1 Ezreal, Prodigy
+2 Fizz, Trickster
+1 Flash
+2 Inferna
+3 Noxus Hopeful
+2 Perfect Execution
+3 Reckless Innovator
+3 Ride the Wind
+2 Runeblade Anvil
+3 Star-Crossed
+1 Switcheroo
+1 The Good Stuff
+1 The Harrowing
+3 Traveling Merchant
+3 Treasure Hunter
+2 Up from the Deep
+1 Vi, Destructive
+
+Battlefields:
+1 Ruined Monastery
+1 The Candlelit Sanctum
+1 Zaun Warrens
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Decree of Discord
+1 Decree of Rage
+2 Falling Star
+1 Invert Timelines
+1 Rebuke
+1 Siren's Song
+1 Thermo Beam

@@ -1,0 +1,65 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 428th place
+# player: John Carlo Macapas
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-428/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Pouty Poro loads #13 (also #776)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+1 Antagonistic Apparatus
+1 Bellows Breath
+2 Bilgewater Tracker
+2 Blood Rush
+1 Darius, Trifarian
+3 Falling Star
+1 Ferrous Forerunner
+3 Forecaster
+3 Kai'Sa, Survivor
+2 Noxus Hopeful
+1 Plundering Poro
+2 Pouty Poro
+2 Pyke, Dockside Butcher
+1 Retreat
+2 Shock Blast
+2 Sprite Fountain
+3 Stupefy
+1 Temporal Breach
+1 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Vayne, Hunter
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Rockfall Path
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Bilgewater Tracker
+1 Brittle Steel
+2 Decree of Insight
+1 Ekko, Revolutionary
+1 Ferrous Forerunner
+1 Pickpocket
+1 Thermo Beam
+1 Unchecked Power

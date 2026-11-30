@@ -3,6 +3,7 @@
 # placement: 48th place
 # player: Sadnath
 # record: 5-1-3
+# region: AU
 # source: https://riftwatch.gg/decks/melbourne-showdown-2026-48/
 # results: https://riftwatch.gg/tournaments/melbourne-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

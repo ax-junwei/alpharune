@@ -3,6 +3,7 @@
 # placement: 50th place
 # player: 再未得见
 # record: not stated
+# region: APAC
 # deck name: Z字卡组
 # source: https://riftdecks.com/riftbound-metagame/deck-z-zi-ka-zu-354199
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

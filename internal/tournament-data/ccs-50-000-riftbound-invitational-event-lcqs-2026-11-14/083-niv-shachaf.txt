@@ -3,6 +3,7 @@
 # placement: 83rd place
 # player: Niv Shachaf
 # record: 0-0-0
+# region: NA
 # source: https://riftwatch.gg/decks/ccs-50-000-riftbound-invitational-event-lcqs-2026-11-14-83/
 # results: https://riftwatch.gg/tournaments/ccs-50-000-riftbound-invitational-event-lcqs-2026-11-14/
 # pulled: 12:28 PM ET on November 19, 2026

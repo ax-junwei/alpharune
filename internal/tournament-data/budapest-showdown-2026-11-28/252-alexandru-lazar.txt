@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 252nd place
+# player: Alexandru Lazar
+# record: 3-3-1
+# region: EU
+# country: HU
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-252/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+2 Acceptable Losses
+3 Amateur Demolitionist
+3 Bewitching Spirit
+3 Bilgewater Tracker
+2 Detonate
+1 Ekko, Revolutionary
+3 Falling Star
+2 Fizz, Trickster
+3 Pack of Wonders
+2 Piercing Light
+2 Seal of Rage
+3 Shimmering Swimmer
+2 The Good Stuff
+2 The List
+3 Treasure Trove
+2 Vex, Apathetic
+1 Void Seeker
+
+Battlefields:
+1 Frozen Fortress
+1 Rakelstake
+1 Void Gate
+
+Runes:
+4 Chaos Rune
+8 Fury Rune
+
+Sideboard:
+1 Abandon
+1 Angler Beast
+1 Baron Nashor
+1 Ferrous Forerunner
+1 Invert Timelines
+1 Star-Crossed
+2 Thermo Beam
+2 Whirlwind

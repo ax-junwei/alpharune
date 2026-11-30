@@ -3,6 +3,7 @@
 # placement: 52nd place
 # player: 浪浪小猪
 # record: not stated
+# region: APAC
 # deck name: 锐雯
 # source: https://riftdecks.com/riftbound-metagame/deck-rui-wen-354201
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

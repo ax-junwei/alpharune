@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 494th place
+# player: Julius Isiah Dionisio
+# record: 0-3-0
+# region: APAC
+# country: PH
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-494/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Short-Fused
+
+MainDeck:
+3 Amateur Demolitionist
+1 An Offer You Can't Refuse
+1 Annie, Fiery
+2 Baron Nashor
+2 Bewitching Spirit
+1 Bilgewater Tracker
+1 Bone Skewer
+1 Darius, Trifarian
+3 Detonate
+1 Falling Star
+1 Ferrous Forerunner
+2 Lost to the Sands
+1 Lotus Trap
+2 Pack of Wonders
+2 Runeblade Anvil
+2 Seal of Rage
+2 Star-Crossed
+1 Switcheroo
+3 Treasure Hunter
+3 Treasure Trove
+2 Vex, Apathetic
+2 Ziggs, Explosive
+
+Battlefields:
+1 Rakelstake
+1 Targon's Peak
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+2 Abandon
+2 Bilgewater Tracker
+1 Decree of Discord
+1 Decree of Rage
+1 Gust
+1 Rebuke
+2 Siren's Song

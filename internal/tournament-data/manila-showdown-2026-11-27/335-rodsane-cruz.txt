@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 335th place
+# player: Rodsane Cruz
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-335/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Arachnoid Horror
+2 First Mate
+3 Guttural Roar
+2 Harnessed Dragon
+1 Hidden Blade
+2 Hold 'Em
+3 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Legion Marauder
+3 Noxian Emissary
+2 Pit Rookie
+2 Public Execution
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+1 Sabotage
+1 Salvage
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Mystic Vortex
+1 Packed Amphitheater
+1 Risen Altar
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Ambessa, Respected and Feared
+1 Ashe, Focused
+1 Decree of Strength
+2 Decree of Unity
+1 Graves, Blasting Through
+1 Repulse
+2 Salvage
+1 Unyielding Spirit

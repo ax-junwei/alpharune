@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 122nd place
+# player: Chester Escobar Cruz
+# record: 4-2-2
+# region: APAC
+# country: PH
+# deck name: Azir, Emperor of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-122/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+3 Arise!
+3 B.F. Sword
+2 Back Off
+2 Battle Preparations
+3 Brutalizer
+2 Deathgrip
+3 Defy
+3 Discipline
+3 Doran's Shield
+3 Eye of the Herald
+3 Guards!
+2 Hand Hammer
+2 Hidden Blade
+1 Kennen, Keeper of Balance
+3 Soul Sword
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Hall of Legends
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Akali, Silent
+2 Charm
+2 Decree of Focus
+1 Decree of Unity
+1 Hush
+2 Salvage
+1 Vi, Peacekeeper

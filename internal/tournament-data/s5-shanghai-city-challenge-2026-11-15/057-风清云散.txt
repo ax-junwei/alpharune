@@ -3,6 +3,7 @@
 # placement: 57th place
 # player: 风清云散
 # record: not stated
+# region: APAC
 # deck name: 狸猫换狸猫
 # source: https://riftdecks.com/riftbound-metagame/deck-li-mao-huan-li-mao-354207
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 289th place
+# player: Russel Crisostomo
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-289/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+1 Acceptable Losses
+3 Bewitching Spirit
+3 Bilgewater Tracker
+3 Detonate
+1 Detonation Amplifier
+2 Falling Star
+3 Fizz, Trickster
+3 Pack of Wonders
+1 Piercing Light
+2 Runeblade Anvil
+3 Seal of Rage
+3 Shimmering Swimmer
+1 Star-Crossed
+3 The List
+3 Treasure Trove
+2 Vex, Apathetic
+2 Void Seeker
+
+Battlefields:
+1 Sigil of the Storm
+1 Vilemaw's Lair
+1 Void Gate
+
+Runes:
+4 Chaos Rune
+8 Fury Rune
+
+Sideboard:
+1 Acceptable Losses
+3 Decree of Rage
+2 Ferrous Forerunner
+1 Gust
+1 Kha'Zix, Mutating Horror
+1 Star-Crossed
+1 Whirlwind

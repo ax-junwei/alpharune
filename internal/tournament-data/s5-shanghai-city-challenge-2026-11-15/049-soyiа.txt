@@ -3,6 +3,7 @@
 # placement: 49th place
 # player: soyiа
 # record: not stated
+# region: APAC
 # deck name: best
 # source: https://riftdecks.com/riftbound-metagame/deck-best-354198
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

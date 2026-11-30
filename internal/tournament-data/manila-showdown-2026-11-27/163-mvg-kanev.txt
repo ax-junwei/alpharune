@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 163rd place
+# player: MVG KaneV
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-163/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+2 Amateur Demolitionist
+3 Bewitching Spirit
+2 Bilgewater Tracker
+1 Blighted Battleaxe
+2 Cleave
+2 Ezreal, Prodigy
+3 Falling Star
+2 Ferrous Forerunner
+2 Fizz, Trickster
+1 Lost to the Sands
+2 Pack of Wonders
+2 Reckless Innovator
+3 Shimmering Swimmer
+2 Star-Crossed
+1 The Good Stuff
+3 The List
+3 Traveling Merchant
+2 Vex, Apathetic
+1 Void Seeker
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 Bilgewater Tracker
+1 Brittle Steel
+1 Ferrous Forerunner
+1 Gust
+2 Kha'Zix, Mutating Horror
+1 Piercing Light
+1 Pyke, Returned
+1 Rebuke
+1 Vex, Apathetic

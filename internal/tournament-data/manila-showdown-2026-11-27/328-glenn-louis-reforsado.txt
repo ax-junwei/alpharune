@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 328th place
+# player: Glenn louis Reforsado
+# record: 2-2-3
+# region: APAC
+# country: PH
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-328/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+2 B.F. Sword
+2 Deathgrip
+2 First Mate
+2 Guttural Roar
+2 Hidden Blade
+3 Irresistible Faefolk
+3 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Legion Marauder
+2 Lucian, Merciless
+1 Onslaught
+1 Public Execution
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+1 Ruin Runner
+1 Salvage
+2 Tactical Retreat
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Forbidding Waste
+1 Risen Altar
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Graves, Blasting Through
+1 Repulse
+1 Ruin Runner
+2 Sabotage
+1 Unyielding Spirit

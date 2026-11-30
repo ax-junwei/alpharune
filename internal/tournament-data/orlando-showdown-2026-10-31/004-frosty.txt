@@ -3,6 +3,7 @@
 # placement: 4th place
 # player: Frosty
 # record: 10-2-1
+# region: NA
 # source: https://riftwatch.gg/decks/orlando-showdown-2026-4/
 # results: https://riftwatch.gg/tournaments/orlando-showdown-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

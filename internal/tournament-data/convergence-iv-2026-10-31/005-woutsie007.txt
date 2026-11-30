@@ -3,6 +3,7 @@
 # placement: 5th place
 # player: Woutsie007
 # record: 6-1-1
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-5/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

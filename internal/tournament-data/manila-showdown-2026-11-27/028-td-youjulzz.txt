@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 28th place
+# player: TD YouJulzz
+# record: 8-3-0
+# region: APAC
+# country: PH
+# deck name: Rek'Sai, Void Burrower
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-28/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+3 Carrion Dredger
+3 Cleave
+3 Concert Poster
+3 Cull the Weak
+3 Daring Poro
+3 Faithful Manufactor
+3 Falling Star
+2 Imperial Decree
+3 Inferna
+1 Lacerate
+3 Noxus Hopeful
+2 Shimmering Swimmer
+3 Undertitan
+1 Vanguard Armory
+
+Battlefields:
+1 Forbidding Waste
+1 Hunters' Circle
+1 The Candlelit Sanctum
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Decree of Unity
+1 Ekko, Revolutionary
+1 Ferrous Forerunner
+1 Hidden Blade
+1 Mordekaiser, Dominating
+1 Pyke, Dockside Butcher
+2 Salvage
+1 Thermo Beam
+1 Void Rush

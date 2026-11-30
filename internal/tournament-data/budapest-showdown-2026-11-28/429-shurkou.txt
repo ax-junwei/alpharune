@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 429th place
+# player: shurkou
+# record: 2-4-0
+# region: EU
+# country: HU
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-429/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Royal Heir
+
+MainDeck:
+1 Call to Glory
+2 Concert Poster
+3 Demacian Standard
+2 Fiora, Victorious
+2 First Mate
+2 Hold 'Em
+3 Irresistible Faefolk
+1 K'Sante, Courageous
+2 Nidalee, Cat Form
+1 Onslaught
+3 Overloaded Traveler
+3 Pillaged Armory
+2 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+3 Skystrike Squadron
+2 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Seat of Power
+1 Sunken Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Akshan, Mischievous
+1 Ambessa, The Wolf
+1 Punch First
+2 Repulse
+1 Ruin Runner
+2 Sabotage
+1 Stalwart Goatherd
+1 Unyielding Spirit

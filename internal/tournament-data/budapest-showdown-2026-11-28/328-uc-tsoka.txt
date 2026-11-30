@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 328th place
+# player: UC Tsoka
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-328/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+3 Coalesced Energy
+3 Dragonsoul Sage
+3 Falling Star
+2 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Kinkou Initiate
+3 Legion Marauder
+1 Long Sword
+2 Mischievous Marai
+1 Portable Portal
+3 Punch First
+2 Pyke, Dockside Butcher
+3 Rampage
+3 Rengar, Trophy Hunter
+2 Sabotage
+2 Seraphic Wyvern
+
+Battlefields:
+1 Black Market
+1 Protective Sands
+1 Sigil of the Storm
+
+Runes:
+5 Body Rune
+7 Fury Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Rage
+1 Decree of Strength
+1 Ferrous Forerunner
+1 Graves, Blasting Through
+2 Nidalee, Cat Form
+1 Thermo Beam

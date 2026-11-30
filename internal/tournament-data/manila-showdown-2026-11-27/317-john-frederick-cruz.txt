@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 317th place
+# player: John Frederick Cruz
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-317/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+2 First Mate
+1 Guttural Roar
+2 Jayce, Hammer in Hand
+1 K'Sante, Courageous
+3 Kayle, Justified
+3 Kinkou Initiate
+2 Legion Marauder
+3 Noxian Emissary
+2 Onslaught
+3 Pit Rookie
+1 Portable Portal
+2 Public Execution
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Sabotage
+2 Tactical Retreat
+
+Battlefields:
+1 Risen Altar
+1 Sandswept Tomb
+1 Windswept Hillock
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Cataclysmic Duel
+1 Dockside Lock-Up
+2 Graves, Blasting Through
+2 Ruin Runner
+2 Salvage
+2 Unyielding Spirit

@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 473rd place
+# player: Kovács Konrád János
+# record: 1-4-1
+# region: EU
+# country: HU
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-473/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Hammer in Hand
+
+MainDeck:
+1 Acceleration Gate
+1 Challenge
+2 Dredge Up
+3 First Mate
+2 Forecaster
+1 Hwei, Brooding Painter
+1 Irresistible Faefolk
+2 Lecturing Yordle
+3 Patched Porobot
+2 Plundering Poro
+3 Portable Portal
+3 Punch First
+2 Rampage
+1 Repulse
+2 Ruin Runner
+1 Sabotage
+3 Sprite Fountain
+3 Stupefy
+3 Tools of Empire
+
+Battlefields:
+1 Piltovan Forge
+1 Sunken Temple
+1 Veiled Temple
+
+Runes:
+8 Body Rune
+4 Mind Rune
+
+Sideboard:
+2 Aspiring Engineer
+2 Decree of Insight
+1 Decree of Strength
+1 Retreat
+1 Ruin Runner
+1 Sabotage
+2 Turn to Dust

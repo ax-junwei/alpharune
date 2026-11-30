@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 432nd place
+# player: Piczil Dániel
+# record: 2-4-0
+# region: EU
+# country: HU
+# deck name: Rek'Sai, Void Burrower
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-432/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+1 Blood Rush
+3 Carrion Dredger
+2 Concert Poster
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+2 Hunting Dog
+3 Imperial Decree
+3 Inferna
+3 Noxus Hopeful
+1 Rengar, Pouncing
+3 Shimmering Swimmer
+2 Trifarian Captain
+3 Undertitan
+1 Void Rush
+
+Battlefields:
+1 Seat of Power
+1 The Candlelit Sanctum
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+2 Brittle Steel
+2 Decree of Rage
+2 Decree of Unity
+1 Ferrous Forerunner
+1 Salvage
+1 Vi, Peacekeeper

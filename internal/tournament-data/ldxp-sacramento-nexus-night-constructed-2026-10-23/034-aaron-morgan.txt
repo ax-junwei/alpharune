@@ -3,6 +3,7 @@
 # placement: 34th place
 # player: Aaron Morgan
 # record: 1-2-0
+# region: NA
 # source: https://riftwatch.gg/decks/ldxp-sacramento-nexus-night-constructed-2026-10-23-34/
 # results: https://riftwatch.gg/tournaments/ldxp-sacramento-nexus-night-constructed-2026-10-23/
 # pulled: 12:28 PM ET on November 19, 2026

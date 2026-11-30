@@ -1,0 +1,60 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 23rd place
+# player: 优极客-Chris
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 阿卡丽
+# source: https://riftdecks.com/riftbound-metagame/deck-a-ka-li-366279
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Inferna
+3 Lonely Poro
+3 Scuttle Crab
+1 Akali, Silent
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+1 Ferrous Forerunner
+3 Guardian Angel
+2 Long Sword
+2 Charm
+3 Defy
+3 Shuriken Flip
+3 Discipline
+1 Emperor's Divide
+3 Falling Star
+1 Not So Fast
+1 Back Off
+1 Perfect Execution
+
+Battlefields:
+1 Back-Alley Bar
+1 Ornn's Forge
+1 Void Gate
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Decree of Focus
+1 Decree of Rage
+1 Hush
+1 Twilight Shroud
+2 Brittle Steel
+1 Back Off
+2 Pendulum Blade
+1 Ferrous Forerunner

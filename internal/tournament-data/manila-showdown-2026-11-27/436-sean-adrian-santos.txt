@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 436th place
+# player: Sean Adrian Santos
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-436/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Bedeviling Stranger
+3 Blade of the Exile
+2 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+2 Edge of Night
+3 Guardian Angel
+2 Gust
+3 Orianna, Exquisite
+3 Reckless Innovator
+2 Ride the Wind
+3 Scuttle Crab
+2 Star-Crossed
+1 Switcheroo
+3 Traveling Merchant
+1 Vex, Apathetic
+
+Battlefields:
+1 Forge of the Fluft
+1 Hunters' Circle
+1 Packed Amphitheater
+
+Runes:
+7 Calm Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Blitzcrank, Impassive
+1 Decree of Focus
+1 Hunker Down
+1 Hush
+1 Kha'Zix, Mutating Horror
+1 Not So Fast
+1 Rebuke
+1 Twilight Shroud

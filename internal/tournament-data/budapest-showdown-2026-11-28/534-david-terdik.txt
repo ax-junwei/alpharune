@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 534th place
+# player: David Terdik
+# record: 0-3-0
+# region: EU
+# country: HU
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-534/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+3 Blossoming Dreamroot
+3 Brutalizer
+1 Card Sharp
+3 Charm
+3 Cloth Armor
+3 Defy
+3 Discipline
+3 Mask of Foresight
+3 Patched Porobot
+3 Pit Crew
+3 Scuttle Crab
+1 Singularity
+2 Sprite Burst
+3 Sprite Fountain
+2 Sterak's Gage
+
+Battlefields:
+1 Ornn's Forge
+1 Rockfall Path
+1 Veiled Temple
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+1 Card Sharp
+1 Decree of Focus
+1 Decree of Insight
+2 Disarming Rake
+2 Helm of Suppression
+1 Hush
+1 Not So Fast
+1 Twilight Shroud

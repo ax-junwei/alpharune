@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 454th place
+# player: DeathAnd1438#3748
+# record: 1-5-1
+# region: APAC
+# country: PH
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-454/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+2 Blazing Scorcher
+2 Cleave
+3 Coalesced Energy
+2 Deadbloom Predator
+2 Dominus
+2 Falling Star
+2 Forsaken Baccai
+2 Gem Jammer
+2 Inferna
+1 Kai'Sa, Survivor
+2 Kinkou Initiate
+1 Legion Rearguard
+2 Noxus Hopeful
+3 Oasis Raider
+1 Onslaught
+1 Perfect Execution
+3 Punch First
+3 Seal of Rage
+1 Shakedown
+2 Yordle Explorer
+
+Battlefields:
+1 Black Market
+1 Power Nexus
+1 Protective Sands
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Rage
+2 Decree of Strength
+2 Dragonsoul Sage
+2 Lost to the Sands

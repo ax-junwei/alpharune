@@ -1,0 +1,53 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 19th place
+# player: Nick Reak
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-19/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+2 Bellows Breath
+3 Black Rose Dignitary
+3 Carrion Dredger
+3 Glasc Mixologist
+2 Hidden Blade
+3 Imperial Decree
+3 Karthus, Eternal
+2 Lillia, Fae Fawn
+3 Ruined Rex
+2 Sacrifice
+3 Shady Spectacles
+3 Soaring Scout
+2 Thousand-Tailed Watcher
+3 Viktor, Leader
+2 Watchful Sentry
+
+Battlefields:
+1 Black Rose Sanctum
+1 Dusk Rose Lab
+1 Hunters' Circle
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Machine Evangel
+2 Mournful Spirit
+2 Salvage
+2 Unchecked Power

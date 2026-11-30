@@ -1,0 +1,61 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 18th place
+# player: Daniel Medina
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-18/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Bellows Breath
+2 Defy
+3 Discipline
+1 Eclipse
+3 Find Your Center
+1 Hush
+1 Not So Fast
+2 Piltovan Guidebot
+3 Ravenbloom Student
+2 Scuttle Crab
+3 Steel Paws
+2 Stupefy
+1 Tasty Faefolk
+2 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unchecked Power
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Back Off
+1 Decree of Focus
+2 Decree of Insight
+1 Pickpocket
+1 Resplendent Rostrum
+2 Sprite Queen
+1 Tomb-Raider Barbara
+1 Vilemaw

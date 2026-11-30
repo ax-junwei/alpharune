@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 212th place
+# player: Stefan Ogrizovic
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-212/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+2 Baron Nashor
+2 Bewitching Spirit
+2 Blighted Battleaxe
+2 Cleave
+3 Falling Star
+1 Ferrous Forerunner
+2 Fizz, Trickster
+2 Gust
+1 Lost to the Sands
+3 Noxus Hopeful
+3 Reckless Innovator
+2 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+3 Tideturner
+3 Traveling Merchant
+2 Treasure Hunter
+2 Vex, Apathetic
+1 Void Seeker
+
+Battlefields:
+1 Forbidding Waste
+1 Ripper's Bay
+1 Rockfall Path
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+1 Abandon
+1 Angler Beast
+3 Bilgewater Tracker
+1 Brittle Steel
+1 Ferrous Forerunner
+1 Rebuke
+1 Switcheroo
+1 Thermo Beam

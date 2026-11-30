@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 125th place
+# player: INFINITY Subkay
+# record: 4-2-1
+# region: EU
+# country: HU
+# deck name: Zed, Master of Shadows
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-125/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+3 Baron Nashor
+2 Bedeviling Stranger
+1 Boots of Swiftness
+1 Cleave
+1 Edge of Night
+2 Falling Star
+2 Ferrous Forerunner
+1 Flash
+3 Noxus Hopeful
+1 Perfect Execution
+3 Reckless Innovator
+2 Runeblade Anvil
+2 Shimmering Swimmer
+1 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+3 Tideturner
+3 Traveling Merchant
+2 Up from the Deep
+2 Vex, Apathetic
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Zaun Warrens
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+2 Bilgewater Tracker
+2 Gust
+1 Star-Crossed
+1 Up from the Deep
+1 Vex, Apathetic

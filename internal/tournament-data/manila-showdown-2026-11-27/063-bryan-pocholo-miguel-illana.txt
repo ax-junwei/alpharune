@@ -1,0 +1,63 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 63rd place
+# player: Bryan Pocholo Miguel Illana
+# record: 7-4-0
+# region: APAC
+# country: PH
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-63/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+1 Demacian Diplomat
+2 Elnuk Herd
+3 Enthralling Protector
+3 Fiora, Victorious
+1 First Mate
+1 Gemhand Hunter
+2 Hidden Blade
+2 Hunter's Machete
+1 Kayle, Justified
+2 Keeper's Verdict
+2 Kennen, Keeper of Balance
+1 Kinkou Initiate
+2 Master Yi, Tempered
+3 Punch First
+2 Rampage
+1 Rengar, Trophy Hunter
+1 Repulse
+1 Salvage
+1 Shen, Kinkou
+3 Shepherd's Heirloom
+3 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Fortified Position
+1 Packed Amphitheater
+1 Trifarian War Camp
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Kayle, Justified
+1 Keeper's Verdict
+1 Rengar, Trophy Hunter
+1 Repulse
+3 Stalwart Goatherd
+1 Stare Down
+1 Unyielding Spirit
+1 Vi, Peacekeeper

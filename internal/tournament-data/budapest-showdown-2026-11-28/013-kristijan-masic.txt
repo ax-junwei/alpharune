@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 13th place
+# player: Kristijan Mašić
+# record: 9-2-0
+# region: EU
+# country: HU
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-13/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Astral Heron
+2 Back Off
+2 Battle Preparations
+3 Bedeviling Stranger
+3 Blade of the Exile
+2 Defy
+3 Discipline
+2 Rebuke
+3 Reckless Innovator
+1 Switcheroo
+3 The Good Stuff
+3 Tideturner
+3 Traveling Merchant
+3 Vex, Apathetic
+3 Ziggs, Explosive
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Blitzcrank, Impassive
+1 Defy
+2 Disarming Rake
+2 Gust
+2 Hush
+1 Not So Fast
+1 Switcheroo

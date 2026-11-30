@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 121st place
+# player: Domonkos Bence
+# record: 4-2-1
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-121/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Bellows Breath
+3 Defy
+3 Discipline
+2 Emperor's Divide
+3 Find Your Center
+1 Hush
+3 Ravenbloom Student
+3 Retreat
+3 Scuttle Crab
+1 Siphoning Strike
+3 Steel Paws
+3 Stupefy
+1 Tasty Faefolk
+2 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+
+Battlefields:
+1 Rockfall Path
+1 Ruined Monastery
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Charm
+2 Decree of Focus
+1 Decree of Insight
+1 Not So Fast
+1 Twilight Shroud
+1 Unchecked Power
+1 Whiteflame Protector

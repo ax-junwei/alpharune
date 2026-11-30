@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 134th place
+# player: scarrzz
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Mel, Soul's Reflection
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-134/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mel, Soul's Reflection
+
+Champion:
+1 Mel, Defiant Soul
+
+MainDeck:
+3 Applied Researchers
+1 Bellows Breath
+3 Dredge Up
+1 Gust
+1 Lecturing Yordle
+3 Ravenbloom Student
+3 Rebuttal
+3 Shock Blast
+1 Singularity
+1 Smoke Screen
+1 Star-Crossed
+3 Stupefy
+1 Switcheroo
+1 The Good Stuff
+2 Thousand-Tailed Watcher
+3 Time Warp
+3 Traveling Merchant
+3 Up from the Deep
+2 Vex, Apathetic
+
+Battlefields:
+1 Forbidding Waste
+1 Ravenbloom Conservatory
+1 Threshold of the Gray
+
+Runes:
+5 Chaos Rune
+7 Mind Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Bellows Breath
+1 Decree of Insight
+1 Gust
+1 Kha'Zix, Mutating Horror
+1 Star-Crossed
+1 Unchecked Power

@@ -1,0 +1,63 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 326th place
+# player: Jenia
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-326/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+2 Bellows Breath
+3 Carrion Dredger
+1 Deadly Flourish
+2 Eclipse
+3 Encore
+2 Faithful Manufactor
+1 Hidden Blade
+1 Imperial Decree
+2 Raucous Anthem
+3 Ravenbloom Student
+1 Salvage
+1 Shadow's Call
+1 Soraka, Wanderer
+2 Sprite Burst
+2 Sprite Fountain
+2 Strigian Oracle
+3 Stupefy
+1 Tactical Retreat
+2 Thousand-Tailed Watcher
+1 Unchecked Power
+1 Viktor, Leader
+2 Wages of Pain
+
+Battlefields:
+1 Abandoned Hall
+1 Ravenbloom Conservatory
+1 Targon's Peak
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 Forge of the Future
+1 Kennen, Keeper of Balance
+1 Lacerate
+1 Salvage
+1 Seraphine, Inspiring
+1 Sprite Burst

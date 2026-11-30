@@ -1,0 +1,66 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 379th place
+# player: Justin Noel Cabotaje
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Master Yi, Wuju Master
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-379/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Master
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+1 Alpha Strike
+1 Arachnoid Horror
+2 Back Off
+2 Concentrate
+2 Defy
+3 Discipline
+1 Elnuk Herd
+2 First Mate
+2 Guardian Angel
+1 Herald of Spring
+1 Hush
+2 Lonely Poro
+2 Master Yi, Tempered
+2 Master Yi, Unstoppable
+1 Mosstomper
+1 Not So Fast
+1 Poppy, Paragon
+3 Punch First
+2 Rampage
+3 Scuttle Crab
+1 Voracious Gromp
+3 Wuju Apprentice
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Targon's Peak
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Adaptatron
+1 Alpha Strike
+1 Emperor's Divide
+1 Hush
+1 Not So Fast
+1 Rengar, Trophy Hunter
+1 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unyielding Spirit
+1 Vilemaw

@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 404th place
+# player: JM Mangaban
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Zed, Master of Shadows
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-404/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, Without a Sound
+
+MainDeck:
+1 Abandon
+2 Bedeviling Stranger
+2 Falling Star
+2 Gust
+3 Gust Monk
+2 Illaoi, Prophet of the Great Kraken
+2 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Overzealous Fan
+1 Perfect Execution
+3 Reckless Innovator
+2 Ride the Wind
+3 Runeblade Anvil
+1 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+3 Up from the Deep
+2 Vex, Apathetic
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Zaun Warrens
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+2 Angler Beast
+2 Baron Nashor
+1 Rebuke
+1 Star-Crossed
+2 Thermo Beam

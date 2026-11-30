@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 215th place
+# player: Ralph Gomeri
+# record: 3-2-2
+# region: APAC
+# country: PH
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-215/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+2 Baron Nashor
+2 Bedeviling Stranger
+3 Blade of the Exile
+3 Defy
+3 Discipline
+2 En Garde
+2 Gust
+2 Ki Burst
+2 Meditation
+3 Reckless Innovator
+2 Scuttle Crab
+1 Star-Crossed
+2 Switcheroo
+1 Tideturner
+1 Traveling Merchant
+3 Treasure Hunter
+3 Up from the Deep
+2 Vex, Apathetic
+
+Battlefields:
+1 Hunters' Circle
+1 Seat of Power
+1 Zaun Warrens
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+2 Akali, Silent
+1 An Offer You Can't Refuse
+2 Decree of Focus
+1 Hunker Down
+2 Hush
+2 Star-Crossed

@@ -1,0 +1,53 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 112th place
+# player: CrniCrnko
+# record: 5-4-0
+# region: EU
+# country: HU
+# deck name: Azir, Emperor of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-112/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+3 Arise!
+3 B.F. Sword
+2 Back Off
+2 Battle Preparations
+3 Brutalizer
+3 Deathgrip
+2 Defy
+3 Discipline
+3 Doran's Shield
+3 Eye of the Herald
+2 Guards!
+2 Hand Hammer
+3 Hidden Blade
+3 Soul Sword
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hall of Legends
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Charm
+3 Decree of Focus
+1 Defy
+2 Hush
+2 Tomb-Raider Barbara

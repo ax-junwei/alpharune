@@ -1,0 +1,51 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 64th place
+# player: Alexander Manolov
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-64/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+3 Black Rose Dignitary
+3 Clocktower Guardian
+3 Deathgrip
+3 Glasc Mixologist
+3 Harnessed Dragon
+2 Hidden Blade
+3 Honest Broker
+3 Karthus, Eternal
+3 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+3 Soaring Scout
+2 Thousand-Tailed Watcher
+2 Watchful Sentry
+
+Battlefields:
+1 Durand Memorial
+1 The Papertree
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+3 Decree of Insight
+3 Decree of Unity
+2 Mirror Image
+2 Salvage

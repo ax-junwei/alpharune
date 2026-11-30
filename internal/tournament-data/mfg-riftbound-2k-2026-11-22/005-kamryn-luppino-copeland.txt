@@ -1,0 +1,55 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 5th place
+# player: Kamryn Luppino-Copeland
+# record: 4-2-0
+# region: NA
+# country: US
+# deck name: Kai'Sa, Daughter of the Void
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-5/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+1 Bellows Breath
+2 Bilgewater Tracker
+3 Falling Star
+2 Ferrous Forerunner
+3 Forecaster
+3 Hextech Ray
+2 Lecturing Yordle
+3 Noxus Hopeful
+1 Singularity
+2 Sky Splitter
+2 Smoke Screen
+3 Stupefy
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+2 Void Seeker
+2 Watchful Sentry
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+5 Fury Rune
+7 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+2 Noxus Saboteur
+2 Unchecked Power

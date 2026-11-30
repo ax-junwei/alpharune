@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 497th place
+# player: Kebin
+# record: 1-3-0
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-497/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Carrion Dredger
+3 Concert Poster
+2 Cull the Weak
+3 Faithful Manufactor
+2 Fizz, Trickster
+2 Gust
+2 Hidden Blade
+3 Honest Broker
+2 Illaoi, Prophet of the Great Kraken
+1 Imperial Decree
+2 Rally the Troops
+1 Raucous Anthem
+3 Shadow's Call
+2 Switcheroo
+3 Up from the Deep
+3 Vanguard Captain
+2 Xin Zhao, Vigilant
+
+Battlefields:
+1 Dusk Rose Lab
+1 Trifarian War Camp
+1 Vilemaw's Lair
+
+Runes:
+4 Chaos Rune
+8 Order Rune
+
+Sideboard:
+2 Azir, Sovereign
+1 Cull the Weak
+1 Hidden Blade
+2 Salvage
+2 Star-Crossed
+2 Vi, Peacekeeper

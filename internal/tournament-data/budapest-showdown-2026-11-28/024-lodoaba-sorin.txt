@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 24th place
+# player: Lodoaba Sorin
+# record: 8-3-0
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-24/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+1 Abandon
+3 Astral Heron
+2 Back Off
+1 Baron Nashor
+3 Bedeviling Stranger
+1 Boots of Swiftness
+3 Defy
+2 Discipline
+1 Edge of Night
+2 Ember Monk
+2 Evelynn, Entrancing
+1 Fizz, Trickster
+2 Gust
+2 Kha'Zix, Mutating Horror
+1 Pyke, Returned
+1 Rebuke
+1 Ride the Wind
+3 Sneaky Deckhand
+1 Star-Crossed
+2 Switcheroo
+2 Tideturner
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Focus
+2 Gust Monk
+1 Hush
+1 Star-Crossed
+2 Tomb-Raider Barbara

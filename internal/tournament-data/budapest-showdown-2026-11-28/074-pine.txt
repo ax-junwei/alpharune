@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 74th place
+# player: Pine
+# record: 7-4-0
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-74/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+1 Astral Heron
+2 Back Off
+2 Bellows Breath
+1 Consult the Past
+3 Defy
+3 Discipline
+1 En Garde
+3 Find Your Center
+1 Life from Stone
+2 Lonely Poro
+3 Ravenbloom Student
+3 Scuttle Crab
+3 Stupefy
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Not So Fast
+1 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unchecked Power
+1 Vilemaw

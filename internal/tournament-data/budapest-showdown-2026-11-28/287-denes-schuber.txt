@@ -1,0 +1,52 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 287th place
+# player: Dénes Schuber
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-287/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Demacian Diplomat
+3 Enthralling Protector
+3 First Mate
+3 Grim Resolve
+3 Irresistible Faefolk
+3 Keeper's Verdict
+3 Kennen, Keeper of Balance
+2 Ki Barrier
+2 Nidalee, Cat Form
+3 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+2 Sabotage
+3 Shepherd's Heirloom
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Targon's Peak
+
+Runes:
+9 Body Rune
+3 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+2 Graves, Blasting Through
+2 Ruin Runner
+2 Stalwart Goatherd

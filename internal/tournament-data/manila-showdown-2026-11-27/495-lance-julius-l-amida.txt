@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 495th place
+# player: Lance Julius L. Amida
+# record: 0-3-0
+# region: APAC
+# country: PH
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-495/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+2 Call to Glory
+2 Concert Poster
+1 Deathgrip
+3 Demacian Standard
+2 First Mate
+1 Onslaught
+2 Overloaded Traveler
+3 Pillaged Armory
+2 Pit Rookie
+3 Punch First
+3 Qiyana, Victorious
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Repulse
+2 Ruin Runner
+2 Seal of Strength
+3 Skystrike Squadron
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Monastery of Hirana
+1 Packed Amphitheater
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Akshan, Mischievous
+1 Decree of Strength
+1 Dockside Lock-Up
+1 Graves, Blasting Through
+1 Portable Portal
+1 Rengar, Trophy Hunter
+2 Sabotage
+2 Unyielding Spirit

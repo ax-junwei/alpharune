@@ -1,0 +1,53 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 427th place
+# player: ETHAN LEE KHOO CHUEN
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Fiora, Grand Duelist
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-427/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Worthy
+
+MainDeck:
+2 Divining Shells
+3 Elder Dragon
+2 Grim Resolve
+3 Kayle, Justified
+3 Kinkou Initiate
+2 Mordekaiser, Dominating
+3 Pit Rookie
+1 Poppy, Paragon
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+3 Rift Herald
+3 Riposte
+3 Sacrifice
+3 Shepherd's Heirloom
+
+Battlefields:
+1 Amateur Recital
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 B.F. Sword
+1 Fiora, Victorious
+3 Flurry of Blades
+1 Rampage
+3 Unsung Hero

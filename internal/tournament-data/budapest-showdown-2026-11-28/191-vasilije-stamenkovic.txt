@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 191st place
+# player: vasilije stamenkovic
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-191/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+1 Back Off
+2 Bellows Breath
+2 Deadly Flourish
+3 Defy
+2 Discipline
+1 En Garde
+2 Plundering Poro
+2 Ravenbloom Student
+2 Scuttle Crab
+2 Singularity
+1 Smoke Screen
+2 Steel Paws
+3 Stupefy
+2 The Ball
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Tomb-Raider Barbara
+1 Vilemaw
+3 Wages of Pain
+
+Battlefields:
+1 Rockfall Path
+1 Targon's Peak
+1 Veiled Temple
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+1 Disarming Rake
+1 Hush
+1 Janna, Savior
+1 Not So Fast
+1 Temporal Breach
+1 Twilight Shroud
+2 Unchecked Power

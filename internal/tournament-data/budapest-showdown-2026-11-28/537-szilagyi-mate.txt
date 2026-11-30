@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 537th place
+# player: Szilágyi Máté
+# record: 0-4-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-537/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+2 Cull the Weak
+2 Encore
+2 Faithful Manufactor
+2 Hidden Blade
+2 Imperial Decree
+3 Jayce, Man of Progress
+3 Plundering Poro
+1 Raucous Anthem
+2 Seal of Unity
+2 Shadow's Call
+2 Sprite Burst
+2 Thousand-Tailed Watcher
+2 Trifarian Captain
+3 Vanguard Armory
+2 Vanguard Captain
+2 Wages of Pain
+
+Battlefields:
+1 Forbidding Waste
+1 Treasure Hoard
+1 Trifarian War Camp
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+1 Cull the Weak
+1 Heimerdinger, Academy Instructor
+1 Mordekaiser, Dominating
+1 Raucous Anthem
+2 Salvage
+1 Singularity
+1 Sprite Burst
+2 Vi, Peacekeeper

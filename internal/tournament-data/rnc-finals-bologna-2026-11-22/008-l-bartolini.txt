@@ -1,0 +1,57 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 8th place
+# player: L. Bartolini
+# record: not stated
+# region: EU
+# country: IT
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-8/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Lonely Poro
+3 Pit Rookie
+3 Scuttle Crab
+2 First Mate
+2 Irelia, Fervent
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+1 Portable Portal
+3 Charm
+2 Defy
+2 En Garde
+1 Hush
+3 Punch First
+2 Sabotage
+3 Discipline
+2 Rampage
+2 Onslaught
+
+Battlefields:
+1 Grove of the God-Willow
+1 Packed Amphitheater
+1 Seat of Power
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+2 Decree of Focus
+1 Alpha Strike
+1 Fiora, Peerless
+3 Nami, Headstrong
+2 Tomb-Raider Barbara
+1 Ruin Runner

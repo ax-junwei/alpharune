@@ -3,6 +3,7 @@
 # placement: 62nd place
 # player: Austin Kenerly
 # record: 7-3-1
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-62/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

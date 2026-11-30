@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 155th place
+# player: OPx dielooooo
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-155/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+2 Baron Nashor
+3 Black Rose Dignitary
+1 Deathgrip
+2 Escaped Grayback
+1 Evelynn, Entrancing
+2 Fizz, Trickster
+3 Gust
+1 Hard Bargain
+2 Honest Broker
+3 Lightning Rush
+2 Mordekaiser, Dominating
+3 Ride the Wind
+3 Rift Herald
+2 Sacrifice
+1 Shady Spectacles
+3 Soaring Scout
+1 Star-Crossed
+1 The Harrowing
+2 Tideturner
+1 Vex, Apathetic
+
+Battlefields:
+1 Ruined Monastery
+1 The Papertree
+1 Zaun Warrens
+
+Runes:
+7 Chaos Rune
+5 Order Rune
+
+Sideboard:
+1 Abandon
+3 An Offer You Can't Refuse
+1 Angler Beast
+1 Decree of Unity
+1 Rebuke
+1 Soulgorger
+1 The Good Stuff
+1 Vex, Apathetic

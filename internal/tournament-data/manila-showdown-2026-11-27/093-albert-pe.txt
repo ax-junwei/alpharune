@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 93rd place
+# player: Albert Pe
+# record: 6-4-0
+# region: APAC
+# country: PH
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-93/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Astral Heron
+1 Baron Nashor
+3 Bedeviling Stranger
+3 Blade of the Exile
+2 Blitzcrank, Impassive
+3 Defy
+2 Discipline
+1 Edge of Night
+1 Guardian Angel
+2 Gust
+1 Pyke, Returned
+1 Rebuke
+3 Reckless Innovator
+2 Scuttle Crab
+1 Star-Crossed
+1 Switcheroo
+3 The Good Stuff
+3 Tideturner
+3 Vex, Apathetic
+
+Battlefields:
+1 Forge of the Fluft
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+1 Adaptatron
+2 An Offer You Can't Refuse
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Rebuke
+1 Star-Crossed
+1 Twilight Shroud

@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 91st place
+# player: John Stephen Quinones
+# record: 6-5-0
+# region: APAC
+# country: PH
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-91/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Royal Heir
+
+MainDeck:
+2 Call to Glory
+1 Concert Poster
+3 Demacian Standard
+2 Hold 'Em
+3 Irresistible Faefolk
+1 Ki Barrier
+2 Legion Marauder
+2 Nidalee, Cat Form
+3 Pillaged Armory
+1 Pit Rookie
+1 Portable Portal
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+3 Skystrike Squadron
+2 Soulspinner
+3 Trifarian Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Monastery of Hirana
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Dockside Lock-Up
+1 Graves, Blasting Through
+2 Repulse
+2 Salvage

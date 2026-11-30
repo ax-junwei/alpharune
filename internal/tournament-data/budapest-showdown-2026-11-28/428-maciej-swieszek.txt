@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 428th place
+# player: Maciej Święszek
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-428/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+2 Baron Nashor
+2 Bedeviling Stranger
+3 Blade of the Exile
+1 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+2 Gust
+1 Ki Burst
+3 Life from Stone
+3 Reckless Innovator
+1 Ride the Wind
+3 Scuttle Crab
+2 Star-Crossed
+2 Switcheroo
+1 The Good Stuff
+2 Tideturner
+1 Traveling Merchant
+2 Up from the Deep
+2 Vex, Apathetic
+
+Battlefields:
+1 Back-Alley Bar
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+1 Rebuke
+2 Twilight Shroud

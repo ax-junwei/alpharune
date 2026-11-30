@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 103rd place
+# player: Christian M
+# record: 5-5-1
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-103/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Bellows Breath
+2 Catalyst of Aeons
+2 Cloud Drake
+2 Dredge Up
+2 Elder Dragon
+2 Flurry of Blades
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Mobilize
+3 Platewyrm Egg
+3 Plundering Poro
+1 Progress Day
+2 Rengar, Trophy Hunter
+1 Rocket Barrage
+1 Seraphic Wyvern
+3 The Empyrean
+3 Wages of Pain
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Sigil of the Storm
+
+Runes:
+8 Body Rune
+4 Mind Rune
+
+Sideboard:
+1 Avalanche
+1 Flurry of Blades
+1 Rocket Barrage
+2 Sabotage
+2 Stalwart Goatherd
+1 Turn to Dust
+2 Unyielding Spirit

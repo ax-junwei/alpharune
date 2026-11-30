@@ -3,6 +3,7 @@
 # placement: 20th place
 # player: LittlePkid
 # record: 8-1-2
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-20/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

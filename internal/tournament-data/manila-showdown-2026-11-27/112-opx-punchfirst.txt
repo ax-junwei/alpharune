@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 112th place
+# player: OPx PunchFirst
+# record: 5-4-0
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-112/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Astral Heron
+1 Back Off
+3 Bellows Breath
+2 Charm
+3 Defy
+3 Discipline
+3 Find Your Center
+1 Hush
+3 Lonely Poro
+3 Ravenbloom Student
+2 Scuttle Crab
+2 Sprite Queen
+3 Stupefy
+2 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Helm of Suppression
+1 Not So Fast
+2 Tomb-Raider Barbara
+1 Unchecked Power
+1 Vilemaw

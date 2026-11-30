@@ -3,6 +3,7 @@
 # placement: 14th place
 # player: 海鸥
 # record: not stated
+# region: APAC
 # deck name: 咪不想动脑
 # source: https://riftdecks.com/riftbound-metagame/deck-mi-bu-xiang-dong-nao-354163
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

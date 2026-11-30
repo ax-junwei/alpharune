@@ -1,0 +1,59 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 3rd place
+# player: 电气—羊笑了吗？
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: lly
+# source: https://riftdecks.com/riftbound-metagame/deck-lly-366259
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+1 Blastcone Fae
+1 Lonely Poro
+3 Ravenbloom Student
+1 Lillia, Fae Fawn
+1 Akali, Silent
+1 Thousand-Tailed Watcher
+2 Brutalizer
+3 Mask of Foresight
+3 Sprite Fountain
+2 Charm
+3 Defy
+2 En Garde
+3 Stupefy
+3 Battle Preparations
+3 Discipline
+3 Smoke and Mirrors
+1 Smoke Screen
+3 Sprite Burst
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+2 Decree of Insight
+2 Twilight Shroud
+1 Lilting Lullaby
+1 Back Off
+2 Tomb-Raider Barbara
+1 Unchecked Power

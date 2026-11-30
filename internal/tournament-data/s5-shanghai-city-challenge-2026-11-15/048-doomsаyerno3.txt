@@ -3,6 +3,7 @@
 # placement: 48th place
 # player: DoomsаyerNo3
 # record: not stated
+# region: APAC
 # deck name: 表前熊
 # source: https://riftdecks.com/riftbound-metagame/deck-biao-qian-xiong-354197
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

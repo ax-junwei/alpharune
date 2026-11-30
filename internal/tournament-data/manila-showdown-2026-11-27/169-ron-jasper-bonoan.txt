@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 169th place
+# player: Ron Jasper Bonoan
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Ambessa, Matriarch of War
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-169/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ambessa, Matriarch of War
+
+Champion:
+1 Ambessa, The Wolf
+
+MainDeck:
+1 Ambessa, The Wolf
+2 First Mate
+1 Guttural Roar
+2 Kayle, Justified
+2 Kennen, Keeper of Balance
+3 Legion Marauder
+3 Noxian Emissary
+3 Pillaged Armory
+3 Pit Rookie
+1 Primal Strength
+1 Public Execution
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Sabotage
+1 Salvage
+2 Solari Sunhawk
+2 Tactical Retreat
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Monastery of Hirana
+1 Risen Altar
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Ambessa, Respected and Feared
+1 Avalanche
+2 Decree of Strength
+1 Decree of Unity
+1 Kayle, Justified
+2 Ruin Runner
+1 Sabotage
+1 Salvage

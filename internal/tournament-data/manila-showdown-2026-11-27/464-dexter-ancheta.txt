@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 464th place
+# player: Dexter Ancheta
+# record: 1-4-0
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-464/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Man of Progress
+
+MainDeck:
+1 Bellows Breath
+1 Blastcone Fae
+1 Chakram Dancer
+2 Dredge Up
+1 Elnuk Herd
+3 First Mate
+1 Hextech Disc
+3 Nidalee, Cat Form
+3 Patched Porobot
+2 Pit Rookie
+3 Plundering Poro
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Sabotage
+2 Sprite Fountain
+3 Stupefy
+2 Temporal Breach
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Ornn's Forge
+1 Seat of Power
+1 Treasure Hoard
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+1 Avalanche
+2 Decree of Insight
+1 Decree of Strength
+1 Graves, Blasting Through
+2 Repulse
+1 Sabotage
+2 Stalwart Goatherd

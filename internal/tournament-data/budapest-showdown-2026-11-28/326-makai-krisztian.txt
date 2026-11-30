@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 326th place
+# player: Makai krisztian
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-326/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Baron Nashor
+3 Bedeviling Stranger
+2 Boots of Swiftness
+2 Edge of Night
+1 Evelynn, Entrancing
+1 Fizz, Trickster
+1 Graves, Blasting Through
+3 Gutter Guardian
+2 Hold 'Em
+2 K'Sante, Courageous
+1 Kharox
+2 Punch First
+2 Pyke, Returned
+2 Rampage
+2 Reckless Innovator
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+1 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+2 Tornado Warrior
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Rakelstake
+1 Startipped Peak
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Strength
+1 Graves, Blasting Through
+2 Gust
+2 Hard Bargain
+1 Switcheroo

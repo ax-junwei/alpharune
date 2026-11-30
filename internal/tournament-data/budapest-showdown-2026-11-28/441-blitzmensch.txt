@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 441st place
+# player: Blitzmensch
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-441/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+1 Antagonistic Apparatus
+2 Bewitching Spirit
+3 Bilgewater Tracker
+2 Detonate
+3 Falling Star
+1 Fizz, Trickster
+1 Lost to the Sands
+3 Pack of Wonders
+3 Runeblade Anvil
+1 Scorched Earth
+3 Seal of Rage
+2 Shimmering Swimmer
+2 Star-Crossed
+2 The Good Stuff
+3 The List
+2 Treasure Trove
+2 Vex, Apathetic
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Sigil of the Storm
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+1 Angler Beast
+1 Baron Nashor
+2 Brittle Steel
+2 Decree of Rage
+2 Ferrous Forerunner
+1 Vex, Apathetic

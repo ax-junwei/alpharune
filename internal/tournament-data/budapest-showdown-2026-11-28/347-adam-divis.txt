@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 347th place
+# player: Adam Diviš
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Diana, Scorn of the Moon
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-347/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Diana, Scorn of the Moon
+
+Champion:
+1 Diana, Lunari
+
+MainDeck:
+1 An Offer You Can't Refuse
+1 Fizz, Trickster
+1 Flash
+3 Gust
+2 Hard Bargain
+3 Hwei, Brooding Painter
+3 Moonfall
+3 Ravenbloom Student
+1 Rebuke
+3 Ride the Wind
+2 Smoke Screen
+2 Sprite Fountain
+2 Star-Crossed
+2 Strigian Oracle
+3 Stupefy
+3 Tideturner
+3 Vex, Apathetic
+1 Vex, Cheerless
+
+Battlefields:
+1 Abandoned Hall
+1 Rockfall Path
+1 Targon's Peak
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+2 Baron Nashor
+1 Decree of Insight
+1 Fizz, Trickster
+1 Mel, Newly Awakened
+1 Singularity
+1 Unchecked Power
+1 Vex, Cheerless

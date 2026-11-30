@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 42nd place
+# player: Tadej Petrić
+# record: 8-3-0
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-42/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Guardian of Knowledge
+
+MainDeck:
+3 Astral Heron
+3 Bellows Breath
+3 Defy
+3 Discipline
+1 Emperor's Divide
+3 Find Your Center
+1 Hush
+1 Last Stand
+1 Not So Fast
+2 Premonition
+3 Retreat
+3 Scuttle Crab
+2 Steel Paws
+3 Temporal Breach
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Tomb-Raider Barbara
+2 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Ripper's Bay
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Consult the Past
+1 Hush
+1 Last Stand
+1 Nasus, Ascended
+2 Not So Fast
+1 Pickpocket
+1 Tomb-Raider Barbara
+1 Unchecked Power
+1 Wind Wall

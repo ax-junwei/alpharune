@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 261st place
+# player: Aleks Florijan
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-261/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+2 Battle Preparations
+1 Blastcone Fae
+2 Brutalizer
+2 Charm
+3 Defy
+3 Discipline
+2 En Garde
+1 Janna, Savior
+2 Lonely Poro
+3 Mask of Foresight
+3 Ravenbloom Student
+1 Riptide Rex
+3 Smoke and Mirrors
+1 Smoke Screen
+3 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+1 Unchecked Power
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Akali, Silent
+1 Decree of Focus
+1 Decree of Insight
+3 Disarming Rake
+1 Hush
+1 Lilting Lullaby
+1 Riptide Rex
+1 Singularity

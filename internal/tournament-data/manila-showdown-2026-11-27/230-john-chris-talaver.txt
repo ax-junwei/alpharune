@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 230th place
+# player: John Chris Talaver
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-230/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bewitching Spirit
+3 Bilgewater Tracker
+2 Cleave
+3 Falling Star
+2 Fizz, Trickster
+1 Gust
+1 Lost to the Sands
+1 Mindsplitter
+2 Mystic Poro
+3 Pack of Wonders
+3 Shimmering Swimmer
+2 Star-Crossed
+2 The Good Stuff
+3 The List
+2 Treasure Trove
+2 Vex, Apathetic
+1 Void Seeker
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Void Gate
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+1 Angler Beast
+1 Baron Nashor
+1 Brittle Steel
+1 Downwell
+1 Gust
+1 Kha'Zix, Mutating Horror
+1 Noxus Saboteur
+1 Piercing Light
+1 Ravenbloom Prefect
+1 Whirlwind

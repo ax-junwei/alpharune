@@ -3,6 +3,7 @@
 # placement: 695th place
 # player: Michael Emeofa
 # record: 0-4-1
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-695/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

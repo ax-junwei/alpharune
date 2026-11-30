@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 25th place
+# player: Kevin Puzon
+# record: 8-3-0
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-25/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+1 Falling Comet
+1 Falling Star
+1 Ferrous Forerunner
+3 Forecaster
+1 Kai'Sa, Survivor
+3 Noxus Hopeful
+1 Orb of Regret
+3 Plundering Poro
+1 Progress Day
+2 Rocket Barrage
+2 Singularity
+3 Sprite Burst
+3 Stupefy
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Sigil of the Storm
+
+Runes:
+5 Fury Rune
+7 Mind Rune
+
+Sideboard:
+1 Brittle Steel
+2 Decree of Insight
+1 Ferrous Forerunner
+2 Sharkling
+2 Sprite Fountain
+1 Thermo Beam
+1 Unchecked Power

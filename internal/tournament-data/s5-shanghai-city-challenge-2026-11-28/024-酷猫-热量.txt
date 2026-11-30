@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 24th place
+# player: 酷猫.热量
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 所有心理问题都是性压
+# source: https://riftdecks.com/riftbound-metagame/deck-suo-you-xin-li-wen-ti-dou-shi-xing-ya-366280
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+3 Lonely Poro
+3 Scuttle Crab
+2 First Mate
+3 Kinkou Initiate
+1 Tomb-Raider Barbara
+3 Ruin Runner
+2 Doran's Blade
+3 Guardian Angel
+3 Sterak's Gage
+3 Charm
+3 Defy
+3 Punch First
+3 Discipline
+1 Back Off
+3 Rampage
+
+Battlefields:
+1 Forge of the Fluft
+1 Ornn's Forge
+1 Targon's Peak
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Decree of Focus
+1 Hush
+1 Twilight Shroud
+1 Fiora, Peerless
+1 Invigorating Bloom
+1 Ambessa, The Wolf
+2 Stalwart Goatherd
+2 Tomb-Raider Barbara

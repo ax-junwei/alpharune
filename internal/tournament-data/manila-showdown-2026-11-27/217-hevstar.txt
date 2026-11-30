@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 217th place
+# player: HevStar
+# record: 3-2-2
+# region: APAC
+# country: PH
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-217/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Astral Heron
+3 Back Off
+2 Bedeviling Stranger
+2 Boots of Swiftness
+1 Charm
+3 Defy
+2 Discipline
+2 Gust
+2 Kharox
+1 Rebuke
+1 Scuttle Crab
+2 Sona, Harmonious
+2 Star-Crossed
+3 Steel Paws
+2 Switcheroo
+2 The Good Stuff
+3 Tideturner
+2 Tornado Warrior
+1 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+2 Allay, Eager Admirer
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Decree of Focus
+2 Hush
+1 Not So Fast
+1 Rebuke

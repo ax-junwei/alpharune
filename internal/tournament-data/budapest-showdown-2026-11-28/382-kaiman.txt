@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 382nd place
+# player: Kaiman
+# record: 2-4-1
+# region: EU
+# country: HU
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-382/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+2 Concert Poster
+3 Demacian Standard
+2 Hold 'Em
+2 Kinkou Initiate
+3 Lucian, Merciless
+2 Nidalee, Cat Form
+3 Pillaged Armory
+3 Pit Rookie
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+3 Skystrike Squadron
+3 Trifarian Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Ornn's Forge
+1 Rakelstake
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Graves, Blasting Through
+1 Repulse
+2 Ruin Runner
+2 Sabotage
+2 Salvage

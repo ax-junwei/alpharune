@@ -1,0 +1,53 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 447th place
+# player: Jorrell
+# record: 1-4-2
+# region: APAC
+# country: PH
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-447/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Bewitching Spirit
+3 Cull the Weak
+3 Disposal Expert
+3 Fizz, Trickster
+3 Lightning Rush
+3 Mordekaiser, Dominating
+3 Pack of Wonders
+2 Ride the Wind
+3 Seal of Unity
+3 Star-Crossed
+3 The Good Stuff
+3 The Ruination
+3 Treasure Trove
+1 Vanguard Armory
+
+Battlefields:
+1 Forgotten Monument
+1 Rakelstake
+1 Sigil of the Storm
+
+Runes:
+6 Chaos Rune
+6 Order Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Boots of Swiftness
+1 Dockside Lock-Up
+2 Ocean Drake
+3 Salvage
+1 Vex, Apathetic

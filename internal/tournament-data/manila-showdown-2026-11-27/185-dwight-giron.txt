@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 185th place
+# player: Dwight Giron
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-185/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Bilgewater Tracker
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+1 Falling Star
+1 Frigid Touch
+1 Kai'Sa, Survivor
+3 Noxus Hopeful
+1 Orb of Regret
+3 Plundering Poro
+1 Progress Day
+1 Singularity
+2 Sky Splitter
+2 Sprite Burst
+3 Stupefy
+1 Temporal Breach
+2 The Empyrean
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Ferrous Forerunner
+1 Singularity
+1 Sprite Burst
+1 Temporal Breach
+1 The Empyrean
+2 Thermo Beam

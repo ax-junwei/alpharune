@@ -1,0 +1,55 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 18th place
+# player: Russell Cabahug
+# record: 2-3-0
+# region: NA
+# country: US
+# deck name: Azir, Emperor of the Sands
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-18/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+3 Arise!
+3 B.F. Sword
+2 Back Off
+2 Battle Preparations
+3 Brutalizer
+2 Deathgrip
+3 Defy
+2 Desert's Call
+3 Discipline
+3 Doran's Shield
+3 Eye of the Herald
+2 Guards!
+2 Hand Hammer
+2 Hidden Blade
+3 Soul Sword
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Hall of Legends
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+2 Charm
+2 Decree of Focus
+2 Emperor's Divide
+1 Hush
+2 Salvage

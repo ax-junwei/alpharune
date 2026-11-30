@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 312th place
+# player: Maciej Wiśniewski
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-312/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Revolutionary
+
+MainDeck:
+3 Antagonistic Apparatus
+2 Bellows Breath
+1 Bilgewater Tracker
+1 Clanging Sentry
+1 Falling Star
+2 Ferrous Forerunner
+3 Forecaster
+3 Industrious Mechsmith
+1 Iterative Design
+1 Lost to the Sands
+1 Production Surge
+2 Resource Extractor
+2 Retreat
+2 Rumble, Hotheaded
+1 Shock Blast
+1 Smoke Screen
+3 Stupefy
+2 Temporal Breach
+2 The Empyrean
+2 Thousand-Tailed Watcher
+1 Unchecked Power
+2 Zilean, Time Mage
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Seat of Power
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Breakneck Mech
+1 Decree of Insight
+1 Ekko, Ingenious
+1 Lecturing Yordle
+1 Noxus Saboteur
+1 Temporal Breach
+2 Thermo Beam

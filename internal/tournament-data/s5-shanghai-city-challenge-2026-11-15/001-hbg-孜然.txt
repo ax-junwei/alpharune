@@ -3,6 +3,7 @@
 # placement: 1st place
 # player: HBG.孜然
 # record: not stated
+# region: APAC
 # deck name: 五弹
 # source: https://riftdecks.com/riftbound-metagame/deck-wu-dan-354149
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

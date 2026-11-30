@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 452nd place
+# player: Chyenno Que
+# record: 1-4-1
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-452/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+1 Back Off
+3 Bellows Breath
+2 Charm
+2 Defy
+3 Discipline
+1 En Garde
+3 Find Your Center
+1 Hush
+3 Lonely Poro
+1 Not So Fast
+3 Ravenbloom Student
+2 Scuttle Crab
+3 Stupefy
+2 Tasty Faefolk
+2 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Abandoned Hall
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+1 Decree of Insight
+1 Defy
+1 Nasus, Guardian of Knowledge
+1 Pickpocket
+2 Sprite Queen
+1 Tomb-Raider Barbara
+1 Unchecked Power
+1 Vilemaw

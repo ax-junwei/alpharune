@@ -1,0 +1,57 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 17th place
+# player: James Sifuentes
+# record: 3-3-0
+# region: NA
+# country: US
+# deck name: Kai'Sa, Daughter of the Void
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-17/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+1 Bellows Breath
+3 Bilgewater Tracker
+1 Brittle Steel
+3 Falling Star
+1 Ferrous Forerunner
+3 Hextech Ray
+2 Kai'Sa, Survivor
+3 Lecturing Yordle
+1 Lost to the Sands
+3 Plundering Poro
+2 Singularity
+2 Smoke Screen
+3 Stupefy
+3 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+3 Void Seeker
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Brittle Steel
+3 Decree of Insight
+2 Ferrous Forerunner
+1 Icathian Rain
+1 Progress Day
+1 Thermo Beam

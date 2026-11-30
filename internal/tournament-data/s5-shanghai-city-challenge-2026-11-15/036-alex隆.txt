@@ -3,6 +3,7 @@
 # placement: 36th place
 # player: Alex隆
 # record: not stated
+# region: APAC
 # deck name: 皇子测试版本
 # source: https://riftdecks.com/riftbound-metagame/deck-huang-zi-ce-shi-ban-ben-354185
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

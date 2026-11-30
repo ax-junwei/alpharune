@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 417th place
+# player: Jaime Agustin S. Manalili
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-417/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Dauntless
+
+MainDeck:
+1 Back Off
+3 Block
+1 Charm
+3 Defy
+3 Discipline
+2 First Mate
+1 Graves, Blasting Through
+1 K'Sante, Courageous
+3 Mutated Mouser
+3 Nazuman Ntofo
+3 Ntofo Strikes
+3 Punch First
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Scuttle Crab
+3 Stalwart Poro
+3 Stoic Ferryman
+
+Battlefields:
+1 Fortified Position
+1 Grove of the God-Willow
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+1 Akshan, Mischievous
+1 Charm
+2 Decree of Focus
+1 Graves, Blasting Through
+1 Hush
+1 Ruin Runner
+2 Sabotage
+1 Tomb-Raider Barbara

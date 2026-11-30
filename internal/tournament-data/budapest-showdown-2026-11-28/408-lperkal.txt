@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 408th place
+# player: Lperkal
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-408/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+1 Ashe, Focused
+1 Bilgewater Tracker
+3 Carrion Dredger
+1 Deathgrip
+2 Falling Star
+2 Ferrous Forerunner
+1 Hidden Blade
+3 Honest Broker
+3 Kai'Sa, Survivor
+1 Kennen, Keeper of Balance
+2 Long Sword
+1 Pyke, Dockside Butcher
+3 Realm of Death
+3 Rek'Sai, Breacher
+2 Rengar, Pouncing
+2 Rengar, Unseen
+1 Shen, Kinkou
+1 The Ruination
+3 Trifarian Captain
+3 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Decree of Rage
+1 Decree of Unity
+2 Imperial Decree
+1 Pyke, Dockside Butcher
+2 Salvage
+1 Thermo Beam

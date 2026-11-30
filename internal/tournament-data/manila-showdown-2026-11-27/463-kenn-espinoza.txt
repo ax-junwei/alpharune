@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 463rd place
+# player: Kenn Espinoza
+# record: 1-4-0
+# region: APAC
+# country: PH
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-463/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+1 Azir, Sovereign
+1 Back Off
+1 Call to Glory
+1 Daisy!
+3 Defy
+3 Discipline
+2 Emperor's Divide
+2 Frisky Hunter
+3 Hidden Blade
+3 Hunker Down
+2 Hunting Dog
+2 Iridescent Avian
+3 Mutated Mouser
+3 Raucous Anthem
+3 Stalwart Poro
+3 Trusty Ramhound
+3 Ultrasoft Poro
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Blitzcrank, Impassive
+2 Decree of Unity
+1 Fallen Feline
+1 Hunting Blind
+1 Hush
+1 Janna, Savior
+2 Salvage
+1 Vilemaw

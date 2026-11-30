@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 217th place
+# player: GMSalty
+# record: 3-1-3
+# region: EU
+# country: HU
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-217/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+1 Block
+3 Call to Glory
+1 Daisy!
+3 Defy
+2 Discipline
+1 Emperor's Divide
+3 Frisky Hunter
+3 Hunker Down
+2 Hunting Blind
+1 Hunting Dog
+3 Iridescent Avian
+1 Ivern, Nurturer
+3 Mutated Mouser
+1 Not So Fast
+2 Raucous Anthem
+3 Stalwart Poro
+3 Trusty Ramhound
+3 Ultrasoft Poro
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Vaults of Helia
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Focus
+2 Disarming Rake
+1 Emperor's Divide
+2 Fallen Feline
+1 Hush
+1 Raucous Anthem
+1 Vilemaw

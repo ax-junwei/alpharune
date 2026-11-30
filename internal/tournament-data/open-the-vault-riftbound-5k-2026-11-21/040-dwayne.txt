@@ -1,0 +1,58 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 40th place
+# player: Dwayne
+# record: 0-5-0
+# region: NA
+# country: US
+# deck name: Rengar, Pridestalker
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-40/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rengar, Pridestalker
+
+Champion:
+1 Rengar, Trophy Hunter
+
+MainDeck:
+2 Bilgewater Tracker
+2 Blazing Scorcher
+2 Catalyst of Aeons
+2 Direwing
+2 Elder Dragon
+3 Gentle Gemdragon
+3 Herald of Scales
+2 Here to Help
+3 Kadregrin the Infernal
+2 Kai'Sa, Survivor
+3 Mobilize
+2 Sabotage
+1 Seal of Rage
+1 Seal of Strength
+2 Seraphic Wyvern
+2 Show of Strength
+3 Thrill of the Hunt
+2 Unyielding Spirit
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Sigil of the Storm
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+1 Bilgewater Tracker
+1 Corrupted Dragon
+2 Flurry of Blades
+2 Repulse
+1 Seal of Strength
+1 Thermo Beam
+2 Vi, Destructive

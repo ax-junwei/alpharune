@@ -3,6 +3,7 @@
 # placement: 83rd place
 # player: THXLouifischboot
 # record: 6-6-0
+# region: EU
 # source: https://riftwatch.gg/decks/rc-stuttgart-2026-83/
 # results: https://riftwatch.gg/tournaments/stuttgart-regional-championship-2026-11-06/
 # pulled: 12:28 PM ET on November 19, 2026

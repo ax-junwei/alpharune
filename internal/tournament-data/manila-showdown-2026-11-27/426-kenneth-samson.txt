@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 426th place
+# player: Kenneth Samson
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-426/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+2 B.F. Sword
+3 Fiora, Victorious
+2 First Mate
+3 Grim Resolve
+3 Irresistible Faefolk
+1 Keeper's Verdict
+1 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Pit Rookie
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Sabotage
+3 Shepherd's Heirloom
+3 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Amateur Recital
+1 Packed Amphitheater
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Graves, Blasting Through
+1 Rampage
+2 Repulse
+1 Ruin Runner
+2 Salvage

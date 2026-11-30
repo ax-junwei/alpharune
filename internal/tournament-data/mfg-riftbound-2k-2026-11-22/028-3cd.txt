@@ -1,0 +1,58 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 28th place
+# player: 3CD
+# record: 0-3-0
+# region: NA
+# country: US
+# deck name: Ezreal, Prodigal Explorer
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-28/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+3 Bellows Breath
+3 Bewitching Spirit
+3 Deadly Flourish
+2 Fizz, Trickster
+3 Gust
+1 Hard Bargain
+3 Pack of Wonders
+1 Singularity
+1 Sprite Fountain
+2 Star-Crossed
+3 Stupefy
+1 The Good Stuff
+2 The List
+2 Thousand-Tailed Watcher
+2 Treasure Trove
+1 Unchecked Power
+3 Vex, Apathetic
+3 Wages of Pain
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Insight
+1 Kha'Zix, Mutating Horror
+1 Sprite Fountain
+1 Unchecked Power
+2 Vex, Cheerless

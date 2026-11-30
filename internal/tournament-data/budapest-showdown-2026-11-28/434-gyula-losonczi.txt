@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 434th place
+# player: Gyula Losonczi
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-434/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+2 Black Rose Dignitary
+3 Consult the Past
+3 Cull the Weak
+3 Dredge Up
+3 Honest Broker
+3 Iterative Design
+3 Jhin, Meticulous Killer
+3 Lacerate
+2 Safety Inspector
+3 Soaring Scout
+3 The Ruination
+3 Thousand-Tailed Watcher
+1 Unchecked Power
+2 Wages of Pain
+2 Watchful Sentry
+
+Battlefields:
+1 Heisho, Shell of the World
+1 Vilemaw's Lair
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Blood Money
+3 Crescent Strike
+1 Decree of Unity
+1 Dockside Lock-Up
+2 Salvage
+1 Unchecked Power

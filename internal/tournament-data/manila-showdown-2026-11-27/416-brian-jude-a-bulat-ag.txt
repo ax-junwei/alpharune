@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 416th place
+# player: Brian Jude A. Bulat-ag
+# record: 1-3-3
+# region: APAC
+# country: PH
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-416/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+2 Back Off
+1 Blitzcrank, Impassive
+1 Call to Glory
+1 Daisy!
+3 Defy
+1 Dockside Lock-Up
+2 Emperor's Divide
+2 Friendship
+3 Frisky Hunter
+2 Hidden Blade
+3 Hunker Down
+2 Iridescent Avian
+1 Ivern, Nurturer
+3 Mutated Mouser
+1 Not So Fast
+3 Raucous Anthem
+3 Stalwart Poro
+3 Trusty Ramhound
+2 Ultrasoft Poro
+
+Battlefields:
+1 Rockfall Path
+1 Vaults of Helia
+1 Vilemaw's Lair
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Focus
+2 Disarming Rake
+2 Fallen Feline
+1 Grand Strategem
+1 Hush
+1 Not So Fast
+1 Vilemaw

@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 468th place
+# player: Yhwach
+# record: 1-6-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-468/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+3 Bellows Breath
+3 Concert Poster
+2 Eclipse
+3 Encore
+1 High Note
+2 Hwei, Brooding Painter
+2 Imperial Decree
+2 Lillia, Fae Fawn
+3 Ravenbloom Student
+3 Smoke and Mirrors
+3 Sprite Burst
+2 Sprite Fountain
+3 Strigian Oracle
+3 Stupefy
+2 Thousand-Tailed Watcher
+2 Wages of Pain
+
+Battlefields:
+1 Dusk Rose Lab
+1 Forbidding Waste
+1 Rockfall Path
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 Dockside Lock-Up
+1 Hidden Blade
+1 Ki Barrier
+2 Salvage
+1 The Ruination

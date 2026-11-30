@@ -1,0 +1,53 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 355th place
+# player: Daniel Gallob
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-355/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Battering Ram
+2 Blood Rush
+3 Detonate
+3 Falling Star
+3 Forecaster
+2 Legion Rearguard
+3 Noxus Hopeful
+3 Pyke, Dockside Butcher
+3 Runeblade Anvil
+2 Shock Blast
+3 Sprite Fountain
+3 Stupefy
+3 Thousand-Tailed Watcher
+3 Watchful Sentry
+
+Battlefields:
+1 Dusk Rose Lab
+1 Forbidding Waste
+1 Seat of Power
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Decree of Insight
+2 Decree of Rage
+1 Ekko, Revolutionary
+2 Pickpocket
+1 Unchecked Power

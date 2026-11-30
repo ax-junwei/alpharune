@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 504th place
+# player: Patrik Frišo
+# record: 1-4-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-504/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+1 Deadly Flourish
+3 Encore
+2 Fanfare
+2 Heimerdinger, Academy Instructor
+2 Hidden Blade
+3 Honest Broker
+2 Imperial Decree
+2 Jayce, Man of Progress
+3 Raucous Anthem
+1 Rousing Display
+3 Strigian Oracle
+3 Stupefy
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+2 Wages of Pain
+
+Battlefields:
+1 Treasure Hoard
+1 Trifarian War Camp
+1 Void Gate
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+1 For Demacia!
+2 Salvage
+2 Singularity
+1 Unchecked Power

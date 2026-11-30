@@ -3,6 +3,7 @@
 # placement: 22nd place
 # player: Guukboii
 # record: 8-4-0
+# region: EU
 # source: https://riftwatch.gg/decks/rc-stuttgart-2026-22/
 # results: https://riftwatch.gg/tournaments/stuttgart-regional-championship-2026-11-06/
 # pulled: 12:28 PM ET on November 19, 2026

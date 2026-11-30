@@ -3,6 +3,7 @@
 # placement: 5th place
 # player: 安妮
 # record: not stated
+# region: APAC
 # deck name: 卡莎
 # source: https://riftdecks.com/riftbound-metagame/deck-ka-sha-354153
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 489th place
+# player: Pia Frances Pagulayan
+# record: 0-3-1
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-489/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Bellows Breath
+3 Defy
+3 Discipline
+2 Find Your Center
+1 Not So Fast
+3 Piltovan Guidebot
+3 Ravenbloom Student
+2 Retreat
+3 Scuttle Crab
+1 Siphoning Strike
+1 Smoke Screen
+3 Stupefy
+1 Tasty Faefolk
+2 Temporal Breach
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 Twilight Shroud
+2 Vilemaw
+1 Whiteflame Protector
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 The Papertree
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Charm
+2 Decree of Focus
+2 Decree of Insight
+1 Helm of Suppression
+1 Hush
+1 Nasus, Ascended
+2 Tomb-Raider Barbara

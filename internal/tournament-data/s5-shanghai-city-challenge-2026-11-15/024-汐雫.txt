@@ -3,6 +3,7 @@
 # placement: 24th place
 # player: 汐雫
 # record: not stated
+# region: APAC
 # deck name: 焦虑鼠控制猫猫大军
 # source: https://riftdecks.com/riftbound-metagame/deck-jiao-lu-shu-kong-zhi-mao-mao-da-jun-354173
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

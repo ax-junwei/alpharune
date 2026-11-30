@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 180th place
+# player: Parz1val
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-180/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Faithful Manufactor
+2 Falling Star
+2 Ferrous Forerunner
+2 Hidden Blade
+3 Honest Broker
+3 Hunting Dog
+1 Imperial Decree
+2 Long Sword
+3 Noxus Hopeful
+3 Realm of Death
+1 Rengar, Unseen
+2 Sacrifice
+2 Spectral Matron
+2 Trifarian Captain
+2 Vanguard Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Black Rose Sanctum
+1 Trifarian War Camp
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Cull the Weak
+1 Decree of Unity
+1 Imperial Decree
+1 Long Sword
+1 Mordekaiser, Dominating
+2 Salvage
+1 Thermo Beam
+1 Whirling Twirligig

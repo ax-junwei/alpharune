@@ -3,6 +3,7 @@
 # placement: 21st place
 # player: Exа
 # record: not stated
+# region: APAC
 # deck name: Peekaboo
 # source: https://riftdecks.com/riftbound-metagame/deck-peekaboo-354170
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

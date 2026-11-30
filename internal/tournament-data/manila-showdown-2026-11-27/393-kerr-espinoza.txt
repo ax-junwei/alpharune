@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 393rd place
+# player: Kerr Espinoza
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-393/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+1 Acceptable Losses
+1 Amateur Demolitionist
+1 An Offer You Can't Refuse
+1 Baron Nashor
+3 Bewitching Spirit
+2 Bilgewater Tracker
+1 Blood Rush
+1 Detonate
+2 Falling Star
+2 Ferrous Forerunner
+2 Fizz, Trickster
+2 Noxus Hopeful
+3 Pack of Wonders
+2 Piercing Light
+2 Runeblade Anvil
+3 Shimmering Swimmer
+1 Star-Crossed
+3 The List
+2 Treasure Hunter
+3 Treasure Trove
+1 Void Seeker
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 Acceptable Losses
+1 Bilgewater Tracker
+2 Decree of Rage
+1 Gust
+1 Hard Bargain
+1 Star-Crossed
+1 Thermo Beam
+2 Vex, Apathetic

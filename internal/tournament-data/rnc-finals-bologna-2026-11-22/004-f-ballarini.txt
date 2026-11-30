@@ -1,0 +1,55 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 4th place
+# player: F. Ballarini
+# record: not stated
+# region: EU
+# country: IT
+# deck name: Azir, Emperor of the Sands
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-4/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+1 Scuttle Crab
+1 Kennen, Keeper of Balance
+1 Vi, Peacekeeper
+3 Doran's Shield
+3 Eye of the Herald
+3 Soul Sword
+3 Brutalizer
+1 Hand Hammer
+3 B.F. Sword
+3 Defy
+2 Battle Preparations
+3 Deathgrip
+3 Discipline
+3 Hidden Blade
+1 Back Off
+2 Guards!
+3 Arise!
+
+Battlefields:
+1 Hall of Legends
+1 Ornn's Forge
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+2 Charm
+2 Decree of Focus
+2 Hunker Down
+1 Hush
+3 Salvage

@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 131st place
+# player: Jakub Muránsky
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-131/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+2 Back Off
+3 Bedeviling Stranger
+3 Boots of Swiftness
+2 Charm
+3 Defy
+2 Discipline
+1 Existential Dread
+1 Janna, Savior
+2 K'Sante, Dauntless
+3 Mutated Mouser
+1 Not So Fast
+3 Overzealous Fan
+1 Ride the Wind
+3 Shadow
+1 Siren's Song
+3 Sona, Harmonious
+2 Star-Crossed
+1 Switcheroo
+2 Vilemaw
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Hunters' Circle
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Allay, Eager Admirer
+2 An Offer You Can't Refuse
+2 Decree of Focus
+1 Hush
+1 Janna, Savior
+1 Not So Fast
+1 Switcheroo
+1 Vex, Apathetic

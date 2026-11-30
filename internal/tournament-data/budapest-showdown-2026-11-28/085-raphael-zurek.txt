@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 85th place
+# player: Raphael Zurek
+# record: 6-4-1
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-85/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+3 Baron Nashor
+2 Bedeviling Stranger
+3 Carrion Dredger
+1 Deathgrip
+2 Dragon Form
+1 Gust
+3 Lightning Rush
+3 Reckless Innovator
+2 Ride the Wind
+3 Rift Herald
+3 Sacrifice
+3 Shadow's Call
+2 Shady Spectacles
+3 Soaring Scout
+1 Switcheroo
+3 Tideturner
+1 Vex, Apathetic
+
+Battlefields:
+1 Black Rose Sanctum
+1 Ruined Monastery
+1 Treasure Hoard
+
+Runes:
+7 Chaos Rune
+5 Order Rune
+
+Sideboard:
+2 Abandon
+2 An Offer You Can't Refuse
+1 Gust
+1 Ki Barrier
+1 Mordekaiser, Dominating
+1 Soulgorger
+1 Switcheroo
+1 Vex, Apathetic

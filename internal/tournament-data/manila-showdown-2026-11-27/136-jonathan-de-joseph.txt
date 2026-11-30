@@ -1,0 +1,53 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 136th place
+# player: Jonathan de joseph
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-136/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+3 Black Rose Dignitary
+3 Deathgrip
+2 Glasc Mixologist
+3 Hidden Blade
+3 Honest Broker
+3 Karthus, Eternal
+2 Mirror Image
+3 Ruined Rex
+3 Seal of Unity
+3 Soaring Scout
+3 Sprite Fountain
+2 Tactical Retreat
+2 Thousand-Tailed Watcher
+2 Watchful Sentry
+2 Zilean, Time Mage
+
+Battlefields:
+1 Dusk Rose Lab
+1 The Grand Plaza
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Bellows Breath
+3 Keeper of Masks
+2 Ki Barrier
+1 LeBlanc, Everywhere at Once
+2 Rift Herald

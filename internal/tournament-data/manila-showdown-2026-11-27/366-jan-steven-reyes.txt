@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 366th place
+# player: Jan Steven Reyes
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-366/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+2 Antagonistic Apparatus
+1 Bellows Breath
+3 Bilgewater Tracker
+1 Darius, Trifarian
+1 Ekko, Revolutionary
+2 Falling Star
+3 Inferna
+3 Kai'Sa, Survivor
+1 Lost to the Sands
+3 Plundering Poro
+3 Retreat
+1 Riptide Mage
+2 Shock Blast
+3 Stupefy
+3 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+1 War Scout
+
+Battlefields:
+1 Firelights' Hideout
+1 Rockfall Path
+1 Startipped Peak
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+1 Brittle Steel
+2 Decree of Insight
+2 Ferrous Forerunner
+2 Pickpocket
+1 Thermo Beam

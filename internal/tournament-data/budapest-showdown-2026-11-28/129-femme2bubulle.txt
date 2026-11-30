@@ -1,0 +1,63 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 129th place
+# player: Femme2Bubulle
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-129/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+1 Akali, Silent
+1 Back Off
+3 Battle Preparations
+1 Blastcone Fae
+2 Brutalizer
+2 Charm
+2 Defy
+3 Discipline
+2 En Garde
+1 Janna, Savior
+1 Lillia, Fae Fawn
+1 Lonely Poro
+3 Mask of Foresight
+3 Ravenbloom Student
+3 Smoke and Mirrors
+2 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+1 Thousand-Tailed Watcher
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+7 Calm Rune
+5 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+2 Decree of Insight
+1 Defy
+1 Lilting Lullaby
+1 Pickpocket
+1 Thousand-Tailed Watcher
+1 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Unchecked Power

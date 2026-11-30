@@ -3,6 +3,7 @@
 # placement: 31st place
 # player: ssss
 # record: not stated
+# region: APAC
 # deck name: 叠q
 # source: https://riftdecks.com/riftbound-metagame/deck-dieq-354180
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

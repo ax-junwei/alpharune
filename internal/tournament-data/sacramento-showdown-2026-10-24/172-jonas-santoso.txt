@@ -3,6 +3,7 @@
 # placement: 172nd place
 # player: jonas santoso
 # record: 4-2-1
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-172/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

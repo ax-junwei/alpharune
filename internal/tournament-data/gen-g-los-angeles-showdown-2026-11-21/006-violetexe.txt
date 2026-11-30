@@ -3,6 +3,7 @@
 # placement: 6th place
 # player: Violetexe
 # record: 9-2-1
+# region: NA
 # source: https://riftwatch.gg/decks/los-angeles-showdown-november-6/
 # results: https://riftwatch.gg/tournaments/gen-g-los-angeles-showdown-2026-11-21/
 # pulled: 1:34 AM ET on November 29, 2026

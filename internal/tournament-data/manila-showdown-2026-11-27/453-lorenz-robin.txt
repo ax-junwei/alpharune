@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 453rd place
+# player: Lorenz Robin
+# record: 1-4-1
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-453/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+1 Baron Nashor
+3 Bewitching Spirit
+1 Bilgewater Tracker
+2 Blighted Battleaxe
+2 Cleave
+3 Falling Star
+1 Ferrous Forerunner
+2 Fizz, Trickster
+3 Reckless Innovator
+1 Star-Crossed
+1 Switcheroo
+3 Tail-Cloaked Matriarch
+2 The Good Stuff
+2 Tideturner
+2 Tornado Warrior
+3 Traveling Merchant
+3 Treasure Hunter
+2 Vex, Apathetic
+2 Void Seeker
+
+Battlefields:
+1 Forbidding Waste
+1 Frozen Fortress
+1 Ripper's Bay
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+1 Abandon
+1 Angler Beast
+1 Baron Nashor
+2 Bilgewater Tracker
+2 Ferrous Forerunner
+1 Lost to the Sands
+1 Star-Crossed
+1 Switcheroo

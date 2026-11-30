@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 368th place
+# player: Harold Carreon
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-368/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+3 Astral Heron
+2 Back Off
+1 Blitzcrank, Impassive
+2 Block
+3 Defy
+3 Discipline
+2 First Mate
+2 Hunting Blind
+3 Mutated Mouser
+2 Nazuman Ntofo
+3 Nidalee, Cat Form
+1 Not So Fast
+3 Ntofo Strikes
+2 Punch First
+2 Scuttle Crab
+3 Stalwart Poro
+2 Vilemaw
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Avalanche
+2 Decree of Focus
+1 Hush
+2 Ruin Runner
+2 Stalwart Goatherd
+2 Unyielding Spirit

@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 103rd place
+# player: LND Vendorty
+# record: 5-5-1
+# region: EU
+# country: HU
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-103/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Astral Heron
+3 Bedeviling Stranger
+3 Blade of the Exile
+1 Blitzcrank, Impassive
+3 Defy
+3 Discipline
+3 Evelynn, Entrancing
+2 Guardian Angel
+2 Gust
+2 Meditation
+1 Pyke, Returned
+2 Rebuke
+3 Reckless Innovator
+2 Switcheroo
+3 Traveling Merchant
+3 Vex, Apathetic
+
+Battlefields:
+1 Forge of the Fluft
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Baron Nashor
+2 Decree of Focus
+2 Hunker Down
+1 Not So Fast
+1 Twilight Shroud

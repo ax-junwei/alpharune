@@ -3,6 +3,7 @@
 # placement: 39th place
 # player: XXT.魔神
 # record: not stated
+# region: APAC
 # deck name: 卡卡
 # source: https://riftdecks.com/riftbound-metagame/deck-ka-ka-354188
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

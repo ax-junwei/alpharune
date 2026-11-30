@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 390th place
+# player: Llotus2k
+# record: 2-4-0
+# region: APAC
+# country: PH
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-390/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+1 Bellows Breath
+2 Carrion Dredger
+3 Concert Poster
+2 Cull the Weak
+2 Encore
+2 Escaped Grayback
+1 Facebreaker
+2 Faithful Manufactor
+2 Hidden Blade
+1 Kennen, Keeper of Balance
+3 Raucous Anthem
+2 Shadow's Call
+2 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+1 Thousand-Tailed Watcher
+3 Trifarian Captain
+3 Vanguard Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Dusk Rose Lab
+1 Forbidding Waste
+1 Rockfall Path
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Bellows Breath
+1 Cull the Weak
+2 Decree of Insight
+1 Mordekaiser, Dominating
+2 Salvage
+1 Thousand-Tailed Watcher
+1 Vi, Peacekeeper

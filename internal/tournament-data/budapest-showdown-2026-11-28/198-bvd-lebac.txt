@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 198th place
+# player: BVD Lebac
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-198/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+1 Bellows Breath
+2 Bilgewater Tracker
+2 Blast Corps Cadet
+2 Cleave
+1 Darius, Trifarian
+1 Ekko, Revolutionary
+2 Falling Star
+3 Inferna
+3 Kai'Sa, Survivor
+2 Lecturing Yordle
+1 Legion Rearguard
+2 Noxus Hopeful
+3 Plundering Poro
+2 Pyke, Dockside Butcher
+2 Retreat
+2 Shock Blast
+3 Stupefy
+3 Thousand-Tailed Watcher
+2 Vayne, Hunter
+
+Battlefields:
+1 Mystic Vortex
+1 Ripper's Bay
+1 Seat of Power
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+1 Brittle Steel
+2 Decree of Insight
+2 Ferrous Forerunner
+1 Thermo Beam
+2 War Scout

@@ -1,0 +1,57 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 33rd place
+# player: Ben B
+# record: 0-0-0
+# region: NA
+# country: US
+# deck name: Kai'Sa, Daughter of the Void
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-33/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kai'Sa, Daughter of the Void
+
+Champion:
+1 Kai'Sa, Survivor
+
+MainDeck:
+2 Bellows Breath
+1 Bilgewater Tracker
+1 Dredge Up
+3 Falling Star
+3 Hextech Ray
+2 Lecturing Yordle
+2 Mysterious Chronomancer
+3 Noxus Hopeful
+3 Plundering Poro
+2 Singularity
+2 Sky Splitter
+2 Smoke Screen
+3 Stupefy
+1 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+2 Time Warp
+2 Watchful Sentry
+
+Battlefields:
+1 Rockfall Path
+1 The Candlelit Sanctum
+1 Void Gate
+
+Runes:
+7 Fury Rune
+5 Mind Rune
+
+Sideboard:
+2 Brittle Steel
+2 Decree of Insight
+2 Ferrous Forerunner
+1 Icathian Rain
+1 Noxus Saboteur
+2 Pickpocket

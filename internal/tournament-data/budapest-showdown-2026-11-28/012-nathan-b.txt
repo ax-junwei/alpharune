@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 12th place
+# player: Nathan B
+# record: 9-2-0
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-12/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Seal of Discord loads #204 (also #545)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+2 Bedeviling Stranger
+1 Edge of Night
+2 Fizz, Trickster
+2 Gust
+1 Hard Bargain
+2 Last Rites
+3 Lightning Rush
+2 Reckless Innovator
+2 Ride the Wind
+1 Salvage
+3 Seal of Discord
+2 Star-Crossed
+2 Switcheroo
+3 Tail-Cloaked Matriarch
+1 The Good Stuff
+1 Tideturner
+3 Tornado Warrior
+3 Traveling Merchant
+3 Trifarian Captain
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+9 Chaos Rune
+3 Order Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Burn Away
+2 Decree of Unity
+1 Existential Dread
+1 Ravenbloom Prefect
+1 Rebuke
+2 Vex, Apathetic

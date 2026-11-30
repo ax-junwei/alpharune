@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 465th place
+# player: Ian Diether Domingo
+# record: 1-4-0
+# region: APAC
+# country: PH
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-465/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+2 Back Off
+3 Blossoming Dreamroot
+3 Brutalizer
+2 Charm
+3 Cloth Armor
+3 Defy
+3 Discipline
+1 Eclipse
+1 Invigorating Bloom
+3 Mask of Foresight
+3 Patched Porobot
+3 Pit Crew
+2 Sprite Burst
+3 Sprite Fountain
+2 Sterak's Gage
+2 The Ball
+
+Battlefields:
+1 Ornn's Forge
+1 Rockfall Path
+1 Veiled Temple
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+2 Disarming Rake
+1 Hush
+1 Janna, Savior
+1 Not So Fast
+1 Twilight Shroud

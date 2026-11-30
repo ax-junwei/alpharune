@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 356th place
+# player: TKL Eroś
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-356/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Dockside Butcher
+
+MainDeck:
+1 Abandon
+3 Amateur Demolitionist
+2 Baron Nashor
+3 Bewitching Spirit
+2 Bilgewater Tracker
+2 Cleave
+3 Falling Star
+1 Fizz, Trickster
+1 Lost to the Sands
+2 Mindsplitter
+3 Pack of Wonders
+2 Reckless Innovator
+3 Shimmering Swimmer
+2 Star-Crossed
+3 The Good Stuff
+2 The List
+2 Treasure Trove
+2 Vex, Apathetic
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Void Gate
+
+Runes:
+7 Chaos Rune
+5 Fury Rune
+
+Sideboard:
+1 Brittle Steel
+2 Decree of Rage
+2 Ferrous Forerunner
+1 Fizz, Trickster
+2 Gust
+2 Noxus Saboteur

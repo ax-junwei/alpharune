@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 460th place
+# player: Laczi Márton
+# record: 1-3-1
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-460/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Dune Devourer
+2 Falling Star
+2 Honest Broker
+3 Hunting Dog
+2 Imperial Decree
+3 Kai'Sa, Survivor
+3 Long Sword
+3 Realm of Death
+1 Rengar, Pouncing
+1 Rengar, Unseen
+2 Shadow's Call
+2 Shen, Kinkou
+2 Spectral Matron
+3 Trifarian Captain
+3 Vanguard Captain
+
+Battlefields:
+1 Minefield
+1 Seat of Power
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Decree of Rage
+2 Safety Inspector
+2 Salvage
+2 Vi, Peacekeeper

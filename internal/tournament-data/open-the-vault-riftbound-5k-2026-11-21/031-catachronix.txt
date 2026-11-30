@@ -1,0 +1,54 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 31st place
+# player: CataChronix
+# record: 1-3-1
+# region: NA
+# country: US
+# deck name: Rek'Sai, Void Burrower
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-31/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+2 Carrion Dredger
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+3 Honest Broker
+3 Hunting Dog
+2 Inferna
+2 Noxian Emissary
+3 Noxus Hopeful
+2 Piercing Light
+1 Pyke, Dockside Butcher
+3 Shimmering Swimmer
+3 Undertitan
+3 Void Rush
+
+Battlefields:
+1 Forbidding Waste
+1 The Candlelit Sanctum
+1 Trifarian War Camp
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Rage
+2 Decree of Unity
+2 Hidden Blade
+2 Imperial Decree
+1 Pyke, Dockside Butcher
+2 Salvage

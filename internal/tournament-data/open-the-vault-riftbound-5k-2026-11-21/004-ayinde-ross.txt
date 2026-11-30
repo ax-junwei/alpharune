@@ -1,0 +1,54 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 4th place
+# player: Ayinde Ross
+# record: 6-2-1
+# region: NA
+# country: US
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-4/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+3 Astral Heron
+3 Back Off
+1 Baron Nashor
+3 Bedeviling Stranger
+3 Boots of Swiftness
+3 Defy
+3 Discipline
+2 Gust
+1 Rebuke
+3 Scuttle Crab
+2 Star-Crossed
+3 Steel Paws
+3 Switcheroo
+1 Tideturner
+3 Tornado Warrior
+2 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Hallowed Tomb
+
+Runes:
+5 Calm Rune
+7 Chaos Rune
+
+Sideboard:
+2 Ahri, Alluring
+2 An Offer You Can't Refuse
+2 Blitzcrank, Impassive
+2 Decree of Focus
+2 Hush

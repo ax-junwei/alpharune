@@ -1,0 +1,56 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 359th place
+# player: Bojan Glišić
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-359/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+1 Acceleration Gate
+1 Avalanche
+3 Bellows Breath
+2 Catalyst of Aeons
+3 Cloud Drake
+2 Direwing
+2 Dune Drake
+2 Elder Dragon
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Mobilize
+3 Platewyrm Egg
+1 Retreat
+2 Sabotage
+3 Show of Strength
+1 Temporal Breach
+3 The Empyrean
+1 Time Warp
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Strength
+2 Repulse
+3 Rocket Barrage
+1 Sabotage

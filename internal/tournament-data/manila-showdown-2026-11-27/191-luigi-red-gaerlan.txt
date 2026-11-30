@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 191st place
+# player: Luigi Red Gaerlan
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-191/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+2 Akali, Silent
+2 Brutalizer
+1 Charm
+3 Defy
+3 Discipline
+2 En Garde
+2 Life from Stone
+1 Lilting Lullaby
+2 Mask of Foresight
+3 Ravenbloom Student
+1 Riptide Rex
+3 Smoke and Mirrors
+1 Smoke Screen
+2 Sprite Burst
+3 Sprite Fountain
+1 Sprite Queen
+2 Stalwart Poro
+2 Stupefy
+1 Twilight Shroud
+2 Unchecked Power
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Charm
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Thousand-Tailed Watcher
+2 Tomb-Raider Barbara
+1 Unchecked Power

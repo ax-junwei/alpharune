@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 223rd place
+# player: Jed
+# record: 3-2-2
+# region: APAC
+# country: PH
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-223/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+2 Baron Nashor
+2 Deathgrip
+2 Fizz, Trickster
+3 Gust
+3 Lightning Rush
+2 Mordekaiser, Dominating
+3 Pack of Wonders
+2 Ride the Wind
+3 Rift Herald
+2 Sacrifice
+2 Soaring Scout
+1 Star-Crossed
+1 Switcheroo
+1 The Harrowing
+3 Tideturner
+3 Treasure Trove
+3 Trifarian Captain
+1 Vex, Apathetic
+
+Battlefields:
+1 Ruined Monastery
+1 Sigil of the Storm
+1 The Papertree
+
+Runes:
+7 Chaos Rune
+5 Order Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Unity
+1 Soulgorger
+1 Star-Crossed
+1 The Ruination
+1 Vex, Apathetic

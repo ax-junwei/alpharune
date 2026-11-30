@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 281st place
+# player: Márk Neuperger
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-281/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+3 Akali, Silent
+2 Block
+3 Defy
+2 Discipline
+1 First Mate
+1 Graves, Blasting Through
+3 Guardian Angel
+3 Mutated Mouser
+2 Nazuman Ntofo
+1 Not So Fast
+3 Ntofo Strikes
+2 Portable Portal
+3 Punch First
+2 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Scuttle Crab
+3 Stalwart Poro
+1 Twilight Shroud
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 The Papertree
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Blitzcrank, Impassive
+1 Decree of Focus
+1 Graves, Blasting Through
+1 Hush
+1 K'Sante, Dauntless
+1 Not So Fast
+1 Sabotage
+1 Twilight Shroud
+1 Vilemaw

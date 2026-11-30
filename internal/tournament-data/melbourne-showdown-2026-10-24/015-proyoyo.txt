@@ -3,6 +3,7 @@
 # placement: 15th place
 # player: Proyoyo
 # record: 7-2-0
+# region: AU
 # source: https://riftwatch.gg/decks/melbourne-showdown-2026-15/
 # results: https://riftwatch.gg/tournaments/melbourne-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

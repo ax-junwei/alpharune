@@ -3,6 +3,7 @@
 # placement: 13th place
 # player: Shаn-Uzаl
 # record: not stated
+# region: APAC
 # deck name: 阿哥快点我赶时间
 # source: https://riftdecks.com/riftbound-metagame/deck-a-ge-kuai-dian-wo-gan-shi-jian-354162
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

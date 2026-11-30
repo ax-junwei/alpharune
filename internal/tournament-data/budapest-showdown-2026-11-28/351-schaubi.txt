@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 351st place
+# player: Schaubi
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-351/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Bellows Breath
+2 Carrion Dredger
+3 Concert Poster
+3 Cull the Weak
+3 Encore
+2 Hidden Blade
+3 Honest Broker
+3 Imperial Decree
+3 Jayce, Man of Progress
+1 Raucous Anthem
+2 Shadow's Call
+3 Sprite Fountain
+2 Stupefy
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+2 Wages of Pain
+
+Battlefields:
+1 Treasure Hoard
+1 Veiled Temple
+1 Zaun Warrens
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Insight
+2 Decree of Unity
+1 Raucous Anthem
+2 Salvage
+2 Sprite Burst

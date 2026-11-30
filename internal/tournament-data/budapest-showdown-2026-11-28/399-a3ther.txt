@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 399th place
+# player: A3ther
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-399/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+1 Bellows Breath
+2 Bilgewater Tracker
+2 Blind Fury
+2 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+2 Downstage Dramatics
+2 Drakehound Packmaster
+2 Frigid Touch
+1 Noxus Hopeful
+1 Progress Day
+1 Rocket Barrage
+2 Scorched Earth
+2 Singularity
+2 Sprite Burst
+3 Temporal Breach
+1 Thermo Beam
+2 Thousand-Tailed Watcher
+1 Time Warp
+1 Unchecked Power
+3 Void Hatchling
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+1 Blind Fury
+1 Brittle Steel
+2 Decree of Insight
+1 Falling Star
+2 Ferrous Forerunner
+1 Noxus Hopeful
+1 The Empyrean
+1 Unchecked Power

@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 314th place
+# player: Sebők Marcell
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-314/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+2 Astral Heron
+2 Baron Nashor
+2 Bedeviling Stranger
+1 Blitzcrank, Impassive
+3 Defy
+2 Discipline
+1 Helm of Suppression
+3 Kharox
+1 Ki Burst
+2 Meditation
+2 Overzealous Fan
+2 Ride the Wind
+2 Scuttle Crab
+1 Siren's Song
+2 Sona, Harmonious
+2 Star-Crossed
+1 Switcheroo
+1 The Good Stuff
+3 Tornado Warrior
+2 Traveling Merchant
+2 Wind and Ghosts
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hallowed Tomb
+1 The Papertree
+
+Runes:
+4 Calm Rune
+8 Chaos Rune
+
+Sideboard:
+2 Akali, Silent
+2 An Offer You Can't Refuse
+1 Fizz, Trickster
+2 Hard Bargain
+1 Hunker Down
+2 Hush

@@ -1,0 +1,65 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 81st place
+# player: AKB Nahato
+# record: 6-4-1
+# region: APAC
+# country: PH
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-81/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Seal of Discord loads #204 (also #545)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Storm of Shuriken
+
+MainDeck:
+1 Baron Nashor
+2 Bedeviling Stranger
+1 Boots of Swiftness
+1 Edge of Night
+1 Existential Dread
+1 Ezreal, Prodigy
+1 Fizz, Trickster
+2 Gust
+1 Hard Bargain
+2 Last Rites
+3 Lightning Rush
+1 Rebuke
+2 Reckless Innovator
+2 Ride the Wind
+3 Seal of Discord
+2 Star-Crossed
+2 Switcheroo
+3 Tail-Cloaked Matriarch
+1 The Harrowing
+1 Tideturner
+3 Tornado Warrior
+3 Trifarian Captain
+
+Battlefields:
+1 Minefield
+1 Shadow Temple
+1 Zaun Warrens
+
+Runes:
+9 Chaos Rune
+3 Order Rune
+
+Sideboard:
+1 Abandon
+1 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Unity
+1 Fizz, Trickster
+1 Kharox
+1 Soulgorger
+1 The Good Stuff
+1 Vex, Apathetic

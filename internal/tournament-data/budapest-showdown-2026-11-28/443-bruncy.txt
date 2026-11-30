@@ -1,0 +1,53 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 443rd place
+# player: Bruncy
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-443/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Pouty Poro loads #13 (also #776)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+2 Falling Star
+3 Ferrous Forerunner
+3 First Mate
+3 Inferna
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+3 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Noxus Hopeful
+3 Pit Rookie
+3 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+1 Sabotage
+
+Battlefields:
+1 Hunters' Circle
+1 Protective Sands
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Decree of Strength
+3 Pouty Poro
+2 Ruin Runner
+1 Sabotage

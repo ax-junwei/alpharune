@@ -1,0 +1,59 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 17th place
+# player: Joseph Rapoza
+# record: 2-3-0
+# region: NA
+# country: US
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-17/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+2 Alpha Strike
+3 Charm
+3 Defy
+3 Discipline
+2 En Garde
+3 First Mate
+1 Invigorating Bloom
+2 Irelia, Fervent
+3 Lonely Poro
+1 Not So Fast
+1 Onslaught
+3 Pit Rookie
+3 Punch First
+1 Rampage
+3 Rengar, Trophy Hunter
+2 Ruin Runner
+2 Scuttle Crab
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Grove of the God-Willow
+1 Packed Amphitheater
+1 Seat of Power
+
+Runes:
+7 Body Rune
+5 Calm Rune
+
+Sideboard:
+1 Back Off
+2 Decree of Focus
+2 Decree of Strength
+2 Graves, Blasting Through
+1 Hush
+1 Repulse
+1 Tomb-Raider Barbara

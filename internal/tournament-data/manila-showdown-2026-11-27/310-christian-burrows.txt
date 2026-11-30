@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 310th place
+# player: Christian Burrows
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-310/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Falling Star
+1 Ferrous Forerunner
+2 Hidden Blade
+2 Imperial Decree
+3 Kai'Sa, Survivor
+2 Long Sword
+2 Pyke, Dockside Butcher
+3 Realm of Death
+2 Shadow's Call
+1 Shen, Kinkou
+2 Spectral Matron
+3 Trifarian Captain
+3 Undying Legion
+3 Vanguard Captain
+2 Vi, Peacekeeper
+1 Xin Zhao, Vigilant
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Cull the Weak
+2 Decree of Unity
+1 Falling Star
+1 Ferrous Forerunner
+1 Kennen, Keeper of Balance
+1 Mordekaiser, Dominating
+1 Salvage
+2 Thermo Beam

@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 473rd place
+# player: Mark Joseph Saracanlao
+# record: 1-5-0
+# region: APAC
+# country: PH
+# deck name: Pyke, Bloodharbor Ripper
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-473/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Pyke, Bloodharbor Ripper
+
+Champion:
+1 Pyke, Returned
+
+MainDeck:
+3 Battering Ram
+2 Bewitching Spirit
+1 Death from Below
+3 Falling Star
+2 Fizz, Trickster
+2 Flame Chompers
+2 Gust
+3 Hextech Ray
+2 Kai'Sa, Survivor
+3 Noxus Hopeful
+3 Pack of Wonders
+3 Runeblade Anvil
+3 Seal of Rage
+1 Star-Crossed
+1 The Good Stuff
+2 Traveling Merchant
+1 Treasure Trove
+2 Vi, Destructive
+
+Battlefields:
+1 Black Market
+1 Ripper's Bay
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Angler Beast
+3 Brittle Steel
+1 Death from Below
+1 Gust
+1 Star-Crossed
+2 Vex, Apathetic

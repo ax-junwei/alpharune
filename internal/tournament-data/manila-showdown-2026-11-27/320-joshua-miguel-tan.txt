@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 320th place
+# player: Joshua Miguel Tan
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-320/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Back Off
+3 Blitzcrank, Impassive
+2 Brutalizer
+1 Darius, Trifarian
+3 Defy
+3 Discipline
+2 Falling Star
+2 Ferrous Forerunner
+2 Guardian Angel
+3 Inferna
+3 Kai'Sa, Survivor
+3 Long Sword
+2 Mournful Witness
+3 Rell, Magnetic
+2 Scuttle Crab
+3 Shuriken Flip
+
+Battlefields:
+1 Hunters' Circle
+1 Packed Amphitheater
+1 Void Gate
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+2 Decree of Focus
+1 Hush
+2 Irelia, Fervent
+2 Lost to the Sands
+1 Thermo Beam

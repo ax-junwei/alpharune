@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 452nd place
+# player: Gábor Keresztes
+# record: 2-4-0
+# region: EU
+# country: HU
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-452/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+2 Bellows Breath
+2 Charm
+3 Defy
+3 Discipline
+1 Eclipse
+2 Find Your Center
+2 Life from Stone
+1 Not So Fast
+2 Piltovan Guidebot
+2 Ravenbloom Student
+2 Scuttle Crab
+2 Sprite Queen
+2 Steel Paws
+2 Strigian Oracle
+2 Stupefy
+3 Temporal Breach
+2 The Empyrean
+3 Thousand-Tailed Watcher
+1 Whiteflame Protector
+
+Battlefields:
+1 Forgotten Monument
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Focus
+2 Decree of Insight
+1 Hush
+2 Tomb-Raider Barbara
+1 Unchecked Power
+1 Vilemaw

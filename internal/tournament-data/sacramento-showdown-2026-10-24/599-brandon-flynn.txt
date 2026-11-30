@@ -3,6 +3,7 @@
 # placement: 599th place
 # player: Brandon Flynn
 # record: 1-3-2
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-599/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

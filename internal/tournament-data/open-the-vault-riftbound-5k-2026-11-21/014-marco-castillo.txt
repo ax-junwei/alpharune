@@ -1,0 +1,57 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 14th place
+# player: Marco Castillo
+# record: 3-2-2
+# region: NA
+# country: US
+# deck name: Master Yi, Wuju Bladesman
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-14/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Master Yi, Wuju Bladesman
+
+Champion:
+1 Master Yi, Tempered
+
+MainDeck:
+2 Back Off
+2 Charm
+3 Defy
+3 Discipline
+2 Elnuk Herd
+3 En Garde
+1 Hush
+3 Legion Marauder
+3 Lonely Poro
+1 Not So Fast
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+3 Ruin Runner
+3 Scuttle Crab
+2 Tomb-Raider Barbara
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Alpha Strike
+2 Decree of Focus
+2 Decree of Strength
+1 Disarming Rake
+1 Hush
+1 Not So Fast
+2 Unyielding Spirit

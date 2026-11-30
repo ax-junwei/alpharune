@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 337th place
+# player: OPx Inlovee
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-337/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+3 Amateur Demolitionist
+3 Bewitching Spirit
+3 Bilgewater Tracker
+2 Detonate
+1 Ekko, Revolutionary
+3 Falling Star
+1 Fizz, Trickster
+1 Invert Timelines
+3 Kai'Sa, Survivor
+1 Lost to the Sands
+3 Pack of Wonders
+1 Piercing Light
+3 Seal of Rage
+3 Shimmering Swimmer
+2 The List
+2 Treasure Trove
+1 Vex, Apathetic
+2 Void Seeker
+1 Whirling Twirligig
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+4 Chaos Rune
+8 Fury Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Rage
+2 Minotaur Reckoner
+2 Star-Crossed
+1 Vex, Apathetic

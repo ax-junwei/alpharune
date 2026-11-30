@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 434th place
+# player: Adira
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-434/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+1 Adaptatron
+2 Ahri, Alluring
+3 Astral Heron
+2 Back Off
+1 Blitzcrank, Impassive
+1 Block
+1 Charm
+3 Defy
+3 Discipline
+2 Falling Star
+2 Guardian Angel
+2 Irelia, Fervent
+3 Kai'Sa, Survivor
+2 Long Sword
+2 Mischievous Marai
+3 Mournful Witness
+1 Pyke, Dockside Butcher
+3 Shuriken Flip
+2 Skyfall of Areion
+
+Battlefields:
+1 Abandoned Hall
+1 Forgotten Monument
+1 Void Gate
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+1 Decree of Focus
+1 Ferrous Forerunner
+1 Find Your Center
+1 Hush
+2 Jhin, Murderous Artist
+1 Thermo Beam
+1 Vilemaw

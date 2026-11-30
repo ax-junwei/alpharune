@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 482nd place
+# player: Mark Carlo Golong
+# record: 0-3-3
+# region: APAC
+# country: PH
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-482/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+1 Azir, Sovereign
+2 Back Off
+2 Block
+1 Daisy!
+3 Defy
+2 Discipline
+1 Emperor's Divide
+1 Flurry of Feathers
+1 Friendship
+2 Frisky Hunter
+2 Hidden Blade
+3 Hunker Down
+1 Hunting Blind
+2 Hunting Dog
+2 Iridescent Avian
+3 Mutated Mouser
+2 Raucous Anthem
+3 Stalwart Poro
+3 Trusty Ramhound
+2 Ultrasoft Poro
+
+Battlefields:
+1 Forbidding Waste
+1 Rockfall Path
+1 Vilemaw's Lair
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+1 Decree of Focus
+1 Decree of Unity
+2 Disarming Rake
+1 For Demacia!
+2 Hush
+1 Janna, Savior
+1 Tianna Crownguard
+1 Vilemaw

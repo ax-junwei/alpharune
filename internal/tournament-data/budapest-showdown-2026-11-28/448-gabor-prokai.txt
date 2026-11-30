@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 448th place
+# player: Gábor Prókai
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-448/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+1 Ashe, Focused
+2 Bilgewater Tracker
+3 Cull the Weak
+2 Dockside Lock-Up
+3 Forge of the Future
+2 Hidden Blade
+1 Imperial Decree
+2 Realm of Death
+1 Sacred Shears
+3 Safety Inspector
+1 Salvage
+3 Seal of Unity
+2 Shadow's Call
+3 Soaring Scout
+1 Tactical Retreat
+2 The Ruination
+3 Trifarian Captain
+1 Vanguard Armory
+3 Vanguard Captain
+
+Battlefields:
+1 Black Market
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+3 Fury Rune
+9 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+1 Bilgewater Tracker
+1 Brittle Steel
+1 Decree of Rage
+1 Decree of Unity
+1 Hidden Blade
+1 Mordekaiser, Twice Slain
+1 Noxus Saboteur
+1 Salvage
+1 Thermo Beam

@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 30th place
+# player: 酷猫.咩酱正在匍匐前进
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 沙地中蠕动的咩酱
+# source: https://riftdecks.com/riftbound-metagame/deck-sha-de-zhong-ru-dong-de-mie-jiang-366286
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+2 Orianna, Exquisite
+2 Vi, Peacekeeper
+3 Doran's Shield
+3 Eye of the Herald
+3 Soul Sword
+3 Brutalizer
+2 Hand Hammer
+3 B.F. Sword
+2 Defy
+1 Sacrifice
+2 Battle Preparations
+2 Deathgrip
+3 Discipline
+2 Hidden Blade
+1 Not So Fast
+2 Salvage
+3 Arise!
+
+Battlefields:
+1 Hall of Legends
+1 Ornn's Forge
+1 Trifarian War Camp
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Charm
+1 Defy
+1 Hush
+2 Cull the Weak
+1 Salvage
+2 Back Off
+1 The Ruination

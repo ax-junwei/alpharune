@@ -1,0 +1,59 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 25th place
+# player: Jaxon Gilbreath
+# record: 0-2-0
+# region: NA
+# country: US
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-25/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+2 Bellows Breath
+3 Concert Poster
+3 Encore
+2 For Demacia!
+1 Heimerdinger, Academy Instructor
+2 Hidden Blade
+1 Imperial Decree
+3 Noxian Emissary
+1 Progress Day
+2 Raucous Anthem
+2 Rousing Display
+2 Seraphine, Inspiring
+2 Soraka, Wanderer
+2 Sprite Burst
+2 Strigian Oracle
+3 Stupefy
+2 Thousand-Tailed Watcher
+3 Vanguard Armory
+1 Viktor, Leader
+
+Battlefields:
+1 The Grand Plaza
+1 Trifarian War Camp
+1 Veiled Temple
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+1 Cull the Weak
+1 Fanfare
+1 For Demacia!
+1 Heimerdinger, Academy Instructor
+1 High Note
+3 Party Crasher
+1 Renata Glasc, Industrialist

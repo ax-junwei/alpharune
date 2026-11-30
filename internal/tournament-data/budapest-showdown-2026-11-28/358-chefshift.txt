@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 358th place
+# player: Chefshift
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-358/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+3 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+2 Ferrous Forerunner
+3 Forecaster
+1 Frigid Touch
+2 Noxus Hopeful
+1 Orb of Regret
+3 Plundering Poro
+2 Progress Day
+2 Rocket Barrage
+3 Singularity
+3 Sprite Burst
+1 Square Up
+2 Stupefy
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Sigil of the Storm
+
+Runes:
+4 Fury Rune
+8 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+1 Brittle Steel
+2 Decree of Insight
+2 Pickpocket
+1 Temporal Breach
+1 Thermo Beam
+1 Unchecked Power

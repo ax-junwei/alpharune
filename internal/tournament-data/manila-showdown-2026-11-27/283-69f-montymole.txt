@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 283rd place
+# player: 69F MontyMole
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-283/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+3 Bilgewater Tracker
+1 Blade of the Ruined King
+2 Carrion Dredger
+2 Falling Star
+2 Ferrous Forerunner
+2 Hidden Blade
+3 Honest Broker
+2 Hunting Dog
+2 Imperial Decree
+3 Kai'Sa, Survivor
+2 Long Sword
+3 Realm of Death
+2 Shen, Kinkou
+3 Trifarian Captain
+3 Vanguard Captain
+2 Vi, Peacekeeper
+2 Whirling Twirligig
+
+Battlefields:
+1 Minefield
+1 Seat of Power
+1 Zaun Warrens
+
+Runes:
+5 Fury Rune
+7 Order Rune
+
+Sideboard:
+1 Cull the Weak
+1 Decree of Unity
+2 Facebreaker
+1 Imperial Decree
+1 Kennen, Keeper of Balance
+2 Lost to the Sands
+1 Noxus Saboteur
+1 Thermo Beam

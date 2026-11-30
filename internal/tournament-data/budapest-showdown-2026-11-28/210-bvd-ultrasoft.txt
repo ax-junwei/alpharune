@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 210th place
+# player: BVD ULTRASOFT
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Ivern, Green Father
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-210/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ivern, Green Father
+
+Champion:
+1 Ivern, Nurturer
+
+MainDeck:
+1 Azir, Sovereign
+1 Back Off
+2 Call to Glory
+1 Daisy!
+2 Defy
+3 Discipline
+2 Emperor's Divide
+2 Frisky Hunter
+3 Hidden Blade
+3 Hunker Down
+2 Hunting Dog
+2 Iridescent Avian
+3 Mutated Mouser
+3 Raucous Anthem
+3 Stalwart Poro
+3 Trusty Ramhound
+3 Ultrasoft Poro
+
+Battlefields:
+1 Forbidding Waste
+1 Vaults of Helia
+1 Vilemaw's Lair
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+1 Blitzcrank, Impassive
+3 Disarming Rake
+1 Fallen Feline
+1 Hunting Blind
+1 Hush
+1 Janna, Savior
+1 Not So Fast
+1 Vilemaw

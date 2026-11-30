@@ -1,0 +1,55 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 449th place
+# player: Carl Bryan G. Bajao
+# record: 1-4-2
+# region: APAC
+# country: PH
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-449/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+2 Blossoming Dreamroot
+3 Brutalizer
+2 Charm
+3 Cloth Armor
+2 Defy
+3 Discipline
+3 Mask of Foresight
+1 Not So Fast
+2 Orianna, Mechanical Marvel
+3 Patched Porobot
+3 Pit Crew
+2 Resplendent Rostrum
+3 Scuttle Crab
+2 Sprite Burst
+3 Sprite Fountain
+2 Sterak's Gage
+
+Battlefields:
+1 Ornn's Forge
+1 Rockfall Path
+1 Veiled Temple
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Defy
+1 Helm of Suppression
+2 Thousand-Tailed Watcher
+2 Tomb-Raider Barbara

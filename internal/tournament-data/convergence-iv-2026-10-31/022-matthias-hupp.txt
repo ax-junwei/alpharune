@@ -3,6 +3,7 @@
 # placement: 22nd place
 # player: Matthias Hupp
 # record: 5-1-0
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-22/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

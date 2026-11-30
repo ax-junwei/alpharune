@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 206th place
+# player: Boss Man Johnny
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-206/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+1 Black Rose Dignitary
+1 Cull the Weak
+3 Deathgrip
+3 Glasc Mixologist
+2 Hidden Blade
+3 Honest Broker
+3 Karthus, Eternal
+1 LeBlanc, Fragmented
+3 Mirror Image
+3 Ruined Rex
+3 Sacrifice
+1 Salvage
+3 Soaring Scout
+2 Thousand-Tailed Watcher
+1 Unchecked Power
+3 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Durand Memorial
+1 Dusk Rose Lab
+1 Windswept Hillock
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+1 Atakhan
+2 Black Rose Dignitary
+2 Decree of Insight
+1 LeBlanc, Everywhere at Once
+2 Pickpocket
+1 Rift Herald
+1 Salvage

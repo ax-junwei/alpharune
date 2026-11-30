@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 383rd place
+# player: Maekell Ivan Mina
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Shen, Eye of Twilight
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-383/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Shen, Eye of Twilight
+
+Champion:
+1 Shen, Leader of the Kinkou Order
+
+MainDeck:
+3 Astral Heron
+2 Back Off
+1 Block
+2 Defy
+1 Disciple of Shen
+3 Discipline
+1 Divine Judgment
+2 Divining Shells
+1 Emperor's Divide
+2 Fiora, Victorious
+2 Guardian Angel
+1 Hidden Blade
+2 Irelia, Fervent
+3 Kayle, Justified
+1 Ki Barrier
+3 Lonely Poro
+3 Mournful Witness
+1 Not So Fast
+3 Shadow Dash
+1 Tianna Crownguard
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Kinkou Temple
+1 Risen Altar
+
+Runes:
+6 Calm Rune
+6 Order Rune
+
+Sideboard:
+2 Akali, Silent
+2 Decree of Focus
+1 Fallen Feline
+1 Hush
+1 Not So Fast
+2 Salvage
+1 Tomb-Raider Barbara

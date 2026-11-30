@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 431st place
+# player: GRG
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-431/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Inspiring
+
+MainDeck:
+2 Card Sharp
+3 Concert Poster
+3 Encore
+2 Fanfare
+1 Forge of the Future
+1 Hidden Blade
+3 Honest Broker
+2 Imperial Decree
+2 Jayce, Man of Progress
+3 Raucous Anthem
+3 Rousing Display
+1 Singularity
+3 Stupefy
+2 Time Warp
+2 Unchecked Power
+3 Vanguard Armory
+3 Vanguard Captain
+
+Battlefields:
+1 Forbidding Waste
+1 Trifarian War Camp
+1 Vilemaw's Lair
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+1 Azir, Sovereign
+2 Bellows Breath
+2 Decree of Unity
+1 Imperial Decree
+2 Salvage
+1 Singularity

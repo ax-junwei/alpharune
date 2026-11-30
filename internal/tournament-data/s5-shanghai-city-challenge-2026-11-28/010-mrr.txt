@@ -1,0 +1,53 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 10th place
+# player: MRR
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 无限杰斯
+# source: https://riftdecks.com/riftbound-metagame/deck-wu-xian-jie-si-366266
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+3 Forecaster
+1 Heimerdinger, Inventor
+3 Herald of Scales
+1 Renata Glasc, Mastermind
+3 Cloud Drake
+3 Gentle Gemdragon
+3 The Empyrean
+1 Garbage Grabber
+3 Sumpworks Map
+3 Hextech Anomaly
+3 Retreat
+3 Stupefy
+3 Dredge Up
+1 Acceleration Gate
+2 Progress Day
+3 Clairvoyance
+
+Battlefields:
+1 Forgotten Monument
+1 The Candlelit Sanctum
+1 The Papertree
+
+Runes:
+2 Body Rune
+10 Mind Rune
+
+Sideboard:
+3 Decree of Strength
+1 Garbage Grabber
+3 Otterpus
+3 Wages of Pain

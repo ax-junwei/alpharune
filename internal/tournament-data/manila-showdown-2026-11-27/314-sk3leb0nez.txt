@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 314th place
+# player: sk3leb0nez
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-314/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Mechanical Marvel
+
+MainDeck:
+1 Back Off
+2 Battle Preparations
+2 Brutalizer
+1 Card Sharp
+2 Cloth Armor
+2 Command: Attack
+2 Consult the Past
+3 Defy
+1 Discipline
+2 Frigid Jewel
+3 Mask of Foresight
+3 Patched Porobot
+3 Pit Crew
+2 Resplendent Rostrum
+3 Scuttle Crab
+3 Sprite Fountain
+2 The Ball
+2 Thousand-Tailed Watcher
+
+Battlefields:
+1 Ornn's Forge
+1 Seat of Power
+1 Veiled Temple
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Hush
+2 Not So Fast
+1 Singularity
+1 Sterak's Gage
+1 Tomb-Raider Barbara
+1 Unchecked Power

@@ -1,0 +1,57 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 12th place
+# player: Kenny Tran
+# record: 3-2-0
+# region: NA
+# country: US
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-12/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Guardian of Knowledge
+
+MainDeck:
+3 Bellows Breath
+3 Defy
+3 Discipline
+2 Find Your Center
+1 Hush
+3 Life from Stone
+3 Lonely Poro
+3 Ravenbloom Student
+3 Scuttle Crab
+3 Stupefy
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Tomb-Raider Barbara
+1 Vilemaw
+1 Watchful Sentry
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Ruined Monastery
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Crumbling Sands
+1 Decree of Focus
+3 Decree of Insight
+1 Disarming Rake
+1 Tomb-Raider Barbara
+2 Twilight Shroud
+1 Vilemaw

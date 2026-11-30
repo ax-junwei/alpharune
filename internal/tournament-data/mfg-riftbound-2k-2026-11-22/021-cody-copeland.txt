@@ -1,0 +1,55 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 21st place
+# player: Cody Copeland
+# record: 2-3-0
+# region: NA
+# country: US
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-21/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+2 Consult the Past
+3 Curtain Call
+3 Deadly Flourish
+2 Downstage Dramatics
+2 Ferrous Forerunner
+3 Forecaster
+2 Noxus Hopeful
+2 Orb of Regret
+2 Rocket Barrage
+3 Singularity
+3 Sprite Burst
+3 Stupefy
+1 Supernova
+3 The Empyrean
+2 Thousand-Tailed Watcher
+2 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Rockfall Path
+1 Vilemaw's Lair
+1 Void Gate
+
+Runes:
+4 Fury Rune
+8 Mind Rune
+
+Sideboard:
+2 Decree of Insight
+2 Falling Star
+2 Minotaur Reckoner
+2 Sharkling
+2 Temporal Breach

@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 527th place
+# player: TheOddZugi
+# record: 0-4-0
+# region: EU
+# country: HU
+# deck name: Seraphine, Starry-Eyed Songstress
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-527/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Seraphine, Starry-Eyed Songstress
+
+Champion:
+1 Seraphine, Not Alone
+
+MainDeck:
+2 Bellows Breath
+3 Carrion Dredger
+2 Cull the Weak
+3 Encore
+3 Hidden Blade
+2 Honest Broker
+2 Imperial Decree
+2 Ki Barrier
+2 Raucous Anthem
+3 Seal of Unity
+1 Shadow's Call
+3 Stupefy
+2 The Ruination
+3 Vanguard Armory
+3 Vanguard Captain
+3 Watchful Sentry
+
+Battlefields:
+1 Forgotten Monument
+1 Sigil of the Storm
+1 Trifarian War Camp
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Mordekaiser, Dominating
+2 Salvage
+1 Shen, Kinkou
+1 Thousand-Tailed Watcher

@@ -3,6 +3,7 @@
 # placement: 77th place
 # player: Braden Van't Hof
 # record: 7-4-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-77/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

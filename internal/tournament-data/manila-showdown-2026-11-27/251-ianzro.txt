@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 251st place
+# player: ianzro
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-251/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+1 Bellows Breath
+2 Black Rose Dignitary
+1 Chakram Dancer
+1 Clocktower Guardian
+2 Cull the Weak
+1 Deathgrip
+3 Glasc Mixologist
+2 Honest Broker
+1 Jarvan IV, Royal Heir
+3 Karthus, Eternal
+2 Mirror Image
+1 Mordekaiser, Dominating
+2 Rift Herald
+3 Ruined Rex
+3 Sacrifice
+3 Soaring Scout
+1 Temporal Breach
+2 Thousand-Tailed Watcher
+2 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Dusk Rose Lab
+1 Forbidding Waste
+1 Windswept Hillock
+
+Runes:
+5 Mind Rune
+7 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+1 Bellows Breath
+2 Decree of Unity
+1 Hidden Blade
+1 Safety Inspector
+2 Salvage
+1 The Ruination

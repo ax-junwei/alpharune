@@ -3,6 +3,7 @@
 # placement: 23rd place
 # player: 优极客·小羊
 # record: not stated
+# region: APAC
 # deck name: 假如把把t3极光
 # source: https://riftdecks.com/riftbound-metagame/deck-jia-ru-ba-bat3ji-guang-354172
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

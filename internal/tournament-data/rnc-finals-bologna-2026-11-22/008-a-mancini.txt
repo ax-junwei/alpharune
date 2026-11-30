@@ -1,0 +1,59 @@
+# event: RNC FINALS - RUNES LEAGUE  EVENTS - BOLOGNA
+# date: November 22, 2026
+# placement: 8th place
+# player: A. Mancini
+# record: not stated
+# region: EU
+# country: IT
+# deck name: Fiora, Grand Duelist
+# source: https://riftwatch.gg/decks/riftbound-national-cup-finals-2026-11-22-7/
+# results: https://riftdecks.com/riftbound-tournaments/rnc-finals-runes-league-events-bologna-tournament-decks-19664
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Runes League
+# players: 60
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 Pit Rookie
+3 Kayle, Justified
+2 Kinkou Initiate
+2 Poppy, Paragon
+3 Rengar, Trophy Hunter
+1 Vi, Peacekeeper
+3 Rift Herald
+2 Mordekaiser, Dominating
+3 Elder Dragon
+1 Hexdrinker
+1 Portable Portal
+3 Shepherd's Heirloom
+3 Punch First
+3 Sacrifice
+2 Grim Resolve
+2 Riposte
+2 Rampage
+
+Battlefields:
+1 Amateur Recital
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Repulse
+1 Sabotage
+1 Hexdrinker
+1 Portable Portal
+1 Riposte
+1 Salvage
+1 Rampage
+1 Akshan, Mischievous

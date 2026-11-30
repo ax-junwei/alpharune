@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 49th place
+# player: JayRixx
+# record: 7-3-1
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-49/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Twice Slain
+
+MainDeck:
+2 Bilgewater Tracker
+3 Carrion Dredger
+2 Concert Poster
+2 Falling Star
+1 Ferrous Forerunner
+1 Imperial Decree
+3 Kai'Sa, Survivor
+2 Kennen, Keeper of Balance
+2 Long Sword
+3 Noxus Hopeful
+3 Realm of Death
+2 Rengar, Pouncing
+2 Shadow's Call
+2 Shen, Kinkou
+2 Spectral Matron
+3 Trifarian Captain
+2 Vanguard Captain
+1 Vi, Peacekeeper
+1 Xin Zhao, Vigilant
+
+Battlefields:
+1 Minefield
+1 Packed Amphitheater
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Decree of Rage
+2 Decree of Unity
+1 Ferrous Forerunner
+1 Mordekaiser, Dominating
+1 Rek'Sai, Breacher
+2 Rengar, Unseen
+1 Salvage

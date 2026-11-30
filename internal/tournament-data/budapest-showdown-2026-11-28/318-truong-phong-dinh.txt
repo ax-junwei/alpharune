@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 318th place
+# player: Truong Phong Dinh
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-318/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+1 Challenge
+3 Demacian Diplomat
+2 Enthralling Protector
+3 First Mate
+3 Grim Resolve
+2 Irresistible Faefolk
+2 Keeper's Verdict
+1 Kennen, Keeper of Balance
+2 Kinkou Initiate
+3 Master Yi, Tempered
+1 Onslaught
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+2 Sabotage
+3 Shepherd's Heirloom
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Akshan, Mischievous
+2 Decree of Unity
+1 Keeper's Verdict
+1 Repulse
+2 Ruin Runner
+1 Sabotage
+1 Salvage
+1 Vi, Peacekeeper

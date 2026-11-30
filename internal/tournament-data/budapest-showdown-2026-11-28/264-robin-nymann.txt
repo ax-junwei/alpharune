@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 264th place
+# player: Robin Nymann
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-264/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Back Off
+2 Blitzcrank, Impassive
+1 Block
+1 Brutalizer
+1 Darius, Trifarian
+3 Defy
+3 Discipline
+1 Emperor's Divide
+1 Falling Star
+3 Ferrous Forerunner
+1 Inferna
+3 Kai'Sa, Survivor
+3 Lonely Poro
+3 Long Sword
+3 Mournful Witness
+2 Noxus Hopeful
+3 Rell, Magnetic
+3 Shuriken Flip
+
+Battlefields:
+1 Hunters' Circle
+1 Packed Amphitheater
+1 Void Gate
+
+Runes:
+5 Calm Rune
+7 Fury Rune
+
+Sideboard:
+1 Akali, Silent
+1 Brutalizer
+2 Decree of Focus
+1 Hush
+2 Irelia, Fervent
+1 Thermo Beam
+2 Tomb-Raider Barbara

@@ -3,6 +3,7 @@
 # placement: 60th place
 # player: Nimda
 # record: 5-3-1
+# region: AU
 # source: https://riftwatch.gg/decks/melbourne-showdown-2026-60/
 # results: https://riftwatch.gg/tournaments/melbourne-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

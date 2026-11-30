@@ -1,0 +1,57 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 349th place
+# player: Nagy Gergő
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-349/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+3 Demacian Diplomat
+2 Enthralling Protector
+3 First Mate
+1 Graves, Blasting Through
+3 Grim Resolve
+3 Irresistible Faefolk
+2 Keeper's Verdict
+1 Kennen, Keeper of Balance
+2 Kinkou Initiate
+3 Master Yi, Tempered
+1 Onslaught
+1 Portable Portal
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+3 Shepherd's Heirloom
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Amateur Recital
+1 Gardens of Becoming
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Graves, Blasting Through
+1 Repulse
+2 Ruin Runner
+2 Stalwart Goatherd

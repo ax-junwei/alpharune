@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 481st place
+# player: Miguel Nicholas M. de los Reyes
+# record: 1-5-0
+# region: APAC
+# country: PH
+# deck name: Jhin, Virtuoso
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-481/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jhin, Virtuoso
+
+Champion:
+1 Jhin, Meticulous Killer
+
+MainDeck:
+1 Antagonistic Apparatus
+3 Consult the Past
+3 Curtain Call
+2 Deadly Flourish
+1 Downstage Dramatics
+1 Falling Comet
+1 Falling Star
+2 Ferrous Forerunner
+3 Forecaster
+1 Frigid Touch
+3 Noxus Hopeful
+1 Plundering Poro
+2 Rocket Barrage
+2 Singularity
+3 Sprite Burst
+3 Stupefy
+2 Temporal Breach
+1 The Empyrean
+2 Thousand-Tailed Watcher
+1 Time Warp
+1 Unchecked Power
+
+Battlefields:
+1 Forgotten Library
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+5 Fury Rune
+7 Mind Rune
+
+Sideboard:
+2 Bellows Breath
+2 Brittle Steel
+2 Decree of Insight
+2 Decree of Rage
+1 Time Warp
+1 Unchecked Power

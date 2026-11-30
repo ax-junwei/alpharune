@@ -1,0 +1,54 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 139th place
+# player: Ange Hermann Koffi
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-139/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+3 Akali, Silent
+2 Battle Preparations
+1 Blitzcrank, Impassive
+3 Brutalizer
+3 Charm
+3 Defy
+3 Discipline
+2 En Garde
+3 Mask of Foresight
+3 Ravenbloom Student
+3 Scuttle Crab
+2 Smoke and Mirrors
+2 Sprite Burst
+3 Sprite Fountain
+3 Twilight Shroud
+
+Battlefields:
+1 Black Flame Altar
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+8 Calm Rune
+4 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+2 Disarming Rake
+1 Lilting Lullaby
+2 Pickpocket
+1 Sprite Burst

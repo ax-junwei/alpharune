@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 202nd place
+# player: Yansuro
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-202/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+2 Deathgrip
+2 Ferrous Forerunner
+2 Flame Chompers
+3 Gem Jammer
+2 Harnessed Dragon
+2 Honest Broker
+1 Inferna
+3 Jarvan IV, Royal Heir
+3 Jhin, Murderous Artist
+3 Kai'Sa, Survivor
+1 Mordekaiser, Dominating
+3 Realm of Death
+3 Rek'Sai, Breacher
+1 Rengar, Unseen
+3 Rift Herald
+3 Soaring Scout
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Minefield
+1 Ruined Monastery
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+1 Ashe, Focused
+2 Bilgewater Tracker
+2 Decree of Rage
+2 Decree of Unity
+2 Salvage
+1 Thermo Beam

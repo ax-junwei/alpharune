@@ -1,0 +1,55 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 323rd place
+# player: Inzám Bence
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-323/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Everywhere at Once
+
+MainDeck:
+2 Azir, Sovereign
+1 Chakram Dancer
+2 Deathgrip
+3 Dredge Up
+1 Eclipse
+2 Frigid Jewel
+2 Hidden Blade
+3 Honest Broker
+3 Hwei, Brooding Painter
+1 Kennen, Keeper of Balance
+2 Ki Barrier
+3 Lillia, Fae Fawn
+3 Patched Porobot
+3 Smoke and Mirrors
+3 Stupefy
+2 Vi, Peacekeeper
+3 Watchful Sentry
+
+Battlefields:
+1 Black Flame Altar
+1 Packed Amphitheater
+1 Windswept Hillock
+
+Runes:
+7 Mind Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Insight
+2 Decree of Unity
+2 Dr. Mundo, Expert
+2 Salvage
+2 Unchecked Power

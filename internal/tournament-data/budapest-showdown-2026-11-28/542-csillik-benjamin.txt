@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 542nd place
+# player: Csillik Benjamin
+# record: 0-5-0
+# region: EU
+# country: HU
+# deck name: Kennen, Heart of the Tempest
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-542/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kennen, Heart of the Tempest
+
+Champion:
+1 Kennen, Keeper of Balance
+
+MainDeck:
+1 Baron Nashor
+3 Bewitching Spirit
+3 Cull the Weak
+2 Fizz, Trickster
+2 Gust
+2 Lacerate
+1 Last Rites
+3 Lightning Rush
+3 Pack of Wonders
+2 Safety Inspector
+3 Seal of Unity
+1 Sneaky Deckhand
+1 Star-Crossed
+1 The Good Stuff
+3 The Ruination
+2 Treasure Trove
+3 Trifarian Captain
+1 Vanguard Armory
+2 Vanguard Captain
+
+Battlefields:
+1 Forgotten Monument
+1 Frozen Fortress
+1 Sigil of the Storm
+
+Runes:
+5 Chaos Rune
+7 Order Rune
+
+Sideboard:
+1 Decree of Unity
+1 Dockside Lock-Up
+1 Downwell
+1 Gust
+1 Mindsplitter
+1 Remember the Fallen
+2 Salvage
+2 Vex, Apathetic

@@ -1,0 +1,61 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 20th place
+# player: YK
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 纯真善良质朴老实村妇
+# source: https://riftdecks.com/riftbound-metagame/deck-chun-zhen-shan-liang-zhi-pu-lao-shi-cun-fu-366276
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+1 Fizz, Trickster
+3 Gutter Guardian
+3 Pyke, Returned
+2 Reckless Innovator
+1 Momentary Companion
+3 Vex, Apathetic
+2 K'Sante, Courageous
+3 Rengar, Trophy Hunter
+2 Boots of Swiftness
+2 Edge of Night
+2 The Good Stuff
+2 Gust
+2 Punch First
+1 Sabotage
+1 Hard Bargain
+1 Switcheroo
+3 Hold 'Em
+2 Rampage
+1 Star-Crossed
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Rakelstake
+
+Runes:
+5 Body Rune
+7 Chaos Rune
+
+Sideboard:
+1 Unyielding Spirit
+1 Abandon
+2 An Offer You Can't Refuse
+1 Rebuke
+1 Switcheroo
+1 Rampage
+1 Momentary Companion
+2 Ruin Runner

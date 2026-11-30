@@ -1,0 +1,56 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 27th place
+# player: Kwan Swiger
+# record: 2-3-1
+# region: NA
+# country: US
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-27/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+2 Battle Preparations
+2 Brutalizer
+2 Chakram Dancer
+3 Charm
+3 Defy
+3 Discipline
+2 En Garde
+1 Janna, Savior
+3 Mask of Foresight
+3 Ravenbloom Student
+2 Riptide Rex
+3 Smoke and Mirrors
+3 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+1 Unchecked Power
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Akali, Silent
+2 Decree of Insight
+2 Disarming Rake
+2 Lilting Lullaby
+1 Riptide Rex
+1 Unchecked Power
+1 Vilemaw

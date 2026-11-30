@@ -1,0 +1,57 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 15th place
+# player: FG.榴莲
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 吓哭了
+# source: https://riftdecks.com/riftbound-metagame/deck-xia-ku-le-366271
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Azir, Emperor of the Sands
+
+Champion:
+1 Azir, Sovereign
+
+MainDeck:
+1 Orianna, Exquisite
+1 Vi, Peacekeeper
+3 Doran's Shield
+3 Eye of the Herald
+3 Soul Sword
+3 Brutalizer
+2 Hand Hammer
+3 B.F. Sword
+1 Charm
+3 Defy
+2 Deathgrip
+3 Discipline
+3 Hidden Blade
+2 Back Off
+3 Guards!
+3 Arise!
+
+Battlefields:
+1 Hall of Legends
+1 Seat of Power
+1 Trifarian War Camp
+
+Runes:
+7 Calm Rune
+5 Order Rune
+
+Sideboard:
+1 Charm
+2 Decree of Focus
+1 Hush
+1 Not So Fast
+2 Salvage
+1 Akali, Silent
+1 Tomb-Raider Barbara
+1 Vi, Peacekeeper

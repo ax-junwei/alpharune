@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 370th place
+# player: LeCezar
+# record: 2-3-1
+# region: EU
+# country: HU
+# deck name: Vex, Gloomist
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-370/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vex, Gloomist
+
+Champion:
+1 Vex, Apathetic
+
+MainDeck:
+1 Abandon
+3 Astral Heron
+1 Back Off
+1 Baron Nashor
+3 Bedeviling Stranger
+1 Blitzcrank, Impassive
+2 Boots of Swiftness
+3 Defy
+1 Discipline
+1 Guardian Angel
+1 Gust
+1 Kharox
+2 Pyke, Returned
+1 Rebuke
+2 Scuttle Crab
+3 Sneaky Deckhand
+1 Star-Crossed
+3 Steel Paws
+3 Switcheroo
+2 The Good Stuff
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Hunters' Circle
+1 Startipped Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Focus
+1 Gust
+1 Hush
+1 Not So Fast
+1 Star-Crossed
+2 Tomb-Raider Barbara
+1 Vilemaw

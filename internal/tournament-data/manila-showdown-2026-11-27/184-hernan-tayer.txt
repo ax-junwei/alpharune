@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 184th place
+# player: Hernan Tayer
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Nasus, Curator of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-184/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+1 Back Off
+2 Bellows Breath
+1 Charm
+3 Defy
+3 Discipline
+3 Find Your Center
+2 Life from Stone
+3 Lonely Poro
+3 Retreat
+3 Scuttle Crab
+3 Steel Paws
+3 Temporal Breach
+3 The Empyrean
+3 Thousand-Tailed Watcher
+1 Time Warp
+2 Tomb-Raider Barbara
+
+Battlefields:
+1 Frozen Fortress
+1 Ripper's Bay
+1 Sigil of the Storm
+
+Runes:
+4 Calm Rune
+8 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Charm
+2 Decree of Insight
+1 Hush
+2 Not So Fast
+1 Twilight Shroud
+1 Unchecked Power
+1 Vilemaw

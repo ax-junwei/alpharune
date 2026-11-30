@@ -1,0 +1,53 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 7th place
+# player: 酷猫.RK
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 坚实
+# source: https://riftdecks.com/riftbound-metagame/deck-jian-shi-366263
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Carrion Dredger
+3 Honest Broker
+3 Inferna
+3 Trifarian Captain
+3 Bilgewater Tracker
+3 Faithful Manufactor
+1 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Noxus Hopeful
+3 Undertitan
+2 Mordekaiser, Dominating
+2 Blood Rush
+3 Cull the Weak
+3 Falling Star
+1 Lacerate
+
+Battlefields:
+1 Ruined Monastery
+1 Startipped Peak
+1 The Candlelit Sanctum
+
+Runes:
+7 Fury Rune
+5 Order Rune
+
+Sideboard:
+1 Brittle Steel
+2 Decree of Unity
+2 Lacerate
+3 Ashe, Focused
+2 Ferrous Forerunner

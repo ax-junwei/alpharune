@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 212th place
+# player: Alexander Miguel sy
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-212/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Boots of Swiftness
+3 Edge of Night
+1 Evelynn, Entrancing
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 K'Sante, Courageous
+2 Ocean Drake
+2 Punch First
+2 Pyke, Returned
+2 Rampage
+2 Reckless Innovator
+3 Rengar, Trophy Hunter
+1 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+2 Tideturner
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Graves, Blasting Through
+1 Rampage
+2 Ruin Runner
+2 Sabotage
+1 Stalwart Goatherd
+1 Star-Crossed

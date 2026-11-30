@@ -1,0 +1,60 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 14th place
+# player: Mihali // SeaEDH
+# record: 3-2-0
+# region: NA
+# country: US
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-14/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 An Offer You Can't Refuse
+1 Baron Nashor
+2 Boots of Swiftness
+2 Edge of Night
+2 Ezreal, Prodigy
+2 Fizz, Trickster
+2 Gust
+3 Gutter Guardian
+1 Hard Bargain
+3 Hold 'Em
+1 Onslaught
+3 Pyke, Returned
+2 Rampage
+1 Rebuke
+2 Reckless Innovator
+2 Rengar, Trophy Hunter
+2 Star-Crossed
+1 Switcheroo
+3 Tail-Cloaked Matriarch
+3 Tornado Warrior
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Rakelstake
+
+Runes:
+4 Body Rune
+8 Chaos Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+2 Decree of Strength
+1 Graves, Blasting Through
+2 Sabotage
+1 Switcheroo
+1 Unyielding Spirit
+2 Vex, Apathetic

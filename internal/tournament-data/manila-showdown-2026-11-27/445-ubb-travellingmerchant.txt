@@ -1,0 +1,61 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 445th place
+# player: UBB.TravellingMerchant
+# record: 2-5-0
+# region: APAC
+# country: PH
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-445/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Dauntless
+
+MainDeck:
+2 Armored Tusker
+1 Charm
+2 Consult the Heavens
+3 Defy
+2 Discipline
+3 First Mate
+1 Graves, Blasting Through
+1 Jayce, Hammer in Hand
+3 Mutated Mouser
+3 Nazuman Ntofo
+1 Not So Fast
+3 Ntofo Strikes
+1 Punch First
+2 Rengar, Trophy Hunter
+1 Ruin Runner
+1 Sabotage
+3 Scuttle Crab
+2 Stalwart Poro
+2 Stoic Ferryman
+2 Svellsongur
+
+Battlefields:
+1 Amateur Recital
+1 Fortified Position
+1 Sandswept Tomb
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Battle Preparations
+1 Decree of Focus
+1 Decree of Strength
+2 Disarming Rake
+1 Hush
+1 Onslaught
+2 Tomb-Raider Barbara
+1 Unyielding Spirit

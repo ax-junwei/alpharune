@@ -1,0 +1,54 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 6th place
+# player: Dave Salinas
+# record: 5-3-0
+# region: NA
+# country: US
+# deck name: Sett, The Boss
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-6/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Sett, The Boss
+
+Champion:
+1 Sett, Kingpin
+
+MainDeck:
+3 Call to Glory
+3 Fiora, Victorious
+3 First Mate
+2 Graves, Blasting Through
+3 Irresistible Faefolk
+2 Kayle, Justified
+2 Nidalee, Cat Form
+3 Pillaged Armory
+3 Pit Rookie
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+3 Showstopper
+3 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Monastery of Hirana
+1 Packed Amphitheater
+1 Valley of Idols
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+1 Decree of Strength
+2 Decree of Unity
+1 Repulse
+2 Ruin Runner
+2 Sabotage
+2 Salvage

@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 252nd place
+# player: David hydn Macas
+# record: 3-3-1
+# region: APAC
+# country: PH
+# deck name: Ekko, Boy Who Shattered Time
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-252/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ekko, Boy Who Shattered Time
+
+Champion:
+1 Ekko, Ingenious
+
+MainDeck:
+3 Antagonistic Apparatus
+2 Bellows Breath
+1 Brittle Steel
+2 Clanging Sentry
+2 Falling Star
+3 Ferrous Forerunner
+3 Forecaster
+3 Industrious Mechsmith
+3 Plundering Poro
+3 Production Surge
+2 Rumble, Hotheaded
+2 Shock Blast
+2 Strigian Oracle
+3 Stupefy
+1 Temporal Breach
+3 Thousand-Tailed Watcher
+1 Time Warp
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Bilgewater Tracker
+1 Decree of Insight
+1 Ekko, Revolutionary
+1 Falling Star
+1 Lost to the Sands
+1 Temporal Breach
+1 Thermo Beam
+1 Unchecked Power

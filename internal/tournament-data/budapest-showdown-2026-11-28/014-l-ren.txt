@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 14th place
+# player: LØREN
+# record: 9-2-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-14/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+1 Back Off
+1 Battle Preparations
+2 Blitzcrank, Impassive
+1 Blood Rush
+2 Charm
+3 Defy
+3 Discipline
+2 Falling Star
+1 Ferrous Forerunner
+2 Guardian Angel
+1 Hunker Down
+3 Irelia, Fervent
+3 Kai'Sa, Survivor
+3 Lonely Poro
+3 Long Sword
+3 Scuttle Crab
+3 Shuriken Flip
+1 Tryndamere, Barbarian
+1 Twilight Shroud
+
+Battlefields:
+1 Abandoned Hall
+1 Packed Amphitheater
+1 Void Gate
+
+Runes:
+5 Calm Rune
+7 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+2 Decree of Focus
+1 Ferrous Forerunner
+1 Not So Fast
+2 Tomb-Raider Barbara
+1 Twilight Shroud
+1 Yasuo, Remorseful

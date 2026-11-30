@@ -3,6 +3,7 @@
 # placement: 520th place
 # player: Josh Sellers
 # record: 2-3-0
+# region: NA
 # source: https://riftwatch.gg/decks/sacramento-520/
 # results: https://riftwatch.gg/tournaments/sacramento-showdown-2026-10-24/
 # pulled: 12:28 PM ET on November 19, 2026

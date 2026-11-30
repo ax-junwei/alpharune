@@ -1,0 +1,62 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 353rd place
+# player: Nev
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Ziggs, Hexplosives Expert
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-353/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ziggs, Hexplosives Expert
+
+Champion:
+1 Ziggs, Explosive
+
+MainDeck:
+2 Amateur Demolitionist
+1 Baron Nashor
+3 Bilgewater Tracker
+2 Detonate
+1 Detonation Amplifier
+3 Falling Star
+1 Ferrous Forerunner
+1 Hexplosive Minefield
+2 Pack of Wonders
+1 Pyke, Dockside Butcher
+3 Reckless Innovator
+1 Satchel Charge
+3 Seal of Rage
+1 Shadows of the Past
+3 Shimmering Swimmer
+1 Star-Crossed
+1 The Good Stuff
+3 Treasure Trove
+2 Up from the Deep
+2 Vex, Apathetic
+1 Whirling Twirligig
+1 Ziggs, Short-Fused
+
+Battlefields:
+1 Frozen Fortress
+1 Rockfall Path
+1 Void Gate
+
+Runes:
+5 Chaos Rune
+7 Fury Rune
+
+Sideboard:
+1 An Offer You Can't Refuse
+1 Angler Beast
+2 Decree of Rage
+1 Drakehound Packmaster
+2 Hard Bargain
+2 Kog'Maw, Caustic
+1 Pyke, Dockside Butcher

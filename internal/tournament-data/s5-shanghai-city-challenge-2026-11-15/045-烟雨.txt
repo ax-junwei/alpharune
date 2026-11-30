@@ -3,6 +3,7 @@
 # placement: 45th place
 # player: 烟雨
 # record: not stated
+# region: APAC
 # deck name: 阿狸
 # source: https://riftdecks.com/riftbound-metagame/deck-a-li-354194
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

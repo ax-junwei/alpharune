@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 484th place
+# player: Juan Carlos Roberto Taruc
+# record: 1-6-0
+# region: APAC
+# country: PH
+# deck name: Vi, Piltover Enforcer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-484/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Vi, Piltover Enforcer
+
+Champion:
+1 Vi, Peacekeeper
+
+MainDeck:
+3 Banner of Conquest
+1 Brittle Steel
+1 Darius, Trifarian
+1 Deathgrip
+3 Falling Star
+3 Gem Jammer
+3 Hextech Gauntlets
+2 Hidden Blade
+2 Inferna
+2 Jhin, Murderous Artist
+2 Kai'Sa, Survivor
+1 Kennen, Keeper of Balance
+2 Long Sword
+3 Pyke, Dockside Butcher
+1 Rally for War
+2 Tactical Retreat
+3 Trifarian Captain
+1 Vault Breaker
+3 War Scout
+
+Battlefields:
+1 Black Rose Sanctum
+1 Forbidding Waste
+1 Vilemaw's Lair
+
+Runes:
+8 Fury Rune
+4 Order Rune
+
+Sideboard:
+2 Against the Odds
+1 Brittle Steel
+2 Decree of Rage
+2 Decree of Unity
+1 Divine Judgment
+2 Forge of the Future

@@ -3,6 +3,7 @@
 # placement: 53rd place
 # player: 茶壶
 # record: not stated
+# region: APAC
 # deck name: 哈
 # source: https://riftdecks.com/riftbound-metagame/deck-ha-354202
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

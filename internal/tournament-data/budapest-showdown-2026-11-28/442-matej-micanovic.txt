@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 442nd place
+# player: Matej Mićanović
+# record: 2-5-0
+# region: EU
+# country: HU
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-442/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+2 Call to Glory
+3 Concert Poster
+3 Demacian Standard
+2 First Mate
+1 Graves, Blasting Through
+2 Hold 'Em
+3 Kinkou Initiate
+2 Nidalee, Cat Form
+1 Onslaught
+3 Pillaged Armory
+2 Pit Rookie
+1 Portable Portal
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+1 Ruin Runner
+1 Sabotage
+3 Trifarian Captain
+2 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Monastery of Hirana
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Decree of Strength
+2 Decree of Unity
+1 Dockside Lock-Up
+1 Repulse
+1 Ruin Runner
+2 Salvage
+1 Unyielding Spirit

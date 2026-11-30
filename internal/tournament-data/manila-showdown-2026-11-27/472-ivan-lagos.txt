@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 472nd place
+# player: Ivan Lagos
+# record: 0-2-3
+# region: APAC
+# country: PH
+# deck name: Jarvan IV, Exemplar of Demacia
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-472/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jarvan IV, Exemplar of Demacia
+
+Champion:
+1 Jarvan IV, Martial Paragon
+
+MainDeck:
+3 Call to Glory
+1 Concert Poster
+3 Demacian Standard
+1 Dockside Lock-Up
+2 First Mate
+3 Irresistible Faefolk
+3 Lucian, Merciless
+2 Nidalee, Cat Form
+3 Pillaged Armory
+3 Pit Rookie
+2 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+1 Repulse
+2 Sett, Brawler
+2 Skystrike Squadron
+3 Trifarian Captain
+1 Vi, Peacekeeper
+
+Battlefields:
+1 Hunters' Circle
+1 Monastery of Hirana
+1 Ornn's Forge
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Unity
+2 Graves, Blasting Through
+1 Repulse
+2 Ruin Runner
+1 Sabotage
+2 Salvage

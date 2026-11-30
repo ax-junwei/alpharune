@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 316th place
+# player: Sir Wav #sean
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-316/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Dauntless
+
+MainDeck:
+3 Akali, Silent
+2 Block
+2 Consult the Heavens
+3 Defy
+3 Discipline
+2 First Mate
+1 Graves, Blasting Through
+1 K'Sante, Courageous
+1 Life from Stone
+3 Lonely Poro
+2 Mutated Mouser
+3 Nazuman Ntofo
+2 Not So Fast
+3 Ntofo Strikes
+1 Portable Portal
+3 Punch First
+2 Serene Ascetic
+2 Staunch Survivor
+
+Battlefields:
+1 Forgotten Monument
+1 Fortified Position
+1 Grove of the God-Willow
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+1 Avalanche
+1 Decree of Strength
+2 Disarming Rake
+2 Hush
+1 Not So Fast
+1 Rengar, Trophy Hunter
+2 Unyielding Spirit

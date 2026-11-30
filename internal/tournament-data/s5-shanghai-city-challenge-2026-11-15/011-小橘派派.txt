@@ -3,6 +3,7 @@
 # placement: 11th place
 # player: 小橘派派
 # record: not stated
+# region: APAC
 # deck name: 蓄意轰拳！！！
 # source: https://riftdecks.com/riftbound-metagame/deck-xu-yi-hong-quan-354160
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

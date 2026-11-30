@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 179th place
+# player: Pham Tran Hieu
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Kha'Zix, Voidreaver
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-179/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Kha'Zix, Voidreaver
+
+Champion:
+1 Kha'Zix, Mutating Horror
+
+MainDeck:
+1 Boots of Swiftness
+2 Fizz, Trickster
+3 Grim Resolve
+3 Irresistible Faefolk
+2 Nidalee, Cat Form
+3 Punch First
+1 Rampage
+2 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Ride the Wind
+2 Ruin Runner
+2 Sabotage
+3 Shadow Order Disciple
+1 Star-Crossed
+2 The Good Stuff
+1 Tideturner
+2 Tools of Empire
+1 Vex, Apathetic
+3 Void Assault
+2 Zed, Without a Sound
+
+Battlefields:
+1 Firelights' Hideout
+1 Packed Amphitheater
+1 Sandswept Tomb
+
+Runes:
+7 Body Rune
+5 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Avalanche
+1 Decree of Strength
+2 Graves, Blasting Through
+2 Gust
+1 Onslaught
+1 Vex, Apathetic

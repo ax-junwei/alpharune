@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 30th place
+# player: Christian Justin P. Boro
+# record: 8-3-0
+# region: APAC
+# country: PH
+# deck name: Lillia, Bashful Bloom
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-30/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Lillia, Bashful Bloom
+
+Champion:
+1 Lillia, Fae Fawn
+
+MainDeck:
+2 Battle Preparations
+2 Brutalizer
+2 Charm
+3 Defy
+1 Disarming Rake
+3 Discipline
+3 En Garde
+3 Lonely Poro
+3 Mask of Foresight
+3 Ravenbloom Student
+2 Smoke and Mirrors
+1 Smoke Screen
+3 Sprite Burst
+3 Sprite Fountain
+3 Stupefy
+1 Twilight Shroud
+1 Unchecked Power
+
+Battlefields:
+1 Abandoned Hall
+1 Dusk Rose Lab
+1 Seat of Power
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+2 Decree of Focus
+2 Decree of Insight
+1 Disarming Rake
+1 Lilting Lullaby
+1 Thousand-Tailed Watcher
+1 Twilight Shroud
+2 Unchecked Power

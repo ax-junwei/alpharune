@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 339th place
+# player: Karl Franz
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-339/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Defender of the Meek
+
+MainDeck:
+1 Challenge
+3 Cull the Weak
+3 First Mate
+1 Graves, Blasting Through
+3 Hidden Blade
+1 Imperial Decree
+1 Keeper's Verdict
+3 Kinkou Initiate
+2 Lucian, Merciless
+3 Nidalee, Cat Form
+1 Onslaught
+1 Pit Rookie
+3 Punch First
+3 Rampage
+2 Rengar, Trophy Hunter
+1 Ruin Runner
+1 Sabotage
+1 Seal of Strength
+2 Seal of Unity
+3 Trifarian Captain
+
+Battlefields:
+1 Durand Memorial
+1 Seat of Power
+1 Sunken Temple
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Akshan, Mischievous
+2 Decree of Strength
+2 Graves, Blasting Through
+2 Repulse
+2 Unyielding Spirit

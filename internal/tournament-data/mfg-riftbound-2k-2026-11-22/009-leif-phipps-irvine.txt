@@ -1,0 +1,54 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 9th place
+# player: Leif Phipps Irvine
+# record: 3-2-0
+# region: NA
+# country: US
+# deck name: Fiora, Grand Duelist
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-9/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Fiora, Grand Duelist
+
+Champion:
+1 Fiora, Victorious
+
+MainDeck:
+3 Divining Shells
+2 Doran's Blade
+3 Elder Dragon
+2 Harnessed Dragon
+3 Kayle, Justified
+2 Kinkou Initiate
+3 Punch First
+3 Rampage
+3 Rengar, Trophy Hunter
+1 Repulse
+3 Rift Herald
+3 Riposte
+3 Sacrifice
+2 Seraphic Wyvern
+3 Shepherd's Heirloom
+
+Battlefields:
+1 Amateur Recital
+1 Risen Altar
+1 Sunken Temple
+
+Runes:
+7 Body Rune
+5 Order Rune
+
+Sideboard:
+2 Akshan, Mischievous
+1 Decree of Strength
+2 Flurry of Blades
+1 Kinkou Initiate
+2 Sabotage
+2 Salvage

@@ -3,6 +3,7 @@
 # placement: 22nd place
 # player: Isaiah Stephens
 # record: 1-4-0
+# region: NA
 # source: https://riftwatch.gg/decks/chaotic-goods-2k-chaos-cup-2026-10-31-22/
 # results: https://riftwatch.gg/tournaments/chaotic-goods-2k-chaos-cup-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

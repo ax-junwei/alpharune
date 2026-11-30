@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 512th place
+# player: Miguel
+# record: 0-1-0
+# region: APAC
+# country: PH
+# deck name: Ezreal, Prodigal Explorer
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-512/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ezreal, Prodigal Explorer
+
+Champion:
+1 Ezreal, Prodigy
+
+MainDeck:
+1 An Offer You Can't Refuse
+3 Bellows Breath
+3 Bewitching Spirit
+3 Deadly Flourish
+1 Eclipse
+3 Fizz, Trickster
+2 Gust
+1 Hard Bargain
+3 Pack of Wonders
+1 Singularity
+1 Sprite Fountain
+2 Star-Crossed
+3 Stupefy
+2 The List
+2 Thousand-Tailed Watcher
+2 Treasure Trove
+3 Vex, Apathetic
+3 Wages of Pain
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+6 Chaos Rune
+6 Mind Rune
+
+Sideboard:
+1 Abandon
+2 An Offer You Can't Refuse
+1 Angler Beast
+1 Aspiring Engineer
+2 Decree of Insight
+1 Kha'Zix, Mutating Horror
+1 Mindsplitter
+1 Unchecked Power

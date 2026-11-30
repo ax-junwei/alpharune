@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 177th place
+# player: Ludwig BB
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-177/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+1 Cleave
+1 Falling Star
+1 Ferrous Forerunner
+3 First Mate
+1 Graves, Blasting Through
+3 Inferna
+3 Irresistible Faefolk
+3 Kai'Sa, Survivor
+2 Kinkou Initiate
+3 Nidalee, Cat Form
+3 Noxus Hopeful
+1 Onslaught
+3 Pit Rookie
+3 Punch First
+2 Rampage
+3 Rengar, Trophy Hunter
+2 Sabotage
+1 Tools of Empire
+
+Battlefields:
+1 Forbidding Waste
+1 Protective Sands
+1 Seat of Power
+
+Runes:
+7 Body Rune
+5 Fury Rune
+
+Sideboard:
+2 Brittle Steel
+1 Darius, Trifarian
+2 Decree of Rage
+1 Decree of Strength
+2 Ferrous Forerunner
+1 Sabotage
+1 Thermo Beam

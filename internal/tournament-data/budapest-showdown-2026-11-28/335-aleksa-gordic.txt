@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 335th place
+# player: Aleksa Gordić
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Orianna, Lady of Clockwork
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-335/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Orianna, Lady of Clockwork
+
+Champion:
+1 Orianna, Exquisite
+
+MainDeck:
+2 Blossoming Dreamroot
+3 Brutalizer
+1 Card Sharp
+2 Charm
+1 Cloth Armor
+3 Defy
+3 Discipline
+3 Mask of Foresight
+2 Patched Porobot
+3 Pit Crew
+1 Scuttle Crab
+2 Singularity
+2 Sprite Burst
+3 Sprite Fountain
+2 Sterak's Gage
+1 Temporal Breach
+2 The Ball
+2 Thousand-Tailed Watcher
+1 Twilight Shroud
+
+Battlefields:
+1 Ornn's Forge
+1 Rockfall Path
+1 Veiled Temple
+
+Runes:
+6 Calm Rune
+6 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+2 Decree of Focus
+2 Decree of Insight
+1 Disarming Rake
+1 Hush
+1 Not So Fast
+1 Tomb-Raider Barbara
+1 Twilight Shroud

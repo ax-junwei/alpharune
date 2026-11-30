@@ -1,0 +1,62 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 118th place
+# player: Ryan Marasigan
+# record: 5-3-0
+# region: APAC
+# country: PH
+# deck name: Riven, The Exile
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-118/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Riven, The Exile
+
+Champion:
+1 Riven, Deserter
+
+MainDeck:
+3 Astral Heron
+1 Back Off
+1 Baron Nashor
+1 Battle Preparations
+2 Bedeviling Stranger
+3 Blade of the Exile
+1 Blitzcrank, Impassive
+2 Defy
+3 Discipline
+1 Fizz, Trickster
+2 Gust
+1 Not So Fast
+1 Rebuke
+3 Reckless Innovator
+2 Scuttle Crab
+2 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+2 Tideturner
+2 Traveling Merchant
+2 Vex, Apathetic
+
+Battlefields:
+1 Forge of the Fluft
+1 Hunters' Circle
+1 Rakelstake
+
+Runes:
+4 Calm Rune
+8 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+1 Baron Nashor
+1 Battle Preparations
+2 Decree of Focus
+1 Defy
+1 Hush
+1 Not So Fast
+1 Vex, Apathetic

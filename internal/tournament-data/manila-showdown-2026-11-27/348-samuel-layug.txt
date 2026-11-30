@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 348th place
+# player: Samuel Layug
+# record: 2-3-2
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-348/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Brash
+
+MainDeck:
+3 Astral Heron
+2 Back Off
+2 Blitzcrank, Impassive
+1 Block
+3 Defy
+3 Discipline
+3 Falling Star
+3 Guardian Angel
+1 Irelia, Fervent
+3 Kai'Sa, Survivor
+2 Long Sword
+2 Mischievous Marai
+1 Not So Fast
+2 Pyke, Dockside Butcher
+3 Scuttle Crab
+3 Shuriken Flip
+1 Sterak's Gage
+1 Vilemaw
+
+Battlefields:
+1 Forgotten Monument
+1 Void Gate
+1 Zaun Warrens
+
+Runes:
+5 Calm Rune
+7 Fury Rune
+
+Sideboard:
+1 Akali, Deadly Weapon
+1 Akali, Silent
+1 Brittle Steel
+1 Decree of Focus
+1 Decree of Rage
+2 Ferrous Forerunner
+1 Hush
+1 Thermo Beam
+1 Tomb-Raider Barbara

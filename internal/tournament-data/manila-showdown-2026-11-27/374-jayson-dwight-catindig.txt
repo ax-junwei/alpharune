@@ -1,0 +1,59 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 374th place
+# player: Jayson Dwight Catindig
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: K'Sante, Pride of Nazumah
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-374/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 K'Sante, Pride of Nazumah
+
+Champion:
+1 K'Sante, Courageous
+
+MainDeck:
+2 Charm
+1 Confront
+2 Consult the Heavens
+3 Defy
+3 Discipline
+2 First Mate
+1 Graves, Blasting Through
+2 Guardian Angel
+2 Mutated Mouser
+2 Nazuman Ntofo
+3 Ntofo Strikes
+2 Orianna, Exquisite
+1 Portable Portal
+3 Punch First
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+3 Scuttle Crab
+2 Steel Paws
+1 Trinity Force
+
+Battlefields:
+1 Amateur Recital
+1 Grove of the God-Willow
+1 Vilemaw's Lair
+
+Runes:
+6 Body Rune
+6 Calm Rune
+
+Sideboard:
+2 Akali, Silent
+1 Hush
+2 Not So Fast
+1 Ruin Runner
+2 Stalwart Goatherd
+1 Trinity Force
+1 Vilemaw

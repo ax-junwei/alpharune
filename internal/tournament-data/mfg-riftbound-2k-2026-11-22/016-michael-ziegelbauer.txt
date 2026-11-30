@@ -1,0 +1,56 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 16th place
+# player: Michael Ziegelbauer
+# record: 2-3-0
+# region: NA
+# country: US
+# deck name: Irelia, Blade Dancer
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-16/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Irelia, Blade Dancer
+
+Champion:
+1 Irelia, Fervent
+
+MainDeck:
+1 Akali, Silent
+1 An Offer You Can't Refuse
+2 Boots of Swiftness
+2 Charm
+3 Defiant Dance
+3 Defy
+3 Discipline
+3 En Garde
+3 Guardian Angel
+2 Gust
+2 Lonely Poro
+2 Not So Fast
+3 Reckless Innovator
+2 Ride the Wind
+3 Scuttle Crab
+2 Star-Crossed
+2 Twilight Shroud
+
+Battlefields:
+1 Abandoned Hall
+1 Sunken Temple
+1 Targon's Peak
+
+Runes:
+6 Calm Rune
+6 Chaos Rune
+
+Sideboard:
+2 Akali, Silent
+2 An Offer You Can't Refuse
+2 Decree of Focus
+2 Hush
+2 Vex, Apathetic

@@ -1,0 +1,61 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 325th place
+# player: Bátki Zoltán
+# record: 3-3-0
+# region: EU
+# country: HU
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-325/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+# note: RiftDecks does not name a printing; Lonely Poro loads #359 (also #777)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+2 Back Off
+1 Block
+2 Blossoming Dreamroot
+2 Charm
+1 Darius, Trifarian
+3 Defy
+3 Discipline
+2 En Garde
+2 Falling Star
+1 Hush
+2 Irelia, Fervent
+2 Jhin, Murderous Artist
+2 Lonely Poro
+2 Mask of Foresight
+2 Mournful Witness
+2 Noxus Hopeful
+2 Pendulum Blade
+2 Scuttle Crab
+3 Shuriken Flip
+1 Tomb-Raider Barbara
+
+Battlefields:
+1 Abandoned Hall
+1 Amateur Recital
+1 Sunken Temple
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+2 Akali, Silent
+1 Brittle Steel
+2 Decree of Focus
+1 Decree of Rage
+2 Ferrous Forerunner
+1 Hush
+1 Not So Fast

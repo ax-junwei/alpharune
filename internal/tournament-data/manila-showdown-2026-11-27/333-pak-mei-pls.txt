@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 333rd place
+# player: PAK Mei#PLS
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Renekton, Butcher of the Sands
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-333/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Renekton, Butcher of the Sands
+
+Champion:
+1 Renekton, Rage Fueled
+
+MainDeck:
+2 Akshan, Mischievous
+3 Bilgewater Tracker
+1 Brittle Steel
+3 Coalesced Energy
+3 Falling Star
+1 Ferrous Forerunner
+3 Kai'Sa, Survivor
+3 Legion Marauder
+2 Long Sword
+2 Mischievous Marai
+2 Noxus Hopeful
+3 Pit Rookie
+3 Punch First
+2 Rampage
+2 Rengar, Trophy Hunter
+1 Sabotage
+3 Yordle Explorer
+
+Battlefields:
+1 Black Market
+1 Protective Sands
+1 Rockfall Path
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+2 Decree of Rage
+2 Decree of Strength
+1 Dominus
+2 Ferrous Forerunner
+2 Ruin Runner

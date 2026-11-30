@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 357th place
+# player: Volts Vitug
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-357/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+2 Bellows Breath
+3 Cloud Drake
+3 Confront
+3 Elder Dragon
+2 Flurry of Blades
+1 Garbage Grabber
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Mobilize
+3 Platewyrm Egg
+1 Renata Glasc, Mastermind
+3 Retreat
+3 Seraphic Wyvern
+2 Show of Strength
+3 The Empyrean
+1 Time Warp
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+1 Avalanche
+1 Bellows Breath
+1 Deadly Flourish
+2 Decree of Strength
+1 Flurry of Blades
+2 Sabotage
+2 Sprite Burst

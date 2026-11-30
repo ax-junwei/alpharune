@@ -3,6 +3,7 @@
 # placement: 43rd place
 # player: XXT unique
 # record: not stated
+# region: APAC
 # deck name: 断剑重铸之日
 # source: https://riftdecks.com/riftbound-metagame/deck-duan-jian-zhong-zhu-zhi-ri-354192
 # results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-19014

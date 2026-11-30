@@ -1,0 +1,56 @@
+# event: Open the Vault - Riftbound $5k [Post-Ban Meta]
+# date: November 21, 2026
+# placement: 16th place
+# player: Caleb Coberley
+# record: 3-3-1
+# region: NA
+# country: US
+# deck name: Mordekaiser, Iron Revenant
+# source: https://riftwatch.gg/decks/open-the-vault-riftbound-5k-2026-11-21-16/
+# results: https://riftdecks.com/riftbound-tournaments/open-the-vault-riftbound-5k-post-ban-meta-tournament-decks-19553
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Vanguards Vault
+# players: 42
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Mordekaiser, Iron Revenant
+
+Champion:
+1 Mordekaiser, Dominating
+
+MainDeck:
+1 Deathgrip
+2 Divining Shells
+3 Falling Star
+1 Hidden Blade
+3 Honest Broker
+2 Jarvan IV, Royal Heir
+3 Kai'Sa, Survivor
+2 Kayle, Justified
+2 Long Sword
+2 Mordekaiser, Dominating
+1 Perfect Execution
+2 Pyke, Dockside Butcher
+3 Realm of Death
+3 Rengar, Unseen
+2 Rift Herald
+2 Shen, Kinkou
+3 Soaring Scout
+2 Trifarian Captain
+
+Battlefields:
+1 Minefield
+1 Risen Altar
+1 Zaun Warrens
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Bilgewater Tracker
+2 Burn Away
+2 Decree of Rage
+2 Forge of the Future
+2 Vi, Peacekeeper

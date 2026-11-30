@@ -1,0 +1,59 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 475th place
+# player: Tóth István
+# record: 1-5-1
+# region: EU
+# country: HU
+# deck name: LeBlanc, Deceiver
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-475/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 LeBlanc, Deceiver
+
+Champion:
+1 LeBlanc, Fragmented
+
+MainDeck:
+1 Azir, Sovereign
+1 B.F. Sword
+2 Black Rose Dignitary
+2 Chakram Dancer
+1 Clocktower Guardian
+2 Deathgrip
+2 Galio, Indefatigable
+3 Glasc Mixologist
+3 Karthus, Eternal
+2 Kennen, Keeper of Balance
+3 Mirror Image
+1 Mordekaiser, Dominating
+2 Resource Extractor
+1 Rift Herald
+3 Ruined Rex
+1 Sacrifice
+1 Shen, Kinkou
+3 Soaring Scout
+1 Trifarian Captain
+2 Vi, Peacekeeper
+2 Watchful Sentry
+
+Battlefields:
+1 Black Flame Altar
+1 Dusk Rose Lab
+1 Windswept Hillock
+
+Runes:
+4 Mind Rune
+8 Order Rune
+
+Sideboard:
+2 Cull the Weak
+2 Decree of Insight
+2 Decree of Unity
+2 Hidden Blade
+2 Turn to Dust

@@ -1,0 +1,52 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 11th place
+# player: Joe Hardy
+# record: 3-2-0
+# region: NA
+# country: US
+# deck name: Lux, Lady of Luminosity
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-11/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Lux, Lady of Luminosity
+
+Champion:
+1 Lux, Crownguard
+
+MainDeck:
+3 Bellows Breath
+3 Cull the Weak
+3 Drag Under
+3 Falling Comet
+2 Imperial Decree
+3 Mordekaiser, Dominating
+3 Seal of Unity
+3 Sprite Burst
+3 Stupefy
+2 Temporal Breach
+2 The Empyrean
+3 The Ruination
+3 Vanguard Armory
+3 Wages of Pain
+
+Battlefields:
+1 Frozen Fortress
+1 Sigil of the Storm
+1 Vilemaw's Lair
+
+Runes:
+6 Mind Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+3 Blood Money
+1 Progress Day
+3 Salvage
+1 The Empyrean

@@ -1,0 +1,54 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 3rd place
+# player: Matthew Van Ginneken
+# record: 5-1-1
+# region: NA
+# country: US
+# deck name: Rek'Sai, Void Burrower
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-3/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Rek'Sai, Void Burrower
+
+Champion:
+1 Rek'Sai, Breacher
+
+MainDeck:
+3 Bilgewater Tracker
+1 Blood Rush
+3 Carrion Dredger
+2 Concert Poster
+3 Cull the Weak
+3 Faithful Manufactor
+3 Falling Star
+2 Hunting Dog
+3 Imperial Decree
+3 Inferna
+3 Noxus Hopeful
+1 Rengar, Pouncing
+3 Shimmering Swimmer
+3 Trifarian Captain
+3 Undertitan
+
+Battlefields:
+1 Forbidding Waste
+1 The Candlelit Sanctum
+1 Void Gate
+
+Runes:
+6 Fury Rune
+6 Order Rune
+
+Sideboard:
+2 Ashe, Focused
+2 Brittle Steel
+2 Decree of Rage
+2 Decree of Unity
+1 Ferrous Forerunner
+1 Vi, Peacekeeper

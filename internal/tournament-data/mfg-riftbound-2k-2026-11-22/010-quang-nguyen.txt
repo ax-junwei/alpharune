@@ -1,0 +1,55 @@
+# event: MFG's Riftbound $2k [Post-Ban meta]
+# date: November 22, 2026
+# placement: 10th place
+# player: Quang Nguyen
+# record: 3-2-0
+# region: NA
+# country: US
+# deck name: Volibear, Relentless Storm
+# source: https://riftwatch.gg/decks/mfg-s-riftbound-2k-2026-11-22-10/
+# results: https://riftdecks.com/riftbound-tournaments/mfg-s-riftbound-2k-post-ban-meta-tournament-decks-19562
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Mind Full Games
+# players: 37
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Volibear, Relentless Storm
+
+Champion:
+1 Volibear, Furious
+
+MainDeck:
+3 Blazing Scorcher
+1 Challenge
+3 Dragonsoul Sage
+3 Dune Drake
+3 Elder Dragon
+2 Falling Star
+1 Flurry of Blades
+3 Gentle Gemdragon
+2 Herald of Scales
+3 Kadregrin the Infernal
+3 Mobilize
+1 Portable Portal
+3 Rengar, Trophy Hunter
+3 Seraphic Wyvern
+2 Show of Strength
+3 Sky Splitter
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+6 Body Rune
+6 Fury Rune
+
+Sideboard:
+2 Avalanche
+3 Bilgewater Tracker
+1 Flurry of Blades
+1 Repulse
+1 Sabotage
+2 Thermo Beam

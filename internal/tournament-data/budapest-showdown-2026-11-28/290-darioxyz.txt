@@ -1,0 +1,60 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 290th place
+# player: Darioxyz
+# record: 3-4-0
+# region: EU
+# country: HU
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-290/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+2 Bedeviling Stranger
+2 Boots of Swiftness
+2 Edge of Night
+1 Evelynn, Entrancing
+1 Fizz, Trickster
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 K'Sante, Courageous
+1 Ocean Drake
+2 Punch First
+2 Pyke, Returned
+2 Rampage
+2 Reckless Innovator
+3 Rengar, Trophy Hunter
+1 Ruin Runner
+1 Star-Crossed
+2 Switcheroo
+2 The Good Stuff
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Grove of the God-Willow
+1 Startipped Peak
+
+Runes:
+6 Body Rune
+6 Chaos Rune
+
+Sideboard:
+2 An Offer You Can't Refuse
+2 Decree of Strength
+1 Evelynn, In Control
+2 Graves, Blasting Through
+1 Rampage
+1 Ruin Runner
+1 Sabotage

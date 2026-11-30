@@ -1,0 +1,58 @@
+# event: Budapest Showdown - Main event
+# date: November 28, 2026
+# placement: 209th place
+# player: TapLast
+# record: 4-3-0
+# region: EU
+# country: HU
+# deck name: Poppy, Keeper of the Hammer
+# source: https://riftwatch.gg/decks/budapest-showdown-2026-11-28-209/
+# results: https://riftdecks.com/riftbound-tournaments/budapest-showdown-main-event-tournament-decks-20034
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Delta1.hu
+# players: 545
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Poppy, Keeper of the Hammer
+
+Champion:
+1 Poppy, Paragon
+
+MainDeck:
+2 Arachnoid Horror
+2 Elnuk Herd
+2 Enthralling Protector
+2 First Mate
+3 Grim Resolve
+1 Hidden Blade
+3 Irresistible Faefolk
+2 Kayle, Justified
+2 Keeper's Verdict
+2 Kennen, Keeper of Balance
+3 Master Yi, Tempered
+1 Portable Portal
+3 Punch First
+2 Rampage
+3 Shepherd's Heirloom
+3 Trifarian Captain
+1 Vi, Peacekeeper
+2 Voracious Gromp
+
+Battlefields:
+1 Gardens of Becoming
+1 Reckoner's Arena
+1 Startipped Peak
+
+Runes:
+8 Body Rune
+4 Order Rune
+
+Sideboard:
+2 Decree of Strength
+1 Decree of Unity
+1 Graves, Blasting Through
+2 Repulse
+1 Salvage
+2 Stalwart Goatherd
+1 Unyielding Spirit

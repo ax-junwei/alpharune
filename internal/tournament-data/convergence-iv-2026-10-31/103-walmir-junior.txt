@@ -3,6 +3,7 @@
 # placement: 103rd place
 # player: Walmir Junior
 # record: 3-3-0
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-103/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026

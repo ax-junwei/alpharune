@@ -1,0 +1,61 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 6th place
+# player: no大师盯狗
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 钟塔坏了
+# source: https://riftdecks.com/riftbound-metagame/deck-zhong-ta-huai-le-366262
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Ahri, Nine-Tailed Fox
+
+Champion:
+1 Ahri, Confident
+
+MainDeck:
+1 Blastcone Fae
+3 Ravenbloom Student
+2 Stalwart Poro
+2 Strigian Oracle
+3 Eager Apprentice
+2 Astral Heron
+3 Thousand-Tailed Watcher
+2 The Empyrean
+1 Bellows Breath
+2 En Garde
+3 Stupefy
+3 Discipline
+1 Smoke Screen
+2 Back Off
+3 Find Your Center
+2 Fox-Fire
+1 Singularity
+3 Time Warp
+
+Battlefields:
+1 Ruined Monastery
+1 Startipped Peak
+1 Targon's Peak
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Decree of Focus
+1 Defy
+1 Hush
+1 Emperor's Divide
+1 Not So Fast
+1 Sprite Fountain
+1 Tomb-Raider Barbara
+1 Ahri, Alluring
+1 Astral Heron
+1 Clocktower Guardian

@@ -3,6 +3,7 @@
 # placement: 3rd place
 # player: David Penaloza
 # record: 4-1-0
+# region: NA
 # source: https://riftwatch.gg/decks/ldxp-sacramento-riftbound-challenge-2026-10-25-3/
 # results: https://riftwatch.gg/tournaments/ldxp-sacramento-riftbound-challenge-2026-10-25/
 # pulled: 12:28 PM ET on November 19, 2026

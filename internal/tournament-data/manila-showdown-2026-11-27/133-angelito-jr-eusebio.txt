@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 133rd place
+# player: Angelito Jr Eusebio
+# record: 4-3-0
+# region: APAC
+# country: PH
+# deck name: Evelynn, Agony's Embrace
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-133/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Evelynn, Agony's Embrace
+
+Champion:
+1 Evelynn, Entrancing
+
+MainDeck:
+1 Bedeviling Stranger
+3 Boots of Swiftness
+1 Demon Shade
+3 Edge of Night
+2 Gust
+3 Gutter Guardian
+3 Hold 'Em
+2 K'Sante, Courageous
+2 Momentary Companion
+1 Ocean Drake
+1 Punch First
+2 Pyke, Returned
+2 Rampage
+2 Reckless Innovator
+2 Rengar, Trophy Hunter
+1 Star-Crossed
+1 Switcheroo
+2 The Good Stuff
+2 Tideturner
+3 Vex, Apathetic
+
+Battlefields:
+1 Bandle Scouts' Academy
+1 Packed Amphitheater
+1 Startipped Peak
+
+Runes:
+4 Body Rune
+8 Chaos Rune
+
+Sideboard:
+1 Avalanche
+1 Graves, Blasting Through
+1 Rampage
+2 Ruin Runner
+2 Stalwart Goatherd
+1 Star-Crossed
+2 Unyielding Spirit

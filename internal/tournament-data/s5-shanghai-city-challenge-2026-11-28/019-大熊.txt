@@ -1,0 +1,59 @@
+# event: S5 Shanghai City Challenge
+# date: November 28, 2026
+# placement: 19th place
+# player: 大熊
+# record: not stated
+# region: APAC
+# country: CN
+# deck name: 大狗狗是狼
+# source: https://riftdecks.com/riftbound-metagame/deck-da-gou-gou-shi-lang-366275
+# results: https://riftdecks.com/riftbound-tournaments/s5-shanghai-city-challenge-tournament-decks-20003
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: 鱼人桌游卡牌
+# players: 128
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Nasus, Curator of the Sands
+
+Champion:
+1 Nasus, Ascended
+
+MainDeck:
+3 Steel Paws
+3 Ravenbloom Student
+3 Scuttle Crab
+1 Sprite Queen
+3 Thousand-Tailed Watcher
+2 The Empyrean
+1 Resplendent Rostrum
+2 Bellows Breath
+1 Charm
+3 Defy
+1 Life from Stone
+3 Retreat
+3 Stupefy
+3 Discipline
+1 Not So Fast
+2 Temporal Breach
+3 Find Your Center
+1 Time Warp
+
+Battlefields:
+1 Ripper's Bay
+1 Rockfall Path
+1 The Papertree
+
+Runes:
+5 Calm Rune
+7 Mind Rune
+
+Sideboard:
+1 Bellows Breath
+1 Decree of Focus
+2 Decree of Insight
+1 Hush
+1 Twilight Shroud
+2 Tomb-Raider Barbara
+1 Singularity
+1 Vilemaw

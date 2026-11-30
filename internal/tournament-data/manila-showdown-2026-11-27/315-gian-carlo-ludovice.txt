@@ -1,0 +1,56 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 315th place
+# player: Gian Carlo Ludovice
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-315/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+1 Acceleration Gate
+3 Bellows Breath
+2 Catalyst of Aeons
+3 Clairvoyance
+1 Cloud Drake
+2 Dredge Up
+3 Elder Dragon
+3 Flurry of Blades
+2 Garbage Grabber
+3 Gentle Gemdragon
+3 Herald of Scales
+2 Mobilize
+3 Platewyrm Egg
+1 Progress Day
+2 Promising Future
+1 Retreat
+3 The Empyrean
+1 Time Warp
+
+Battlefields:
+1 Dragon Roost
+1 Forgotten Monument
+1 Sigil of the Storm
+
+Runes:
+7 Body Rune
+5 Mind Rune
+
+Sideboard:
+2 Gutter Palace
+1 Promising Future
+3 Repulse
+3 Sabotage
+1 Time Warp

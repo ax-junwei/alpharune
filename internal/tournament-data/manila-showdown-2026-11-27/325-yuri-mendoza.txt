@@ -1,0 +1,57 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 325th place
+# player: Yuri Mendoza
+# record: 3-4-0
+# region: APAC
+# country: PH
+# deck name: Zed, Master of Shadows
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-325/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Zed, Master of Shadows
+
+Champion:
+1 Zed, From the Shadows
+
+MainDeck:
+1 Acceptable Losses
+3 Battering Ram
+2 Bewitching Spirit
+1 Bushwhack
+3 Detonate
+2 Falling Star
+1 Fizz, Trickster
+2 Gust
+3 Noxus Hopeful
+3 Pack of Wonders
+2 Ride the Wind
+3 Runeblade Anvil
+3 Seal of Rage
+1 Star-Crossed
+3 Traveling Merchant
+3 Treasure Trove
+2 Vi, Destructive
+1 Void Seeker
+
+Battlefields:
+1 Black Market
+1 Forgotten Monument
+1 Zaun Warrens
+
+Runes:
+6 Chaos Rune
+6 Fury Rune
+
+Sideboard:
+2 Bilgewater Tracker
+1 Brittle Steel
+2 Hextech Ray
+1 Star-Crossed
+2 The List
+2 Vex, Apathetic

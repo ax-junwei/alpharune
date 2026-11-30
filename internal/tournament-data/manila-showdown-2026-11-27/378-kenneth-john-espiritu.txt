@@ -1,0 +1,60 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 378th place
+# player: Kenneth John Espiritu
+# record: 2-4-1
+# region: APAC
+# country: PH
+# deck name: Akali, Rogue Assassin
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-378/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Akali, Rogue Assassin
+
+Champion:
+1 Akali, Deadly Weapon
+
+MainDeck:
+3 Astral Heron
+2 Back Off
+1 Blitzcrank, Impassive
+1 Block
+3 Defy
+3 Discipline
+2 Emperor's Divide
+3 Falling Star
+2 Guardian Angel
+2 Hunker Down
+2 Irelia, Fervent
+3 Kai'Sa, Survivor
+2 Long Sword
+1 Lost to the Sands
+1 Mischievous Marai
+3 Mournful Witness
+1 Not So Fast
+1 Scuttle Crab
+3 Shuriken Flip
+
+Battlefields:
+1 Forgotten Monument
+1 Sigil of the Storm
+1 Void Gate
+
+Runes:
+6 Calm Rune
+6 Fury Rune
+
+Sideboard:
+1 Against the Odds
+1 Akali, Silent
+1 Brittle Steel
+2 Decree of Focus
+2 Decree of Rage
+1 Ferrous Forerunner
+1 Hush
+1 Thermo Beam

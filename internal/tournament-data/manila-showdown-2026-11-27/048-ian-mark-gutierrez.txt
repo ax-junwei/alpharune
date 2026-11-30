@@ -1,0 +1,58 @@
+# event: Riftbound Showdown Manila 2026
+# date: November 27, 2026
+# placement: 48th place
+# player: Ian Mark Gutierrez
+# record: 7-3-1
+# region: APAC
+# country: PH
+# deck name: Jayce, Defender of Tomorrow
+# source: https://riftwatch.gg/decks/manila-showdown-2026-11-28-48/
+# results: https://riftdecks.com/riftbound-tournaments/riftbound-showdown-manila-2026-tournament-decks-20033
+# pulled: 2026-11-29T23:31:24.832133-05:00
+# organizer: Unbox.gh
+# players: 513
+# legal: Legal in Standard Constructed (DeckValidator 2026-11-23)
+
+Legend:
+1 Jayce, Defender of Tomorrow
+
+Champion:
+1 Jayce, Brilliant Inventor
+
+MainDeck:
+2 Acceleration Gate
+2 Catalyst of Aeons
+3 Cloud Drake
+3 Dredge Up
+3 Dune Drake
+1 Elder Dragon
+1 Garbage Grabber
+3 Gentle Gemdragon
+3 Herald of Scales
+3 Platewyrm Egg
+2 Portal Rescue
+1 Progress Day
+2 Retreat
+1 Sabotage
+1 Seraphic Wyvern
+1 Show of Strength
+3 Temporal Breach
+3 The Empyrean
+1 Time Warp
+
+Battlefields:
+1 Forgotten Monument
+1 Sigil of the Storm
+1 The Papertree
+
+Runes:
+6 Body Rune
+6 Mind Rune
+
+Sideboard:
+1 Catalyst of Aeons
+1 Garbage Grabber
+1 Renata Glasc, Mastermind
+2 Sabotage
+2 Time Warp
+3 Unyielding Spirit

@@ -3,6 +3,7 @@
 # placement: 16th place
 # player: Bolun Zhang
 # record: 8-3-1
+# region: EU
 # source: https://riftwatch.gg/decks/rc-stuttgart-2026-16/
 # results: https://riftwatch.gg/tournaments/stuttgart-regional-championship-2026-11-06/
 # pulled: 12:28 PM ET on November 19, 2026

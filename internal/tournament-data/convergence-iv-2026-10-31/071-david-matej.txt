@@ -3,6 +3,7 @@
 # placement: 71st place
 # player: David Matej
 # record: 3-2-0
+# region: ONLINE
 # source: https://riftwatch.gg/decks/convergence-iv-2026-10-31-71/
 # results: https://riftwatch.gg/tournaments/convergence-iv-2026-10-31/
 # pulled: 12:28 PM ET on November 19, 2026
