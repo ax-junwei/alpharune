@@ -36,7 +36,11 @@ namespace riftbound {
 
 class RandomDeckBuilder {
 public:
+    /// The pool as of `legalityDate()`, read once here.
     explicit RandomDeckBuilder(const CardDB& db);
+    /// The pool as of `legality_date` (YYYYMMDD). Reads no global date, so
+    /// builders for different dates can be made on different threads.
+    RandomDeckBuilder(const CardDB& db, int legality_date);
 
     /// The deck of `seed`. Deterministic; any 64-bit value is a seed.
     DeckSubmission build(uint64_t seed) const;

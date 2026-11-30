@@ -81,12 +81,24 @@ public:
     /// card's CardDef::banned flag (in effect on every date), and
     /// CardDef::banned_from (in effect on and after that date, read from
     /// legalityDate()).
-    bool isBanned(CardDefId id) const {
+    bool isBanned(CardDefId id) const { return isBannedOn(id, legalityDate()); }
+
+    /// `isBanned` on an explicit date (YYYYMMDD). Reads no global state, so it
+    /// is safe to call from many threads with different dates.
+    bool isBannedOn(CardDefId id, int legality_date) const {
         if (wild_) return false;  // wild format: nothing is banned
-        return banned_ids_.count(id) > 0 || db_.get(id).bannedOn(legalityDate());
+        return banned_ids_.count(id) > 0 || db_.get(id).bannedOn(legality_date);
     }
 
+    /// Judges `deck` on today's legality date (`legalityDate()`). Same as
+    /// `validateOn(deck, legalityDate())`.
     ValidationResult validate(const DeckSubmission& deck) const;
+
+    /// Judges `deck` on `legality_date` (YYYYMMDD) without reading or changing
+    /// the process-wide date (`setLegalityDate`). Thread-safe for a validator
+    /// that is not being modified (`loadBanList` / `setWild`) at the same time:
+    /// deck search workers can each judge candidates on their own date.
+    ValidationResult validateOn(const DeckSubmission& deck, int legality_date) const;
 
     /// Load a deck submission directly from a `.txt` deck list (the
     /// human-authored format: `Legend:` / `Champion:` / `MainDeck:` /
@@ -114,7 +126,8 @@ private:
                               const CardDef& legend) const;
     void checkRuneDomains(const DeckSubmission& deck, ValidationResult& result,
                           const CardDef& legend) const;
-    void checkBanList(const DeckSubmission& deck, ValidationResult& result) const;
+    void checkBanList(const DeckSubmission& deck, ValidationResult& result,
+                      int legality_date) const;
     void checkNeekoLegends(const DeckSubmission& deck, ValidationResult& result) const;
 
     std::set<CardDefId> banned_ids_;

@@ -53,7 +53,10 @@ constexpr int kSignatureCards = 3;   // CR 103.3.d
 
 } // namespace
 
-RandomDeckBuilder::RandomDeckBuilder(const CardDB& db) : db_(db) {
+RandomDeckBuilder::RandomDeckBuilder(const CardDB& db)
+    : RandomDeckBuilder(db, legalityDate()) {}
+
+RandomDeckBuilder::RandomDeckBuilder(const CardDB& db, int legality_date) : db_(db) {
     std::vector<const CardDef*> defs;
     for (const auto& [id, def] : db.all()) defs.push_back(&def);
     std::sort(defs.begin(), defs.end(),
@@ -61,8 +64,9 @@ RandomDeckBuilder::RandomDeckBuilder(const CardDB& db) : db_(db) {
 
     std::map<CardDefId, std::string> why_not;   // provisional reasons
     std::set<CardDefId> used;
-    // One clock for the whole pool. A test sets it before constructing this.
-    const int as_of = legalityDate();
+    // One clock for the whole pool: the caller's date, or legalityDate()
+    // through the one-argument constructor.
+    const int as_of = legality_date;
 
     std::set<std::string> battlefield_names;
     for (const CardDef* d : defs) {

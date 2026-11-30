@@ -43,21 +43,6 @@ constexpr int kLegalityDate = CardDef::kRadianceBanListDate;
 static_assert(kLegalityDate == 20261123, "the playbook names this legality date");
 constexpr char kAgent[] = "random-player:pass=0";
 
-struct DateGuard {
-    int restore = 0;
-    bool unpin = false;
-    DateGuard() {
-        const int observed = legalityDate();
-        setLegalityDate(0);
-        unpin = observed == legalityDate();
-        restore = observed;
-        setLegalityDate(kLegalityDate);
-    }
-    ~DateGuard() { setLegalityDate(unpin ? 0 : restore); }
-    DateGuard(const DateGuard&) = delete;
-    DateGuard& operator=(const DateGuard&) = delete;
-};
-
 std::string trimCopy(std::string s) {
     const size_t a = s.find_first_not_of(" \t\r\n");
     const size_t b = s.find_last_not_of(" \t\r\n");
@@ -735,14 +720,21 @@ std::vector<std::string> discoverListRoots() {
         if (parent.empty() || parent == cur) break;
         cur = parent;
     }
+    // RIFTBOUND_ROOT=. names the working directory a second time; compare
+    // the canonical paths so one directory is one root.
     std::vector<std::string> roots;
+    std::vector<std::string> seen;
     for (const std::filesystem::path& base : bases) {
         for (const char* rel : {"internal/deck-catalogue", "internal/tournament-data"}) {
             const std::filesystem::path dir = base / rel;
             std::error_code err;
             if (!std::filesystem::is_directory(dir, err)) continue;
-            const std::string s = dir.string();
-            if (std::find(roots.begin(), roots.end(), s) == roots.end()) roots.push_back(s);
+            std::error_code canon_err;
+            std::filesystem::path canon = std::filesystem::weakly_canonical(dir, canon_err);
+            const std::string key = canon_err ? dir.lexically_normal().string() : canon.string();
+            if (std::find(seen.begin(), seen.end(), key) != seen.end()) continue;
+            seen.push_back(key);
+            roots.push_back(dir.string());
         }
     }
     return roots;
@@ -1053,15 +1045,19 @@ bool textAppears(const std::vector<MirrorGame>& games, const std::string& printe
 
 }  // namespace
 
+std::vector<std::string> discoverDeckListRoots() { return discoverListRoots(); }
+
 DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query) {
     return buildLegendDeck(db, legend_query, discoverListRoots());
 }
 
 DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
                           const std::vector<std::string>& list_roots) {
-    const DateGuard date;
+    // Every legality question below is asked on kLegalityDate explicitly; the
+    // process-wide date (setLegalityDate) is neither read nor changed, so
+    // decks can be built on several threads at once.
     const std::string query = trimCopy(legend_query);
-    const RandomDeckBuilder random(db);
+    const RandomDeckBuilder random(db, kLegalityDate);
     const CardDef* found = db.findByName(query);
     if (!found) throw std::runtime_error("no card named '" + query + "'");
     if (found->card_type != CardType::Legend)
@@ -1627,7 +1623,7 @@ DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
             "DeckValidator requires exactly 3 additional legends. This builder does not choose them.");
 
     const DeckValidator validator(db);
-    const ValidationResult result = validator.validate(deck);
+    const ValidationResult result = validator.validateOn(deck, kLegalityDate);
     if (!result.is_legal)
         throw std::runtime_error("DeckValidator rejected the list for '" + found->name + "' on " +
                                  std::to_string(kLegalityDate) + joinErrors(result.errors));

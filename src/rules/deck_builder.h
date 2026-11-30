@@ -73,6 +73,12 @@ struct DeckBuild {
     std::vector<std::string> plan_from_pool;
 };
 
+/// Directories saved lists are read from: internal/deck-catalogue and
+/// internal/tournament-data under `RIFTBOUND_ROOT` (when set), the working
+/// directory and up to five of its parents, each listed once. The roots
+/// `buildLegendDeck(db, legend)` reads; the card ranker reads playrates there.
+std::vector<std::string> discoverDeckListRoots();
+
 /// The deck of `legend`. `legend` is a printed name or the "Champion, Title"
 /// form deck lists use. Saved lists are read from internal/deck-catalogue and
 /// internal/tournament-data under the working directory, its parents, and

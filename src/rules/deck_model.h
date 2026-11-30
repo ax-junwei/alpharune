@@ -26,6 +26,14 @@ namespace riftbound {
 /// A unit, a spell or a gear: a card a Main Deck holds.
 bool isMainDeckType(const CardDef& d);
 
+/// `card` may be a Main Deck card of a deck around `legend` on `legality_date`
+/// (YYYYMMDD): a unit, spell or gear, not a token card, not banned on that
+/// date, inside the legend's Domain Identity (CR 103.1.b), and a Signature
+/// card only with the legend's champion tag (CR 103.3.d.2). The same rule
+/// `RandomDeckBuilder::legendCards` builds its pool from, with the date passed
+/// in instead of read from `legalityDate()`. No allocation.
+bool isLegendPoolCard(const CardDef& card, const CardDef& legend, int legality_date);
+
 /// Copy-limit bookkeeping for one deck (CR 103.3.b / .d, 825.3.a).
 struct CopyCounts {
     static constexpr int kCopiesPerName = 3;    // CR 103.3.b
@@ -41,7 +49,10 @@ struct CopyCounts {
 
 class DeckModel {
 public:
+    /// Pools as of `legalityDate()`, read once here.
     explicit DeckModel(const CardDB& db);
+    /// Pools as of `legality_date` (YYYYMMDD); no global date is read.
+    DeckModel(const CardDB& db, int legality_date);
 
     struct LegendPool {
         std::vector<CardDefId> cards;    // main + signatures, by id
@@ -77,6 +88,27 @@ public:
     /// while fewer than 3 have been seen.
     std::vector<PoolCard> unseenPool(const GameState& state, PlayerId owner,
                                      PlayerId observer) const;
+
+    /// Whether swapping one copy of `remove_id` out of `deck` for one copy of
+    /// `add_id` keeps the Main Deck legal on `legality_date`, for a deck that
+    /// was legal before the swap. `counts` are the copies of `deck` already
+    /// counted (`CopyCounts::add` over the main deck, the chosen champion and
+    /// the sideboard: the combination Tournament Rules 403.3 limits), and
+    /// `legend` is the deck's legend (`deck.legend` when kInvalidId).
+    ///
+    /// Checked: `add_id` is a pool card of the legend on that date
+    /// (`isLegendPoolCard`); `remove_id` is a Main Deck card the counts hold;
+    /// the copy limit of `add_id`'s name after one copy of `remove_id` leaves
+    /// (3, [Unique] 1, `unlimited_copies` none); the Signature limit (3);
+    /// Neeko, Blending In and `deck.neeko_legends` (the only use of `deck`).
+    /// The chosen champion is never `remove_id` (it is not in `main_deck`).
+    ///
+    /// Constant work and no allocation: a couple of CardDB lookups and two
+    /// `CopyCounts::by_name` finds (a map of at most ~40 names). It does not
+    /// scan `deck`, read the global legality date, or touch the pools, so it
+    /// is safe from many search threads at once.
+    bool isLegalSwap(const DeckSubmission& deck, const CopyCounts& counts, CardDefId legend,
+                     CardDefId remove_id, CardDefId add_id, int legality_date) const;
 
 private:
     const CardDB& db_;

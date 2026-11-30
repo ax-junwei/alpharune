@@ -11,6 +11,17 @@ bool isMainDeckType(const CardDef& d) {
            d.card_type == CardType::Gear;
 }
 
+bool isLegendPoolCard(const CardDef& card, const CardDef& legend, int legality_date) {
+    if (!isMainDeckType(card) || card.isTokenCard() || card.bannedOn(legality_date)) return false;
+    for (Domain d : card.domains)
+        if (!legend.hasDomain(d)) return false;
+    if (card.super_type == SuperType::Signature) {
+        const std::string& tag = legend.legendChampionTag();
+        if (tag.empty() || !card.hasTag(tag)) return false;
+    }
+    return true;
+}
+
 int CopyCounts::remaining(const CardDef& d) const {
     if (d.super_type == SuperType::Signature && signatures >= kSignatureCards) return 0;
     if (d.unlimited_copies) return -1;
@@ -24,13 +35,16 @@ void CopyCounts::add(const CardDef& d) {
     if (!d.unlimited_copies) ++by_name[d.name];
 }
 
-DeckModel::DeckModel(const CardDB& db) : db_(db), builder_(db) {
+DeckModel::DeckModel(const CardDB& db) : DeckModel(db, legalityDate()) {}
+
+DeckModel::DeckModel(const CardDB& db, int legality_date)
+    : db_(db), builder_(db, legality_date) {
     std::vector<const CardDef*> defs;
     for (const auto& [id, d] : db.all()) defs.push_back(&d);
     std::sort(defs.begin(), defs.end(),
               [](const CardDef* a, const CardDef* b) { return a->id < b->id; });
 
-    const int as_of = legalityDate();
+    const int as_of = legality_date;
     auto fillHidden = [&](LegendPool& pool) {
         for (CardDefId id : pool.cards)
             if (db_.get(id).keywords.has(Keyword::Hidden)) pool.hidden.push_back(id);
@@ -108,6 +122,52 @@ std::vector<DeckModel::PoolCard> DeckModel::unseenPool(const GameState& state, P
         if (left != 0) out.push_back({id, left});
     }
     return out;
+}
+
+bool DeckModel::isLegalSwap(const DeckSubmission& deck, const CopyCounts& counts,
+                            CardDefId legend, CardDefId remove_id, CardDefId add_id,
+                            int legality_date) const {
+    if (legend == kInvalidId) legend = deck.legend;
+    const CardDef* legend_def = def(legend);
+    const CardDef* out = def(remove_id);
+    const CardDef* in = def(add_id);
+    if (!legend_def || !out || !in) return false;
+    if (legend_def->card_type != CardType::Legend) return false;
+    if (!isMainDeckType(*out)) return false;
+    if (!isLegendPoolCard(*in, *legend_def, legality_date)) return false;
+
+    // The card leaving must be one the counts hold.
+    if (!out->unlimited_copies) {
+        auto it = counts.by_name.find(out->name);
+        if (it == counts.by_name.end() || it->second <= 0) return false;
+    }
+    if (remove_id == add_id) return true;
+
+    // Neeko, Blending In (card 1084) needs exactly three chosen legends, and
+    // chosen legends need a Neeko in the deck (DeckValidator::checkNeekoLegends).
+    constexpr uint32_t kNeeko = 1084;
+    if (add_id.raw() == kNeeko && deck.neeko_legends.size() != 3) return false;
+    if (remove_id.raw() == kNeeko && !deck.neeko_legends.empty() &&
+        deck.chosen_champion.raw() != kNeeko) {
+        auto it = counts.by_name.find(out->name);
+        const int neekos = it == counts.by_name.end() ? 0 : it->second;
+        if (neekos <= 1) return false;  // the last Neeko leaves; the legends stay
+    }
+
+    // Copies of the incoming name after one copy of the outgoing card leaves.
+    if (!in->unlimited_copies) {
+        const int cap = in->keywords.has(Keyword::Unique) ? 1 : CopyCounts::kCopiesPerName;
+        auto it = counts.by_name.find(in->name);
+        int held = it == counts.by_name.end() ? 0 : it->second;
+        if (!out->unlimited_copies && out->name == in->name) --held;
+        if (held + 1 > cap) return false;
+    }
+    // Signature cards after the swap.
+    const int signatures = counts.signatures -
+                           (out->super_type == SuperType::Signature ? 1 : 0) +
+                           (in->super_type == SuperType::Signature ? 1 : 0);
+    if (signatures > CopyCounts::kSignatureCards) return false;
+    return true;
 }
 
 }  // namespace riftbound

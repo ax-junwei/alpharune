@@ -40,6 +40,12 @@ so any tree-search algorithm (MCTS, ISMCTS, CFR, …) can plug straight in.
   information-set search with a default of 50 simulations.
 - **Deck breakdown.** `--deck-breakdown D.txt` prints one list's curve,
   roles, and draw chances, then exits. No second deck and no game.
+- **Card ranking.** `--rank-cards [--legend NAME] [--json] [--top N]` scores
+  every Standard-legal Main Deck card (not banned on 20261123, no tokens) by
+  value efficiency — card draw, free plays and cost discounts weigh most —
+  normalizes it within card type and energy band, and lists "sleepers":
+  efficient cards in under 15% of the saved lists. Weights and per-card
+  overrides: `configs/card_value_weights.json` (see `src/rules/card_ranker.h`).
 - **Play-by-play.** After a single game, and after each game of a batch of
   20 or fewer, the runner prints a short account: seed, both decks, both
   agents, how the game ended, the score, the mulligan, what each play paid,
@@ -287,6 +293,7 @@ Useful flags:
 | Flag | Default | Meaning |
 |---|---|---|
 | `--deck-breakdown` | | Read one deck file, print its curve, roles, and draw chances, then exit. |
+| `--rank-cards` | | Score Standard-legal cards by value efficiency (V / C_eff, normalized per type and energy band) and list sleepers, then exit. With `--legend NAME` only that legend's pool and lists; `--json` for JSON; `--top N` to limit rows; `--card-weights PATH` for another weights file. |
 | `--agent1` / `--agent2` | `random` | Per-seat agent: `human`, `random`, `random-player[:pass=P]`, `mcts:sims=N`, `ismcts:sims=N[,world=sampled\|perfect]`, `alpha[:sims=N][,world=sampled\|perfect]` (default 50 simulations, honest worlds). |
 | `--game-mode` | `duel` | `duel` draws each setup battlefield. `match` has each player choose theirs. |
 | `--web` | `auto` | `auto` starts the UI whenever a seat is human; `on` forces it (spectate AI-vs-AI); `off` disables it. |
@@ -398,7 +405,8 @@ src/openspiel/   OpenSpiel Game / State subclasses, action vocabulary,
 src/ml/          Engine-side shared infra: feature extractor +
                  CFR utilities. No torch — these emit data for
                  downstream ML consumers.
-src/rules/       Deck validator, deck-breakdown report, tournament rules
+src/rules/       Deck validator, deck-breakdown report, card features and
+                 value ranker, tournament rules
 src/effects/     Effect type definitions
 
 tests/           Google Test — engine behavior + card mechanics

@@ -463,6 +463,8 @@ add_library(riftbound_core
     src/core/events.cpp
     src/core/keyed_slots.cpp
     src/rules/deck_validator.cpp
+    src/rules/card_features.cpp
+    src/rules/card_ranker.cpp
     src/rules/deck_breakdown.cpp
     src/rules/deck_builder.cpp
     src/rules/random_deck.cpp

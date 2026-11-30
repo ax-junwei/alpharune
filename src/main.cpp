@@ -59,6 +59,7 @@
 #include "io/play_server.h"
 #include "io/replay_writer.h"
 #include "io/state_renderer.h"
+#include "rules/card_ranker.h"
 #include "rules/deck_breakdown.h"
 #include "rules/deck_builder.h"
 #include "rules/deck_validator.h"
@@ -419,6 +420,8 @@ int main(int argc, char* argv[]) {
         "Common invocations:\n"
         "  ./riftbound --deck-breakdown D.txt\n"
         "      (print that deck's roles and draw chances, then exit)\n"
+        "  ./riftbound --rank-cards [--legend \"Champion, Title\"] [--json] [--top N]\n"
+        "      (score Standard-legal cards by value efficiency and list sleepers, then exit)\n"
         "  ./riftbound --build-deck \"Champion, Title\"\n"
         "      (a constructed deck for that legend, then a playbook, then exit)\n"
         "  ./riftbound --deck1 D1.txt --deck2 D2.txt\n"
@@ -452,6 +455,22 @@ int main(int argc, char* argv[]) {
          "A legend name is enough: no --deck1 and no --deck2. "
          "The name is the printed legend or the \"Champion, Title\" form deck "
          "lists use.")
+        ("rank-cards", po::bool_switch()->default_value(false),
+         "Score every Standard-legal Main Deck card (not banned on 20261123, not a "
+         "token) by value efficiency and print the breakdown, then exit. Card draw, "
+         "free plays and cost discounts weigh most. Sleepers are efficient cards "
+         "played in under 15% of the saved lists under internal/. No --deck1 or "
+         "--deck2 is needed.")
+        ("legend", po::value<std::string>(),
+         "With --rank-cards: rank only this legend's legal pool and read playrates "
+         "from its saved lists. The printed legend name or \"Champion, Title\".")
+        ("json", po::bool_switch()->default_value(false),
+         "With --rank-cards: print JSON instead of a table.")
+        ("top", po::value<int>()->default_value(0),
+         "With --rank-cards: print only the first N cards (0 = all).")
+        ("card-weights", po::value<std::string>(),
+         "With --rank-cards: weights file (default configs/card_value_weights.json "
+         "when found, else the compiled-in defaults).")
         ("build-games", po::value<int>(),
          "Mirror games --build-deck plays (default 2, 0 to 20). 0 writes the "
          "deck and marks every played section unread.")
@@ -546,6 +565,64 @@ int main(int argc, char* argv[]) {
                 std::cout << formatDeckReport(analyzeDeck(deck, db));
             } catch (const std::exception& e) {
                 std::cerr << "Failed to read deck: " << e.what() << "\n";
+                return 1;
+            }
+            return 0;
+        }
+        if (vm.count("rank-cards") && vm["rank-cards"].as<bool>()) {
+            // Before notify: --deck1 and --deck2 stay required for a game.
+            try {
+                const CardDB& db = openspiel::sharedCards().db;
+                std::string weights_source = "compiled-in defaults";
+                CardValueWeights weights = defaultCardValueWeights();
+                std::string weights_path;
+                if (vm.count("card-weights")) weights_path = vm["card-weights"].as<std::string>();
+                else weights_path = findCardValueWeightsFile();
+                if (!weights_path.empty()) {
+                    weights = loadCardValueWeights(weights_path);
+                    weights_source = weights_path;
+                }
+                CardDefId legend = kInvalidId;
+                std::string legend_name;
+                if (vm.count("legend")) {
+                    const auto query = vm["legend"].as<std::string>();
+                    const CardDef* found = db.findByName(query);
+                    if (!found) throw std::runtime_error("no card named '" + query + "'");
+                    if (found->card_type != CardType::Legend)
+                        throw std::runtime_error("'" + found->name + "' is not a legend");
+                    legend = found->id;
+                    legend_name = found->name;
+                }
+                const Playrates playrates = computePlayrates(db, legend, discoverDeckListRoots());
+                const CardRanker ranker(db, weights);
+                const auto ranked = ranker.rank(legend, playrates);
+                const int top = vm["top"].as<int>();
+                if (vm["json"].as<bool>()) {
+                    nlohmann::json meta;
+                    meta["legality_date"] = weights.legality_date;
+                    meta["legend"] = legend_name.empty() ? nlohmann::json(nullptr)
+                                                         : nlohmann::json(legend_name);
+                    meta["weights_source"] = weights_source;
+                    meta["lists"] = playrates.lists;
+                    std::cout << cardRankingToJson(ranked, top, meta).dump(2) << "\n";
+                } else {
+                    std::vector<std::string> header = {
+                        "Card value efficiency on legality date " +
+                            std::to_string(weights.legality_date) +
+                            " (Standard: not banned, no token cards)",
+                        "Pool: " + (legend_name.empty() ? std::string("every legend")
+                                                        : legend_name + "'s legal cards") +
+                            ", " + std::to_string(ranked.size()) + " cards, one printing per name",
+                        "Playrates: " + (playrates.lists > 0
+                                             ? std::to_string(playrates.lists) + " saved lists"
+                                             : std::string("no saved lists found (playrate 0)")),
+                        "Weights: " + weights_source,
+                        "E = (V / C_eff) / mean of the same card type and energy band",
+                    };
+                    std::cout << formatCardRanking(ranked, top, header);
+                }
+            } catch (const std::exception& e) {
+                std::cerr << "Failed to rank cards: " << e.what() << "\n";
                 return 1;
             }
             return 0;

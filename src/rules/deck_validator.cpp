@@ -41,6 +41,10 @@ int legalityDate() {
 }
 
 ValidationResult DeckValidator::validate(const DeckSubmission& deck) const {
+    return validateOn(deck, legalityDate());
+}
+
+ValidationResult DeckValidator::validateOn(const DeckSubmission& deck, int legality_date) const {
     ValidationResult result;
 
     checkLegend(deck, result);
@@ -58,7 +62,7 @@ ValidationResult DeckValidator::validate(const DeckSubmission& deck) const {
     checkRuneDomains(deck, result, legend);
     checkCopyLimits(deck, result);
     checkSignatureLimits(deck, result, legend);
-    checkBanList(deck, result);
+    checkBanList(deck, result, legality_date);
     checkNeekoLegends(deck, result);
 
     return result;
@@ -478,12 +482,12 @@ void DeckValidator::loadBanList(const std::string& csv_path) {
 }
 
 void DeckValidator::checkBanList(const DeckSubmission& deck,
-                                  ValidationResult& result) const {
+                                  ValidationResult& result, int legality_date) const {
     if (wild_) return;  // --wild: banned cards are allowed
     // No early-out on an empty CSV ban list: a card may still be banned via
-    // CardDef::banned or CardDef::banned_from. isBanned() honors every source.
+    // CardDef::banned or CardDef::banned_from. isBannedOn() honors every source.
     auto checkCard = [&](CardDefId id, const std::string& zone) {
-        if (id != kInvalidId && isBanned(id)) {
+        if (id != kInvalidId && isBannedOn(id, legality_date)) {
             auto& def = db_.get(id);
             result.addError("Banned card in " + zone + ": " + def.name);
         }

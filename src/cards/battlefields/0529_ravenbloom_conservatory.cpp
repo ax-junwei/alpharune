@@ -2,6 +2,7 @@
 #include "cards/card_registry.h"
 #include "core/game_state.h"
 #include "core/events.h"
+#include "engine/deck_ops.h"
 #include "engine/effect_executor.h"
 #include <algorithm>
 #include <memory>
