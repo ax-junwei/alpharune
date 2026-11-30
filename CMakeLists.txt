@@ -520,7 +520,9 @@ target_link_libraries(riftbound_core PUBLIC ${RIFTBOUND_CORE_LIBS})
 
 # ─── V3 LibTorch trainer ─────────────────────────────────────────────────────
 # Opt-in via -DRIFTBOUND_BUILD_LIBTORCH=ON. The policy head is one logit per
-# action description (kNumSlots). Self-play is OpenSpiel MCTSBot with PUCT.
+# action description (kNumSlots). Self-play is the information-set search
+# (agents/ismcts_search.cpp) with PUCT, in worlds drawn from what the acting
+# player knows (training/self_play_game.cpp).
 # V2, V4, V5, Deep CFR and ReBeL are not built.
 if(RIFTBOUND_HAVE_LIBTORCH)
     add_library(riftbound_ml STATIC
@@ -548,7 +550,9 @@ if(RIFTBOUND_HAVE_LIBTORCH)
         src/training/replay_buffer.cpp
         src/training/trainer_v3.cpp
         src/training/heuristic_evaluator.cpp
+        src/training/self_play_game.cpp
         src/training/self_play.cpp
+        src/agents/ismcts_search.cpp
         src/training/config_driver.cpp
     )
     target_include_directories(riftbound_training PUBLIC
@@ -611,6 +615,38 @@ if(RIFTBOUND_HAVE_LIBTORCH)
     include(GoogleTest)
     gtest_discover_tests(riftbound_v3_tests
         PROPERTIES ENVIRONMENT "LD_LIBRARY_PATH=${LIBTORCH_DIR}/lib")
+
+    # Honest V3 self-play end to end (determinized PUCT search with the V3
+    # evaluator, check_worlds): src/training/self_play_v3_tests.cpp. The
+    # LibTorch-free half of these tests is in riftbound_openspiel_tests.
+    add_executable(riftbound_self_play_tests
+        src/training/self_play_v3_tests.cpp
+        src/openspiel/riftbound_game.cpp
+        src/openspiel/riftbound_state.cpp
+        $<TARGET_OBJECTS:algorithms>
+        $<TARGET_OBJECTS:game_transforms>
+        $<TARGET_OBJECTS:utils>
+    )
+    target_link_libraries(riftbound_self_play_tests PRIVATE
+        riftbound_training
+        open_spiel_core
+        GTest::gtest_main
+        absl::algorithm absl::flags absl::flags_parse absl::flat_hash_map
+        absl::optional absl::random_random absl::str_format absl::strings absl::time
+    )
+    target_include_directories(riftbound_self_play_tests PRIVATE
+        src
+        ${open_spiel_SOURCE_DIR}
+        ${open_spiel_SOURCE_DIR}/open_spiel/abseil-cpp
+    )
+    target_compile_options(riftbound_self_play_tests PRIVATE ${RIFTBOUND_TORCH_CXX_FLAGS})
+    riftbound_enable_warnings(riftbound_self_play_tests)
+    set_target_properties(riftbound_self_play_tests PROPERTIES
+        BUILD_RPATH "${LIBTORCH_DIR}/lib"
+        INSTALL_RPATH "${LIBTORCH_DIR}/lib")
+    gtest_discover_tests(riftbound_self_play_tests
+        PROPERTIES ENVIRONMENT "LD_LIBRARY_PATH=${LIBTORCH_DIR}/lib;RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
+        WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
 endif()
 
 # ─── Engine library ──────────────────────────────────────────────────────────
@@ -636,6 +672,7 @@ endif()
 add_executable(riftbound
     src/main.cpp
     src/agents/mcts_agent.cpp
+    src/agents/ismcts_search.cpp
     src/openspiel/riftbound_game.cpp
     src/openspiel/riftbound_state.cpp
     $<TARGET_OBJECTS:algorithms>
@@ -666,6 +703,7 @@ riftbound_enable_warnings(riftbound)
 add_executable(search_strength EXCLUDE_FROM_ALL
     tools/search_strength.cpp
     src/agents/mcts_agent.cpp
+    src/agents/ismcts_search.cpp
     src/openspiel/riftbound_game.cpp
     src/openspiel/riftbound_state.cpp
     $<TARGET_OBJECTS:algorithms>
@@ -686,6 +724,7 @@ riftbound_enable_warnings(search_strength)
 add_executable(prompt_trace EXCLUDE_FROM_ALL
     tools/prompt_trace.cpp
     src/agents/mcts_agent.cpp
+    src/agents/ismcts_search.cpp
     src/openspiel/riftbound_game.cpp
     src/openspiel/riftbound_state.cpp
     $<TARGET_OBJECTS:algorithms>
@@ -873,6 +912,7 @@ set_tests_properties(riftbound_one_card_table PROPERTIES
 add_executable(balance EXCLUDE_FROM_ALL
     tools/balance.cpp
     src/agents/mcts_agent.cpp
+    src/agents/ismcts_search.cpp
     src/openspiel/riftbound_game.cpp
     src/openspiel/riftbound_state.cpp
     $<TARGET_OBJECTS:algorithms>
@@ -896,6 +936,7 @@ riftbound_enable_warnings(balance)
 add_executable(deck_explorer EXCLUDE_FROM_ALL
     tools/deck_explorer.cpp
     src/agents/mcts_agent.cpp
+    src/agents/ismcts_search.cpp
     src/openspiel/riftbound_game.cpp
     src/openspiel/riftbound_state.cpp
     $<TARGET_OBJECTS:algorithms>

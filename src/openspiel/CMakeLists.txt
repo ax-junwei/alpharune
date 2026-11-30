@@ -123,9 +123,14 @@ target_include_directories(riftbound_parity_baseline PRIVATE
 #   RIFTBOUND_ROOT=. ./build/src/openspiel/riftbound_openspiel_tests
 add_executable(riftbound_openspiel_tests
     openspiel_tests.cpp
+    ismcts_search_tests.cpp
     riftbound_game.cpp
     riftbound_state.cpp
     ${PROJECT_SOURCE_DIR}/src/agents/mcts_agent.cpp
+    ${PROJECT_SOURCE_DIR}/src/agents/ismcts_search.cpp
+    ${PROJECT_SOURCE_DIR}/src/training/heuristic_evaluator.cpp
+    ${PROJECT_SOURCE_DIR}/src/training/self_play_game.cpp
+    ${PROJECT_SOURCE_DIR}/src/training/replay_buffer.cpp
     $<TARGET_OBJECTS:algorithms>
     $<TARGET_OBJECTS:game_transforms>
     $<TARGET_OBJECTS:utils>

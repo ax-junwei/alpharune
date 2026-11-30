@@ -1,0 +1,243 @@
+#include "training/self_play_game.h"
+
+#include "agents/deck_prior.h"
+#include "agents/determinizer.h"
+#include "agents/ismcts_search.h"
+#include "core/game_state.h"
+#include "ml/feature_extractor.h"
+#include "openspiel/action_vocab.h"
+#include "openspiel/riftbound_game.h"
+#include "openspiel/riftbound_state.h"
+
+#include "open_spiel/algorithms/mcts.h"
+#include "open_spiel/spiel.h"
+
+#include <algorithm>
+#include <cmath>
+#include <iostream>
+#include <map>
+#include <stdexcept>
+
+namespace riftbound::training {
+
+namespace {
+
+enum class ExitReason : int { Terminal = 0, DecisionCap = 1, LegalEmpty = 2 };
+
+/// Index into `legal` of the most visited action (the first among equals).
+size_t mostVisited(const std::vector<double>& visits) {
+    size_t best = 0;
+    for (size_t i = 1; i < visits.size(); ++i)
+        if (visits[i] > visits[best]) best = i;
+    return best;
+}
+
+}  // namespace
+
+const char* toString(SelfPlayWorld world) {
+    return world == SelfPlayWorld::Perfect ? "perfect" : "sampled";
+}
+
+SelfPlayWorld parseSelfPlayWorld(const std::string& text) {
+    if (text == "sampled") return SelfPlayWorld::Sampled;
+    if (text == "perfect") return SelfPlayWorld::Perfect;
+    throw std::invalid_argument("world must be \"sampled\" or \"perfect\" (got \"" + text + "\")");
+}
+
+DeterminizerMode parseDeterminizerMode(const std::string& text) {
+    if (text == "weighted") return DeterminizerMode::Weighted;
+    if (text == "uniform") return DeterminizerMode::Uniform;
+    throw std::invalid_argument("det must be \"weighted\" or \"uniform\" (got \"" + text + "\")");
+}
+
+SelfPlayWorker::SelfPlayWorker(const CardDB& db, const SelfPlayConfig& cfg) : cfg_(cfg) {
+    if (cfg_.world == SelfPlayWorld::Perfect) return;
+    if (cfg_.det == DeterminizerMode::Weighted) {
+        sampler_ = std::make_unique<WorldSampler>(
+            db, DeckPriorIndex::shared(db, cfg_.det_legality_date, cfg_.det_region,
+                                       cfg_.det_roots));
+    } else {
+        sampler_ = std::make_unique<WorldSampler>(db);
+    }
+}
+
+SelfPlayWorker::~SelfPlayWorker() = default;
+
+DeterminizerMode SelfPlayWorker::determinizerMode() const {
+    return sampler_ ? sampler_->mode() : DeterminizerMode::Uniform;
+}
+
+SelfPlayGameRecord SelfPlayWorker::playGame(
+    const ::open_spiel::Game& game,
+    std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator,
+    std::mt19937& rng) const {
+    const auto& rb_game = dynamic_cast<const ::riftbound::openspiel::RiftboundGame&>(game);
+    auto state = game.NewInitialState();
+
+    // The search's seed (its RNG also draws every world) comes from `rng`.
+    const uint64_t hi = rng();
+    const uint64_t lo = rng();
+    IsMctsSearchOptions options;
+    options.policy = SelectionPolicy::PUCT;
+    options.c = cfg_.uct_c;
+    options.max_simulations = std::max(1, cfg_.mcts_sims);
+    options.root_player_keys = cfg_.world == SelfPlayWorld::Sampled;
+    options.dirichlet_alpha = cfg_.dirichlet_alpha;
+    options.dirichlet_fraction = cfg_.dirichlet_fraction;
+    IsMctsSearch search((hi << 32) | lo, std::move(evaluator), options);
+    DeterminizedWorlds worlds(sampler_.get(),
+                              cfg_.check_worlds || DeterminizedWorlds::checkWorldsFromEnv(),
+                              DeterminizedWorlds::OnViolation::Count);
+
+    SelfPlayGameRecord out;
+    const int cap = std::max(cfg_.max_decisions, 0);
+    out.samples.reserve(static_cast<size_t>(cap));
+
+    ExitReason exit_reason = ExitReason::Terminal;
+    int decisions = 0;
+    while (true) {
+        if (state->IsTerminal()) { exit_reason = ExitReason::Terminal; break; }
+        if (decisions >= cfg_.max_decisions) { exit_reason = ExitReason::DecisionCap; break; }
+        const std::vector<::open_spiel::Action> legal = state->LegalActions();   // ascending ids
+        if (legal.empty()) { exit_reason = ExitReason::LegalEmpty; break; }
+        const auto cp = state->CurrentPlayer();
+        if (cp != 0 && cp != 1) { exit_reason = ExitReason::LegalEmpty; break; }
+
+        const auto& rb_state = dynamic_cast<const ::riftbound::openspiel::RiftboundState&>(*state);
+        const PlayerId pid = cp == 0 ? PlayerId::Player1 : PlayerId::Player2;
+
+        ReplaySample sample;
+        // The acting player's view only (no hidden opponent card is read).
+        sample.flat_state = ::riftbound::ml::extractStateFeatures(rb_state.engineState(), pid,
+                                                                  rb_game.cardDb());
+        sample.legal_actions.reserve(legal.size());
+        for (auto a : legal) sample.legal_actions.push_back(static_cast<int32_t>(a));
+
+        // Root visits per legal action id.
+        std::vector<double> visits(legal.size(), 0.0);
+        const std::vector<Intent> live = rb_state.legalIntents();   // a copy
+        const bool searchable = legal.size() > 1 && live.size() > 1 &&
+                                !rb_state.engineState().battlefields.empty();
+        if (searchable) {
+            const SearchSummary summary = search.step(
+                [&]() { return worlds.make(rb_state, pid, search.rng()); }, live);
+            ++out.searched_decisions;
+            const std::vector<int> ids = ::riftbound::openspiel::actionIds(live, rb_state.engineState());
+            for (size_t i = 0; i < live.size() && i < ids.size(); ++i) {
+                const auto it = std::lower_bound(legal.begin(), legal.end(),
+                                                 static_cast<::open_spiel::Action>(ids[i]));
+                if (it != legal.end() && *it == ids[i])
+                    visits[static_cast<size_t>(it - legal.begin())] += summary.visits[i];
+            }
+        }
+        double total = 0.0;
+        for (double v : visits) total += v;
+        sample.policy_over_legal.reserve(legal.size());
+        if (total > 0.0) {
+            for (double v : visits) sample.policy_over_legal.push_back(static_cast<float>(v / total));
+        } else {
+            // Not searched (one option; the setup battlefield choice, which a
+            // world cannot redraw; or every option dropped by the search's
+            // prune): a uniform target over the engine's options.
+            const float u = 1.0f / static_cast<float>(legal.size());
+            sample.policy_over_legal.assign(legal.size(), u);
+            visits.assign(legal.size(), 1.0);
+            total = static_cast<double>(legal.size());
+        }
+
+        // The move: visits^(1/tau) before the temperature drop, then the most
+        // visited action.
+        const double tau = decisions < cfg_.temperature_drop_at_decision ? cfg_.temperature : 0.0;
+        size_t pick = 0;
+        if (tau <= 0.0) {
+            pick = mostVisited(visits);
+        } else {
+            std::vector<double> weights(visits.size(), 0.0);
+            double sum = 0.0;
+            for (size_t i = 0; i < visits.size(); ++i) {
+                weights[i] = visits[i] > 0.0 ? std::pow(visits[i], 1.0 / tau) : 0.0;
+                sum += weights[i];
+            }
+            if (sum > 0.0 && std::isfinite(sum)) {
+                std::uniform_real_distribution<double> u(0.0, sum);
+                const double draw = u(rng);
+                double cum = 0.0;
+                pick = mostVisited(visits);
+                for (size_t i = 0; i < weights.size(); ++i) {
+                    if (weights[i] <= 0.0) continue;
+                    cum += weights[i];
+                    if (draw <= cum) { pick = i; break; }
+                }
+            } else {
+                pick = mostVisited(visits);
+            }
+        }
+        const ::open_spiel::Action act = legal[pick];
+        out.samples.push_back(std::move(sample));
+        out.acting_players.push_back(static_cast<int>(cp));
+        out.actions_played.push_back(static_cast<int32_t>(act));
+        state->ApplyAction(act);
+        ++decisions;
+    }
+
+    out.decisions = decisions;
+    out.returns = state->Returns();
+    out.exit_reason = static_cast<int>(exit_reason);
+    for (size_t i = 0; i < out.samples.size(); ++i) {
+        const int seat = out.acting_players[i];
+        out.samples[i].value = (seat >= 0 && static_cast<size_t>(seat) < out.returns.size())
+                                   ? static_cast<float>(out.returns[static_cast<size_t>(seat)])
+                                   : 0.0f;
+    }
+    out.worlds_checked = worlds.checked();
+    out.world_check_violations = worlds.violations();
+    out.world_check_problems = worlds.problems();
+    return out;
+}
+
+SelfPlayStats runSelfPlayGames(const ::open_spiel::Game& game,
+                               std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator,
+                               ReplayBuffer& buffer,
+                               const SelfPlayConfig& cfg,
+                               std::mt19937& rng) {
+    const auto& rb_game = dynamic_cast<const ::riftbound::openspiel::RiftboundGame&>(game);
+    const SelfPlayWorker worker(rb_game.cardDb(), cfg);
+    SelfPlayStats stats;
+    for (int g = 0; g < cfg.num_games; ++g) {
+        SelfPlayGameRecord record = worker.playGame(game, evaluator, rng);
+        ++stats.games_played;
+        stats.total_decisions += record.decisions;
+        stats.searched_decisions += record.searched_decisions;
+        stats.worlds_checked += record.worlds_checked;
+        stats.world_check_violations += record.world_check_violations;
+        if (record.returns.size() >= 2) {
+            if (record.returns[0] > 0.0) ++stats.p1_wins;
+            else if (record.returns[1] > 0.0) ++stats.p2_wins;
+            else ++stats.draws;
+        }
+        switch (static_cast<ExitReason>(record.exit_reason)) {
+            case ExitReason::Terminal: ++stats.exit_terminal; break;
+            case ExitReason::DecisionCap: ++stats.exit_cap; break;
+            case ExitReason::LegalEmpty: ++stats.exit_stuck; break;
+        }
+        stats.last_exit_reason = record.exit_reason;
+        for (const auto& p : record.world_check_problems)
+            std::cerr << "  self-play: a sampled world contradicts what its player knows: "
+                      << p << "\n";
+        // Counted here, not from buffer.total_pushes(): workers share the buffer.
+        stats.tuples_added += static_cast<int64_t>(record.samples.size());
+        for (auto& s : record.samples) buffer.push(std::move(s));
+        if (cfg.verbose) {
+            std::cerr << "  self-play[V3] game " << (g + 1) << "/" << cfg.num_games
+                      << "  decisions=" << record.decisions
+                      << "  searched=" << record.searched_decisions
+                      << "  W/L/D=" << stats.p1_wins << "/" << stats.p2_wins << "/" << stats.draws
+                      << "  world=" << toString(cfg.world)
+                      << "  det=" << toString(worker.determinizerMode())
+                      << "  buffer=" << buffer.size() << "\n";
+        }
+    }
+    return stats;
+}
+
+}  // namespace riftbound::training

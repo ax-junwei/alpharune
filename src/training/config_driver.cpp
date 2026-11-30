@@ -220,11 +220,24 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
         sp_cfg.dirichlet_fraction = t.mcts.dirichlet_fraction;
         sp_cfg.temperature = t.mcts.temperature;
         sp_cfg.temperature_drop_at_decision = t.mcts.temperature_drop_at_decision;
+        // Honest worlds: drawn from what the acting player knows, the
+        // opponent's unseen cards tournament-weighted by default. The prior
+        // is the process-wide immutable index, shared by every worker.
+        sp_cfg.world = parseSelfPlayWorld(t.mcts.world);
+        sp_cfg.det = parseDeterminizerMode(t.mcts.det);
+        sp_cfg.det_region = t.mcts.det_region;
+        sp_cfg.check_worlds = t.mcts.check_worlds;
 
         if (is_bootstrap) {
             std::cout << "  [bootstrap] iter " << iter << " < " << t.bootstrap_iters
-                      << " — heuristic MCTS (sims=" << sp_cfg.mcts_sims
+                      << " — heuristic ISMCTS (sims=" << sp_cfg.mcts_sims
                       << "), V3 is not in the search\n";
+        }
+        if (iter == t.start_iter) {
+            std::cout << "  self-play search: ISMCTS PUCT  world=" << t.mcts.world
+                      << "  det=" << (sp_cfg.world == SelfPlayWorld::Perfect ? "(none)" : t.mcts.det)
+                      << "  det_region=" << t.mcts.det_region
+                      << "  check_worlds=" << (sp_cfg.check_worlds ? "on" : "off") << "\n";
         }
 
         struct Dispatch {
@@ -271,6 +284,9 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
                         agg.exit_terminal += s.exit_terminal;
                         agg.exit_cap += s.exit_cap;
                         agg.exit_stuck += s.exit_stuck;
+                        agg.searched_decisions += s.searched_decisions;
+                        agg.worlds_checked += s.worlds_checked;
+                        agg.world_check_violations += s.world_check_violations;
                         const char* outcome = s.p1_wins ? "P1" : s.p2_wins ? "P2"
                                                               : s.draws     ? "draw"
                                                                             : "?";
@@ -305,6 +321,10 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
                   << "  avg_dec="
                   << (agg.games_played > 0 ? agg.total_decisions / agg.games_played : 0)
                   << "  (" << sp_secs << "s)\n";
+        if (agg.worlds_checked > 0) {
+            std::cout << "  world checks: " << agg.worlds_checked << " worlds, "
+                      << agg.world_check_violations << " violations\n";
+        }
 
         if (buffer.size() < static_cast<size_t>(t.batch_size)) {
             std::cout << "  buffer too small (" << buffer.size()

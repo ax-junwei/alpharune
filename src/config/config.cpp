@@ -1,5 +1,7 @@
 #include "config/config.h"
 
+#include "rules/region_filter.h"
+
 #include <nlohmann/json.hpp>
 
 #include <filesystem>
@@ -49,6 +51,21 @@ std::string resolveMaybeMissing(const fs::path& base, const std::string& path) {
 }
 
 }  // namespace
+
+void validateSelfPlayWorld(const MctsConfig& m, bool det_written) {
+    if (m.world != "sampled" && m.world != "perfect")
+        fail("training.mcts.world must be \"sampled\" or \"perfect\" (got \"" + m.world + "\")");
+    if (m.det != "weighted" && m.det != "uniform")
+        fail("training.mcts.det must be \"weighted\" or \"uniform\" (got \"" + m.det + "\")");
+    if (det_written && m.world == "perfect" && m.det == "weighted")
+        fail("training.mcts: det=weighted chooses how a sampled world is drawn; "
+             "world=perfect draws none");
+    try {
+        (void)::riftbound::RegionFilter::parse(m.det_region);
+    } catch (const std::exception& e) {
+        fail("training.mcts.det_region: " + std::string(e.what()));
+    }
+}
 
 Config parseConfig(const std::string& config_path) {
     std::ifstream in(config_path);
@@ -121,7 +138,7 @@ Config parseConfig(const std::string& config_path) {
         train.self_play_agent.kind = a.value("kind", std::string("mcts"));
         if (train.self_play_agent.kind != "mcts") {
             fail("training.self_play_agent.kind must be \"mcts\" (V3 self-play "
-                 "is OpenSpiel MCTSBot)");
+                 "is the information-set search, agents/ismcts_search.h)");
         }
         if (a.contains("sims")) train.self_play_agent.sims = needInt(a, "sims", "self_play_agent");
     }
@@ -173,6 +190,30 @@ Config parseConfig(const std::string& config_path) {
             optInt(m, "temperature_drop_at_decision",
                    train.mcts.temperature_drop_at_decision);
     }
+    // world / det / det_region / check_worlds: in training.mcts, or in
+    // training.self_play_agent (which wins when both name one).
+    bool det_written = false;
+    auto takeWorldOptions = [&](const nlohmann::json& j, const char* where) {
+        auto str = [&](const char* key, std::string& dst) {
+            if (!j.contains(key)) return false;
+            if (!j[key].is_string()) fail(std::string("training.") + where + "." + key +
+                                          " must be a string");
+            dst = j[key].get<std::string>();
+            return true;
+        };
+        str("world", train.mcts.world);
+        if (str("det", train.mcts.det)) det_written = true;
+        str("det_region", train.mcts.det_region);
+        if (j.contains("check_worlds")) {
+            if (!j["check_worlds"].is_boolean())
+                fail(std::string("training.") + where + ".check_worlds must be a boolean");
+            train.mcts.check_worlds = j["check_worlds"].get<bool>();
+        }
+    };
+    if (t.contains("mcts") && t["mcts"].is_object()) takeWorldOptions(t["mcts"], "mcts");
+    if (t.contains("self_play_agent") && t["self_play_agent"].is_object())
+        takeWorldOptions(t["self_play_agent"], "self_play_agent");
+    validateSelfPlayWorld(train.mcts, det_written);
     if (!t.contains("model") || !t["model"].is_object()) fail("training.model is required");
     const auto& model = t["model"];
     train.model.kind = model.value("kind", std::string());

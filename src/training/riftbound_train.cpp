@@ -6,6 +6,8 @@
 ///       --device cpu --iterations 1 --games-per-iter 1 --workers 1
 ///       --bootstrap-iters 0 --mcts-sims 2 --max-decisions 2
 ///       --train-steps 1 --batch-size 1
+///   riftbound_train --config ... --world sampled --det weighted --det-region ALL
+///       --check-worlds
 
 #include "config/config.h"
 #include "training/config_driver.h"
@@ -39,6 +41,11 @@ void printSummary(const riftbound::config::Config& cfg) {
     std::cout << "  training.max_decisions      : " << t.max_decisions_per_game << "\n";
     std::cout << "  training.mcts_sims          : "
               << t.self_play_agent.sims.value_or(50) << "\n";
+    std::cout << "  training.mcts.world         : " << t.mcts.world << "\n";
+    std::cout << "  training.mcts.det           : " << t.mcts.det << "\n";
+    std::cout << "  training.mcts.det_region    : " << t.mcts.det_region << "\n";
+    std::cout << "  training.mcts.check_worlds  : " << (t.mcts.check_worlds ? "true" : "false")
+              << "\n";
     std::cout << "  training.train_device       : " << t.train_device << "\n";
     std::cout << "  training.checkpoint_dir     : " << t.checkpoint_dir << "\n";
     std::cout << "  training.deck_pools.self    : " << t.deck_pools.self.size() << "\n";
@@ -67,7 +74,15 @@ int main(int argc, char* argv[]) {
         ("mcts-sims", po::value<int>(), "Override self_play_agent.sims")
         ("bootstrap-iters", po::value<int>(), "Override training.bootstrap_iters")
         ("workers", po::value<int>(), "Override training.num_self_play_workers")
-        ("device", po::value<std::string>(), "Override training.train_device (cpu or cuda:N)");
+        ("device", po::value<std::string>(), "Override training.train_device (cpu or cuda:N)")
+        ("world", po::value<std::string>(),
+         "Self-play worlds: sampled (default) or perfect (debug / ablation only)")
+        ("det", po::value<std::string>(),
+         "How a sampled world draws the opponent's unseen cards: weighted (default) or uniform")
+        ("det-region", po::value<std::string>(),
+         "Region filter of the weighted prior's tournament lists (ALL, or codes joined by '+')")
+        ("check-worlds", po::bool_switch()->default_value(false),
+         "Verify every sampled world against the acting player's knowledge");
 
     po::variables_map vm;
     try {
@@ -103,6 +118,16 @@ int main(int argc, char* argv[]) {
     if (vm.count("bootstrap-iters")) t.bootstrap_iters = vm["bootstrap-iters"].as<int>();
     if (vm.count("workers")) t.num_self_play_workers = vm["workers"].as<int>();
     if (vm.count("device")) t.train_device = vm["device"].as<std::string>();
+    if (vm.count("world")) t.mcts.world = vm["world"].as<std::string>();
+    if (vm.count("det")) t.mcts.det = vm["det"].as<std::string>();
+    if (vm.count("det-region")) t.mcts.det_region = vm["det-region"].as<std::string>();
+    if (vm["check-worlds"].as<bool>()) t.mcts.check_worlds = true;
+    try {
+        riftbound::config::validateSelfPlayWorld(t.mcts, vm.count("det") > 0);
+    } catch (const std::exception& e) {
+        std::cerr << "Config error: " << e.what() << "\n";
+        return 1;
+    }
 
     if (vm["dry-run"].as<bool>()) {
         printSummary(cfg);

@@ -1,5 +1,6 @@
 #include "ml/libtorch_evaluator_with_model.h"
 
+#include "agents/ismcts_search.h"
 #include "ml/feature_extractor.h"
 #include "openspiel/action_vocab.h"
 #include "openspiel/riftbound_game.h"
@@ -8,6 +9,7 @@
 #include <nlohmann/json.hpp>
 
 #include <algorithm>
+#include <atomic>
 #include <cmath>
 #include <filesystem>
 #include <fstream>
@@ -57,7 +59,11 @@ V3ModelConfig configFromSidecar(const std::string& checkpoint_path) {
     return cfg;
 }
 
-class LibTorchEvaluatorV3 : public ::open_spiel::algorithms::Evaluator {
+/// V3 as an MCTS evaluator. `EvaluateAndPrior` (CombinedEvaluator) runs ONE
+/// forward for both heads, which is what the information-set search calls
+/// when it expands a node; `Evaluate` / `Prior` alone are one forward each.
+class LibTorchEvaluatorV3 : public ::open_spiel::algorithms::Evaluator,
+                            public ::riftbound::CombinedEvaluator {
 public:
     // Eval mode once. V3 has no dropout or batch norm, and self-play does
     // not overlap a training step, so forwards of this shared module run
@@ -74,18 +80,44 @@ public:
 
     std::vector<double> Evaluate(const ::open_spiel::State& state) override {
         if (state.IsTerminal()) return state.Returns();
-        const double v = forward(state).value.item<double>();
+        return valueOf(state, forward(state));
+    }
+
+    ::open_spiel::ActionsAndProbs Prior(const ::open_spiel::State& state) override {
+        auto legal = state.LegalActions();
+        if (legal.empty()) return {};
+        return priorOf(legal, forward(state));
+    }
+
+    ::riftbound::ValueAndPrior EvaluateAndPrior(const ::open_spiel::State& state) override {
+        ::riftbound::ValueAndPrior out;
+        if (state.IsTerminal()) {
+            out.value = state.Returns();
+            return out;
+        }
+        const auto output = forward(state);   // one pass, both heads
+        out.value = valueOf(state, output);
+        auto legal = state.LegalActions();
+        if (!legal.empty()) out.prior = priorOf(legal, output);
+        return out;
+    }
+
+    /// Forward passes run so far (for the single-pass check).
+    long forwards() const { return forwards_; }
+
+private:
+    static std::vector<double> valueOf(const ::open_spiel::State& state,
+                                       const V3ModelImpl::Output& output) {
+        const double v = output.value.item<double>();
         const auto cp = state.CurrentPlayer();
         if (cp == 0) return {v, -v};
         if (cp == 1) return {-v, v};
         return {0.0, 0.0};
     }
 
-    ::open_spiel::ActionsAndProbs Prior(const ::open_spiel::State& state) override {
-        auto legal = state.LegalActions();
-        if (legal.empty()) return {};
-
-        auto logits = forward(state).flat_policy_logits.view({-1});
+    ::open_spiel::ActionsAndProbs priorOf(const std::vector<::open_spiel::Action>& legal,
+                                          const V3ModelImpl::Output& output) const {
+        auto logits = output.flat_policy_logits.view({-1});
         const int slots = model_->config().num_action_slots;
         std::vector<int64_t> index;
         index.reserve(legal.size());
@@ -126,7 +158,6 @@ public:
         return out;
     }
 
-private:
     V3ModelImpl::Output forward(const ::open_spiel::State& state) {
         auto cp = state.CurrentPlayer();
         if (cp != 0 && cp != 1) cp = 0;
@@ -134,10 +165,12 @@ private:
         auto device = model_->parameters().begin()->device();
         if (x.device() != device) x = x.to(device);
         torch::NoGradGuard no_grad;
+        ++forwards_;
         return model_->forward(x);
     }
 
     V3Model model_;
+    std::atomic<long> forwards_{0};
 };
 
 }  // namespace
@@ -145,6 +178,11 @@ private:
 std::shared_ptr<::open_spiel::algorithms::Evaluator>
 makeEvaluatorFromModel(V3Model model) {
     return std::make_shared<LibTorchEvaluatorV3>(std::move(model));
+}
+
+long evaluatorForwardCount(const ::open_spiel::algorithms::Evaluator& evaluator) {
+    const auto* v3 = dynamic_cast<const LibTorchEvaluatorV3*>(&evaluator);
+    return v3 ? v3->forwards() : -1;
 }
 
 std::shared_ptr<::open_spiel::algorithms::Evaluator>

@@ -42,7 +42,11 @@
       "uct_c": 4.0,
       "dirichlet_fraction": 0.5,
       "temperature": 1.0,
-      "temperature_drop_at_decision": 100
+      "temperature_drop_at_decision": 100,
+      "world": "sampled",
+      "det": "weighted",
+      "det_region": "ALL",
+      "check_worlds": false
     },
     "model": {
       "kind": "v3",

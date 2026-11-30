@@ -24,6 +24,16 @@ struct MctsConfig {
     double dirichlet_fraction = 0.25;
     double temperature = 1.0;
     int temperature_drop_at_decision = 30;
+    /// V3 self-play's worlds (training/self_play_game.h): "sampled" (drawn
+    /// from what the acting player knows) or "perfect" (debug / ablation).
+    std::string world = "sampled";
+    /// How a sampled world draws the opponent's unseen cards: "weighted"
+    /// (tournament lists, the default) or "uniform".
+    std::string det = "weighted";
+    /// RegionFilter spec of the weighted prior's tournament lists.
+    std::string det_region = "ALL";
+    /// Verify every sampled world (also RIFTBOUND_ISMCTS_CHECK_WORLDS=1).
+    bool check_worlds = false;
 };
 
 struct ModelConfig {
@@ -42,6 +52,8 @@ struct DeckPools {
 struct AgentSpec {
     std::string kind = "mcts";
     std::optional<int> sims;
+    // world / det / det_region / check_worlds may also be written here; the
+    // parser merges them into `TrainingConfig::mcts` (this block wins).
 };
 
 struct TrainingConfig {
@@ -87,5 +99,12 @@ public:
 };
 
 Config parseConfig(const std::string& config_path);
+
+/// Throws ConfigError unless `m.world` is sampled|perfect, `m.det` is
+/// weighted|uniform and `m.det_region` is a valid region spec. With
+/// `det_written` (det was set explicitly), det=weighted together with
+/// world=perfect is rejected: a perfect world draws nothing. (The default
+/// det=weighted is simply unused with world=perfect.)
+void validateSelfPlayWorld(const MctsConfig& m, bool det_written);
 
 }  // namespace riftbound::config

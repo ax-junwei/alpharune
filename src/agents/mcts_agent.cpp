@@ -8,6 +8,7 @@
 #include "agents/battlefield_assignment.h"
 #include "agents/board_score.h"
 #include "agents/determinizer.h"
+#include "agents/ismcts_search.h"
 #include "agents/friendly_harm.h"
 #include "agents/search_agent_spec.h"
 #include "openspiel/action_vocab.h"
@@ -35,10 +36,6 @@
 namespace riftbound {
 
 namespace {
-
-std::vector<Intent> linesWorthSearching(const GameState& state,
-                                        const std::vector<Intent>& legal,
-                                        const CardRegistry& cards);
 
 // A heuristic evaluator that scores Riftbound positions directly from
 // the engine state instead of running noisy random rollouts to terminal.
@@ -475,332 +472,6 @@ Intent MctsAgent::selectAction(const GameState& state,
     return *intent;
 }
 
-namespace {
-
-// ─── Information-set MCTS ──────────────────────────────────────────────────
-
-/// Information-set MCTS: the algorithm of OpenSpiel's `ISMCTSBot`
-/// (open_spiel/algorithms/is_mcts.cc) in the one configuration this agent
-/// uses — UCT selection, a fresh world per simulation, nodes keyed by
-/// (deciding player, ObservationString) — with four differences:
-///
-/// * A node's children are kept in ACTION ORDER (std::map). `ISMCTSBot` keeps
-///   them in an absl::flat_hash_map and iterates it to build the tie-break
-///   candidates of every UCT step and the final policy; absl seeds every
-///   table from an address, so the order was not a function of the bot's
-///   seed and a seeded game differed from run to run (plans/09 item 9.E2).
-///   Here every choice is a function of the seed and the position only
-///   (IsMctsAgentTest.TheSameSeedsPlayTheSameGame).
-/// * The root is one node whose children are the options of the LIVE
-///   decision (by index into its legal list), found in each world by Intent
-///   equality. A world's action id for an option can name a card the world
-///   drew (a prompt's object is keyed by its card), and its observation key
-///   carries the offered ids; keyed like any other node the root would split
-///   into one node per world.
-/// * With sampled worlds, every node is keyed by what the ROOT's player
-///   observes (single-observer ISMCTS), not by what the player to move
-///   observes: the opponent's own observation names the cards each world drew
-///   for them, so every opponent decision would be a new node in every world.
-///   (Measured: keyed that way, honest ISMCTS-50 won 6 of 20 against random
-///   where random itself wins 34%; keyed by the root player, 21 of 30.)
-/// * The move played at the root is `chooseMixedRootAction`: a draw in
-///   proportion to visits among actions with at least three quarters of the
-///   leader's visits. A clear best is that action alone and is not drawn.
-///   The draw is the search RNG, so a seed repeats the choice. Every
-///   option's visits are still reported (SearchSummary) for a recorder.
-const CardRegistry* registryOf(const openspiel::RiftboundState& world) {
-    const auto game = world.GetGame();
-    if (!game) return nullptr;
-    const auto* rg = dynamic_cast<const openspiel::RiftboundGame*>(game.get());
-    return rg ? &rg->cardRegistry() : nullptr;
-}
-
-/// searchCandidates, then the battlefield assignment (defend-alone, and not
-/// stacking a unit that could conquer somewhere else). Friendly-harm pruning
-/// stays in front: a line it drops is not put back by the assignment filter.
-std::vector<Intent> linesWorthSearching(const GameState& state,
-                                        const std::vector<Intent>& legal,
-                                        const CardRegistry& cards) {
-    return keepBattlefieldAssignment(state, searchCandidates(state, legal, cards), cards);
-}
-
-/// Action ids from `legal` that the search keeps. The engine's list is
-/// not changed. When every option was an empty friendly harm, the result is
-/// empty: those lines are not put back.
-std::vector<::open_spiel::Action> actionsWorthSearching(
-    const openspiel::RiftboundState& world,
-    const std::vector<::open_spiel::Action>& legal) {
-    const CardRegistry* reg = registryOf(world);
-    if (!reg) return legal;
-    const auto& intents = world.legalIntents();
-    const std::vector<Intent> kept =
-        linesWorthSearching(world.engineState(), intents, *reg);
-    if (kept.empty()) return {};
-    if (kept.size() == intents.size()) return legal;
-    const std::vector<int> ids = openspiel::actionIds(intents, world.engineState());
-    std::vector<::open_spiel::Action> allow;
-    allow.reserve(kept.size());
-    for (size_t i = 0; i < intents.size() && i < ids.size(); ++i) {
-        if (std::find(kept.begin(), kept.end(), intents[i]) != kept.end())
-            allow.push_back(static_cast<::open_spiel::Action>(ids[i]));
-    }
-    std::vector<::open_spiel::Action> out;
-    out.reserve(allow.size());
-    for (auto action : legal)
-        if (std::find(allow.begin(), allow.end(), action) != allow.end())
-            out.push_back(action);
-    return out;
-}
-
-class IsMctsSearch {
-public:
-    /// Makes the world of one simulation, at the root's decision.
-    using WorldMaker = std::function<std::unique_ptr<openspiel::RiftboundState>()>;
-
-    /// `root_player_keys`: key every node by what the ROOT's player observes
-    /// (single-observer ISMCTS) instead of by what the player to move
-    /// observes. With sampled worlds the opponent's own observation names the
-    /// cards each world drew for them, so keyed by it every opponent decision
-    /// is a new node in every world and a simulation ends at the first one.
-    IsMctsSearch(uint64_t seed,
-                 std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator,
-                 double uct_c, int max_simulations, bool root_player_keys)
-        : rng_(seed), evaluator_(std::move(evaluator)), uct_c_(uct_c),
-          max_simulations_(max_simulations), root_player_keys_(root_player_keys) {}
-
-    std::mt19937_64& rng() { return rng_; }
-
-    /// Search the decision whose options are `live_legal`, one world per
-    /// simulation from `make_world`.
-    SearchSummary step(const WorldMaker& make_world, const std::vector<Intent>& live_legal) {
-        nodes_.clear();
-        root_.clear();
-        SearchSummary out;
-        out.searched = true;
-        for (int sim = 0; sim < max_simulations_; ++sim) {
-            std::unique_ptr<openspiel::RiftboundState> world = make_world();
-            simulateRoot(*world, live_legal);
-            ++out.simulations;
-        }
-        out.visits.assign(live_legal.size(), 0);
-        out.value.assign(live_legal.size(), 0.0);
-        int total = 0;
-        double sum = 0.0;
-        for (const auto& [index, child] : root_) {
-            out.visits[index] = child.visits;
-            out.value[index] = child.visits > 0 ? child.return_sum / child.visits : 0.0;
-            total += child.visits;
-            sum += child.return_sum;
-        }
-        out.root_value = total > 0 ? sum / total : 0.0;
-        // Visit-weighted draw among actions close to the leader. Nothing
-        // visited (every line was dropped as empty friendly harm, or the
-        // world offered none) stays -1: do not default to a dropped line.
-        out.chosen = chooseMixedRootAction(out.visits, rng_);
-        return out;
-    }
-
-private:
-    using Key = std::pair<::open_spiel::Player, std::string>;
-    struct Child {
-        int visits = 0;
-        double return_sum = 0.0;
-    };
-    struct Node {
-        std::map<::open_spiel::Action, Child> children;   // ordered: see the class comment
-        int total_visits = kUnexpanded;
-    };
-    static constexpr int kUnexpanded = -1;
-    static constexpr double kTieTolerance = 1e-5;
-
-    Key keyOf(const ::open_spiel::State& state) const {
-        return {state.CurrentPlayer(), root_player_keys_ ? state.ObservationString(root_player_)
-                                                         : state.ObservationString()};
-    }
-
-    /// One simulation from the root: choose among the live options (by
-    /// index), play that option in this world, continue below.
-    void simulateRoot(openspiel::RiftboundState& world, const std::vector<Intent>& live_legal) {
-        if (world.IsTerminal()) return;
-        const ::open_spiel::Player player = world.CurrentPlayer();
-        root_player_ = player;
-        const std::vector<Intent> intents = world.legalIntents();   // a copy: valid past ApplyAction
-        const std::vector<int> ids = openspiel::actionIds(intents, world.engineState());
-        // Empty friendly-harm lines stay in the engine's legal list and are
-        // not searched. The index is into the original live list, so a line
-        // that was dropped keeps 0 visits and is never chosen.
-        std::vector<char> worth(live_legal.size(), 1);
-        if (const CardRegistry* reg = registryOf(world)) {
-            const std::vector<Intent> kept =
-                linesWorthSearching(world.engineState(), live_legal, *reg);
-            if (kept.size() != live_legal.size()) {
-                for (size_t i = 0; i < live_legal.size(); ++i)
-                    worth[i] = std::find(kept.begin(), kept.end(), live_legal[i]) != kept.end();
-            }
-        }
-        auto offer = [&](bool use_filter) {
-            std::map<int, ::open_spiel::Action> out;
-            for (size_t i = 0; i < live_legal.size(); ++i) {
-                if (use_filter && !worth[i]) continue;
-                for (size_t j = 0; j < intents.size(); ++j) {
-                    if (intents[j] == live_legal[i]) {
-                        out[static_cast<int>(i)] = ids[j];
-                        break;
-                    }
-                }
-            }
-            return out;
-        };
-        bool any_worth = false;
-        for (char w : worth) any_worth = any_worth || w;
-        std::map<int, ::open_spiel::Action> offered = offer(true);
-        // The world may not offer a kept live option. A list that was emptied
-        // because every option is empty friendly harm is not searched.
-        if (offered.empty() && any_worth) offered = offer(false);
-        if (offered.empty()) return;
-
-        int chosen = -1;
-        bool untried = false;
-        for (const auto& [index, action] : offered) {
-            if (root_.find(index) == root_.end()) { untried = true; break; }
-        }
-        if (untried) {
-            std::vector<int> order;
-            for (const auto& [index, action] : offered) order.push_back(index);
-            std::shuffle(order.begin(), order.end(), rng_);
-            for (int index : order) {
-                if (root_.find(index) == root_.end()) { chosen = index; break; }
-            }
-        } else {
-            int total = 0;
-            for (const auto& [index, action] : offered) total += root_[index].visits;
-            std::vector<int> candidates;
-            double best = -std::numeric_limits<double>::infinity();
-            std::vector<std::pair<int, double>> values;
-            for (const auto& [index, action] : offered) {
-                const Child& c = root_[index];
-                const double v = c.return_sum / c.visits +
-                    uct_c_ * std::sqrt(std::log(static_cast<double>(std::max(total, 1))) / c.visits);
-                values.emplace_back(index, v);
-                best = std::max(best, v);
-            }
-            for (const auto& [index, v] : values)
-                if (v > best - kTieTolerance) candidates.push_back(index);
-            std::uniform_int_distribution<size_t> dist(0, candidates.size() - 1);
-            chosen = candidates[candidates.size() == 1 ? 0 : dist(rng_)];
-        }
-        root_[chosen].visits++;
-        world.ApplyAction(offered[chosen]);
-        const std::vector<double> returns = simulate(world);
-        root_[chosen].return_sum += returns[player];
-    }
-
-    std::vector<double> simulate(::open_spiel::State& state) {
-        if (state.IsTerminal()) return state.Returns();
-
-        std::vector<::open_spiel::Action> legal = state.LegalActions();
-        if (auto* rb = dynamic_cast<openspiel::RiftboundState*>(&state))
-            legal = actionsWorthSearching(*rb, legal);
-        const ::open_spiel::Player player = state.CurrentPlayer();
-        // std::map nodes: a reference stays valid while deeper simulations
-        // insert more.
-        Node& node = nodes_[keyOf(state)];
-        if (node.total_visits == kUnexpanded) {
-            node.total_visits = 0;              // stepped out of the tree: expand
-            return evaluator_->Evaluate(state);
-        }
-        // Every legal action here was an empty friendly harm. Score the
-        // position instead of playing one.
-        if (legal.empty()) return evaluator_->Evaluate(state);
-
-        ::open_spiel::Action chosen = ::open_spiel::kInvalidAction;
-        // An action not tried yet, in a shuffled order so the move order does
-        // not bias which is tried first. (In different worlds one node can
-        // offer different actions; only those offered here are candidates.)
-        bool untried = false;
-        for (::open_spiel::Action a : legal) {
-            if (node.children.find(a) == node.children.end()) { untried = true; break; }
-        }
-        if (untried) {
-            std::vector<::open_spiel::Action> order = legal;
-            std::shuffle(order.begin(), order.end(), rng_);
-            for (::open_spiel::Action a : order) {
-                if (node.children.find(a) == node.children.end()) { chosen = a; break; }
-            }
-        }
-        if (chosen == ::open_spiel::kInvalidAction) chosen = selectUct(node, legal);
-
-        // Count the visit before descending: with imperfect recall the same
-        // (node, action) can come up again inside this simulation.
-        node.total_visits++;
-        node.children[chosen].visits++;
-
-        state.ApplyAction(chosen);
-        std::vector<double> returns = simulate(state);
-        node.children[chosen].return_sum += returns[player];
-        return returns;
-    }
-
-    ::open_spiel::Action selectUct(const Node& node,
-                                   const std::vector<::open_spiel::Action>& legal) {
-        double best = -std::numeric_limits<double>::infinity();
-        std::vector<std::pair<::open_spiel::Action, double>> values;
-        values.reserve(legal.size());
-        for (::open_spiel::Action action : legal) {   // ascending, like the map
-            const Child& child = node.children.at(action);
-            const double value = child.return_sum / child.visits +
-                uct_c_ * std::sqrt(std::log(static_cast<double>(node.total_visits)) /
-                                   child.visits);
-            values.emplace_back(action, value);
-            best = std::max(best, value);
-        }
-        std::vector<::open_spiel::Action> candidates;
-        for (const auto& [action, value] : values)
-            if (value > best - kTieTolerance) candidates.push_back(action);
-        if (candidates.size() == 1) return candidates.front();
-        std::uniform_int_distribution<size_t> dist(0, candidates.size() - 1);
-        return candidates[dist(rng_)];
-    }
-
-    std::mt19937_64 rng_;
-    std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator_;
-    double uct_c_;
-    int max_simulations_;
-    bool root_player_keys_;
-    ::open_spiel::Player root_player_ = 0;
-    std::map<Key, Node> nodes_;
-    std::map<int, Child> root_;   // by index into the live legal list
-};
-
-} // namespace
-
-int chooseMixedRootAction(const std::vector<int>& visits, std::mt19937_64& rng) {
-    int best = 0;
-    for (int count : visits)
-        if (count > best) best = count;
-    if (best <= 0) return -1;
-
-    std::vector<int> support;
-    support.reserve(visits.size());
-    int total = 0;
-    for (int i = 0; i < static_cast<int>(visits.size()); ++i) {
-        if (!inRootVisitMix(visits[static_cast<size_t>(i)], best)) continue;
-        support.push_back(i);
-        total += visits[static_cast<size_t>(i)];
-    }
-    // The leader itself qualifies, so a positive best has a support.
-    if (support.size() == 1 || total <= 0) return support.empty() ? -1 : support.front();
-
-    std::uniform_int_distribution<int> dist(0, total - 1);
-    const int draw = dist(rng);
-    int covered = 0;
-    for (int index : support) {
-        covered += visits[static_cast<size_t>(index)];
-        if (draw < covered) return index;
-    }
-    return support.back();
-}
-
 // ─── IsMctsAgent ───────────────────────────────────────────────────────────
 
 struct IsMctsAgent::Impl {
@@ -810,9 +481,8 @@ struct IsMctsAgent::Impl {
     WorldModel world_model;
     std::unique_ptr<LiveMirror> mirror;
     std::unique_ptr<WorldSampler> sampler;   // Sampled only
+    std::unique_ptr<DeterminizedWorlds> worlds;
     SearchSummary last;
-    bool check_worlds = false;
-    long worlds_checked = 0;
 
     Impl(std::string d1, std::string d2,
          uint64_t engine_seed, uint64_t mcts_seed, int sim_count, WorldModel model,
@@ -846,36 +516,16 @@ struct IsMctsAgent::Impl {
                 sampler = std::make_unique<WorldSampler>(db);
             }
         }
-        const char* env = std::getenv("RIFTBOUND_ISMCTS_CHECK_WORLDS");
-        check_worlds = env && *env && std::string(env) != "0";
+        worlds = std::make_unique<DeterminizedWorlds>(
+            sampler.get(), DeterminizedWorlds::checkWorldsFromEnv());
     }
 
-    /// One simulation's world at the decision `root` is in, for `observer`.
+    /// One simulation's world at the decision `root` is in, for `observer`:
+    /// drawn from what `observer` knows (Sampled) or the real position
+    /// (Perfect). The draws come from the search's RNG.
     std::unique_ptr<openspiel::RiftboundState> makeWorld(
         const openspiel::RiftboundState& root, PlayerId observer) {
-        std::unique_ptr<openspiel::RiftboundState> world(
-            static_cast<openspiel::RiftboundState*>(root.Clone().release()));
-        if (world_model == WorldModel::Perfect) return world;
-        std::mt19937_64& rng = search->rng();
-        const uint64_t draw_seed = rng();
-        const uint64_t engine_rng_seed = rng();
-        world->editHiddenInformation(
-            [&](GameState& g) {
-                std::mt19937_64 draw(draw_seed);
-                sampler->sample(g, observer, draw);
-            },
-            engine_rng_seed);
-        if (check_worlds) {
-            const auto problems = sampler->check(root.engineState(), world->engineState(), observer);
-            ++worlds_checked;
-            if (!problems.empty()) {
-                std::string all;
-                for (const auto& p : problems) all += "\n  " + p;
-                throw std::logic_error("IsMctsAgent: a sampled world contradicts what " +
-                                       std::string(toString(observer)) + " knows:" + all);
-            }
-        }
-        return world;
+        return worlds->make(root, observer, search->rng());
     }
 };
 
@@ -895,8 +545,8 @@ IsMctsAgent::IsMctsAgent(std::string deck1_path,
 IsMctsAgent::~IsMctsAgent() = default;
 
 const SearchSummary& IsMctsAgent::lastSearch() const { return impl_->last; }
-void IsMctsAgent::setCheckWorlds(bool on) { impl_->check_worlds = on; }
-long IsMctsAgent::worldsChecked() const { return impl_->worlds_checked; }
+void IsMctsAgent::setCheckWorlds(bool on) { impl_->worlds->setCheck(on); }
+long IsMctsAgent::worldsChecked() const { return impl_->worlds->checked(); }
 DeterminizerMode IsMctsAgent::determinizerMode() const {
     return impl_->sampler ? impl_->sampler->mode() : DeterminizerMode::Uniform;
 }
