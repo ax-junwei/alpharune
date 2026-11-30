@@ -97,18 +97,25 @@ public:
     /// `legend` is the deck's legend (`deck.legend` when kInvalidId).
     ///
     /// Checked: `add_id` is a pool card of the legend on that date
-    /// (`isLegendPoolCard`); `remove_id` is a Main Deck card the counts hold;
-    /// the copy limit of `add_id`'s name after one copy of `remove_id` leaves
-    /// (3, [Unique] 1, `unlimited_copies` none); the Signature limit (3);
-    /// Neeko, Blending In and `deck.neeko_legends` (the only use of `deck`).
-    /// The chosen champion is never `remove_id` (it is not in `main_deck`).
+    /// (`isLegendPoolCard`; 0 = the UTC calendar date); `remove_id` is in
+    /// `deck.main_deck` (and, with a copy limit, held by the counts) — also
+    /// for an `unlimited_copies` card; the copy limit of `add_id`'s name after
+    /// one copy of `remove_id` leaves (3, [Unique] 1, `unlimited_copies`
+    /// none); the Signature limit (3); Neeko, Blending In and
+    /// `deck.neeko_legends`. The chosen champion is never `remove_id` (it is
+    /// not in `main_deck`).
     ///
-    /// Constant work and no allocation: a couple of CardDB lookups and two
-    /// `CopyCounts::by_name` finds (a map of at most ~40 names). It does not
-    /// scan `deck`, read the global legality date, or touch the pools, so it
-    /// is safe from many search threads at once.
+    /// Bans: with `validator`, `DeckValidator::isBannedOn` judges `add_id`
+    /// (its CSV ban list, the card's dates, and --wild, which allows banned
+    /// cards); without one, the card's own `bannedOn` dates.
+    ///
+    /// Near-constant work and no allocation: a couple of CardDB lookups, two
+    /// `CopyCounts::by_name` finds (a map of at most ~40 names) and one scan
+    /// of the 39 Main Deck ids. It does not read the global legality date or
+    /// touch the pools, so it is safe from many search threads at once.
     bool isLegalSwap(const DeckSubmission& deck, const CopyCounts& counts, CardDefId legend,
-                     CardDefId remove_id, CardDefId add_id, int legality_date) const;
+                     CardDefId remove_id, CardDefId add_id, int legality_date,
+                     const DeckValidator* validator = nullptr) const;
 
 private:
     const CardDB& db_;

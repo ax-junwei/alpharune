@@ -32,6 +32,7 @@
 
 #include "core/card_db.h"
 #include "rules/card_features.h"
+#include "rules/region_filter.h"
 
 #include <nlohmann/json.hpp>
 
@@ -130,6 +131,9 @@ struct Playrates {
 /// `discoverDeckListRoots`). With `legend` set only that legend's lists count.
 Playrates computePlayrates(const CardDB& db, CardDefId legend,
                            const std::vector<std::string>& roots);
+/// Same, counting only lists `regions` keeps (`--region`; region_filter.h).
+Playrates computePlayrates(const CardDB& db, CardDefId legend,
+                           const std::vector<std::string>& roots, const RegionFilter& regions);
 
 struct CardScoreBreakdown {
     CardDefId id = kInvalidId;

@@ -9,6 +9,7 @@
 
 #include "cards/card_test_fixture.h"
 #include "engine/chain_manager.h"
+#include "engine/deck_ops.h"
 #include "engine/effect_executor.h"
 #include "engine/game_engine.h"
 #include "engine/knowledge_tracker.h"

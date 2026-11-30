@@ -1,5 +1,7 @@
 #include "deck_validator.h"
 
+#include "rules/region_filter.h"
+
 #include <algorithm>
 #include <atomic>
 #include <cctype>
@@ -21,6 +23,8 @@ std::atomic<int>& legalityDateOverride() {
     return pinned;
 }
 
+}  // namespace
+
 int utcCalendarDate() {
     using namespace std::chrono;
     const year_month_day ymd{floor<days>(system_clock::now())};
@@ -28,8 +32,6 @@ int utcCalendarDate() {
            static_cast<int>(static_cast<unsigned>(ymd.month())) * 100 +
            static_cast<int>(static_cast<unsigned>(ymd.day()));
 }
-
-}  // namespace
 
 void setLegalityDate(int yyyymmdd) {
     legalityDateOverride().store(yyyymmdd, std::memory_order_relaxed);
@@ -45,6 +47,7 @@ ValidationResult DeckValidator::validate(const DeckSubmission& deck) const {
 }
 
 ValidationResult DeckValidator::validateOn(const DeckSubmission& deck, int legality_date) const {
+    legality_date = resolveLegalityDate(legality_date);
     ValidationResult result;
 
     checkLegend(deck, result);
@@ -402,6 +405,9 @@ DeckSubmission DeckValidator::loadFromDeckList(const std::string& path,
                                                    ": no Legend section");
     if (deck.chosen_champion == kInvalidId) throw std::runtime_error("Deck list " + path +
                                                             ": no Champion section");
+    // Region metadata: `# region:` header, else event.json beside the file.
+    deck.regions = readListRegions(path);
+    deck.region = deck.regions.front();
     return deck;
 }
 

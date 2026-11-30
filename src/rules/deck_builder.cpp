@@ -19,12 +19,19 @@
 #include "cards/card_registry.h"
 #include "engine/game_engine.h"
 #include "io/play_by_play.h"
+#include "rules/archetype_cluster.h"
+#include "rules/card_ranker.h"
 #include "rules/deck_model.h"
+#include "rules/meta_deck_search.h"
 #include "rules/random_deck.h"
+#include "rules/region_filter.h"
 
 #include <algorithm>
+#include <array>
 #include <cctype>
+#include <cmath>
 #include <cstdlib>
+#include <iomanip>
 #include <filesystem>
 #include <fstream>
 #include <map>
@@ -742,6 +749,7 @@ std::vector<std::string> discoverListRoots() {
 
 struct SavedList {
     std::string display;
+    std::vector<std::string> regions = {"UNKNOWN"};
     CardDefId champion = kInvalidId;
     std::vector<CardDefId> main;
     std::vector<CardDefId> battlefields;
@@ -785,6 +793,7 @@ std::optional<SavedList> readSavedList(const std::filesystem::path& path, const 
     if (!file) return std::nullopt;
     SavedList saved;
     saved.display = displayPath(path);
+    saved.regions = readListRegions(path);
     std::string raw;
     std::string section;
     bool legend_ok = false;
@@ -825,7 +834,8 @@ std::optional<SavedList> readSavedList(const std::filesystem::path& path, const 
 }
 
 std::vector<SavedList> loadSavedLists(const CardDB& db, CardDefId legend,
-                                      const std::vector<std::string>& roots) {
+                                      const std::vector<std::string>& roots,
+                                      const RegionFilter& regions) {
     std::vector<std::filesystem::path> files;
     for (const std::string& root : roots) {
         std::error_code ec;
@@ -844,9 +854,16 @@ std::vector<SavedList> loadSavedLists(const CardDB& db, CardDefId legend,
     }
     std::sort(files.begin(), files.end());
     std::vector<SavedList> lists;
+    std::set<std::string> canonical_seen;  // overlapping roots read a file once
     for (const std::filesystem::path& path : files) {
-        if (std::optional<SavedList> one = readSavedList(path, db, legend))
+        std::error_code canon_err;
+        const std::filesystem::path canon = std::filesystem::weakly_canonical(path, canon_err);
+        if (!canonical_seen.insert(canon_err ? path.lexically_normal().string() : canon.string()).second)
+            continue;
+        if (std::optional<SavedList> one = readSavedList(path, db, legend)) {
+            if (!regions.includes(one->regions)) continue;
             lists.push_back(std::move(*one));
+        }
     }
     return lists;
 }
@@ -1051,8 +1068,69 @@ DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query) {
     return buildLegendDeck(db, legend_query, discoverListRoots());
 }
 
-DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
-                          const std::vector<std::string>& list_roots) {
+namespace {
+
+/// The deck-file text of `deck`, sideboard included.
+std::string deckListText(const CardDB& db, const RandomDeckBuilder& random, const DeckSubmission& deck) {
+    std::string list = random.toDeckList(deck);
+    if (!deck.sideboard.empty()) {
+        list += "Sideboard:\n";
+        std::vector<std::pair<std::string, int>> lines;
+        for (CardDefId id : deck.sideboard) {
+            std::string name = db.get(id).name;
+            if (const CardDef* first = db.findByName(name); first && first->id != id)
+                name += " #" + std::to_string(id.raw());
+            auto it = std::find_if(lines.begin(), lines.end(),
+                                   [&](const auto& line) { return line.first == name; });
+            if (it == lines.end()) lines.emplace_back(name, 1);
+            else ++it->second;
+        }
+        for (const auto& [name, n] : lines) list += std::to_string(n) + " " + name + "\n";
+        list += "\n";
+    }
+    return list;
+}
+
+/// The legend's saved lists under `roots` that `regions` keeps and that are
+/// a constructed list for it: a champion unit with the legend's champion
+/// tag inside its identity, not banned on 20261123, and 39 unit / spell /
+/// gear cards. Sorted by path.
+std::vector<SavedList> legendLists(const CardDB& db, const CardDef& legend,
+                                   const std::vector<std::string>& roots,
+                                   const RegionFilter& regions) {
+    std::vector<SavedList> lists = loadSavedLists(db, legend.id, roots, regions);
+    const std::string& champion_tag = legend.legendChampionTag();
+    lists.erase(std::remove_if(lists.begin(), lists.end(),
+                               [&](const SavedList& list) {
+                                   const CardDef& champion = db.get(list.champion);
+                                   if (champion.card_type != CardType::Unit ||
+                                       champion.super_type != SuperType::Champion)
+                                       return true;
+                                   if (!champion.hasTag(champion_tag) || !domainsInside(champion, legend))
+                                       return true;
+                                   if (champion.bannedOn(kLegalityDate) || champion.isTokenCard()) return true;
+                                   int units = 0;
+                                   int spells = 0;
+                                   int gear = 0;
+                                   for (CardDefId id : list.main) {
+                                       switch (db.get(id).card_type) {
+                                           case CardType::Unit: ++units; break;
+                                           case CardType::Spell: ++spells; break;
+                                           case CardType::Gear: ++gear; break;
+                                           default: return true;
+                                       }
+                                   }
+                                   return units + spells + gear != kMainDeckCards;
+                               }),
+                lists.end());
+    return lists;
+}
+
+/// The legacy build. `keep`, when set, keeps only the saved lists with those
+/// display paths (an archetype cluster).
+DeckBuild buildLegacyDeck(const CardDB& db, const std::string& legend_query,
+                          const std::vector<std::string>& list_roots, const RegionFilter& regions,
+                          const std::set<std::string>* keep) {
     // Every legality question below is asked on kLegalityDate explicitly; the
     // process-wide date (setLegalityDate) is neither read nor changed, so
     // decks can be built on several threads at once.
@@ -1090,37 +1168,21 @@ DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
                !(neeko && card.id == neeko->id);
     };
 
-    std::vector<SavedList> lists = loadSavedLists(db, found->id, list_roots);
+    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions);
+    if (keep)
+        lists.erase(std::remove_if(lists.begin(), lists.end(),
+                                   [&](const SavedList& list) { return keep->count(list.display) == 0; }),
+                    lists.end());
     const std::string& champion_tag = found->legendChampionTag();
-    lists.erase(std::remove_if(lists.begin(), lists.end(),
-                               [&](const SavedList& list) {
-                                   const CardDef& champion = db.get(list.champion);
-                                   if (champion.card_type != CardType::Unit ||
-                                       champion.super_type != SuperType::Champion)
-                                       return true;
-                                   if (!champion.hasTag(champion_tag) || !domainsInside(champion, *found))
-                                       return true;
-                                   if (champion.bannedOn(kLegalityDate) || champion.isTokenCard()) return true;
-                                   int units = 0;
-                                   int spells = 0;
-                                   int gear = 0;
-                                   for (CardDefId id : list.main) {
-                                       switch (db.get(id).card_type) {
-                                           case CardType::Unit: ++units; break;
-                                           case CardType::Spell: ++spells; break;
-                                           case CardType::Gear: ++gear; break;
-                                           default: return true;
-                                       }
-                                   }
-                                   return units + spells + gear != kMainDeckCards;
-                               }),
-                lists.end());
+    const int region_lists = static_cast<int>(lists.size());
 
     DeckBuild built;
     built.legend_query = query;
     built.printed_name = found->name;
     built.alias = aliasOf(*found);
     built.legality_date = kLegalityDate;
+    built.region_filter = regions.describe();
+    built.region_lists = region_lists;
     DeckSubmission& deck = built.deck;
     deck.legend = found->id;
 
@@ -1628,23 +1690,437 @@ DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
         throw std::runtime_error("DeckValidator rejected the list for '" + found->name + "' on " +
                                  std::to_string(kLegalityDate) + joinErrors(result.errors));
 
-    built.list = random.toDeckList(deck);
-    if (!deck.sideboard.empty()) {
-        built.list += "Sideboard:\n";
-        std::vector<std::pair<std::string, int>> lines;
-        for (CardDefId id : deck.sideboard) {
-            std::string name = db.get(id).name;
-            if (const CardDef* first = db.findByName(name); first && first->id != id)
-                name += " #" + std::to_string(id.raw());
-            auto it = std::find_if(lines.begin(), lines.end(),
-                                   [&](const auto& line) { return line.first == name; });
-            if (it == lines.end()) lines.emplace_back(name, 1);
-            else ++it->second;
-        }
-        for (const auto& [name, n] : lines) built.list += std::to_string(n) + " " + name + "\n";
-        built.list += "\n";
-    }
+    built.list = deckListText(db, random, deck);
     return built;
+}
+
+CardValueWeights resolveBuildWeights(const DeckBuildOptions& options) {
+    if (options.weights) return *options.weights;
+    const std::string path = findCardValueWeightsFile();
+    if (!path.empty()) return loadCardValueWeights(path);
+    return defaultCardValueWeights();
+}
+
+std::string fixed(double v, int precision, bool sign = false) {
+    std::ostringstream out;
+    if (sign) out << std::showpos;
+    out << std::fixed << std::setprecision(precision) << v;
+    return out.str();
+}
+
+void sortMainDeck(const CardDB& db, std::vector<CardDefId>& main) {
+    auto typeRank = [](CardType type) {
+        if (type == CardType::Unit) return 0;
+        if (type == CardType::Spell) return 1;
+        if (type == CardType::Gear) return 2;
+        return 3;
+    };
+    std::stable_sort(main.begin(), main.end(), [&](CardDefId a, CardDefId b) {
+        const CardDef& da = db.get(a);
+        const CardDef& db_ = db.get(b);
+        if (da.card_type != db_.card_type) return typeRank(da.card_type) < typeRank(db_.card_type);
+        if (da.energy_cost != db_.energy_cost) return da.energy_cost < db_.energy_cost;
+        if (da.name != db_.name) return da.name < db_.name;
+        return a.raw() < b.raw();
+    });
+}
+
+CopyCounts countsOf(const CardDB& db, const DeckSubmission& deck) {
+    CopyCounts counts;
+    if (deck.chosen_champion != kInvalidId) counts.add(db.get(deck.chosen_champion));
+    for (CardDefId id : deck.main_deck) counts.add(db.get(id));
+    for (CardDefId id : deck.sideboard) counts.add(db.get(id));
+    return counts;
+}
+
+/// ranked / sleeper: the medoid of an archetype cluster (or the legacy shell
+/// when there is no saved list), legalized, then improved by 1-opt local
+/// search. See DeckBuildOptions and rules/meta_deck_search.h.
+DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
+                        const std::vector<std::string>& list_roots, const DeckBuildOptions& options) {
+    const RegionFilter regions = RegionFilter::fromCodes(options.regions);
+    const int date = resolveLegalityDate(options.legality_date);
+    const std::string query = trimCopy(legend_query);
+    const CardDef* found = db.findByName(query);
+    if (!found) throw std::runtime_error("no card named '" + query + "'");
+    if (found->card_type != CardType::Legend)
+        throw std::runtime_error("'" + found->name + "' is not a legend");
+    const CardDefId legend = found->id;
+    const std::string& champion_tag = found->legendChampionTag();
+
+    std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions);
+    std::stable_sort(lists.begin(), lists.end(),
+                     [](const SavedList& a, const SavedList& b) { return a.display < b.display; });
+
+    CardValueWeights weights = resolveBuildWeights(options);
+    weights.legality_date = date;
+    const CardRanker ranker(db, weights);
+    const DeckModel model(db, date);
+    const DeckValidator validator(db);
+
+    // ── Archetype clusters ────────────────────────────────────────────────
+    std::vector<CardMultiset> vectors;
+    std::vector<std::string> displays;
+    for (const SavedList& list : lists) {
+        CardMultiset v;
+        for (CardDefId id : list.main) ++v[lowerCopy(db.get(id).name)];
+        ++v[lowerCopy(db.get(list.champion).name)];
+        vectors.push_back(std::move(v));
+        displays.push_back(list.display);
+    }
+    const std::vector<ArchetypeCluster> clusters = clusterArchetypes(vectors, displays);
+
+    DeckBuild built;
+    std::vector<int> members;
+    int medoid = -1;
+    if (lists.empty()) {
+        built = buildLegacyDeck(db, query, {}, RegionFilter{}, nullptr);
+    } else {
+        const int k = std::clamp(options.archetype_index, 0, static_cast<int>(clusters.size()) - 1);
+        const ArchetypeCluster& chosen = clusters[static_cast<std::size_t>(k)];
+        std::set<std::string> keep;
+        for (int m : chosen.members) keep.insert(displays[static_cast<std::size_t>(m)]);
+        built = buildLegacyDeck(db, query, list_roots, regions, &keep);
+        built.cluster_count = static_cast<int>(clusters.size());
+        built.archetype_index = k;
+        built.cluster_size = static_cast<int>(chosen.members.size());
+        built.cluster_mean_distance = chosen.mean_distance;
+        built.anchor_list = displays[static_cast<std::size_t>(chosen.medoid)];
+        for (int m : chosen.members) built.cluster_members.push_back(displays[static_cast<std::size_t>(m)]);
+        members = chosen.members;
+        medoid = chosen.medoid;
+    }
+    const DeckSubmission shell = built.deck;  // legacy choices: fallbacks
+    built.build_mode = toString(options.mode);
+    built.region_filter = regions.describe();
+    built.region_lists = static_cast<int>(lists.size());
+    built.legality_date = date;
+    const bool have_lists = !lists.empty();
+
+    // ── Cluster playrates p_meta and the ranker ───────────────────────────
+    std::vector<const SavedList*> rate_lists;
+    if (members.size() >= 3) {
+        for (int m : members) rate_lists.push_back(&lists[static_cast<std::size_t>(m)]);
+    } else {
+        for (const SavedList& list : lists) rate_lists.push_back(&list);
+    }
+    Playrates playrates;
+    playrates.lists = static_cast<int>(rate_lists.size());
+    {
+        std::map<std::string, int> with;
+        for (const SavedList* list : rate_lists) {
+            std::set<std::string> names;
+            for (CardDefId id : list->main) names.insert(lowerCopy(db.get(id).name));
+            names.insert(lowerCopy(db.get(list->champion).name));
+            for (const std::string& name : names) ++with[name];
+        }
+        for (const auto& [name, n] : with)
+            playrates.by_name[name] = static_cast<double>(n) / static_cast<double>(playrates.lists);
+    }
+    built.playrate_lists = playrates.lists;
+    const std::vector<CardScoreBreakdown> ranked = ranker.rank(legend, playrates);
+    std::map<std::string, const CardScoreBreakdown*> scored_by_name;
+    for (const CardScoreBreakdown& s : ranked) scored_by_name.emplace(lowerCopy(s.name), &s);
+
+    SearchTable table;
+    auto ensure = [&](CardDefId id) -> const SearchCard& {
+        auto it = table.find(id.raw());
+        if (it != table.end()) return it->second;
+        const CardDef& d = db.get(id);
+        SearchCard c;
+        c.name = lowerCopy(d.name);
+        c.type = d.card_type;
+        c.energy_cost = d.energy_cost;
+        c.power_cost = d.power_cost;
+        c.band = std::clamp(ranker.energyBand(d.energy_cost), 0, kSearchEnergyBands - 1);
+        c.p_meta = playrates.lists > 0 ? playrates.of(d.name) : 0.0;
+        c.sleeper_eligible = c.p_meta < kSleeperPlayrate;
+        if (auto s = scored_by_name.find(c.name); s != scored_by_name.end()) {
+            c.efficiency = s->second->efficiency;
+            c.utility = baseUtility(options.mode, s->second->efficiency, s->second->sleeper, c.p_meta,
+                                    have_lists, options.sleeper_bonus);
+        }
+        return table.emplace(id.raw(), c).first->second;
+    };
+    for (const CardScoreBreakdown& s : ranked) ensure(s.id);
+
+    // ── Anchor D_0 ────────────────────────────────────────────────────────
+    DeckSubmission& deck = built.deck;
+    const CardDef* neeko = db.findByName("Neeko, Blending In");
+    const DeckModel::LegendPool& pool = model.poolFor(legend);
+    auto legalCard = [&](CardDefId id) {
+        const CardDef& d = db.get(id);
+        if (neeko && d.name == neeko->name) return false;  // needs 3 chosen legends
+        return isLegendPoolCard(d, *found, date) && !validator.isBannedOn(id, date);
+    };
+    auto poolPrinting = [&](CardDefId id) -> CardDefId {
+        if (legalCard(id)) return id;
+        const std::string& name = db.get(id).name;
+        for (CardDefId p : pool.cards)
+            if (db.get(p).name == name && legalCard(p)) return p;
+        return kInvalidId;
+    };
+    std::vector<CardDefId> anchor_sideboard;
+    std::vector<CardDefId> anchor_battlefields;
+    std::vector<CardDefId> anchor_runes;
+    if (medoid >= 0) {
+        const SavedList& m = lists[static_cast<std::size_t>(medoid)];
+        deck.main_deck.clear();
+        for (CardDefId id : m.main) {
+            const CardDefId p = poolPrinting(id);
+            deck.main_deck.push_back(p != kInvalidId ? p : id);
+        }
+        const CardDefId champ = poolPrinting(m.champion);
+        if (champ != kInvalidId) {
+            const CardDef& c = db.get(champ);
+            if (c.card_type == CardType::Unit && c.super_type == SuperType::Champion && c.hasTag(champion_tag))
+                deck.chosen_champion = champ;
+        }
+        anchor_battlefields = m.battlefields;
+        for (const auto& [id, n] : m.runes)
+            for (int i = 0; i < n; ++i) anchor_runes.push_back(id);
+        bool side_ok = true;
+        for (const auto& [id, n] : m.sideboard) {
+            const CardDefId p = poolPrinting(id);
+            if (p == kInvalidId) {
+                side_ok = false;
+                break;
+            }
+            for (int i = 0; i < n; ++i) anchor_sideboard.push_back(p);
+        }
+        if (!side_ok) anchor_sideboard.clear();
+        deck.sideboard = anchor_sideboard;
+    }
+    // Replace every copy that is banned or outside the pool on `date` with
+    // the best legal card of the same (type, energy band), else the same type.
+    for (std::size_t i = 0; i < deck.main_deck.size(); ++i) {
+        const CardDefId bad = deck.main_deck[i];
+        if (legalCard(bad)) continue;
+        const CardDef& bd = db.get(bad);
+        const int band = std::clamp(ranker.energyBand(bd.energy_cost), 0, kSearchEnergyBands - 1);
+        const CopyCounts counts = countsOf(db, deck);
+        CardDefId best = kInvalidId;
+        double best_u = 0.0;
+        for (int pass = 0; pass < 3 && best == kInvalidId; ++pass) {
+            for (const CardScoreBreakdown& s : ranked) {
+                if (pass < 2 && s.card_type != bd.card_type) continue;
+                if (pass == 0 && std::clamp(s.energy_band, 0, kSearchEnergyBands - 1) != band) continue;
+                if (!legalCard(s.id)) continue;
+                if (!model.isLegalSwap(deck, counts, legend, bad, s.id, date, &validator)) continue;
+                const double u = ensure(s.id).utility;
+                if (best == kInvalidId || u > best_u + 1e-12 ||
+                    (std::fabs(u - best_u) <= 1e-12 && s.id < best)) {
+                    best = s.id;
+                    best_u = u;
+                }
+            }
+        }
+        if (best == kInvalidId)
+            throw std::runtime_error("no legal replacement for '" + bd.name + "' in the anchor list for '" +
+                                     found->name + "' on " + std::to_string(date));
+        deck.main_deck[i] = best;
+        built.anchor_replacements.push_back(bd.name + " -> " + db.get(best).name);
+    }
+    for (CardDefId id : deck.main_deck) ensure(id);
+
+    // ── Targets, candidates, local search ─────────────────────────────────
+    ObjectiveTargets targets;
+    const std::vector<CardDefId> anchor_main = deck.main_deck;
+    for (CardDefId id : anchor_main) targets.anchor_power += db.get(id).power_cost;
+    if (!members.empty()) {
+        std::array<std::vector<int>, kSearchEnergyBands> band_counts;
+        for (int m : members) {
+            std::array<int, kSearchEnergyBands> n{};
+            for (CardDefId id : lists[static_cast<std::size_t>(m)].main)
+                ++n[static_cast<std::size_t>(std::clamp(ranker.energyBand(db.get(id).energy_cost), 0,
+                                                        kSearchEnergyBands - 1))];
+            for (int b = 0; b < kSearchEnergyBands; ++b)
+                band_counts[static_cast<std::size_t>(b)].push_back(n[static_cast<std::size_t>(b)]);
+        }
+        for (int b = 0; b < kSearchEnergyBands; ++b)
+            targets.bands[static_cast<std::size_t>(b)] = medianRounded(band_counts[static_cast<std::size_t>(b)]);
+        targets.units = built.median_units;
+        targets.spells = built.median_spells;
+        targets.gear = built.median_gear;
+    } else {
+        for (CardDefId id : anchor_main) {
+            const SearchCard& c = ensure(id);
+            ++targets.bands[static_cast<std::size_t>(c.band)];
+            if (c.type == CardType::Unit) ++targets.units;
+            else if (c.type == CardType::Spell) ++targets.spells;
+            else if (c.type == CardType::Gear) ++targets.gear;
+        }
+    }
+
+    std::vector<const CardScoreBreakdown*> by_utility;
+    for (const CardScoreBreakdown& s : ranked)
+        if (legalCard(s.id)) by_utility.push_back(&s);
+    std::stable_sort(by_utility.begin(), by_utility.end(),
+                     [&](const CardScoreBreakdown* a, const CardScoreBreakdown* b) {
+                         const double ua = table.at(a->id.raw()).utility;
+                         const double ub = table.at(b->id.raw()).utility;
+                         if (ua != ub) return ua > ub;
+                         return a->id < b->id;
+                     });
+    std::vector<CardDefId> candidates;
+    for (std::size_t i = 0; i < by_utility.size(); ++i) {
+        const SearchCard& c = table.at(by_utility[i]->id.raw());
+        if (i < 60 || c.p_meta >= 0.10) candidates.push_back(by_utility[i]->id);
+    }
+
+    built.objective_anchor = evaluateObjective(deck.main_deck, table, targets).total;
+    built.anchor_sleeper_copies = sleeperCopies(deck.main_deck, table);
+    LocalSearchConfig config;
+    config.mode = options.mode;
+    config.swap_budget = std::max(0, options.swap_budget);
+    config.max_sleeper_copies = options.max_sleeper_copies;
+    config.legality_date = date;
+    const std::vector<SearchSwap> swaps =
+        hillClimb(deck, legend, candidates, table, targets, model, &validator, config, db);
+    built.objective_final = evaluateObjective(deck.main_deck, table, targets).total;
+    built.sleeper_copies = sleeperCopies(deck.main_deck, table);
+
+    std::vector<std::string> swap_notes;
+    for (const SearchSwap& sw : swaps) {
+        const SearchCard& in = table.at(sw.in.raw());
+        DeckBuild::Swap rec;
+        rec.out = sw.out;
+        rec.in = sw.in;
+        rec.out_name = db.get(sw.out).name;
+        rec.in_name = db.get(sw.in).name;
+        rec.delta_f = sw.delta;
+        rec.efficiency = in.efficiency;
+        rec.playrate = in.p_meta;
+        // Sleeper-eligible only means something when playrates were read.
+        rec.sleeper = have_lists && in.sleeper_eligible;
+        if (options.mode == BuildMode::Sleeper && rec.sleeper &&
+            std::find(built.sleeper_picks.begin(), built.sleeper_picks.end(), rec.in_name) ==
+                built.sleeper_picks.end())
+            built.sleeper_picks.push_back(rec.in_name);
+        swap_notes.push_back("Swap: -1 " + rec.out_name + " / +1 " + rec.in_name + " (dF=" +
+                             fixed(rec.delta_f, 4, true) + ", E=" + fixed(rec.efficiency, 2) +
+                             ", play%=" + fixed(100.0 * rec.playrate, 1) + ")" +
+                             (rec.sleeper ? " [sleeper]" : ""));
+        built.swaps.push_back(std::move(rec));
+    }
+
+    sortMainDeck(db, deck.main_deck);
+    built.units = built.spells = built.gear = 0;
+    for (CardDefId id : deck.main_deck) {
+        switch (db.get(id).card_type) {
+            case CardType::Unit: ++built.units; break;
+            case CardType::Spell: ++built.spells; break;
+            case CardType::Gear: ++built.gear; break;
+            default: break;
+        }
+    }
+
+    // ── Battlefields, runes, sideboard: the anchor's, else the shell's ────
+    struct Attempt {
+        std::vector<CardDefId> battlefields;
+        std::vector<CardDefId> runes;
+        std::vector<CardDefId> sideboard;
+        CardDefId champion;
+        const char* what;
+    };
+    std::vector<Attempt> attempts;
+    const CardDefId champ = deck.chosen_champion;
+    if (medoid >= 0) {
+        attempts.push_back({anchor_battlefields, anchor_runes, anchor_sideboard, champ, "anchor"});
+        attempts.push_back({anchor_battlefields, anchor_runes, {}, champ, "anchor, no sideboard"});
+        attempts.push_back({shell.battlefields, shell.rune_deck, anchor_sideboard, champ, "shell"});
+        attempts.push_back({shell.battlefields, shell.rune_deck, {}, champ, "shell, no sideboard"});
+        attempts.push_back({shell.battlefields, shell.rune_deck, {}, shell.chosen_champion, "shell champion"});
+    } else {
+        attempts.push_back({shell.battlefields, shell.rune_deck, shell.sideboard, champ, "shell"});
+        attempts.push_back({shell.battlefields, shell.rune_deck, {}, champ, "shell, no sideboard"});
+    }
+    ValidationResult first_result;
+    bool ok = false;
+    for (std::size_t i = 0; i < attempts.size(); ++i) {
+        DeckSubmission trial = deck;
+        trial.battlefields = attempts[i].battlefields;
+        trial.rune_deck = attempts[i].runes;
+        trial.sideboard = attempts[i].sideboard;
+        trial.chosen_champion = attempts[i].champion;
+        const ValidationResult r = validator.validateOn(trial, date);
+        if (i == 0) first_result = r;
+        if (r.is_legal) {
+            deck = trial;
+            ok = true;
+            break;
+        }
+    }
+    if (!ok)
+        throw std::runtime_error("DeckValidator rejected the " + std::string(toString(options.mode)) +
+                                 " list for '" + found->name + "' on " + std::to_string(date) +
+                                 joinErrors(first_result.errors));
+
+    // Notes: the archetype anchor first, then the swaps.
+    std::vector<std::string> head;
+    {
+        std::ostringstream a;
+        a << "Build mode: " << toString(options.mode) << ". Region filter: " << built.region_filter << " ("
+          << built.region_lists << (built.region_lists == 1 ? " saved list" : " saved lists") << "). ";
+        if (medoid >= 0) {
+            a << "Archetype " << (built.archetype_index + 1) << " of " << built.cluster_count << ": "
+              << built.cluster_size << (built.cluster_size == 1 ? " list" : " lists")
+              << ", mean weighted-Jaccard distance " << fixed(built.cluster_mean_distance, 3)
+              << ", anchor (medoid) " << built.anchor_list << ". Playrates p_meta from "
+              << built.playrate_lists << " lists.";
+        } else {
+            a << "No saved list: the anchor is the legacy 18 / 18 / 3 shell and p_meta is 0.";
+        }
+        head.push_back(a.str());
+    }
+    for (const std::string& r : built.anchor_replacements)
+        head.push_back("Anchor replacement (banned or off-pool on " + std::to_string(date) + "): " + r + ".");
+    {
+        std::ostringstream f;
+        f << "Local search: " << built.swaps.size() << " of up to " << config.swap_budget
+          << " swaps accepted. F(D_0)=" << fixed(built.objective_anchor, 4)
+          << ", F(D)=" << fixed(built.objective_final, 4) << ".";
+        if (options.mode == BuildMode::Sleeper)
+            f << " Sleeper copies (< 15% playrate): " << sleeperCopies(deck.main_deck, table) << " (cap "
+              << options.max_sleeper_copies << ").";
+        head.push_back(f.str());
+    }
+    head.insert(head.end(), swap_notes.begin(), swap_notes.end());
+    for (std::string& note : built.notes) {
+        if (note.rfind("Sideboard:", 0) == 0) {
+            note = "Sideboard: " + std::to_string(deck.sideboard.size()) +
+                   (medoid >= 0 ? ". Taken from the anchor list when it is legal with this main deck."
+                                : ". Taken from the legacy shell when it is legal with this main deck.");
+        }
+    }
+    built.notes.insert(built.notes.begin(), head.begin(), head.end());
+
+    // The legacy filler lists name only cards still in the deck.
+    std::set<std::string> in_deck;
+    for (CardDefId id : deck.main_deck) in_deck.insert(db.get(id).name);
+    for (std::vector<std::string>* v : {&built.curve_filler_lists, &built.curve_filler_pool, &built.plan_from_pool})
+        v->erase(std::remove_if(v->begin(), v->end(), [&](const std::string& n) { return !in_deck.count(n); }),
+                 v->end());
+
+    const RandomDeckBuilder random(db, date);
+    built.list = deckListText(db, random, deck);
+    return built;
+}
+
+}  // namespace
+
+DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
+                          const std::vector<std::string>& list_roots) {
+    return buildLegacyDeck(db, legend_query, list_roots, RegionFilter{}, nullptr);
+}
+
+DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query,
+                          const std::vector<std::string>& list_roots, const DeckBuildOptions& options) {
+    if (options.mode == BuildMode::Legacy) {
+        const RegionFilter regions = RegionFilter::fromCodes(options.regions);
+        return buildLegacyDeck(db, legend_query, list_roots, regions, nullptr);
+    }
+    return buildMetaDeck(db, legend_query, list_roots, options);
 }
 
 std::string formatLegendPlaybook(const CardDB& db, const CardRegistry& registry, const DeckBuild& built,
@@ -1715,7 +2191,44 @@ std::string formatLegendPlaybook(const CardDB& db, const CardRegistry& registry,
     out << "A keyword such as Deflect is not required of every unit. A curve hole is filled with a "
            "unit the saved lists play when they play one.\n";
     out << "DeckValidator::validate accepted this list on " << built.legality_date << ".\n";
+    if (built.region_filter != "ALL")
+        out << "Region filter: " << built.region_filter << " (" << built.region_lists
+            << " saved lists kept).\n";
     out << "\n";
+
+    if (built.build_mode != "legacy") {
+        out << "Meta-anchored build (" << built.build_mode << ")\n";
+        out << "--------------------------\n";
+        if (built.anchor_list.empty()) {
+            out << "No saved list matched, so the anchor is the legacy 18 / 18 / 3 shell.\n";
+        } else {
+            out << "Archetype " << (built.archetype_index + 1) << " of " << built.cluster_count << ": "
+                << built.cluster_size << " lists (mean weighted-Jaccard distance "
+                << std::fixed << std::setprecision(3) << built.cluster_mean_distance
+                << std::defaultfloat << ").\n";
+            out << "Anchor (cluster medoid): " << built.anchor_list << "\n";
+        }
+        for (const std::string& r : built.anchor_replacements) out << "Anchor replacement: " << r << "\n";
+        if (built.swaps.empty()) {
+            out << "Local search kept the anchor main deck (no swap raised F).\n";
+        } else {
+            out << "Swaps from the anchor:\n";
+            for (const DeckBuild::Swap& s : built.swaps) {
+                out << "- -1 " << s.out_name << " / +1 " << s.in_name << " (dF=" << std::showpos
+                    << std::fixed << std::setprecision(4) << s.delta_f << std::noshowpos
+                    << ", E=" << std::setprecision(2) << s.efficiency << ", play%="
+                    << std::setprecision(1) << 100.0 * s.playrate << std::defaultfloat << ")"
+                    << (s.sleeper ? " [sleeper]" : "") << "\n";
+            }
+        }
+        if (built.build_mode == "sleeper") {
+            out << "Sleeper picks: ";
+            if (built.sleeper_picks.empty()) out << "none.\n";
+            for (std::size_t i = 0; i < built.sleeper_picks.size(); ++i)
+                out << built.sleeper_picks[i] << (i + 1 == built.sleeper_picks.size() ? ".\n" : ", ");
+        }
+        out << "\n";
+    }
 
     out << "Deck list\n";
     out << "---------\n";

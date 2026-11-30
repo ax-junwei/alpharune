@@ -11,8 +11,27 @@ bool isMainDeckType(const CardDef& d) {
            d.card_type == CardType::Gear;
 }
 
+namespace {
+
+/// `isLegendPoolCard` without the ban check: the caller judges bans (the
+/// card's own dates, or a DeckValidator with its CSV list and --wild).
+bool isLegendPoolCardIgnoringBans(const CardDef& card, const CardDef& legend) {
+    if (!isMainDeckType(card) || card.isTokenCard()) return false;
+    for (Domain d : card.domains)
+        if (!legend.hasDomain(d)) return false;
+    if (card.super_type == SuperType::Signature) {
+        const std::string& tag = legend.legendChampionTag();
+        if (tag.empty() || !card.hasTag(tag)) return false;
+    }
+    return true;
+}
+
+}  // namespace
+
 bool isLegendPoolCard(const CardDef& card, const CardDef& legend, int legality_date) {
-    if (!isMainDeckType(card) || card.isTokenCard() || card.bannedOn(legality_date)) return false;
+    if (!isMainDeckType(card) || card.isTokenCard() ||
+        card.bannedOn(resolveLegalityDate(legality_date)))
+        return false;
     for (Domain d : card.domains)
         if (!legend.hasDomain(d)) return false;
     if (card.super_type == SuperType::Signature) {
@@ -38,13 +57,13 @@ void CopyCounts::add(const CardDef& d) {
 DeckModel::DeckModel(const CardDB& db) : DeckModel(db, legalityDate()) {}
 
 DeckModel::DeckModel(const CardDB& db, int legality_date)
-    : db_(db), builder_(db, legality_date) {
+    : db_(db), builder_(db, resolveLegalityDate(legality_date)) {
     std::vector<const CardDef*> defs;
     for (const auto& [id, d] : db.all()) defs.push_back(&d);
     std::sort(defs.begin(), defs.end(),
               [](const CardDef* a, const CardDef* b) { return a->id < b->id; });
 
-    const int as_of = legality_date;
+    const int as_of = resolveLegalityDate(legality_date);
     auto fillHidden = [&](LegendPool& pool) {
         for (CardDefId id : pool.cards)
             if (db_.get(id).keywords.has(Keyword::Hidden)) pool.hidden.push_back(id);
@@ -126,7 +145,8 @@ std::vector<DeckModel::PoolCard> DeckModel::unseenPool(const GameState& state, P
 
 bool DeckModel::isLegalSwap(const DeckSubmission& deck, const CopyCounts& counts,
                             CardDefId legend, CardDefId remove_id, CardDefId add_id,
-                            int legality_date) const {
+                            int legality_date, const DeckValidator* validator) const {
+    legality_date = resolveLegalityDate(legality_date);
     if (legend == kInvalidId) legend = deck.legend;
     const CardDef* legend_def = def(legend);
     const CardDef* out = def(remove_id);
@@ -134,13 +154,22 @@ bool DeckModel::isLegalSwap(const DeckSubmission& deck, const CopyCounts& counts
     if (!legend_def || !out || !in) return false;
     if (legend_def->card_type != CardType::Legend) return false;
     if (!isMainDeckType(*out)) return false;
-    if (!isLegendPoolCard(*in, *legend_def, legality_date)) return false;
+    if (!isLegendPoolCardIgnoringBans(*in, *legend_def)) return false;
+    // Bans: the validator's (CSV list, CardDef dates, --wild) when one is
+    // given, else the card's own dates.
+    const bool banned = validator ? validator->isBannedOn(add_id, legality_date)
+                                  : in->bannedOn(legality_date);
+    if (banned) return false;
 
-    // The card leaving must be one the counts hold.
+    // The card leaving must be in the Main Deck. The counts say so for a
+    // card with a copy limit; a card with `unlimited_copies` is not counted
+    // by name, so the Main Deck is searched for it (at most 39 ids).
     if (!out->unlimited_copies) {
         auto it = counts.by_name.find(out->name);
         if (it == counts.by_name.end() || it->second <= 0) return false;
     }
+    if (std::find(deck.main_deck.begin(), deck.main_deck.end(), remove_id) == deck.main_deck.end())
+        return false;
     if (remove_id == add_id) return true;
 
     // Neeko, Blending In (card 1084) needs exactly three chosen legends, and

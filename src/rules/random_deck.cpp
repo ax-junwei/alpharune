@@ -66,7 +66,8 @@ RandomDeckBuilder::RandomDeckBuilder(const CardDB& db, int legality_date) : db_(
     std::set<CardDefId> used;
     // One clock for the whole pool: the caller's date, or legalityDate()
     // through the one-argument constructor.
-    const int as_of = legality_date;
+    // 0 is the UTC calendar date, as setLegalityDate(0).
+    const int as_of = resolveLegalityDate(legality_date);
 
     std::set<std::string> battlefield_names;
     for (const CardDef* d : defs) {

@@ -46,6 +46,27 @@ so any tree-search algorithm (MCTS, ISMCTS, CFR, …) can plug straight in.
   normalizes it within card type and energy band, and lists "sleepers":
   efficient cards in under 15% of the saved lists. Weights and per-card
   overrides: `configs/card_value_weights.json` (see `src/rules/card_ranker.h`).
+- **Deck building.** `--build-deck "Champion, Title" [--build-mode
+  legacy|ranked|sleeper] [--region CODES] [--swap-budget N] [--archetype N]`
+  builds a legal deck and a playbook. `legacy` (default) is the original
+  builder, unchanged. `ranked` and `sleeper` cluster the legend's saved lists
+  into archetypes (weighted-Jaccard distance, average-linkage, cut at 0.50;
+  deterministic), anchor on the medoid of the chosen cluster (0 = largest;
+  banned copies replaced by the best legal card of the same type and energy
+  band), then make up to `--swap-budget` (default 6) single-copy swaps that
+  raise `F(D) = sum U(c) * gamma(k) - 0.12 CurveDev - 0.18 TypeDev - 0.08
+  PowerExcess`. `ranked` weighs value efficiency E with cluster playrate;
+  `sleeper` adds a bonus for efficient cards in under 15% of the cluster's
+  lists (at most `--max-sleeper-copies`, default 6). Cards in 80%+ of the
+  cluster keep at least one copy. The playbook names the archetype, the
+  anchor list and each swap. See `src/rules/meta_deck_search.h` and
+  `src/rules/archetype_cluster.h`.
+- **Regions.** `--region NA,EU` (with `--rank-cards` or `--build-deck`)
+  reads only saved lists from those regions: `NA`, `EU`, `APAC`, `AU`,
+  `ONLINE`, `UNKNOWN`, any case, comma-separated; default `ALL`. A list's
+  region is its `# region: <CODE>` header, else a `region` key in an
+  `event.json` beside it, else `UNKNOWN`. `ONLINE` and `UNKNOWN` lists count
+  only under `ALL` or when named. An unknown code is an error.
 - **Play-by-play.** After a single game, and after each game of a batch of
   20 or fewer, the runner prints a short account: seed, both decks, both
   agents, how the game ended, the score, the mulligan, what each play paid,
@@ -294,6 +315,10 @@ Useful flags:
 |---|---|---|
 | `--deck-breakdown` | | Read one deck file, print its curve, roles, and draw chances, then exit. |
 | `--rank-cards` | | Score Standard-legal cards by value efficiency (V / C_eff, normalized per type and energy band) and list sleepers, then exit. With `--legend NAME` only that legend's pool and lists; `--json` for JSON; `--top N` to limit rows; `--card-weights PATH` for another weights file. |
+| `--build-deck` | | Build a legal deck for a legend and print it with a playbook, then exit. |
+| `--build-mode` | `legacy` | With `--build-deck`: `legacy` (original builder), `ranked` (archetype medoid + swaps toward value efficiency and cluster playrate) or `sleeper` (same, favoring efficient cards in under 15% of the cluster's lists). |
+| `--region` | `ALL` | With `--rank-cards` / `--build-deck`: only saved lists from these regions (`NA,EU,APAC,AU,ONLINE,UNKNOWN`). |
+| `--swap-budget` / `--archetype` / `--max-sleeper-copies` | `6` / `0` / `6` | With `--build-mode ranked\|sleeper`: most swaps from the anchor, which archetype cluster anchors (0 = largest), sleeper-copy cap. `--legality-date YYYYMMDD` (default 20261123, 0 = today UTC) sets their legality date. |
 | `--agent1` / `--agent2` | `random` | Per-seat agent: `human`, `random`, `random-player[:pass=P]`, `mcts:sims=N`, `ismcts:sims=N[,world=sampled\|perfect]`, `alpha[:sims=N][,world=sampled\|perfect]` (default 50 simulations, honest worlds). |
 | `--game-mode` | `duel` | `duel` draws each setup battlefield. `match` has each player choose theirs. |
 | `--web` | `auto` | `auto` starts the UI whenever a seat is human; `on` forces it (spectate AI-vs-AI); `off` disables it. |

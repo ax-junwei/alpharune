@@ -464,11 +464,14 @@ add_library(riftbound_core
     src/core/keyed_slots.cpp
     src/rules/deck_validator.cpp
     src/rules/card_features.cpp
+    src/rules/archetype_cluster.cpp
     src/rules/card_ranker.cpp
     src/rules/deck_breakdown.cpp
     src/rules/deck_builder.cpp
     src/rules/random_deck.cpp
     src/rules/deck_model.cpp
+    src/rules/meta_deck_search.cpp
+    src/rules/region_filter.cpp
     src/engine/game_engine.cpp
     src/engine/chain_manager.cpp
     src/engine/effect_executor.cpp

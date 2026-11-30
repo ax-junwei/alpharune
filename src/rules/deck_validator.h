@@ -37,6 +37,19 @@ namespace riftbound {
 void setLegalityDate(int yyyymmdd);
 int legalityDate();
 
+/// The UTC calendar date as YYYYMMDD (what `legalityDate()` returns when no
+/// date is pinned).
+int utcCalendarDate();
+
+/// An explicit legality date as the dated APIs read it: 0 means the UTC
+/// calendar date (the same rule as `setLegalityDate(0)`); any other value is
+/// returned as is. `validateOn`, `isBannedOn`, `isLegalSwap` and the dated
+/// constructors (`RandomDeckBuilder`, `DeckModel`, `CardRanker`) resolve
+/// their date through this. Reads no global state.
+inline int resolveLegalityDate(int yyyymmdd) {
+    return yyyymmdd != 0 ? yyyymmdd : utcCalendarDate();
+}
+
 /// A deck submission to be validated before a game.
 /// Constructed sideboard limit (Tournament Rules 601.1.c.1).
 inline constexpr std::size_t kMaxSideboardSize = 10;
@@ -52,6 +65,13 @@ struct DeckSubmission {
     // the champion legend. Empty when the deck has no Neeko. Not part of the
     // 40-card main deck.
     std::vector<CardDefId> neeko_legends;
+    // Where the list was played (`# region: <CODE>` header, else a
+    // `region` key in an event.json beside the file, else UNKNOWN). One of
+    // NA, EU, APAC, AU, ONLINE, UNKNOWN (rules/region_filter.h). `regions`
+    // holds every code a header names ("EU | APAC"); `region` is the first.
+    // Metadata only: DeckValidator does not judge it.
+    std::string region = "UNKNOWN";
+    std::vector<std::string> regions = {"UNKNOWN"};
 };
 
 struct ValidationResult {
@@ -83,18 +103,21 @@ public:
     /// legalityDate()).
     bool isBanned(CardDefId id) const { return isBannedOn(id, legalityDate()); }
 
-    /// `isBanned` on an explicit date (YYYYMMDD). Reads no global state, so it
-    /// is safe to call from many threads with different dates.
+    /// `isBanned` on an explicit date (YYYYMMDD; 0 = the UTC calendar date,
+    /// `resolveLegalityDate`). Reads no global state, so it is safe to call
+    /// from many threads with different dates.
     bool isBannedOn(CardDefId id, int legality_date) const {
         if (wild_) return false;  // wild format: nothing is banned
-        return banned_ids_.count(id) > 0 || db_.get(id).bannedOn(legality_date);
+        return banned_ids_.count(id) > 0 ||
+               db_.get(id).bannedOn(resolveLegalityDate(legality_date));
     }
 
     /// Judges `deck` on today's legality date (`legalityDate()`). Same as
     /// `validateOn(deck, legalityDate())`.
     ValidationResult validate(const DeckSubmission& deck) const;
 
-    /// Judges `deck` on `legality_date` (YYYYMMDD) without reading or changing
+    /// Judges `deck` on `legality_date` (YYYYMMDD; 0 = the UTC calendar
+    /// date, `resolveLegalityDate`) without reading or changing
     /// the process-wide date (`setLegalityDate`). Thread-safe for a validator
     /// that is not being modified (`loadBanList` / `setWild`) at the same time:
     /// deck search workers can each judge candidates on their own date.

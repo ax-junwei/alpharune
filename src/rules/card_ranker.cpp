@@ -216,6 +216,11 @@ double Playrates::of(const std::string& name) const {
 
 Playrates computePlayrates(const CardDB& db, CardDefId legend,
                            const std::vector<std::string>& roots) {
+    return computePlayrates(db, legend, roots, RegionFilter{});
+}
+
+Playrates computePlayrates(const CardDB& db, CardDefId legend,
+                           const std::vector<std::string>& roots, const RegionFilter& regions) {
     std::vector<std::filesystem::path> files;
     for (const std::string& root : roots) {
         std::error_code ec;
@@ -241,6 +246,7 @@ Playrates computePlayrates(const CardDB& db, CardDefId legend,
     Playrates out;
     std::map<std::string, int> lists_with;
     for (const auto& path : files) {
+        if (!regions.all() && !regions.includes(readListRegions(path))) continue;
         std::ifstream in(path);
         if (!in) continue;
         std::string raw, section;
@@ -282,7 +288,11 @@ Playrates computePlayrates(const CardDB& db, CardDefId legend,
 // ─── Ranker ───────────────────────────────────────────────────────────────────
 
 CardRanker::CardRanker(const CardDB& db, CardValueWeights weights)
-    : db_(db), weights_(std::move(weights)) {}
+    : db_(db), weights_(std::move(weights)) {
+    // legality_date 0 is the UTC calendar date (setLegalityDate(0)),
+    // resolved once here so every ranking of this ranker uses one day.
+    weights_.legality_date = resolveLegalityDate(weights_.legality_date);
+}
 
 int CardRanker::energyBand(int energy_cost) const {
     const auto& edges = weights_.energy_band_edges;

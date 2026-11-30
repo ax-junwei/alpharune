@@ -422,7 +422,8 @@ int main(int argc, char* argv[]) {
         "      (print that deck's roles and draw chances, then exit)\n"
         "  ./riftbound --rank-cards [--legend \"Champion, Title\"] [--json] [--top N]\n"
         "      (score Standard-legal cards by value efficiency and list sleepers, then exit)\n"
-        "  ./riftbound --build-deck \"Champion, Title\"\n"
+        "  ./riftbound --build-deck \"Champion, Title\" [--build-mode legacy|ranked|sleeper]\n"
+        "      [--region NA,EU] [--swap-budget N] [--archetype N]\n"
         "      (a constructed deck for that legend, then a playbook, then exit)\n"
         "  ./riftbound --deck1 D1.txt --deck2 D2.txt\n"
         "      (default: random vs random, one game, stdout only)\n"
@@ -468,6 +469,29 @@ int main(int argc, char* argv[]) {
          "With --rank-cards: print JSON instead of a table.")
         ("top", po::value<int>()->default_value(0),
          "With --rank-cards: print only the first N cards (0 = all).")
+        ("region", po::value<std::string>(),
+         "With --rank-cards or --build-deck: read only saved lists from these "
+         "regions. ALL (default) or a comma-separated list of NA, EU, APAC, AU, "
+         "ONLINE, UNKNOWN (any case). A list's region is its '# region: <CODE>' "
+         "header, else event.json beside it, else UNKNOWN. ONLINE and UNKNOWN "
+         "lists count only under ALL or when named.")
+        ("build-mode", po::value<std::string>(),
+         "With --build-deck: legacy (default, the original builder), ranked "
+         "(anchor on the medoid of the legend's largest archetype cluster, then "
+         "swap toward cards with high value efficiency E and cluster playrate), "
+         "or sleeper (the same anchor, favoring efficient cards played in under "
+         "15% of the cluster's lists, at most --max-sleeper-copies copies).")
+        ("swap-budget", po::value<int>(),
+         "With --build-mode ranked|sleeper: most single-copy swaps from the "
+         "anchor (default 6; 0 keeps the anchor).")
+        ("archetype", po::value<int>(),
+         "With --build-mode ranked|sleeper: archetype cluster to anchor on, "
+         "0 = the largest (default 0).")
+        ("max-sleeper-copies", po::value<int>(),
+         "With --build-mode sleeper: cap on copies of sleeper cards (default 6).")
+        ("legality-date", po::value<int>(),
+         "With --build-mode ranked|sleeper: legality date YYYYMMDD (default "
+         "20261123; 0 = today, UTC).")
         ("card-weights", po::value<std::string>(),
          "With --rank-cards: weights file (default configs/card_value_weights.json "
          "when found, else the compiled-in defaults).")
@@ -593,7 +617,10 @@ int main(int argc, char* argv[]) {
                     legend = found->id;
                     legend_name = found->name;
                 }
-                const Playrates playrates = computePlayrates(db, legend, discoverDeckListRoots());
+                RegionFilter regions;
+                if (vm.count("region")) regions = RegionFilter::parse(vm["region"].as<std::string>());
+                const Playrates playrates =
+                    computePlayrates(db, legend, discoverDeckListRoots(), regions);
                 const CardRanker ranker(db, weights);
                 const auto ranked = ranker.rank(legend, playrates);
                 const int top = vm["top"].as<int>();
@@ -604,6 +631,7 @@ int main(int argc, char* argv[]) {
                                                          : nlohmann::json(legend_name);
                     meta["weights_source"] = weights_source;
                     meta["lists"] = playrates.lists;
+                    meta["region"] = regions.describe();
                     std::cout << cardRankingToJson(ranked, top, meta).dump(2) << "\n";
                 } else {
                     std::vector<std::string> header = {
@@ -615,7 +643,8 @@ int main(int argc, char* argv[]) {
                             ", " + std::to_string(ranked.size()) + " cards, one printing per name",
                         "Playrates: " + (playrates.lists > 0
                                              ? std::to_string(playrates.lists) + " saved lists"
-                                             : std::string("no saved lists found (playrate 0)")),
+                                             : std::string("no saved lists found (playrate 0)")) +
+                            (regions.all() ? std::string() : " (region " + regions.describe() + ")"),
                         "Weights: " + weights_source,
                         "E = (V / C_eff) / mean of the same card type and energy band",
                     };
@@ -636,7 +665,40 @@ int main(int argc, char* argv[]) {
                 uint64_t seed = 1;
                 if (vm.count("build-games")) games = vm["build-games"].as<int>();
                 if (vm.count("build-seed")) seed = vm["build-seed"].as<uint64_t>();
-                const DeckBuild built = buildLegendDeck(cards.db, legend);
+                DeckBuildOptions options;
+                if (vm.count("build-mode")) {
+                    const auto text = vm["build-mode"].as<std::string>();
+                    const auto mode = parseBuildMode(text);
+                    if (!mode)
+                        throw std::invalid_argument("--build-mode must be legacy, ranked or sleeper, not '" +
+                                                    text + "'");
+                    options.mode = *mode;
+                }
+                if (vm.count("region")) {
+                    // Validate now so a bad token fails before any work.
+                    const RegionFilter regions = RegionFilter::parse(vm["region"].as<std::string>());
+                    if (!regions.all())
+                        options.regions.assign(regions.codes().begin(), regions.codes().end());
+                }
+                if (vm.count("swap-budget")) {
+                    options.swap_budget = vm["swap-budget"].as<int>();
+                    if (options.swap_budget < 0) throw std::invalid_argument("--swap-budget must be >= 0");
+                }
+                if (vm.count("archetype")) {
+                    options.archetype_index = vm["archetype"].as<int>();
+                    if (options.archetype_index < 0) throw std::invalid_argument("--archetype must be >= 0");
+                }
+                if (vm.count("max-sleeper-copies")) {
+                    options.max_sleeper_copies = vm["max-sleeper-copies"].as<int>();
+                    if (options.max_sleeper_copies < 0)
+                        throw std::invalid_argument("--max-sleeper-copies must be >= 0");
+                }
+                if (vm.count("legality-date")) options.legality_date = vm["legality-date"].as<int>();
+                if (vm.count("card-weights"))
+                    options.weights = loadCardValueWeights(vm["card-weights"].as<std::string>());
+                const DeckBuild built = options.mode == BuildMode::Legacy && options.regions.empty()
+                                            ? buildLegendDeck(cards.db, legend)
+                                            : buildLegendDeck(cards.db, legend, options);
                 std::cout << formatLegendPlaybook(cards.db, cards.registry, built, games, seed);
             } catch (const std::exception& e) {
                 std::cerr << "Failed to build a deck: " << e.what() << "\n";
