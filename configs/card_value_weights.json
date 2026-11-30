@@ -5,25 +5,25 @@
     "energy": 1.0,
     "power": 1.6,
     "min": 0.5,
-    "tempo_penalty_additional_cost": 1.0,
-    "tempo_penalty_temporary": 0.5,
-    "self_discount_realization": 0.5
+    "tempo_penalty_additional_cost": 1.5,
+    "tempo_penalty_temporary": 1.2,
+    "self_discount_realization": 0.6
   },
   "card_draw": {
-    "weight": 2.4,
+    "weight": 1.8,
     "repeatable_multiplier": 1.7,
     "per_card": 1.0,
     "from_look": 0.6,
-    "dig_per_card": 0.25,
+    "dig_per_card": 0.15,
     "tutor": 0.8,
-    "predict": 0.3,
+    "predict": 0.15,
     "recycle": 0.15,
     "recursion": 0.8,
     "symmetric_per_card": 0.2,
     "opponent_per_card": -0.3
   },
   "free_cards": {
-    "weight": 2.6,
+    "weight": 2.0,
     "free_play": 1.5,
     "cheat_from_deck": 0.5,
     "per_token": 0.5
@@ -37,13 +37,13 @@
   },
   "baseline": {
     "weight": 1.0,
-    "might_per_point": 0.35,
+    "might_per_point": 0.45,
     "per_tempo_keyword": 0.25,
     "enters_ready": 0.3,
     "readies_unit": 0.3,
     "changes_might": 0.4,
-    "removal": 1.5,
-    "damage": 1.0,
+    "removal": 1.8,
+    "damage": 1.25,
     "stun": 0.75,
     "counter": 1.5,
     "bounce": 1.0,
@@ -59,6 +59,7 @@
     "exponent": 0.75
   },
   "overrides": {
-    "_comment": "Per-card CardEffectProfile fixes, keyed by card name (case-insensitive) or def_id, e.g. \"Some Card\": {\"repeatable_draw\": true, \"cards_drawn\": 1}. Field names are CardEffectProfile's (src/rules/card_features.h)."
+    "_comment": "Per-card CardEffectProfile fixes, keyed by card name (case-insensitive) or def_id, e.g. \"Some Card\": {\"repeatable_draw\": true, \"cards_drawn\": 1}. Field names are CardEffectProfile's (src/rules/card_features.h).",
+    "Undying Loyalty": {"free_play": false, "self_discount": 0}
   }
 }

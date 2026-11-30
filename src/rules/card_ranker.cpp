@@ -120,7 +120,14 @@ std::string bandLabel(const CardValueWeights& w, int band) {
 
 // ─── Weights ──────────────────────────────────────────────────────────────────
 
-CardValueWeights defaultCardValueWeights() { return CardValueWeights{}; }
+CardValueWeights defaultCardValueWeights() {
+    CardValueWeights w;
+    // Mirrors configs/card_value_weights.json: Undying Loyalty's trash cheat and
+    // tribal "if you choose a Bird, Cat, Dog, or Poro" self-discount were
+    // overvaluing a tightly restricted reanimation spell as a top sleeper.
+    w.overrides["undying loyalty"] = nlohmann::json{{"free_play", false}, {"self_discount", 0}};
+    return w;
+}
 
 CardValueWeights cardValueWeightsFromJson(const nlohmann::json& j) {
     CardValueWeights w;

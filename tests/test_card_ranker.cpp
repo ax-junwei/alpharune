@@ -177,6 +177,17 @@ TEST_F(CardRankerTest, CostDiscountsAreReadAndCostLimitsAreNot) {
     const auto level = extractCardEffectProfile(synthetic(
         CardType::Spell, 5, "Draw 2.\n[Level 6][>] This costs [2] less.\n[Level 11][>] This costs [4] less instead."));
     EXPECT_DOUBLE_EQ(level.self_discount, 4.0);
+
+    // A tribal "if you choose a ..." self-discount is too conditional to count.
+    const auto tribal = extractCardEffectProfile(synthetic(
+        CardType::Spell, 2,
+        "This costs [2] less if you choose a Bird, Cat, Dog, or Poro.\nDraw 1."));
+    EXPECT_DOUBLE_EQ(tribal.self_discount, 0.0);
+    EXPECT_DOUBLE_EQ(tribal.cost_discount, 0.0);
+    // Board-state conditions are still a self-discount (realization haircuts them).
+    const auto board = extractCardEffectProfile(synthetic(
+        CardType::Spell, 3, "This costs [2] less if you control a gear.\nDraw 1."));
+    EXPECT_DOUBLE_EQ(board.self_discount, 2.0);
 }
 
 TEST_F(CardRankerTest, SacrificeIsNotRemovalAndRecycleCostIsNotRecursion) {
@@ -225,12 +236,12 @@ TEST_F(CardRankerTest, EffectiveCostFollowsTheFormula) {
     EXPECT_DOUBLE_EQ(zero.effective_cost, 0.5);
     const auto extra = ranker.scoreCard(
         synthetic(CardType::Spell, 2, "As an additional cost to play this, discard 1.\nDraw 2."));
-    EXPECT_DOUBLE_EQ(extra.tempo_penalty, 1.0);
-    EXPECT_DOUBLE_EQ(extra.effective_cost, 3.0);
+    EXPECT_DOUBLE_EQ(extra.tempo_penalty, 1.5);
+    EXPECT_DOUBLE_EQ(extra.effective_cost, 3.5);
     const auto cheap = ranker.scoreCard(
         synthetic(CardType::Unit, 5, "I cost [2] less if you control a facedown card.", 5));
-    EXPECT_DOUBLE_EQ(cheap.self_discount, 1.0);  // realized at 0.5
-    EXPECT_DOUBLE_EQ(cheap.effective_cost, 4.0);
+    EXPECT_DOUBLE_EQ(cheap.self_discount, 1.2);  // realized at 0.6
+    EXPECT_DOUBLE_EQ(cheap.effective_cost, 3.8);
 }
 
 TEST_F(CardRankerTest, DrawFreePlayAndDiscountStaplesBeatVanillaOfTheSameBand) {
@@ -248,7 +259,7 @@ TEST_F(CardRankerTest, DrawFreePlayAndDiscountStaplesBeatVanillaOfTheSameBand) {
     // Repeatable draw is worth 1.7x the same one-shot draw.
     const auto once = ranker.scoreCard(synthetic(CardType::Unit, 3, "When you play me, draw 1.", 3));
     EXPECT_NEAR(draw.draw_value, 1.7 * once.draw_value, 1e-9);
-    EXPECT_NEAR(once.draw_value, 2.4 * 1.0, 1e-9);  // the card drawn, not also a card "seen"
+    EXPECT_NEAR(once.draw_value, 1.8 * 1.0, 1e-9);  // the card drawn, not also a card "seen"
 
     // Over the real pool: in each (type, band) with both, cards carrying draw,
     // free plays or discounts average a higher E than cards with no feature.
@@ -411,15 +422,26 @@ TEST_F(CardRankerTest, ShippedWeightsFileMatchesCompiledDefaults) {
     nlohmann::json b = cardValueWeightsToJson(defaultCardValueWeights());
     EXPECT_EQ(a, b) << "edit both configs/card_value_weights.json and CardValueWeights";
     const auto d = defaultCardValueWeights();
-    EXPECT_DOUBLE_EQ(d.w_draw, 2.4);
+    EXPECT_DOUBLE_EQ(d.w_draw, 1.8);
+    EXPECT_DOUBLE_EQ(d.predict, 0.15);
+    EXPECT_DOUBLE_EQ(d.dig_per_card, 0.15);
     EXPECT_DOUBLE_EQ(d.repeatable_draw_multiplier, 1.7);
-    EXPECT_DOUBLE_EQ(d.w_free, 2.6);
+    EXPECT_DOUBLE_EQ(d.w_free, 2.0);
     EXPECT_DOUBLE_EQ(d.w_discount, 2.2);
     EXPECT_DOUBLE_EQ(d.w_baseline, 1.0);
+    EXPECT_DOUBLE_EQ(d.might_per_point, 0.45);
+    EXPECT_DOUBLE_EQ(d.removal, 1.8);
+    EXPECT_DOUBLE_EQ(d.damage, 1.25);
+    EXPECT_DOUBLE_EQ(d.tempo_penalty_temporary, 1.2);
+    EXPECT_DOUBLE_EQ(d.tempo_penalty_additional_cost, 1.5);
+    EXPECT_DOUBLE_EQ(d.self_discount_realization, 0.6);
     EXPECT_DOUBLE_EQ(d.power_coeff, 1.6);
     EXPECT_DOUBLE_EQ(d.min_cost, 0.5);
     EXPECT_DOUBLE_EQ(d.sleeper_playrate_threshold, 0.15);
     EXPECT_DOUBLE_EQ(d.sleeper_exponent, 0.75);
+    ASSERT_TRUE(d.overrides.count("undying loyalty"));
+    EXPECT_EQ(d.overrides.at("undying loyalty"),
+              (nlohmann::json{{"free_play", false}, {"self_discount", 0}}));
 }
 
 TEST_F(CardRankerTest, WeightsJsonRoundTripsAndRejectsWrongTypes) {
@@ -434,7 +456,7 @@ TEST_F(CardRankerTest, WeightsJsonRoundTripsAndRejectsWrongTypes) {
     // A partial file keeps the other defaults.
     const CardValueWeights partial = cardValueWeightsFromJson({{"free_cards", {{"weight", 9.0}}}});
     EXPECT_DOUBLE_EQ(partial.w_free, 9.0);
-    EXPECT_DOUBLE_EQ(partial.w_draw, 2.4);
+    EXPECT_DOUBLE_EQ(partial.w_draw, 1.8);
 }
 
 // ─── DeckValidator::validateOn ──────────────────────────────────────────────
@@ -608,7 +630,7 @@ TEST_F(CardRankerTest, DigCountsOnlyCardsSeenBeyondTheDraw) {
     EXPECT_EQ(progress.cards_drawn, 4);
     EXPECT_EQ(progress.dig, 0);
     const auto s = CardRanker(g_db).scoreCard(named("Progress Day"));
-    EXPECT_NEAR(s.draw_value, 2.4 * 4.0, 1e-9) << "draw_per_card only, no dig_per_card on top";
+    EXPECT_NEAR(s.draw_value, 1.8 * 4.0, 1e-9) << "draw_per_card only, no dig_per_card on top";
 
     // A look keeps the cards it shows beyond the one drawn.
     const auto look = extractCardEffectProfile(synthetic(
@@ -682,7 +704,7 @@ TEST_F(CardRankerTest, OpponentAndSymmetricDrawsAreNotOwnDraws) {
     // Scored: Detonate's draw costs, Invert Timelines' wheel is worth little.
     const CardRanker ranker(g_db);
     EXPECT_LT(ranker.scoreCard(named("Detonate")).draw_value, 0.0);
-    EXPECT_NEAR(ranker.scoreCard(named("Invert Timelines")).draw_value, 2.4 * 0.2 * 4, 1e-9);
+    EXPECT_NEAR(ranker.scoreCard(named("Invert Timelines")).draw_value, 1.8 * 0.2 * 4, 1e-9);
     // deck_breakdown's reading still counts every printed draw.
     EXPECT_EQ(card_text::scanDraws("kill a gear. its controller draws 2.", false).blind, 2);
 }
@@ -719,6 +741,56 @@ TEST_F(CardRankerTest, RiftboundRootDotDoesNotDoubleCountLists) {
     if (saved_root_c) setenv("RIFTBOUND_ROOT", saved_root.c_str(), 1);
     else unsetenv("RIFTBOUND_ROOT");
     fs::remove_all(tmp);
+}
+
+TEST_F(CardRankerTest, UndyingLoyaltyIsOverriddenAndNotATopSleeper) {
+    // Raw extraction still sees the trash cheat ("ignoring its cost") but the
+    // tribal "if you choose a ..." line is not a reliable self-discount.
+    const CardEffectProfile raw = extractCardEffectProfile(named("Undying Loyalty"));
+    EXPECT_TRUE(raw.free_play);
+    EXPECT_TRUE(raw.cheat_from_trash);
+    EXPECT_DOUBLE_EQ(raw.self_discount, 0.0);
+
+    // Default compiled weights (and the shipped JSON) cap free_play and
+    // self_discount so the restricted reanimation spell is not a top sleeper.
+    const CardRanker ranker(g_db);
+    const CardEffectProfile p = ranker.profile(named("Undying Loyalty"));
+    EXPECT_TRUE(p.overridden);
+    EXPECT_FALSE(p.free_play);
+    EXPECT_DOUBLE_EQ(p.self_discount, 0.0);
+    EXPECT_DOUBLE_EQ(ranker.scoreCard(named("Undying Loyalty")).self_discount, 0.0);
+    EXPECT_DOUBLE_EQ(ranker.scoreCard(named("Undying Loyalty")).free_value, 0.0);
+
+    const std::string path = repoFile("configs/card_value_weights.json");
+    ASSERT_FALSE(path.empty());
+    const CardEffectProfile from_file =
+        CardRanker(g_db, loadCardValueWeights(path)).profile(named("Undying Loyalty"));
+    EXPECT_TRUE(from_file.overridden);
+    EXPECT_FALSE(from_file.free_play);
+    EXPECT_DOUBLE_EQ(from_file.self_discount, 0.0);
+
+    const Playrates rates = computePlayrates(g_db, kInvalidId, discoverDeckListRoots());
+    ASSERT_GT(rates.lists, 0);
+    const auto ranked = ranker.rank(kInvalidId, rates);
+    const CardScoreBreakdown* loyalty = nullptr;
+    std::vector<const CardScoreBreakdown*> sleepers;
+    for (const auto& s : ranked) {
+        if (s.name == "Undying Loyalty") loyalty = &s;
+        if (s.sleeper_eligible) sleepers.push_back(&s);
+    }
+    ASSERT_NE(loyalty, nullptr);
+    std::stable_sort(sleepers.begin(), sleepers.end(),
+                     [](const CardScoreBreakdown* a, const CardScoreBreakdown* b) {
+                         if (a->sleeper != b->sleeper) return a->sleeper > b->sleeper;
+                         return a->rank < b->rank;
+                     });
+    const size_t top_n = 10;
+    for (size_t i = 0; i < sleepers.size() && i < top_n; ++i) {
+        EXPECT_NE(sleepers[i]->name, "Undying Loyalty")
+            << "Undying Loyalty is sleeper #" << (i + 1) << " of " << sleepers.size()
+            << " (sleeper " << sleepers[i]->sleeper << ", E " << sleepers[i]->efficiency
+            << ", playrate " << sleepers[i]->playrate << ")";
+    }
 }
 
 }  // namespace riftbound::test::card_ranker

@@ -7,9 +7,9 @@
 /// default 20261123, and not a token card):
 ///
 ///   C_eff(c) = max(min_cost, 1.0 * energy + 1.6 * power + tempo_penalty - self_discount)
-///   V(c)     = 2.4 * Draw(c) * (1.7 when the draw repeats)   (own draws; a card
+///   V(c)     = 1.8 * Draw(c) * (1.7 when the draw repeats)   (own draws; a card
 ///              every player or the opponent draws is weighted 0.2 / -0.3)
-///            + 2.6 * FreeCards(c)          (free plays, cost cheats, tokens)
+///            + 2.0 * FreeCards(c)          (free plays, cost cheats, tokens)
 ///            + 2.2 * Discounts(c)          (other cards' cost reductions, ramp)
 ///            + 1.0 * Baseline(c)           (stats, tempo keywords, interaction)
 ///   R(c)     = V(c) / C_eff(c)
@@ -49,25 +49,25 @@ struct CardValueWeights {
     double energy_coeff = 1.0;
     double power_coeff = 1.6;
     double min_cost = 0.5;
-    double tempo_penalty_additional_cost = 1.0;  // a mandatory additional cost
-    double tempo_penalty_temporary = 0.5;        // [Temporary]
-    double self_discount_realization = 0.5;      // printed self-discounts are conditional
+    double tempo_penalty_additional_cost = 1.5;  // a mandatory additional cost
+    double tempo_penalty_temporary = 1.2;        // [Temporary]
+    double self_discount_realization = 0.6;      // printed self-discounts are conditional
 
     // Card draw / dig / tutor / recursion.
-    double w_draw = 2.4;
+    double w_draw = 1.8;
     double repeatable_draw_multiplier = 1.7;
     double draw_per_card = 1.0;
     double draw_from_look = 0.6;
-    double dig_per_card = 0.25;
+    double dig_per_card = 0.15;
     double tutor = 0.8;
-    double predict = 0.3;
+    double predict = 0.15;
     double recycle = 0.15;
     double recursion = 0.8;
     double symmetric_per_card = 0.2;   // every player draws (a wheel): mostly card quality
     double opponent_per_card = -0.3;   // the opponent draws: a cost, not a gain
 
     // Free card generation / cost cheats.
-    double w_free = 2.6;
+    double w_free = 2.0;
     double free_play = 1.5;
     double cheat_from_deck = 0.5;
     double per_token = 0.5;
@@ -81,13 +81,13 @@ struct CardValueWeights {
 
     // Board / tempo / interaction baseline.
     double w_baseline = 1.0;
-    double might_per_point = 0.35;
+    double might_per_point = 0.45;
     double per_tempo_keyword = 0.25;
     double enters_ready = 0.3;
     double readies_unit = 0.3;
     double changes_might = 0.4;
-    double removal = 1.5;
-    double damage = 1.0;
+    double removal = 1.8;
+    double damage = 1.25;
     double stun = 0.75;
     double counter = 1.5;
     double bounce = 1.0;

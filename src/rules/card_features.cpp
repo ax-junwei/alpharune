@@ -720,7 +720,13 @@ CardEffectProfile extractCardEffectProfile(const CardDef& card) {
                           containsPhrase(line, "this card costs");
         if (self) {
             self_discount_line[li] = true;
-            p.self_discount = std::max(p.self_discount, amount);
+            // A discount that only applies if a particular kind of card is
+            // chosen (Undying Loyalty: "if you choose a Bird, Cat, Dog, or
+            // Poro") is too narrow to treat as a reliable self-discount.
+            // Board-state conditions ("if you control", "if an opponent")
+            // still count, and self_discount_realization haircuts them.
+            if (!containsPhrase(line, "if you choose a"))
+                p.self_discount = std::max(p.self_discount, amount);
         } else {
             p.cost_discount += amount;
             if (!containsPhrase(line, "next")) p.repeatable_discount = true;
