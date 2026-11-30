@@ -30,6 +30,7 @@
 /// Wiring: see `buildAgent` in `src/main.cpp` (`mcts:sims=N`).
 
 #include "agent_interface.h"
+#include "agents/determinizer_mode.h"
 
 #include <cstdint>
 #include <memory>
@@ -144,6 +145,13 @@ int chooseMixedRootAction(const std::vector<int>& visits, std::mt19937_64& rng);
 /// deck lists and the engine seed, as MctsAgent does, to keep a mirror of the
 /// live game that the worlds are drawn from — only the drawing is honest.
 ///
+/// `det` (DeterminizerOptions) chooses how a sampled world draws the
+/// opponent's unseen cards: Uniform (the default: a random legal deck around
+/// their legend) or Weighted (tournament-weighted: the legend's tournament
+/// lists conditioned on what the player has seen, agents/deck_prior.h; the
+/// prior is read once per process, `DeckPriorIndex::shared`). Weighted with
+/// `WorldModel::Perfect` is rejected (std::invalid_argument).
+///
 /// `WorldModel::Perfect` searches in copies of the real game instead: it sees
 /// the opponent's hand and both deck orders. A benchmark rung only, never a
 /// teacher. The root mix is the same either way: it chooses among legal
@@ -172,7 +180,8 @@ public:
                 uint64_t    mcts_seed,
                 int         sims,
                 WorldModel  world = WorldModel::Sampled,
-                MatchFormat format = MatchFormat::BestOf1);
+                MatchFormat format = MatchFormat::BestOf1,
+                DeterminizerOptions det = {});
     ~IsMctsAgent() override;
 
     IsMctsAgent(const IsMctsAgent&) = delete;
@@ -193,6 +202,9 @@ public:
     void setCheckWorlds(bool on);
     /// Worlds checked so far.
     long worldsChecked() const;
+    /// How its sampled worlds draw the opponent's unseen cards (Uniform for
+    /// world=perfect, which draws none).
+    DeterminizerMode determinizerMode() const;
 
 private:
     struct Impl;
@@ -203,7 +215,8 @@ private:
 /// sampled worlds), answering only with an action the engine offered. The
 /// action it plays is that search's root mix.
 ///
-/// CLI: `alpha`, or `alpha:sims=N[,world=sampled|perfect]`. With no `sims`,
+/// CLI: `alpha`, or `alpha:sims=N[,world=sampled|perfect][,det=uniform|weighted]`
+/// (agents/search_agent_spec.h). With no `sims`,
 /// the budget is `kDefaultSims` — 50, the same budget as the
 /// `ismcts:sims=50` matchup seat. `world=perfect` searches the real hidden
 /// cards instead.
@@ -219,7 +232,8 @@ public:
                uint64_t    search_seed,
                int         sims = kDefaultSims,
                IsMctsAgent::WorldModel world = IsMctsAgent::WorldModel::Sampled,
-               MatchFormat format = MatchFormat::BestOf1);
+               MatchFormat format = MatchFormat::BestOf1,
+               DeterminizerOptions det = {});
     ~AlphaAgent() override;
 
     AlphaAgent(const AlphaAgent&) = delete;

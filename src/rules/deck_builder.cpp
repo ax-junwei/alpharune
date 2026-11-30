@@ -750,6 +750,7 @@ std::vector<std::string> discoverListRoots() {
 struct SavedList {
     std::string display;
     std::vector<std::string> regions = {"UNKNOWN"};
+    CardDefId legend = kInvalidId;
     CardDefId champion = kInvalidId;
     std::vector<CardDefId> main;
     std::vector<CardDefId> battlefields;
@@ -786,7 +787,8 @@ CardDefId resolveCard(const CardDB& db, const std::string& entry) {
     return card ? card->id : kInvalidId;
 }
 
-/// A constructed list for `legend_id`, or nullopt when the file is not one.
+/// A constructed list for `legend_id` (kInvalidId: for any legend, recorded
+/// in `legend`), or nullopt when the file is not one.
 std::optional<SavedList> readSavedList(const std::filesystem::path& path, const CardDB& db,
                                        CardDefId legend_id) {
     std::ifstream file(path);
@@ -809,8 +811,9 @@ std::optional<SavedList> readSavedList(const std::filesystem::path& path, const 
         if (!parsed || section.empty()) continue;
         const CardDefId id = resolveCard(db, parsed->second);
         if (section == "legend") {
-            legend_ok = id == legend_id;
-            if (!legend_ok) return std::nullopt;
+            if (id == kInvalidId || (legend_id != kInvalidId && id != legend_id)) return std::nullopt;
+            legend_ok = true;
+            saved.legend = id;
             continue;
         }
         if (id == kInvalidId) {
@@ -833,9 +836,9 @@ std::optional<SavedList> readSavedList(const std::filesystem::path& path, const 
     return saved;
 }
 
-std::vector<SavedList> loadSavedLists(const CardDB& db, CardDefId legend,
-                                      const std::vector<std::string>& roots,
-                                      const RegionFilter& regions) {
+/// Every `.txt` file under `roots` (at most 200 kB), sorted, each file once
+/// when roots overlap.
+std::vector<std::filesystem::path> savedListFiles(const std::vector<std::string>& roots) {
     std::vector<std::filesystem::path> files;
     for (const std::string& root : roots) {
         std::error_code ec;
@@ -853,13 +856,23 @@ std::vector<SavedList> loadSavedLists(const CardDB& db, CardDefId legend,
         }
     }
     std::sort(files.begin(), files.end());
-    std::vector<SavedList> lists;
+    std::vector<std::filesystem::path> unique;
     std::set<std::string> canonical_seen;  // overlapping roots read a file once
     for (const std::filesystem::path& path : files) {
         std::error_code canon_err;
         const std::filesystem::path canon = std::filesystem::weakly_canonical(path, canon_err);
         if (!canonical_seen.insert(canon_err ? path.lexically_normal().string() : canon.string()).second)
             continue;
+        unique.push_back(path);
+    }
+    return unique;
+}
+
+std::vector<SavedList> loadSavedLists(const CardDB& db, CardDefId legend,
+                                      const std::vector<std::string>& roots,
+                                      const RegionFilter& regions) {
+    std::vector<SavedList> lists;
+    for (const std::filesystem::path& path : savedListFiles(roots)) {
         if (std::optional<SavedList> one = readSavedList(path, db, legend)) {
             if (!regions.includes(one->regions)) continue;
             lists.push_back(std::move(*one));
@@ -1063,6 +1076,25 @@ bool textAppears(const std::vector<MirrorGame>& games, const std::string& printe
 }  // namespace
 
 std::vector<std::string> discoverDeckListRoots() { return discoverListRoots(); }
+
+std::vector<TournamentList> loadTournamentLists(const CardDB& db,
+                                                const std::vector<std::string>& roots,
+                                                const RegionFilter& regions) {
+    std::vector<TournamentList> out;
+    for (const std::filesystem::path& path : savedListFiles(roots)) {
+        std::optional<SavedList> one = readSavedList(path, db, kInvalidId);
+        if (!one || !regions.includes(one->regions)) continue;
+        TournamentList list;
+        list.display = std::move(one->display);
+        list.regions = std::move(one->regions);
+        list.legend = one->legend;
+        list.champion = one->champion;
+        list.main = std::move(one->main);
+        list.runes = std::move(one->runes);
+        out.push_back(std::move(list));
+    }
+    return out;
+}
 
 DeckBuild buildLegendDeck(const CardDB& db, const std::string& legend_query) {
     return buildLegendDeck(db, legend_query, discoverListRoots());

@@ -49,7 +49,37 @@
 /// a Domain of the legend's, then a printing of it, as RandomDeckBuilder does.
 /// Taking "the true deck's unseen cards, shuffled" instead would hand the
 /// search the opponent's decklist.
+///
+/// ── Tournament-weighted determinization (DeterminizerMode::Weighted) ──
+///
+/// With a `DeckPriorIndex` (agents/deck_prior.h) the opponent's unseen cards
+/// are drawn from the tournament lists of their legend instead, conditioned
+/// on what the observer has seen — still only on that, never on a hidden
+/// card's true identity. The evidence: the legend, the chosen champion (when
+/// its identity is known), every Main Deck card of theirs whose identity the
+/// observer knows (the cards `DeckModel::seenCounts` counts, the chosen
+/// champion's object aside), and every rune of theirs the observer knows.
+///
+///   Step A, a list: each distinct list L_i of the legend gets
+///     log w_i = log(base_weight_i) - kChampionMismatch·[champion differs]
+///               + Σ_(c,k) seen ℓ(m_ic, k),
+///     ℓ(m, k) = log C(m, k) when m >= k, else -kCopyMismatch·(k - m);
+///   normalised (log-sum-exp) and one list L* drawn from the RNG.
+///   Step B, the cards: R = L*'s Main Deck minus the seen copies (legal pool
+///   cards only, within the copy limits), sorted then shuffled. Facedown
+///   slots take R's [Hidden] cards first; every other open slot takes R's
+///   next card with probability 1 - kTechTail, else (and once R is empty) a
+///   draw from the legend's smoothed marginal (mean copies + 0.02); the
+///   uniform pool is the last fallback. Copy limits and [Hidden] hold as in
+///   the uniform model, so `check` judges a weighted world the same way.
+///   Unseen runes: L*'s rune deck minus the seen runes, shuffled; then the
+///   legend's empirical Domain frequencies; then the uniform draw.
+/// A legend with no list in the index is drawn exactly as Uniform draws it.
+/// The posterior of Step A is cached for the last evidence seen (every
+/// simulation of one decision shares it).
 
+#include "agents/deck_prior.h"
+#include "agents/determinizer_mode.h"
 #include "core/card_db.h"
 #include "core/game_object.h"
 #include "core/game_state.h"
@@ -58,6 +88,7 @@
 
 #include <cstdint>
 #include <map>
+#include <memory>
 #include <random>
 #include <string>
 #include <vector>
@@ -77,11 +108,31 @@ struct WorldDraw {
     int placed = 0;        // known-but-unplaced cards put on a random slot
     int drawn = 0;         // opponent cards drawn from the deck model
     int runes_drawn = 0;   // opponent runes drawn
+    /// Weighted mode: the index into the legend's `LegendPrior::decks` of
+    /// the list drawn (-1: Uniform, or no list for the legend).
+    int prior_deck = -1;
+    int from_list = 0;     // opponent cards taken from that list's residual
 };
 
 class WorldSampler {
 public:
+    /// Weighted mode: Step A constants (see the file comment).
+    static constexpr double kChampionMismatch = 4.0;
+    static constexpr double kCopyMismatch = 3.5;
+    /// Weighted mode: chance that an open slot is drawn from the smoothed
+    /// marginal instead of the sampled list.
+    static constexpr double kTechTail = 0.05;
+
+    /// Uniform mode.
     explicit WorldSampler(const CardDB& db);
+    /// Weighted mode over `prior` (Uniform when it is null); the deck model's
+    /// pools are taken on the prior's legality date.
+    WorldSampler(const CardDB& db, std::shared_ptr<const DeckPriorIndex> prior);
+
+    DeterminizerMode mode() const {
+        return prior_ ? DeterminizerMode::Weighted : DeterminizerMode::Uniform;
+    }
+    const DeckPriorIndex* prior() const { return prior_.get(); }
 
     /// Rewrite `world` — the true position — so that every fact `observer`
     /// cannot know is drawn from `rng` (see the file comment). The engine's
@@ -110,8 +161,12 @@ private:
     const LegendPool& poolFor(CardDefId legend) const { return model_.poolFor(legend); }
     const CardDef* def(CardDefId id) const { return model_.def(id); }
 
+    struct PosteriorCache;
+
     const CardDB& db_;
     DeckModel model_;
+    std::shared_ptr<const DeckPriorIndex> prior_;     // Weighted only
+    std::shared_ptr<PosteriorCache> posterior_;       // Weighted only
 };
 
 } // namespace riftbound

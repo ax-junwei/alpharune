@@ -110,8 +110,10 @@ struct CardValueWeights {
 
 /// The compiled-in weights (identical to configs/card_value_weights.json).
 CardValueWeights defaultCardValueWeights();
-/// Weights from JSON. A key that is missing keeps its default. Throws
-/// std::runtime_error on a value of the wrong type.
+/// Weights from JSON, starting from `defaultCardValueWeights()`. A key that is
+/// missing keeps its default; `overrides` entries are merged over the default
+/// ones (a partial file keeps the Undying Loyalty override unless it patches
+/// that card itself). Throws std::runtime_error on a value of the wrong type.
 CardValueWeights cardValueWeightsFromJson(const nlohmann::json& j);
 nlohmann::json cardValueWeightsToJson(const CardValueWeights& w);
 /// Weights from a file. Throws std::runtime_error when unreadable or not JSON.

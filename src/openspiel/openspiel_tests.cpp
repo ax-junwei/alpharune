@@ -1331,14 +1331,15 @@ struct HonestRun {
 
 HonestRun playSearcherGame(const std::string& searcher_deck, const std::string& passer_deck,
                            bool searcher_is_p1, uint64_t seed, int sims,
-                           ::riftbound::IsMctsAgent::WorldModel model) {
+                           ::riftbound::IsMctsAgent::WorldModel model,
+                           ::riftbound::DeterminizerOptions det = {}) {
     const std::string d1 = searcher_is_p1 ? searcher_deck : passer_deck;
     const std::string d2 = searcher_is_p1 ? passer_deck : searcher_deck;
     auto game = ::open_spiel::LoadGame("riftbound(deck1=" + d1 + ",deck2=" + d2 +
                                        ",seed=" + std::to_string(seed) + ")");
     const auto& rb_game = static_cast<const RiftboundGame&>(*game);
     ::riftbound::IsMctsAgent agent(d1, d2, "ignored", seed, /*mcts_seed=*/seed * 31 + 7, sims,
-                                   model);
+                                   model, ::riftbound::MatchFormat::BestOf1, det);
     RecordingSearcher searcher(agent);
     PasserAgent passer;
     ::riftbound::EventBus bus;
@@ -1484,6 +1485,100 @@ TEST_F(IsMctsHonestTest, EveryWorldOfAGameAgreesWithWhatTheSearcherKnows) {
     EXPECT_GT(searched, 100);
     EXPECT_EQ(worlds, static_cast<long>(searched) * 10);
     RecordProperty("worlds_checked", static_cast<int>(worlds));
+}
+
+// ─── Phase 3: tournament-weighted determinization (det=weighted) ──────────
+
+namespace {
+const ::riftbound::DeterminizerOptions kWeighted{::riftbound::DeterminizerMode::Weighted, "ALL"};
+}
+
+// The honesty property holds for weighted worlds too: games that differ only
+// in cards the searcher cannot see get the same searches.
+TEST_F(IsMctsHonestTest, WeightedWorldsGiveTheSameSearchForIndistinguishableGames) {
+    constexpr int kSims = 16;
+    int total_compared = 0;
+    for (bool p1 : {true, false}) {
+        const uint64_t seed = p1 ? 63001 : 63002;
+        const HonestRun base = playSearcherGame(yi_, fiora_, p1, seed, kSims,
+                                                ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                                kWeighted);
+        for (const std::string& variant : {reordered_, other_}) {
+            const HonestRun run = playSearcherGame(yi_, variant, p1, seed, kSims,
+                                                   ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                                   kWeighted);
+            const auto [compared, differ] = compareRuns(base, run);
+            EXPECT_EQ(differ, 0) << variant << (p1 ? " (searcher P1)" : " (searcher P2)")
+                                 << ": " << differ << " of " << compared
+                                 << " weighted searches differ between indistinguishable games";
+            EXPECT_GE(compared, 20) << variant << ": the games diverged too early to compare";
+            total_compared += compared;
+        }
+    }
+    std::cout << "[ weighted honest search: " << total_compared << " searches compared ]\n";
+}
+
+// alpha:sims=25,det=weighted: every world of a whole game passes
+// WorldSampler::check (setCheckWorlds), both seats.
+TEST_F(IsMctsHonestTest, EveryWeightedWorldOfAGameAgreesWithWhatTheSearcherKnows) {
+    const auto& rb_game = static_cast<const RiftboundGame&>(*game_);
+    long worlds = 0;
+    int searched = 0;
+    for (bool p1 : {true, false}) {
+        const uint64_t seed = p1 ? 64001 : 64002;
+        constexpr int kSims = 25;
+        ::riftbound::IsMctsAgent agent(yi_, fiora_, "ignored", seed, seed + 5, kSims,
+                                       ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                       ::riftbound::MatchFormat::BestOf1, kWeighted);
+        EXPECT_EQ(agent.determinizerMode(), ::riftbound::DeterminizerMode::Weighted);
+        agent.setCheckWorlds(true);
+        RecordingSearcher searcher(agent);
+        ::riftbound::RandomPlayerAgent other(seed ^ 0x77u);
+        ::riftbound::EventBus bus;
+        GameEngine engine(rb_game.cardDb(), bus, rb_game.cardRegistry());
+        try {
+            if (p1) engine.runGame(rb_game.deck1(), rb_game.deck2(), searcher, other, seed);
+            else    engine.runGame(rb_game.deck1(), rb_game.deck2(), other, searcher, seed);
+        } catch (const std::exception& e) {
+            FAIL() << "seed " << seed << ": " << e.what();
+        }
+        EXPECT_TRUE(engine.state().game_over);
+        worlds += agent.worldsChecked();
+        for (const auto& s : searcher.searches) if (s.searched) ++searched;
+    }
+    EXPECT_GT(searched, 50);
+    EXPECT_EQ(worlds, static_cast<long>(searched) * 25);
+    std::cout << "[ weighted worlds checked: " << worlds << " ]\n";
+}
+
+// The same seeds play the same game with det=weighted (AlphaAgent, the
+// matchup seat), and the mode is wired: uniform is the default.
+TEST(IsMctsAgentTest, WeightedWorldsAreAFunctionOfTheSeeds) {
+    auto play = [](uint64_t seed, ::riftbound::DeterminizerOptions det) {
+        auto game = loadGame(1);
+        const auto& rb_game = static_cast<const RiftboundGame&>(*game);
+        ::riftbound::AlphaAgent agent(deckFile("yi_rebuild.txt"), deckFile("fiora.txt"), "ignored",
+                                      seed, 7, 12, ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                      ::riftbound::MatchFormat::BestOf1, det);
+        ::riftbound::RandomAgent random(seed + 1);
+        ::riftbound::EventBus bus;
+        GameEngine engine(rb_game.cardDb(), bus, rb_game.cardRegistry());
+        engine.runGame(rb_game.deck1(), rb_game.deck2(), agent, random, seed);
+        return engine.state().action_history;
+    };
+    const auto first = play(65001, kWeighted);
+    const auto second = play(65001, kWeighted);
+    ASSERT_GT(first.size(), 30u);
+    EXPECT_EQ(first, second);
+
+    ::riftbound::IsMctsAgent plain(deckFile("yi_rebuild.txt"), deckFile("fiora.txt"), "ignored",
+                                   1, 2, 4);
+    EXPECT_EQ(plain.determinizerMode(), ::riftbound::DeterminizerMode::Uniform);
+    EXPECT_THROW(::riftbound::IsMctsAgent(deckFile("yi_rebuild.txt"), deckFile("fiora.txt"),
+                                          "ignored", 1, 2, 4,
+                                          ::riftbound::IsMctsAgent::WorldModel::Perfect,
+                                          ::riftbound::MatchFormat::BestOf1, kWeighted),
+                 std::invalid_argument);
 }
 
 // ─── Root mix: close visits are sampled; a clear best stays pure ───────────

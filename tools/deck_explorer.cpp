@@ -17,6 +17,7 @@
 #include "agents/mcts_agent.h"
 #include "agents/random_agent.h"
 #include "agents/random_player_agent.h"
+#include "agents/search_agent_spec.h"
 #include "openspiel/riftbound_game.h"
 #include "rules/deck_builder.h"
 #include "rules/deck_explorer.h"
@@ -77,28 +78,14 @@ const char* kUsage =
     "  --out-dir DIR            write candidates/, promoted/, recommended.txt,\n"
     "                           report.txt and report.json under DIR\n"
     "Agent specs: random, random-player[:pass=P], alpha[:sims=N], ismcts:sims=N,\n"
-    "mcts:sims=N.\n";
+    "mcts:sims=N. alpha and ismcts also take ,world=sampled|perfect and\n"
+    ",det=uniform|weighted (tournament-weighted worlds; det_region=NA+EU filters\n"
+    "the lists), e.g. --stage3-agent alpha:sims=50,det=weighted.\n";
 
-struct Spec {
-    std::string kind;
-    int sims = 0;
-};
-
-Spec parseSearchSpec(const std::string& s) {
-    Spec out;
-    const auto colon = s.find(':');
-    out.kind = s.substr(0, colon);
-    if (out.kind != "alpha" && out.kind != "ismcts" && out.kind != "mcts")
-        throw std::invalid_argument("unknown agent '" + s + "'");
-    out.sims = out.kind == "alpha" ? AlphaAgent::kDefaultSims : 0;
-    if (colon != std::string::npos) {
-        const std::string rest = s.substr(colon + 1);
-        if (rest.rfind("sims=", 0) != 0) throw std::invalid_argument("agent '" + s + "': expected sims=N");
-        out.sims = std::stoi(rest.substr(5));
-    }
-    if (out.sims <= 0) throw std::invalid_argument("agent '" + s + "' needs sims=N with N > 0");
-    return out;
-}
+/// A search seat (agents/search_agent_spec.h, the same parser as the
+/// riftbound binary): alpha[:sims=N][,world=..][,det=uniform|weighted],
+/// ismcts:sims=N[,...], mcts:sims=N.
+SearchAgentSpec parseSearchSpec(const std::string& s) { return parseSearchAgentSpec(s); }
 
 /// Validates every agent spec up front (a bad spec fails before any build).
 void checkAgentSpec(const std::string& s) {
@@ -109,16 +96,21 @@ void checkAgentSpec(const std::string& s) {
 AgentFactory buildFactory(const std::string& spec, const std::string& p1_path,
                           const std::string& p2_path) {
     if (spec == "random" || isRandomPlayerSpec(spec)) return {};  // GameRunner's own
-    const Spec s = parseSearchSpec(spec);
+    const SearchAgentSpec s = parseSearchSpec(spec);
     if (p1_path.empty() || p2_path.empty())
         throw std::runtime_error("search agent '" + spec + "' needs deck list files");
     return [s, p1_path, p2_path](int seat, uint64_t game_seed) -> std::unique_ptr<AgentInterface> {
         const uint64_t derived = game_seed * 2 + static_cast<uint64_t>(seat);
         if (s.kind == "mcts")
             return std::make_unique<MctsAgent>(p1_path, p2_path, "", game_seed, derived, s.sims);
+        const auto world = s.perfect_world ? IsMctsAgent::WorldModel::Perfect
+                                           : IsMctsAgent::WorldModel::Sampled;
+        const DeterminizerOptions det{s.det, s.det_region};
         if (s.kind == "ismcts")
-            return std::make_unique<IsMctsAgent>(p1_path, p2_path, "", game_seed, derived, s.sims);
-        return std::make_unique<AlphaAgent>(p1_path, p2_path, "", game_seed, derived, s.sims);
+            return std::make_unique<IsMctsAgent>(p1_path, p2_path, "", game_seed, derived, s.sims,
+                                                 world, MatchFormat::BestOf1, det);
+        return std::make_unique<AlphaAgent>(p1_path, p2_path, "", game_seed, derived, s.sims, world,
+                                            MatchFormat::BestOf1, det);
     };
 }
 

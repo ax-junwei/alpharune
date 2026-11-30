@@ -459,6 +459,29 @@ TEST_F(CardRankerTest, WeightsJsonRoundTripsAndRejectsWrongTypes) {
     EXPECT_DOUBLE_EQ(partial.w_draw, 1.8);
 }
 
+// PR #53 follow-up: a partial custom JSON starts from the compiled-in
+// defaults, so it does not drop the Undying Loyalty override; its own
+// overrides are merged over the default ones.
+TEST_F(CardRankerTest, PartialWeightsJsonKeepsUndyingLoyaltyOverride) {
+    const nlohmann::json undying = {{"free_play", false}, {"self_discount", 0}};
+    const CardValueWeights partial = cardValueWeightsFromJson({{"card_draw", {{"weight", 2.0}}}});
+    ASSERT_TRUE(partial.overrides.count("undying loyalty"));
+    EXPECT_EQ(partial.overrides.at("undying loyalty"), undying);
+    EXPECT_DOUBLE_EQ(partial.w_draw, 2.0);
+
+    const CardValueWeights more =
+        cardValueWeightsFromJson({{"overrides", {{"Hextech Ray", {{"counter", true}}}}}});
+    ASSERT_TRUE(more.overrides.count("undying loyalty"));
+    EXPECT_EQ(more.overrides.at("undying loyalty"), undying);
+    ASSERT_TRUE(more.overrides.count("hextech ray"));
+    EXPECT_EQ(more.overrides.at("hextech ray"), (nlohmann::json{{"counter", true}}));
+
+    // A file that patches Undying Loyalty itself wins.
+    const CardValueWeights patched =
+        cardValueWeightsFromJson({{"overrides", {{"Undying Loyalty", {{"free_play", true}}}}}});
+    EXPECT_EQ(patched.overrides.at("undying loyalty"), (nlohmann::json{{"free_play", true}}));
+}
+
 // ─── DeckValidator::validateOn ──────────────────────────────────────────────
 
 /// A deck legal on both dates whose legend can hold `card`, with `card` added

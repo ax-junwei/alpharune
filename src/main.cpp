@@ -16,7 +16,7 @@
 ///                       mirror of the live game; sees the opponent's hand and
 ///                       both deck orders (a benchmark, never a teacher);
 ///                       leaves scored by RiftboundHeuristicEvaluator (no rollout)
-///   ismcts:sims=N[,world=sampled|perfect]
+///   ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted]
 ///                     — information-set MCTS: our IsMctsSearch (the ISMCTSBot
 ///                       algorithm, reproducible for a seed), same evaluator.
 ///                       world=sampled (default) is honest: each simulation
@@ -26,12 +26,20 @@
 ///                       mixes actions with at least three quarters of the
 ///                       leader's visits, in proportion to those visits; a
 ///                       clear best is played outright
-///   alpha[:sims=N][,world=sampled|perfect]
+///   alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]
 ///                     — the same honest search as ismcts, including that
 ///                       root mix, for a seat in a real game. Omitting sims
 ///                       uses AlphaAgent::kDefaultSims (50), the
 ///                       ismcts:sims=50 matchup budget. Answers are taken
 ///                       from the actions the engine offers.
+///   det=uniform|weighted (ismcts/alpha, sampled worlds only; default
+///                       uniform) — how a world draws the opponent's unseen
+///                       cards: a random legal deck around their legend, or
+///                       tournament-weighted (their legend's tournament lists,
+///                       conditioned on the cards seen; agents/deck_prior.h).
+///                       det_region=CODES (NA+EU, default ALL) filters those
+///                       lists. Rejected for mcts and with world=perfect.
+///                       Parsed by agents/search_agent_spec.h.
 /// (agents/mcts_agent.{h,cpp}; keep this and the --help text below in step
 /// with that file.)
 ///
@@ -47,6 +55,7 @@
 #include "agents/mcts_agent.h"
 #include "agents/random_agent.h"
 #include "agents/random_player_agent.h"
+#include "agents/search_agent_spec.h"
 #include "cards/card_registry.h"
 #include "core/card_db.h"
 #include "openspiel/riftbound_game.h"
@@ -204,17 +213,11 @@ struct AgentSpec {
     int sims = 0;          // populated for mcts/ismcts/alpha
     bool sims_set = false; // alpha omits this and uses AlphaAgent::kDefaultSims
     bool perfect_world = false;   // ismcts/alpha: world=perfect (sees hidden cards)
+    DeterminizerOptions det;      // ismcts/alpha: det=uniform|weighted, det_region=CODES
     double pass = kDefaultPassProbability;   // random-player: how often it passes when it could act
 };
 
-bool isSearchAgent(const std::string& kind) {
-    return kind == "mcts" || kind == "ismcts" || kind == "alpha";
-}
-
-/// ismcts and alpha draw worlds; mcts searches the real position only.
-bool agentTakesWorld(const std::string& kind) {
-    return kind == "ismcts" || kind == "alpha";
-}
+bool isSearchAgent(const std::string& kind) { return isSearchAgentKind(kind); }
 
 AgentSpec parseAgentSpec(const std::string& s) {
     AgentSpec out;
@@ -232,55 +235,23 @@ AgentSpec parseAgentSpec(const std::string& s) {
             "Unknown agent kind '" + out.kind + "'. Expected one of: "
             "random, random-player, human, mcts, ismcts, alpha.");
     }
-    const bool search = isSearchAgent(out.kind);
-    if (colon != std::string::npos) {
-        auto rest = s.substr(colon + 1);
-        // key=value pairs separated by commas: sims=N, and for ismcts
-        // and alpha world=sampled|perfect.
-        size_t i = 0;
-        while (i < rest.size()) {
-            auto eq    = rest.find('=', i);
-            auto comma = rest.find(',', i);
-            if (comma == std::string::npos) comma = rest.size();
-            auto key = rest.substr(i, std::min(eq, comma) - i);
-            const bool world_key = agentTakesWorld(out.kind) && key == "world";
-            if (!search || (key != "sims" && !world_key) || eq == std::string::npos || eq > comma) {
-                throw std::runtime_error(
-                    "Agent spec '" + s + "': unrecognised option '" +
-                    rest.substr(i, comma - i) + "'." +
-                    (search ? (agentTakesWorld(out.kind)
-                                   ? " Expected sims=N or world=sampled|perfect."
-                                   : " Expected sims=N.")
-                            : " '" + out.kind + "' takes no options."));
-            }
-            auto val = rest.substr(eq + 1, comma - eq - 1);
-            if (world_key) {
-                if (val == "perfect") out.perfect_world = true;
-                else if (val == "sampled") out.perfect_world = false;
-                else throw std::runtime_error(
-                    "Agent spec '" + s + "': world must be sampled or perfect, got '" + val + "'.");
-                i = comma + 1;
-                continue;
-            }
-            size_t used = 0;
-            try { out.sims = std::stoi(val, &used); } catch (const std::exception&) { used = 0; }
-            if (used == 0 || used != val.size()) {
-                throw std::runtime_error(
-                    "Agent spec '" + s + "': sims must be a whole number, got '" + val + "'.");
-            }
-            out.sims_set = true;
-            i = comma + 1;
+    if (!isSearchAgent(out.kind)) {
+        if (colon != std::string::npos && colon + 1 < s.size()) {
+            throw std::runtime_error(
+                "Agent spec '" + s + "': unrecognised option '" + s.substr(colon + 1) +
+                "'. '" + out.kind + "' takes no options.");
         }
+        return out;
     }
-    // A bare "alpha" is the matchup seat: honest search, 50 simulations.
-    // mcts and ismcts still require an explicit sims=N (a bare "mcts" used
-    // to slip through with sims=0).
-    if (out.kind == "alpha" && !out.sims_set) out.sims = AlphaAgent::kDefaultSims;
-    if (search && out.sims <= 0) {
-        throw std::runtime_error(
-            "Agent '" + out.kind + "' requires sims=N with N > 0 (e.g. " +
-            out.kind + ":sims=50).");
-    }
+    // sims=N, and for ismcts and alpha world=sampled|perfect,
+    // det=uniform|weighted and det_region=CODES (agents/search_agent_spec.h,
+    // shared with deck_explorer).
+    const SearchAgentSpec search = parseSearchAgentSpec(s);
+    out.sims = search.sims;
+    out.sims_set = search.sims_set;
+    out.perfect_world = search.perfect_world;
+    out.det.mode = search.det;
+    out.det.region = search.det_region;
     return out;
 }
 
@@ -321,10 +292,10 @@ std::unique_ptr<AgentInterface> buildAgent(const AgentSpec& spec,
                                               : IsMctsAgent::WorldModel::Sampled;
         if (spec.kind == "alpha") {
             return std::make_unique<AlphaAgent>(
-                deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format);
+                deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format, spec.det);
         }
         return std::make_unique<IsMctsAgent>(
-            deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format);
+            deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format, spec.det);
     }
     throw std::runtime_error("Unsupported agent spec '" + spec.raw + "'");
 }
@@ -387,7 +358,7 @@ int main(int argc, char* argv[]) {
         "                    onto it only the choices made since its last\n"
         "                    one, so the cost per decision does not grow\n"
         "                    with the length of the game.\n"
-        "  ismcts:sims=N[,world=sampled|perfect]\n"
+        "  ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted]\n"
         "                    Information-set MCTS: the engine's own search\n"
         "                    (the algorithm of OpenSpiel's ISMCTSBot, made\n"
         "                    reproducible for a fixed seed), same N and\n"
@@ -407,7 +378,7 @@ int main(int argc, char* argv[]) {
         "                    agent searches from a copy of the live state at\n"
         "                    main-phase decisions only and answers every\n"
         "                    other decision at random.\n"
-        "  alpha[:sims=N][,world=sampled|perfect]\n"
+        "  alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]\n"
         "                    The same honest information-set search as ismcts,\n"
         "                    including that root mix, for seating an opponent\n"
         "                    in a real game. With no\n"
@@ -416,6 +387,12 @@ int main(int argc, char* argv[]) {
         "                    what the player knows. world=perfect searches the\n"
         "                    real hidden cards. It plays one of the actions the\n"
         "                    engine already offers.\n"
+        "  det=uniform|weighted (ismcts and alpha, sampled worlds only)\n"
+        "                    How a world draws the opponent's unseen cards:\n"
+        "                    uniform (default) from a legal deck around their\n"
+        "                    legend; weighted from their legend's tournament\n"
+        "                    lists, conditioned on the cards seen so far.\n"
+        "                    det_region=NA+EU (default ALL) filters those lists.\n"
         "\n"
         "Common invocations:\n"
         "  ./riftbound --deck-breakdown D.txt\n"
@@ -509,10 +486,10 @@ int main(int argc, char* argv[]) {
          "(validation/export tool; does not require decks)")
         ("agent1", po::value<std::string>()->default_value("random"),
          "Player 1 agent spec (see top of --help for full descriptions). "
-         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect] | alpha[:sims=N][,world=sampled|perfect]")
+         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]")
         ("agent2", po::value<std::string>()->default_value("random"),
          "Player 2 agent spec (see top of --help for full descriptions). "
-         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect] | alpha[:sims=N][,world=sampled|perfect]")
+         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]")
         ("web", po::value<std::string>()->default_value("auto"),
          "Web UI mode: auto (default — ON if any seat is human, else OFF), "
          "on (force ON: with no human seat this is spectator mode), off. "

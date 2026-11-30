@@ -9,6 +9,7 @@
 #include "agents/board_score.h"
 #include "agents/determinizer.h"
 #include "agents/friendly_harm.h"
+#include "agents/search_agent_spec.h"
 #include "openspiel/action_vocab.h"
 #include "openspiel/riftbound_game.h"
 #include "openspiel/riftbound_state.h"
@@ -815,8 +816,13 @@ struct IsMctsAgent::Impl {
 
     Impl(std::string d1, std::string d2,
          uint64_t engine_seed, uint64_t mcts_seed, int sim_count, WorldModel model,
-         MatchFormat format)
+         MatchFormat format, const DeterminizerOptions& det)
         : sims(sim_count), world_model(model) {
+        if (model == WorldModel::Perfect && det.mode == DeterminizerMode::Weighted) {
+            throw std::invalid_argument(
+                "IsMctsAgent: det=weighted chooses how a sampled world is drawn; "
+                "world=perfect draws none.");
+        }
         game = ::open_spiel::LoadGame(buildGameStr(d1, d2, engine_seed, format));
         if (!game) {
             throw std::runtime_error(
@@ -832,8 +838,13 @@ struct IsMctsAgent::Impl {
             /*max_simulations=*/sims,
             /*root_player_keys=*/model == WorldModel::Sampled);
         if (world_model == WorldModel::Sampled) {
-            sampler = std::make_unique<WorldSampler>(
-                static_cast<const openspiel::RiftboundGame&>(*game).cardDb());
+            const CardDB& db = static_cast<const openspiel::RiftboundGame&>(*game).cardDb();
+            if (det.mode == DeterminizerMode::Weighted) {
+                sampler = std::make_unique<WorldSampler>(
+                    db, DeckPriorIndex::shared(db, /*legality_date=*/0, det.region));
+            } else {
+                sampler = std::make_unique<WorldSampler>(db);
+            }
         }
         const char* env = std::getenv("RIFTBOUND_ISMCTS_CHECK_WORLDS");
         check_worlds = env && *env && std::string(env) != "0";
@@ -875,16 +886,20 @@ IsMctsAgent::IsMctsAgent(std::string deck1_path,
                          uint64_t    mcts_seed,
                          int         sims,
                          WorldModel  world,
-                         MatchFormat format)
+                         MatchFormat format,
+                         DeterminizerOptions det)
     : impl_(std::make_unique<Impl>(std::move(deck1_path),
                                    std::move(deck2_path),
-                                   engine_seed, mcts_seed, sims, world, format)) {}
+                                   engine_seed, mcts_seed, sims, world, format, det)) {}
 
 IsMctsAgent::~IsMctsAgent() = default;
 
 const SearchSummary& IsMctsAgent::lastSearch() const { return impl_->last; }
 void IsMctsAgent::setCheckWorlds(bool on) { impl_->check_worlds = on; }
 long IsMctsAgent::worldsChecked() const { return impl_->worlds_checked; }
+DeterminizerMode IsMctsAgent::determinizerMode() const {
+    return impl_->sampler ? impl_->sampler->mode() : DeterminizerMode::Uniform;
+}
 
 Intent IsMctsAgent::selectAction(const GameState& state,
                                  const std::vector<Intent>& legal_actions) {
@@ -925,15 +940,18 @@ Intent IsMctsAgent::selectAction(const GameState& state,
     return legal_actions[impl_->last.chosen];
 }
 
+static_assert(AlphaAgent::kDefaultSims == kDefaultAlphaSims,
+              "agents/search_agent_spec.h names the same default budget");
+
 // ─── AlphaAgent ────────────────────────────────────────────────────────────
 
 struct AlphaAgent::Impl {
     IsMctsAgent inner;
     Impl(std::string d1, std::string d2, std::string registry,
          uint64_t engine_seed, uint64_t search_seed, int sims,
-         IsMctsAgent::WorldModel world, MatchFormat format)
+         IsMctsAgent::WorldModel world, MatchFormat format, const DeterminizerOptions& det)
         : inner(std::move(d1), std::move(d2), std::move(registry),
-                engine_seed, search_seed, sims, world, format) {}
+                engine_seed, search_seed, sims, world, format, det) {}
 };
 
 AlphaAgent::AlphaAgent(std::string deck1_path,
@@ -943,7 +961,8 @@ AlphaAgent::AlphaAgent(std::string deck1_path,
                        uint64_t    search_seed,
                        int         sims,
                        IsMctsAgent::WorldModel world,
-                       MatchFormat format) {
+                       MatchFormat format,
+                       DeterminizerOptions det) {
     if (sims <= 0) {
         throw std::invalid_argument(
             "AlphaAgent requires sims > 0 (the bare 'alpha' seat uses " +
@@ -951,7 +970,7 @@ AlphaAgent::AlphaAgent(std::string deck1_path,
     }
     impl_ = std::make_unique<Impl>(std::move(deck1_path), std::move(deck2_path),
                                    std::move(registry_path), engine_seed, search_seed,
-                                   sims, world, format);
+                                   sims, world, format, det);
 }
 
 AlphaAgent::~AlphaAgent() = default;

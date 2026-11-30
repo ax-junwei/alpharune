@@ -4,6 +4,8 @@
 #include "engine/knowledge_tracker.h"
 
 #include <algorithm>
+#include <cmath>
+#include <mutex>
 #include <set>
 #include <tuple>
 
@@ -96,7 +98,69 @@ void becomeCard(GameObject& obj, const CardDef& def) {
     obj = fresh;   // keeps reporting to the table it is in (tracked_field.h)
 }
 
+const char* toString(DeterminizerMode mode) {
+    return mode == DeterminizerMode::Weighted ? "weighted" : "uniform";
+}
+
+/// The posterior of Step A for the last evidence it was computed for.
+struct WorldSampler::PosteriorCache {
+    std::mutex mutex;
+    bool valid = false;
+    CardDefId legend = kInvalidId;
+    CardDefId champion = kInvalidId;
+    std::vector<std::pair<CardDefId, int>> seen;
+    std::vector<double> cdf;   // running sums of the normalised weights
+};
+
 WorldSampler::WorldSampler(const CardDB& db) : db_(db), model_(db) {}
+
+WorldSampler::WorldSampler(const CardDB& db, std::shared_ptr<const DeckPriorIndex> prior)
+    : db_(db),
+      model_(prior ? DeckModel(db, prior->legalityDate()) : DeckModel(db)),
+      prior_(std::move(prior)),
+      posterior_(prior_ ? std::make_shared<PosteriorCache>() : nullptr) {}
+
+namespace {
+
+/// log C(m, k), for m >= k >= 0.
+double logChoose(int m, int k) {
+    double r = 0.0;
+    for (int i = 0; i < k; ++i) r += std::log(static_cast<double>(m - i) / (i + 1));
+    return r;
+}
+
+/// Count of `card` in a sorted (card, count) list.
+int countIn(const std::vector<std::pair<CardDefId, int>>& v, CardDefId card) {
+    auto it = std::lower_bound(v.begin(), v.end(), card,
+                               [](const auto& e, CardDefId c) { return e.first < c; });
+    return it != v.end() && it->first == card ? it->second : 0;
+}
+
+/// Running sums of the posterior over `prior.decks` given the evidence.
+std::vector<double> posteriorCdf(const LegendPrior& prior, CardDefId champion,
+                                 const std::vector<std::pair<CardDefId, int>>& seen) {
+    std::vector<double> logw(prior.decks.size());
+    double best = -INFINITY;
+    for (std::size_t i = 0; i < prior.decks.size(); ++i) {
+        const PriorDeck& deck = prior.decks[i];
+        double lw = std::log(deck.base_weight);
+        if (champion != kInvalidId && deck.chosen_champion != champion)
+            lw -= WorldSampler::kChampionMismatch;
+        for (const auto& [card, k] : seen) {
+            const int m = deck.copies(card);
+            lw += m >= k ? logChoose(m, k) : -WorldSampler::kCopyMismatch * (k - m);
+        }
+        logw[i] = lw;
+        best = std::max(best, lw);
+    }
+    std::vector<double> cdf(logw.size());
+    double sum = 0.0;
+    for (std::size_t i = 0; i < logw.size(); ++i) cdf[i] = sum += std::exp(logw[i] - best);
+    for (double& c : cdf) c /= sum;
+    return cdf;
+}
+
+}  // namespace
 
 WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
                                std::mt19937_64& rng) const {
@@ -182,6 +246,38 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
 
         // Copy limits over every card of theirs the observer can identify.
         CopyCounts counts = model_.seenCounts(world, opp, observer);
+
+        // Weighted mode: the legend's prior and the observer's evidence,
+        // read before anything of theirs is rewritten, and only through
+        // `view` (never a hidden object's true card).
+        const LegendPrior* lp = prior_ ? prior_->find(legend) : nullptr;
+        CardDefId seen_champion = kInvalidId;
+        std::vector<std::pair<CardDefId, int>> seen_by_def, seen_runes;
+        if (lp) {
+            GameObjectId champ_obj = opp_state.chosen_champion;
+            if (champ_obj == kInvalidId) champ_obj = opp_state.champion_zone;
+            if (champ_obj != kInvalidId && world.objectExists(champ_obj)) {
+                const CardKnowledge k = view.about(champ_obj);
+                if (k.identity_known) seen_champion = k.card_def_id;
+                else champ_obj = kInvalidId;
+            }
+            std::map<CardDefId, int> main_seen, rune_seen;
+            std::vector<GameObjectId> ids;
+            for (const auto& [id, obj] : world.objects)
+                if (obj.owner == opp && !obj.is_token) ids.push_back(id);
+            std::sort(ids.begin(), ids.end());
+            for (auto id : ids) {
+                if (id == champ_obj) continue;
+                const CardKnowledge k = view.about(id);
+                if (!k.identity_known) continue;
+                const CardDef* d = def(k.card_def_id);
+                if (!d) continue;
+                if (isMainDeckType(*d)) ++main_seen[d->id];
+                else if (d->card_type == CardType::Rune) ++rune_seen[d->id];
+            }
+            seen_by_def.assign(main_seen.begin(), main_seen.end());
+            seen_runes.assign(rune_seen.begin(), rune_seen.end());
+        }
 
         // Classify. `open` are the slots to fill; `floating` the cards known
         // by identity whose slot is not known (deck_only: known to be in the
@@ -280,30 +376,175 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
             }
             return def((roomy.empty() ? list : roomy)[pick(roomy.empty() ? list.size() : roomy.size())]);
         };
-        for (int pass = 0; pass < 2; ++pass) {
-            for (size_t j = 0; j < open.size(); ++j) {
-                if (filled[j]) continue;
-                const bool facedown = open[j].place == Place::Facedown;
-                if ((pass == 0) != facedown) continue;
-                const CardDef* d = draw(facedown ? pool.hidden : pool.cards);
-                if (!d) continue;
-                counts.add(*d);
-                becomeCard(world.getObject(open[j].id), *d);
-                filled[j] = true;
-                ++out.drawn;
-            }
-        }
-
-        // Their rune deck: a Domain of the legend's, then a printing.
         const auto& rune_lists = pool.runes.empty() ? model_.any().runes : pool.runes;
-        if (!rune_lists.empty()) {
+        if (lp) {
+            // Weighted.
+            // ── Step A: a list of the legend's, given the evidence ──
+            std::vector<double> cdf;
+            {
+                std::lock_guard<std::mutex> lock(posterior_->mutex);
+                PosteriorCache& c = *posterior_;
+                if (!c.valid || c.legend != legend || c.champion != seen_champion ||
+                    c.seen != seen_by_def) {
+                    c.cdf = posteriorCdf(*lp, seen_champion, seen_by_def);
+                    c.legend = legend;
+                    c.champion = seen_champion;
+                    c.seen = seen_by_def;
+                    c.valid = true;
+                }
+                cdf = c.cdf;
+            }
+            std::uniform_real_distribution<double> unit(0.0, 1.0);
+            const double u = unit(rng);
+            std::size_t chosen = static_cast<std::size_t>(
+                std::upper_bound(cdf.begin(), cdf.end(), u) - cdf.begin());
+            if (chosen >= cdf.size()) chosen = cdf.size() - 1;
+            const PriorDeck& list = lp->decks[chosen];
+            out.prior_deck = static_cast<int>(chosen);
+
+            // ── Step B: the list's unseen cards, then the smoothed marginal ──
+            struct Residual { const CardDef* d; bool hidden; bool used; };
+            std::vector<Residual> residual;
+            for (const auto& [card, m] : list.main_counts) {
+                if (!std::binary_search(pool.cards.begin(), pool.cards.end(), card)) continue;
+                const CardDef* d = def(card);
+                if (!d) continue;
+                int n = std::max(0, static_cast<int>(m) - countIn(seen_by_def, card));
+                const int left = counts.remaining(*d);
+                if (left >= 0) n = std::min(n, left);
+                const bool hidden = d->keywords.has(Keyword::Hidden);
+                for (int i = 0; i < n; ++i) residual.push_back({d, hidden, false});
+            }
+            std::shuffle(residual.begin(), residual.end(), rng);
+            // The next unused residual card with room (only [Hidden] ones when
+            // `hidden_only`); a card without room never gets it back.
+            auto popResidual = [&](bool hidden_only) -> const CardDef* {
+                for (Residual& r : residual) {
+                    if (r.used || (hidden_only && !r.hidden)) continue;
+                    if (!counts.room(*r.d)) { r.used = true; continue; }
+                    r.used = true;
+                    return r.d;
+                }
+                return nullptr;
+            };
+            auto residualLeft = [&]() {
+                for (const Residual& r : residual)
+                    if (!r.used) return true;
+                return false;
+            };
+            auto drawMarginal = [&](const std::vector<std::pair<CardDefId, double>>& w,
+                                    const std::vector<double>& wcdf) -> const CardDef* {
+                if (w.empty() || wcdf.empty() || wcdf.back() <= 0.0) return nullptr;
+                std::uniform_real_distribution<double> x(0.0, wcdf.back());
+                for (int t = 0; t < kRejectionTries; ++t) {
+                    std::size_t i = static_cast<std::size_t>(
+                        std::upper_bound(wcdf.begin(), wcdf.end(), x(rng)) - wcdf.begin());
+                    if (i >= w.size()) i = w.size() - 1;
+                    const CardDef* d = def(w[i].first);
+                    if (d && counts.room(*d)) return d;
+                }
+                double total = 0.0;
+                for (const auto& [id, wt] : w) {
+                    const CardDef* d = def(id);
+                    if (d && counts.room(*d)) total += wt;
+                }
+                if (total <= 0.0) return nullptr;
+                double r = std::uniform_real_distribution<double>(0.0, total)(rng);
+                const CardDef* last = nullptr;
+                for (const auto& [id, wt] : w) {
+                    const CardDef* d = def(id);
+                    if (!d || !counts.room(*d)) continue;
+                    last = d;
+                    if ((r -= wt) < 0.0) return d;
+                }
+                return last;
+            };
+            for (int pass = 0; pass < 2; ++pass) {
+                for (size_t j = 0; j < open.size(); ++j) {
+                    if (filled[j]) continue;
+                    const bool facedown = open[j].place == Place::Facedown;
+                    if ((pass == 0) != facedown) continue;
+                    const CardDef* d = nullptr;
+                    if (facedown) {
+                        d = popResidual(true);
+                        if (d) ++out.from_list;
+                        else d = drawMarginal(lp->hidden_weights, lp->hidden_cdf);
+                        if (!d) d = draw(pool.hidden);
+                    } else {
+                        if (residualLeft() && unit(rng) >= kTechTail) {
+                            d = popResidual(false);
+                            if (d) ++out.from_list;
+                        }
+                        if (!d) d = drawMarginal(lp->card_weights, lp->card_cdf);
+                        if (!d) d = draw(pool.cards);
+                    }
+                    if (!d) continue;
+                    counts.add(*d);
+                    becomeCard(world.getObject(open[j].id), *d);
+                    filled[j] = true;
+                    ++out.drawn;
+                }
+            }
+
+            // Their rune deck: the list's runes they have not shown, then a
+            // Domain by the legend's frequencies, then the uniform draw.
+            std::vector<CardDefId> legal_runes;
+            for (const auto& l : rune_lists) legal_runes.insert(legal_runes.end(), l.begin(), l.end());
+            std::sort(legal_runes.begin(), legal_runes.end());
+            std::vector<CardDefId> rune_residual;
+            for (const auto& [card, m] : list.rune_counts) {
+                if (!std::binary_search(legal_runes.begin(), legal_runes.end(), card)) continue;
+                const int n = std::max(0, static_cast<int>(m) - countIn(seen_runes, card));
+                for (int i = 0; i < n; ++i) rune_residual.push_back(card);
+            }
+            std::shuffle(rune_residual.begin(), rune_residual.end(), rng);
+            std::size_t next_rune = 0;
+            const bool domain_prior = !pool.runes.empty() &&
+                                      lp->rune_domain_weights.size() == pool.runes.size();
             for (auto id : opp_state.rune_deck) {
                 if (view.about(id).identity_known) { ++out.kept; continue; }   // known (T4)
-                const auto& list = rune_lists[pick(rune_lists.size())];
-                const CardDef* d = def(list[pick(list.size())]);
+                const CardDef* d = nullptr;
+                if (next_rune < rune_residual.size()) d = def(rune_residual[next_rune++]);
+                if (!d && domain_prior) {
+                    std::discrete_distribution<std::size_t> dom(lp->rune_domain_weights.begin(),
+                                                                lp->rune_domain_weights.end());
+                    const auto& l = pool.runes[dom(rng)];
+                    if (!l.empty()) d = def(l[pick(l.size())]);
+                }
+                if (!d && !rune_lists.empty()) {
+                    const auto& l = rune_lists[pick(rune_lists.size())];
+                    if (!l.empty()) d = def(l[pick(l.size())]);
+                }
                 if (!d) continue;
                 becomeCard(world.getObject(id), *d);
                 ++out.runes_drawn;
+            }
+        } else {
+            // Uniform: the deck model alone (also a legend with no list).
+            for (int pass = 0; pass < 2; ++pass) {
+                for (size_t j = 0; j < open.size(); ++j) {
+                    if (filled[j]) continue;
+                    const bool facedown = open[j].place == Place::Facedown;
+                    if ((pass == 0) != facedown) continue;
+                    const CardDef* d = draw(facedown ? pool.hidden : pool.cards);
+                    if (!d) continue;
+                    counts.add(*d);
+                    becomeCard(world.getObject(open[j].id), *d);
+                    filled[j] = true;
+                    ++out.drawn;
+                }
+            }
+
+            // Their rune deck: a Domain of the legend's, then a printing.
+            if (!rune_lists.empty()) {
+                for (auto id : opp_state.rune_deck) {
+                    if (view.about(id).identity_known) { ++out.kept; continue; }   // known (T4)
+                    const auto& list = rune_lists[pick(rune_lists.size())];
+                    const CardDef* d = def(list[pick(list.size())]);
+                    if (!d) continue;
+                    becomeCard(world.getObject(id), *d);
+                    ++out.runes_drawn;
+                }
             }
         }
 

@@ -31,6 +31,7 @@
 #include <cstdint>
 #include <optional>
 #include <string>
+#include <utility>
 #include <vector>
 
 namespace riftbound {
@@ -177,6 +178,25 @@ struct DeckBuildOptions {
 /// directory and up to five of its parents, each listed once. The roots
 /// `buildLegendDeck(db, legend)` reads; the card ranker reads playrates there.
 std::vector<std::string> discoverDeckListRoots();
+
+/// One saved constructed list, for any legend (the tournament corpus the
+/// weighted determinizer's prior is built from, agents/deck_prior.h).
+struct TournamentList {
+    std::string display;                              // path from internal/...
+    std::vector<std::string> regions = {"UNKNOWN"};   // readListRegions
+    CardDefId legend = kInvalidId;
+    CardDefId champion = kInvalidId;                  // the chosen champion
+    std::vector<CardDefId> main;                      // 39 Main Deck cards, champion excluded
+    std::vector<std::pair<CardDefId, int>> runes;     // as listed
+};
+
+/// Every saved list under `roots` (the files `buildLegendDeck` reads, each
+/// once, sorted by path) that names a known legend and champion and has 39
+/// resolvable Main Deck cards, kept when `regions` includes its region.
+/// Legality on a date is not judged here (DeckPriorIndex::build does).
+std::vector<TournamentList> loadTournamentLists(const CardDB& db,
+                                                const std::vector<std::string>& roots,
+                                                const RegionFilter& regions = RegionFilter());
 
 /// The deck of `legend`. `legend` is a printed name or the "Champion, Title"
 /// form deck lists use. Saved lists are read from internal/deck-catalogue and

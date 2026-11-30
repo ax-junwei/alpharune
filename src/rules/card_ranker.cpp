@@ -130,7 +130,7 @@ CardValueWeights defaultCardValueWeights() {
 }
 
 CardValueWeights cardValueWeightsFromJson(const nlohmann::json& j) {
-    CardValueWeights w;
+    CardValueWeights w = defaultCardValueWeights();
     if (!j.is_object()) throw std::runtime_error("card value weights: top level is not an object");
     if (auto it = j.find("legality_date"); it != j.end()) {
         if (!it->is_number_integer())

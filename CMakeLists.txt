@@ -506,6 +506,8 @@ add_library(riftbound_core
     src/engine/step_driver.cpp
     src/agents/scripted_agent.cpp
     src/agents/determinizer.cpp
+    src/agents/deck_prior.cpp
+    src/agents/search_agent_spec.cpp
     src/ml/feature_extractor.cpp
     src/ml/cfr_util.cpp
     src/openspiel/action_vocab.cpp
