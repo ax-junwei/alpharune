@@ -14,7 +14,7 @@ MainDeck:
 3 Punch First
 3 Scuttle Crab
 2 En Garde
-2 Zhonya's Hourglass
+2 Guardian Angel
 2 Sabotage
 2 Ruin Runner
 2 Rampage
@@ -23,9 +23,9 @@ MainDeck:
 3 Rengar, Trophy Hunter
 
 Battlefields:
-1 Emperor's Dais
+1 Grove of the God-Willow
 1 Seat of Power
-1 Star Spring
+1 Gardens of Becoming
 
 Runes:
 7 Body Rune

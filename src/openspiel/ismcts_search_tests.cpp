@@ -11,7 +11,9 @@
 //   FeatureExtractorZeroLeakTest  the same mutation -> bit-identical
 //                                 extractStateFeatures(state, observer, db).
 //   IsMctsPuctPriorTest           a skewed prior steers PUCT visits onto the
-//                                 favoured action at a low budget.
+//                                 favoured action at a low budget; a live
+//                                 option without a world_0 prior gets the
+//                                 fill and Dirichlet noise.
 //   SelfPlayV3HonestAndDeterministicTest
 //                                 one game with check_worlds, det=weighted,
 //                                 mcts_sims=8: no WorldSampler::check
@@ -481,6 +483,135 @@ TEST(IsMctsPuctPriorTest, ASkewedPriorSteersVisitsAtALowBudget) {
         return checked < 6;
     });
     EXPECT_GE(checked, 3);
+}
+
+/// Value 0 everywhere; the whole prior on the smallest legal id, no entry
+/// for any other action (as a policy head that never saw them would give).
+class FrontOnlyPrior : public ::open_spiel::algorithms::Evaluator {
+public:
+    std::vector<double> Evaluate(const ::open_spiel::State& state) override {
+        if (state.IsTerminal()) return state.Returns();
+        return {0.0, 0.0};
+    }
+    ::open_spiel::ActionsAndProbs Prior(const ::open_spiel::State& state) override {
+        const auto legal = state.LegalActions();
+        if (legal.empty()) return {};
+        return {{legal.front(), 1.0}};
+    }
+};
+
+/// Phase 4 follow-up: a live option without a prior on world_0 (the
+/// evaluator gave none, or world_0 does not offer it) used to keep prior 0
+/// and no Dirichlet noise for the whole search. It now gets the small fill
+/// (0.05 / |eligible ∪ offered| before renormalisation) and takes noise like the rest.
+TEST(IsMctsPuctPriorTest, LiveOptionsWithoutAWorld0PriorAreFilledAndNoised) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    const CardDB& db = dbOf(*game);
+    const WorldSampler sampler(db, realPrior(db));
+    constexpr int kSims = 8;
+    constexpr double kFill = 0.05;
+    int checked = 0, foreign_checked = 0;
+    std::vector<Intent> earlier;   // a decision's options, for the next one
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        const std::vector<Intent> previous = earlier;
+        earlier = live;
+        if (live.size() < 3) return true;
+        const PlayerId observer = pidOf(rb.CurrentPlayer());
+        const uint64_t s = 7000 + static_cast<uint64_t>(n);
+        const auto no_noise = puctOptions(kSims, 0.0, 0.0);
+        const SearchSummary clean = searchOnce(rb, observer, live, &sampler,
+                                               std::make_shared<FrontOnlyPrior>(), no_noise, s);
+        EXPECT_EQ(clean.prior.size(), live.size());
+        if (clean.prior.size() != live.size()) return false;
+        const int m = static_cast<int>(std::count_if(clean.prior.begin(), clean.prior.end(),
+                                                     [](double p) { return p > 0.0; }));
+        if (m < 2) return true;   // one option worth searching: nothing to fill
+        double psum = 0.0;
+        for (double p : clean.prior) psum += p;
+        EXPECT_NEAR(psum, 1.0, 1e-12) << "decision " << n;
+        // One option holds the evaluator's prior; every other eligible one
+        // has exactly the fill.
+        const double total = 1.0 + kFill * (m - 1) / m;
+        const double fill = (kFill / m) / total;
+        int favoured = 0, filled = 0;
+        for (double p : clean.prior) {
+            if (p <= 0.0) continue;
+            if (std::abs(p - 1.0 / total) < 1e-12) ++favoured;
+            else if (std::abs(p - fill) < 1e-12) ++filled;
+        }
+        EXPECT_EQ(favoured, 1) << "decision " << n;
+        EXPECT_EQ(filled, m - 1) << "decision " << n;
+        int visited = 0;
+        for (int v : clean.visits) visited += v;
+        EXPECT_EQ(visited, kSims);
+
+        // Dirichlet noise reaches every eligible option, the filled ones too,
+        // and is a function of the seed.
+        const auto noisy = puctOptions(kSims, 0.3, 0.25);
+        const SearchSummary n1 = searchOnce(rb, observer, live, &sampler,
+                                            std::make_shared<FrontOnlyPrior>(), noisy, s);
+        const SearchSummary n2 = searchOnce(rb, observer, live, &sampler,
+                                            std::make_shared<FrontOnlyPrior>(), noisy, s);
+        EXPECT_TRUE(sameSummary(n1, n2));
+        double nsum = 0.0;
+        for (size_t i = 0; i < live.size(); ++i) {
+            nsum += n1.prior[i];
+            if (clean.prior[i] > 0.0) {
+                EXPECT_GT(n1.prior[i], 0.0) << "decision " << n << " option " << i;
+                EXPECT_NE(n1.prior[i], clean.prior[i]) << "decision " << n << " option " << i
+                                                       << ": no noise";
+            } else {
+                EXPECT_EQ(n1.prior[i], 0.0) << "decision " << n << " option " << i;
+            }
+        }
+        EXPECT_NEAR(nsum, 1.0, 1e-9);
+
+        // A live option no world offers (an option of the previous decision
+        // that is not legal now): when it is worth searching it gets the
+        // fill and noise, never a visit, and the search is otherwise sound.
+        Intent foreign;
+        bool have_foreign = false;
+        for (const Intent& i : previous) {
+            if (std::find(live.begin(), live.end(), i) == live.end()) {
+                foreign = i;
+                have_foreign = true;
+                break;
+            }
+        }
+        if (have_foreign) {
+            std::vector<Intent> wider = live;
+            wider.push_back(foreign);
+            const size_t fi = wider.size() - 1;
+            const SearchSummary w = searchOnce(rb, observer, wider, &sampler,
+                                               std::make_shared<FrontOnlyPrior>(), no_noise, s);
+            EXPECT_EQ(w.prior.size(), wider.size());
+            if (w.prior.size() != wider.size()) return false;
+            EXPECT_EQ(w.visits[fi], 0) << "decision " << n;
+            EXPECT_NE(w.chosen, static_cast<int>(fi));
+            double wsum = 0.0;
+            for (double p : w.prior) wsum += p;
+            EXPECT_NEAR(wsum, 1.0, 1e-12);
+            if (w.prior[fi] > 0.0) {
+                const int wm = static_cast<int>(std::count_if(
+                    w.prior.begin(), w.prior.end(), [](double p) { return p > 0.0; }));
+                const double wfill = (kFill / wm) / (1.0 + kFill * (wm - 1) / wm);
+                EXPECT_NEAR(w.prior[fi], wfill, 1e-12) << "decision " << n;
+                const SearchSummary wn = searchOnce(rb, observer, wider, &sampler,
+                                                    std::make_shared<FrontOnlyPrior>(), noisy, s);
+                EXPECT_GT(wn.prior[fi], 0.0);
+                EXPECT_NE(wn.prior[fi], w.prior[fi]) << "decision " << n << ": no noise";
+                EXPECT_EQ(wn.visits[fi], 0);
+                ++foreign_checked;
+            }
+        }
+        ++checked;
+        return checked < 8;
+    });
+    EXPECT_GE(checked, 3);
+    std::cout << "[ root prior fill: " << checked << " decisions, " << foreign_checked
+              << " with an option no world offers ]\n";
 }
 
 TEST(IsMctsPuctPriorTest, EvaluateAndPriorFallsBackToTwoCalls) {

@@ -27,12 +27,24 @@
 /// sampled worlds every node is keyed by what the ROOT's player observes
 /// (single-observer ISMCTS, `root_player_keys = true`).
 ///
+/// **Root prior fill (PUCT).** The root prior covers U = E ∪ O, where E is
+/// the eligible live options (those the first world judges worth
+/// searching, or all of them when none is) and O the options the first
+/// world offers. An option of U the first world does not offer, or that the
+/// evaluator gives no positive prior, gets kRootPriorFill / |E ∪ O|
+/// (kRootPriorFill = 0.05) next to the positive priors (normalised to sum to
+/// 1), and the whole is renormalised; with no positive prior at all the
+/// root prior is uniform over E ∪ O. A live option outside E ∪ O (offered
+/// later only by the unfiltered fallback) is scored with that same fill.
+/// Like the prior itself the fill is a function of the live options and of
+/// the first world only.
+///
 /// **Dirichlet root noise (PUCT).** When `dirichlet_fraction > 0`,
-/// `dirichlet_alpha > 0` and the first world offers more than one live
-/// option, the root prior becomes (1 - eps) P + eps * eta with
-/// eta ~ Dirichlet(alpha), drawn from the search's own RNG
-/// (std::gamma_distribution(alpha, 1) per option, in ascending live-index
-/// order, normalised by the sum; a zero sum leaves the prior unchanged).
+/// `dirichlet_alpha > 0` and |E ∪ O| > 1, the root prior becomes
+/// (1 - eps) P + eps * eta with eta ~ Dirichlet(alpha), drawn from the
+/// search's own RNG (std::gamma_distribution(alpha, 1) per option of
+/// E ∪ O, in ascending live-index order, normalised by the sum; a zero sum
+/// leaves the prior unchanged).
 
 #include "agents/search_summary.h"
 #include "core/intent.h"
@@ -151,7 +163,8 @@ private:
     ::open_spiel::Action selectPuct(const Node& node,
                                     const std::vector<::open_spiel::Action>& legal);
     void setRootPrior(openspiel::RiftboundState& world,
-                      const std::map<int, ::open_spiel::Action>& offered);
+                      const std::map<int, ::open_spiel::Action>& offered,
+                      const std::vector<int>& eligible);
 
     std::mt19937_64 rng_;
     std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator_;
@@ -160,6 +173,9 @@ private:
     std::map<Key, Node> nodes_;
     std::map<int, Child> root_;          // by index into the live legal list
     std::map<int, double> root_prior_;   // PUCT: by live index, after noise
+    /// PUCT: the prior of a live option outside root_prior_ (one a later
+    /// world offers through the unfiltered fallback), before noise.
+    double root_prior_fill_ = 0.0;
 };
 
 /// Makes the worlds of a search for one observer: copies of a root position

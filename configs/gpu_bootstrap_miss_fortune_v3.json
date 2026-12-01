@@ -39,7 +39,7 @@
       "grad_clip": 1.0
     },
     "mcts": {
-      "uct_c": 4.0,
+      "uct_c": 2.0,
       "dirichlet_fraction": 0.5,
       "temperature": 1.0,
       "temperature_drop_at_decision": 100,

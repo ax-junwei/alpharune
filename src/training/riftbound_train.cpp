@@ -7,7 +7,7 @@
 ///       --bootstrap-iters 0 --mcts-sims 2 --max-decisions 2
 ///       --train-steps 1 --batch-size 1
 ///   riftbound_train --config ... --world sampled --det weighted --det-region ALL
-///       --check-worlds
+///       --check-worlds --torch-threads-per-worker 1
 
 #include "config/config.h"
 #include "training/config_driver.h"
@@ -37,6 +37,9 @@ void printSummary(const riftbound::config::Config& cfg) {
     std::cout << "  training.train_steps        : " << t.train_steps_per_iter << "\n";
     std::cout << "  training.batch_size         : " << t.batch_size << "\n";
     std::cout << "  training.workers            : " << t.num_self_play_workers << "\n";
+    std::cout << "  training.torch_threads/wkr  : " << t.torch_threads_per_worker
+              << (t.torch_threads_per_worker < 0 ? " (auto: 1 on cpu, default on cuda)" : "")
+              << "\n";
     std::cout << "  training.bootstrap_iters    : " << t.bootstrap_iters << "\n";
     std::cout << "  training.max_decisions      : " << t.max_decisions_per_game << "\n";
     std::cout << "  training.mcts_sims          : "
@@ -75,6 +78,9 @@ int main(int argc, char* argv[]) {
         ("bootstrap-iters", po::value<int>(), "Override training.bootstrap_iters")
         ("workers", po::value<int>(), "Override training.num_self_play_workers")
         ("device", po::value<std::string>(), "Override training.train_device (cpu or cuda:N)")
+        ("torch-threads-per-worker", po::value<int>(),
+         "Override training.torch_threads_per_worker: LibTorch intra-op threads per self-play "
+         "worker (-1 auto = 1 on cpu, 0 = LibTorch default, n)")
         ("world", po::value<std::string>(),
          "Self-play worlds: sampled (default) or perfect (debug / ablation only)")
         ("det", po::value<std::string>(),
@@ -118,6 +124,13 @@ int main(int argc, char* argv[]) {
     if (vm.count("bootstrap-iters")) t.bootstrap_iters = vm["bootstrap-iters"].as<int>();
     if (vm.count("workers")) t.num_self_play_workers = vm["workers"].as<int>();
     if (vm.count("device")) t.train_device = vm["device"].as<std::string>();
+    if (vm.count("torch-threads-per-worker")) {
+        t.torch_threads_per_worker = vm["torch-threads-per-worker"].as<int>();
+        if (t.torch_threads_per_worker < -1) {
+            std::cerr << "Argument error: --torch-threads-per-worker must be >= -1\n";
+            return 2;
+        }
+    }
     if (vm.count("world")) t.mcts.world = vm["world"].as<std::string>();
     if (vm.count("det")) t.mcts.det = vm["det"].as<std::string>();
     if (vm.count("det-region")) t.mcts.det_region = vm["det-region"].as<std::string>();

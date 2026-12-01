@@ -9,17 +9,12 @@
 
 #include "open_spiel/spiel.h"
 
-#include <boost/asio/post.hpp>
-#include <boost/asio/thread_pool.hpp>
-
 #include <algorithm>
 #include <chrono>
-#include <exception>
 #include <filesystem>
 #include <iomanip>
 #include <iostream>
 #include <limits>
-#include <mutex>
 #include <random>
 #include <stdexcept>
 #include <string>
@@ -148,6 +143,17 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
     std::filesystem::create_directories(t.checkpoint_dir);
     auto device = parseDevice(t.train_device);
 
+    // LibTorch threads (self_play.h): one intra-op thread per self-play
+    // worker on CPU by default; the trainer's thread keeps its own count.
+    const int torch_threads =
+        resolveTorchThreadsPerWorker(t.torch_threads_per_worker, t.train_device);
+    if (torch_threads > 0) configureTorchInteropThreadsOnce(1);
+    const int train_threads = torch::get_num_threads();
+    std::cout << "LibTorch threads: trainer intra-op=" << train_threads
+              << "  per self-play worker intra-op="
+              << (torch_threads > 0 ? std::to_string(torch_threads) : std::string("default"))
+              << "  inter-op=" << torch::get_num_interop_threads() << "\n";
+
     TrainerConfig train_cfg;
     train_cfg.learning_rate = t.optimizer.lr;
     train_cfg.weight_decay = t.optimizer.weight_decay;
@@ -240,75 +246,40 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
                       << "  check_worlds=" << (sp_cfg.check_worlds ? "on" : "off") << "\n";
         }
 
-        struct Dispatch {
-            DeckPair pair;
-            int seed = 1;
-            std::shared_ptr<const ::open_spiel::Game> game;
-        };
-        std::vector<Dispatch> dispatches;
-        dispatches.reserve(static_cast<size_t>(t.games_per_iter));
+        std::vector<SelfPlayJob> jobs;
+        jobs.reserve(static_cast<size_t>(t.games_per_iter));
         for (int g = 0; g < t.games_per_iter; ++g) {
-            Dispatch d;
-            d.pair = samplePair(t.deck_pools, t.mirror_ratio, rng);
-            d.seed = gameSeed(cfg.seed, iter, g);
-            d.game = ::open_spiel::LoadGame(gameString(cfg.registry, d.pair, d.seed));
-            if (!d.game) {
+            const DeckPair pair = samplePair(t.deck_pools, t.mirror_ratio, rng);
+            SelfPlayJob job;
+            job.seed = gameSeed(cfg.seed, iter, g);
+            job.game = ::open_spiel::LoadGame(gameString(cfg.registry, pair, job.seed));
+            if (!job.game) {
                 throw std::runtime_error("LoadGame(\"riftbound\") returned null");
             }
-            dispatches.push_back(std::move(d));
+            jobs.push_back(std::move(job));
         }
 
-        SelfPlayStats agg;
-        std::mutex stats_mu;
-        std::exception_ptr error;
         const auto t_sp_start = std::chrono::steady_clock::now();
-        {
-            boost::asio::thread_pool pool(static_cast<std::size_t>(t.num_self_play_workers));
-            for (int g = 0; g < t.games_per_iter; ++g) {
-                boost::asio::post(pool, [&, g] {
-                    try {
-                        std::mt19937 worker_rng(static_cast<uint32_t>(dispatches[g].seed));
-                        const auto t_game = std::chrono::steady_clock::now();
-                        auto s = runSelfPlayV3(*dispatches[g].game, model, buffer, sp_cfg,
-                                                worker_rng, iter, g);
-                        const auto game_secs = std::chrono::duration<double>(
-                                                    std::chrono::steady_clock::now() - t_game)
-                                                    .count();
-                        std::lock_guard<std::mutex> lk(stats_mu);
-                        agg.games_played += s.games_played;
-                        agg.p1_wins += s.p1_wins;
-                        agg.p2_wins += s.p2_wins;
-                        agg.draws += s.draws;
-                        agg.tuples_added += s.tuples_added;
-                        agg.total_decisions += s.total_decisions;
-                        agg.exit_terminal += s.exit_terminal;
-                        agg.exit_cap += s.exit_cap;
-                        agg.exit_stuck += s.exit_stuck;
-                        agg.searched_decisions += s.searched_decisions;
-                        agg.worlds_checked += s.worlds_checked;
-                        agg.world_check_violations += s.world_check_violations;
-                        const char* outcome = s.p1_wins ? "P1" : s.p2_wins ? "P2"
-                                                              : s.draws     ? "draw"
-                                                                            : "?";
-                        std::cout << "  [iter " << iter << "] game " << (g + 1) << "/"
-                                  << t.games_per_iter
-                                  << "  dec=" << s.total_decisions
-                                  << "  result=" << outcome
-                                  << "  exit=" << exitTag(s.last_exit_reason)
-                                  << "  iter_WLD=" << agg.p1_wins << "/" << agg.p2_wins
-                                  << "/" << agg.draws
-                                  << "  buf=" << buffer.size()
-                                  << "  (" << game_secs << "s)\n"
-                                  << std::flush;
-                    } catch (...) {
-                        std::lock_guard<std::mutex> lk(stats_mu);
-                        if (!error) error = std::current_exception();
-                    }
-                });
-            }
-            pool.join();
-        }
-        if (error) std::rethrow_exception(error);
+        const SelfPlayStats agg = runSelfPlayPool(
+            jobs, model, buffer, sp_cfg, t.num_self_play_workers, torch_threads, iter, nullptr,
+            [&](int g, const SelfPlayStats& s, const SelfPlayStats& so_far, double game_secs) {
+                const char* outcome = s.p1_wins ? "P1" : s.p2_wins ? "P2"
+                                                      : s.draws     ? "draw"
+                                                                    : "?";
+                std::cout << "  [iter " << iter << "] game " << (g + 1) << "/"
+                          << t.games_per_iter
+                          << "  dec=" << s.total_decisions
+                          << "  result=" << outcome
+                          << "  exit=" << exitTag(s.last_exit_reason)
+                          << "  iter_WLD=" << so_far.p1_wins << "/" << so_far.p2_wins
+                          << "/" << so_far.draws
+                          << "  buf=" << buffer.size()
+                          << "  (" << game_secs << "s)\n"
+                          << std::flush;
+            });
+        // Workers set their own intra-op count; the trainer's thread keeps
+        // its own, and this puts the process default back to it as well.
+        if (torch_threads > 0) torch::set_num_threads(train_threads);
 
         const auto sp_secs = std::chrono::duration<double>(
                                  std::chrono::steady_clock::now() - t_sp_start)

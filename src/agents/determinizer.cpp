@@ -501,14 +501,32 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
             std::size_t next_rune = 0;
             const bool domain_prior = !pool.runes.empty() &&
                                       lp->rune_domain_weights.size() == pool.runes.size();
+            // Running sums of the legend's Domain frequencies (zero and
+            // non-finite weights count 0, so they are never drawn).
+            std::vector<double> rune_domain_cdf;
+            double rune_domain_total = 0.0;
+            if (domain_prior) {
+                rune_domain_cdf.reserve(lp->rune_domain_weights.size());
+                for (double w : lp->rune_domain_weights) {
+                    if (std::isfinite(w) && w > 0.0) rune_domain_total += w;
+                    rune_domain_cdf.push_back(rune_domain_total);
+                }
+            }
             for (auto id : opp_state.rune_deck) {
                 if (view.about(id).identity_known) { ++out.kept; continue; }   // known (T4)
                 const CardDef* d = nullptr;
                 if (next_rune < rune_residual.size()) d = def(rune_residual[next_rune++]);
-                if (!d && domain_prior) {
-                    std::discrete_distribution<std::size_t> dom(lp->rune_domain_weights.begin(),
-                                                                lp->rune_domain_weights.end());
-                    const auto& l = pool.runes[dom(rng)];
+                if (!d && domain_prior && rune_domain_total > 0.0) {
+                    // An explicit CDF and upper_bound, like the main and hidden
+                    // marginals (std::discrete_distribution's draw is not
+                    // specified, so it differs between standard libraries).
+                    const double x =
+                        std::uniform_real_distribution<double>(0.0, rune_domain_total)(rng);
+                    std::size_t k = static_cast<std::size_t>(
+                        std::upper_bound(rune_domain_cdf.begin(), rune_domain_cdf.end(), x) -
+                        rune_domain_cdf.begin());
+                    if (k >= rune_domain_cdf.size()) k = rune_domain_cdf.size() - 1;
+                    const auto& l = pool.runes[k];
                     if (!l.empty()) d = def(l[pick(l.size())]);
                 }
                 if (!d && !rune_lists.empty()) {

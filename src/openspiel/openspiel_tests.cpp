@@ -1307,8 +1307,27 @@ public:
         Intent chosen = inner_.selectAction(state, legal);
         histories.push_back(state.action_history);
         searches.push_back(inner_.lastSearch());
+        knowledge.push_back(knowledgeKey(state, ::riftbound::decidingPlayer(state, legal)));
         return chosen;
     }
+    /// What `observer` knows of every object's identity. The action history
+    /// is slots, not cards: a reveal (Sabotage: "They reveal their hand.
+    /// Choose a non-unit card from it") leaves the histories equal while the
+    /// searcher now sees different cards.
+    static std::string knowledgeKey(const GameState& state, ::riftbound::PlayerId observer) {
+        const ::riftbound::knowledge::GameKnowledgeView view(state, observer);
+        std::vector<::riftbound::GameObjectId> ids;
+        for (const auto& [id, obj] : state.objects) ids.push_back(id);
+        std::sort(ids.begin(), ids.end());
+        std::string key;
+        for (auto id : ids) {
+            const auto k = view.about(id);
+            key += ::riftbound::toString(id) + ':' +
+                   (k.identity_known ? ::riftbound::toString(k.card_def_id) : std::string("?")) + ',';
+        }
+        return key;
+    }
+    std::vector<std::string> knowledge;
     std::vector<std::vector<int64_t>> histories;
     std::vector<::riftbound::SearchSummary> searches;
 private:
@@ -1326,6 +1345,7 @@ std::string writeDeck(const std::string& name, const ::riftbound::DeckSubmission
 
 struct HonestRun {
     std::vector<std::vector<int64_t>> histories;
+    std::vector<std::string> knowledge;   // RecordingSearcher::knowledgeKey per decision
     std::vector<::riftbound::SearchSummary> searches;
 };
 
@@ -1348,15 +1368,17 @@ HonestRun playSearcherGame(const std::string& searcher_deck, const std::string& 
         engine.runGame(rb_game.deck1(), rb_game.deck2(), searcher, passer, seed);
     else
         engine.runGame(rb_game.deck1(), rb_game.deck2(), passer, searcher, seed);
-    return {searcher.histories, searcher.searches};
+    return {searcher.histories, searcher.knowledge, searcher.searches};
 }
 
-/// Compares two runs decision by decision while their histories agree.
+/// Compares two runs decision by decision while their histories agree and
+/// the searcher knows the same cards in both.
 /// Returns {decisions compared, decisions whose searches differ}.
 std::pair<int, int> compareRuns(const HonestRun& a, const HonestRun& b) {
     int compared = 0, differ = 0;
     for (size_t i = 0; i < a.searches.size() && i < b.searches.size(); ++i) {
         if (a.histories[i] != b.histories[i]) break;
+        if (a.knowledge[i] != b.knowledge[i]) break;   // no longer indistinguishable
         ++compared;
         const auto& x = a.searches[i];
         const auto& y = b.searches[i];

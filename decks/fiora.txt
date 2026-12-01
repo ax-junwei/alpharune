@@ -6,7 +6,7 @@ Champion:
 
 MainDeck:
 2 Challenge
-3 Dazzling Aurora
+3 Wild Claw
 2 Divining Shells
 3 Elder Dragon
 2 Flurry of Blades

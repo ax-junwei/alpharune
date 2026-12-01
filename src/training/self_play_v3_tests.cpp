@@ -25,7 +25,10 @@
 
 #include <cstdlib>
 #include <iostream>
+#include <numeric>
 #include <string>
+#include <thread>
+#include <vector>
 
 namespace riftbound::test::self_play_v3 {
 
@@ -140,6 +143,103 @@ TEST(SelfPlayV3HonestAndDeterministicTest, RunSelfPlayV3FillsTheBufferHonestly) 
         EXPECT_GT(stats.worlds_checked, 0);
         EXPECT_EQ(stats.world_check_violations, 0);
     }
+}
+
+TEST(SelfPlayPoolTest, TwoWorkersCountTuplesPerGame) {
+    auto cfg = honestConfig();
+    cfg.mcts_sims = 4;
+    ml::V3Model model = smallModel();
+    std::vector<training::SelfPlayJob> jobs;
+    for (int seed : {11, 12, 13, 14}) {
+        training::SelfPlayJob job;
+        job.game = loadTournamentGame(seed);
+        ASSERT_NE(job.game, nullptr);
+        job.seed = seed * 101;
+        jobs.push_back(job);
+    }
+    for (bool use_model : {false, true}) {   // the heuristic bootstrap, then V3
+        cfg.use_model = use_model;
+        // Long enough for the heuristic games to end on their own (different
+        // lengths per game); V3 games are capped to keep the test short.
+        cfg.max_decisions = use_model ? 40 : 600;
+        training::ReplayBuffer buffer(1 << 16);
+        std::vector<training::SelfPlayStats> per_game;
+        int callbacks = 0;
+        int64_t last_running = 0;
+        const training::SelfPlayStats total = training::runSelfPlayPool(
+            jobs, model, buffer, cfg, /*workers=*/2, /*torch_threads_per_worker=*/1, 0,
+            &per_game,
+            [&](int job, const training::SelfPlayStats& game,
+                const training::SelfPlayStats& so_far, double) {
+                ++callbacks;
+                EXPECT_GE(job, 0);
+                EXPECT_EQ(game.games_played, 1);
+                EXPECT_EQ(so_far.tuples_added, last_running + game.tuples_added);
+                last_running = so_far.tuples_added;
+            });
+        ASSERT_EQ(per_game.size(), jobs.size());
+        EXPECT_EQ(callbacks, static_cast<int>(jobs.size()));
+        int64_t sum_tuples = 0, sum_decisions = 0;
+        for (size_t g = 0; g < per_game.size(); ++g) {
+            const auto& s = per_game[g];
+            EXPECT_EQ(s.games_played, 1) << "game " << g;
+            EXPECT_GT(s.total_decisions, 0) << "game " << g;
+            EXPECT_EQ(s.tuples_added, s.total_decisions) << "game " << g;
+            EXPECT_EQ(s.world_check_violations, 0) << "game " << g;
+            sum_tuples += s.tuples_added;
+            sum_decisions += s.total_decisions;
+        }
+        EXPECT_EQ(total.games_played, static_cast<int>(jobs.size()));
+        EXPECT_EQ(total.tuples_added, sum_tuples);
+        EXPECT_EQ(total.total_decisions, sum_decisions);
+        EXPECT_EQ(last_running, sum_tuples);
+        EXPECT_EQ(buffer.total_pushes(), sum_tuples);
+        EXPECT_EQ(static_cast<int64_t>(buffer.size()), sum_tuples);
+
+        // Each job plays the same game on one worker: the 2-worker accounting
+        // is per game, not an artefact of the interleaving.
+        training::ReplayBuffer solo_buffer(1 << 16);
+        std::vector<training::SelfPlayStats> solo;
+        training::runSelfPlayPool(jobs, model, solo_buffer, cfg, 1, 1, 0, &solo);
+        ASSERT_EQ(solo.size(), per_game.size());
+        for (size_t g = 0; g < solo.size(); ++g) {
+            EXPECT_EQ(solo[g].tuples_added, per_game[g].tuples_added) << "game " << g;
+            EXPECT_EQ(solo[g].total_decisions, per_game[g].total_decisions) << "game " << g;
+            EXPECT_EQ(solo[g].searched_decisions, per_game[g].searched_decisions) << "game " << g;
+        }
+        std::cout << "[ 2-worker pool (" << (use_model ? "V3" : "heuristic") << "): "
+                  << jobs.size() << " games, " << sum_tuples << " tuples (per game:";
+        for (const auto& s : per_game) std::cout << ' ' << s.tuples_added;
+        std::cout << "), "
+                  << buffer.total_pushes() << " buffer pushes ]\n";
+    }
+}
+
+TEST(TorchThreadsPerWorkerTest, AutoIsOneOnCpuAndAWorkersSettingIsItsOwn) {
+    EXPECT_EQ(training::resolveTorchThreadsPerWorker(-1, "cpu"), 1);
+    EXPECT_EQ(training::resolveTorchThreadsPerWorker(-1, "cuda:0"), 0);
+    EXPECT_EQ(training::resolveTorchThreadsPerWorker(0, "cpu"), 0);
+    EXPECT_EQ(training::resolveTorchThreadsPerWorker(3, "cuda:0"), 3);
+
+    torch::set_num_threads(2);
+    const int main_threads = torch::get_num_threads();
+    ASSERT_EQ(main_threads, 2);
+    int seen = -1;
+    std::thread worker([&] {
+        training::applyTorchThreadsPerWorker(1);
+        seen = torch::get_num_threads();
+    });
+    worker.join();
+    EXPECT_EQ(seen, 1);
+    EXPECT_EQ(torch::get_num_threads(), main_threads);   // the worker's own thread only
+    int untouched = -1;
+    std::thread other([&] {
+        training::applyTorchThreadsPerWorker(0);   // 0: leave it
+        untouched = torch::get_num_threads();
+    });
+    other.join();
+    EXPECT_GE(untouched, 1);
+    torch::set_num_threads(1);
 }
 
 }  // namespace riftbound::test::self_play_v3

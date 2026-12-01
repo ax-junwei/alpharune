@@ -68,6 +68,10 @@ struct TrainingConfig {
     int checkpoint_every_iter = 1;
     int keep_last_n = 0;
     int num_self_play_workers = 1;
+    /// LibTorch intra-op threads per self-play worker (training/self_play.h):
+    /// -1 auto (1 when train_device is "cpu", LibTorch's default otherwise),
+    /// 0 LibTorch's default, n > 0 exactly n.
+    int torch_threads_per_worker = -1;
     int max_decisions_per_game = 600;
     int bootstrap_iters = 0;
     int bootstrap_mcts_sims = 40;

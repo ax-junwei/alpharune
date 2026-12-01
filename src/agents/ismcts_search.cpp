@@ -50,6 +50,14 @@ namespace {
 
 constexpr double kTieTolerance = 1e-5;
 
+/// PUCT root: the prior mass, split evenly over the root's options
+/// (eligible ∪ offered by world_0), that an option without an evaluator
+/// prior on world_0 gets (kRootPriorFill / |eligible ∪ offered| each, before
+/// renormalisation). Small, so a
+/// trained prior still dominates, and non-zero, so such an option can be
+/// selected and takes Dirichlet noise like the rest.
+constexpr double kRootPriorFill = 0.05;
+
 const CardRegistry* registryOf(const openspiel::RiftboundState& world) {
     const auto game = world.GetGame();
     if (!game) return nullptr;
@@ -136,6 +144,7 @@ SearchSummary IsMctsSearch::step(const WorldMaker& make_world,
     nodes_.clear();
     root_.clear();
     root_prior_.clear();
+    root_prior_fill_ = 0.0;
     SearchSummary out;
     out.searched = true;
     for (int sim = 0; sim < options_.max_simulations; ++sim) {
@@ -172,29 +181,48 @@ IsMctsSearch::Key IsMctsSearch::keyOf(const ::open_spiel::State& state) const {
 }
 
 void IsMctsSearch::setRootPrior(openspiel::RiftboundState& world,
-                                const std::map<int, ::open_spiel::Action>& offered) {
+                                const std::map<int, ::open_spiel::Action>& offered,
+                                const std::vector<int>& eligible) {
     // Evaluated on a world (never on the real position): a function of what
     // the root player knows and of the seed.
     const ValueAndPrior vp = evaluateAndPrior(*evaluator_, world);
     std::map<::open_spiel::Action, double> by_action;
     for (const auto& [action, p] : vp.prior) by_action[action] += p;
+    // Every eligible live option gets an entry: the evaluator's prior when
+    // world_0 offers it with a positive one, otherwise none yet (filled
+    // below). An option world_0 does not offer would otherwise keep prior 0
+    // and no noise for the whole search, though a later world may offer it.
+    std::map<int, double> raw;   // ascending live index
+    for (int index : eligible) raw[index] = 0.0;
+    for (const auto& [index, action] : offered) raw.emplace(index, 0.0);
     double sum = 0.0;
-    for (const auto& [index, action] : offered) {
-        const auto it = by_action.find(action);
-        const double p = (it != by_action.end() && std::isfinite(it->second) && it->second > 0.0)
-                             ? it->second : 0.0;
-        root_prior_[index] = p;
-        sum += p;
+    int missing = 0;
+    for (auto& [index, p] : raw) {
+        const auto o = offered.find(index);
+        if (o != offered.end()) {
+            const auto it = by_action.find(o->second);
+            if (it != by_action.end() && std::isfinite(it->second) && it->second > 0.0)
+                p = it->second;
+        }
+        if (p > 0.0) sum += p;
+        else ++missing;
     }
+    const double m = static_cast<double>(raw.size());
     if (sum > 0.0) {
-        for (auto& [index, p] : root_prior_) p /= sum;
+        // The positive priors sum to 1, each missing option gets
+        // kRootPriorFill / |eligible ∪ offered|, then all are renormalised.
+        for (auto& [index, p] : raw) p = p > 0.0 ? p / sum : kRootPriorFill / m;
+        const double total = 1.0 + kRootPriorFill * static_cast<double>(missing) / m;
+        for (auto& [index, p] : raw) p /= total;
+        root_prior_fill_ = (kRootPriorFill / m) / total;
     } else {
-        const double u = 1.0 / static_cast<double>(offered.size());
-        for (auto& [index, p] : root_prior_) p = u;
+        for (auto& [index, p] : raw) p = 1.0 / m;
+        root_prior_fill_ = 1.0 / m;
     }
+    root_prior_ = std::move(raw);
     const double eps = options_.dirichlet_fraction;
     const double alpha = options_.dirichlet_alpha;
-    if (eps > 0.0 && alpha > 0.0 && offered.size() > 1) {
+    if (eps > 0.0 && alpha > 0.0 && root_prior_.size() > 1) {
         std::gamma_distribution<double> gamma(alpha, 1.0);
         std::vector<std::pair<int, double>> eta;   // ascending live index (std::map order)
         eta.reserve(root_prior_.size());
@@ -255,14 +283,21 @@ void IsMctsSearch::simulateRoot(openspiel::RiftboundState& world,
     if (options_.policy == SelectionPolicy::PUCT) {
         // The root prior: once per search, on the first world that offers a
         // live option (the first world, unless it offered none).
-        if (root_prior_.empty()) setRootPrior(world, offered);
+        if (root_prior_.empty()) {
+            // The live options this search may offer: those worth searching
+            // (all of them when none is), as world_0 judged them.
+            std::vector<int> eligible;
+            for (size_t i = 0; i < live_legal.size(); ++i)
+                if (!any_worth || worth[i]) eligible.push_back(static_cast<int>(i));
+            setRootPrior(world, offered, eligible);
+        }
         int total = 0;
         double prior_sum = 0.0;
         for (const auto& [index, action] : offered) {
             const auto it = root_.find(index);
             if (it != root_.end()) total += it->second.visits;
             const auto p = root_prior_.find(index);
-            if (p != root_prior_.end()) prior_sum += p->second;
+            prior_sum += p != root_prior_.end() ? p->second : root_prior_fill_;
         }
         const double scale = std::sqrt(static_cast<double>(total) + 1.0);
         const double uniform = 1.0 / static_cast<double>(offered.size());
@@ -275,7 +310,8 @@ void IsMctsSearch::simulateRoot(openspiel::RiftboundState& world,
             const double q = n > 0 ? it->second.return_sum / n : 0.0;
             const auto p = root_prior_.find(index);
             const double prior = prior_sum > 0.0
-                                     ? (p != root_prior_.end() ? p->second : 0.0) / prior_sum
+                                     ? (p != root_prior_.end() ? p->second : root_prior_fill_) /
+                                           prior_sum
                                      : uniform;
             const double v = q + options_.c * prior * scale / (1.0 + n);
             values.emplace_back(index, v);
