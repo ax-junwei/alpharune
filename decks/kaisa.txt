@@ -6,7 +6,7 @@ Champion:
 
 MainDeck:
 3 Noxus Hopeful
-3 Brynhir Thundersong
+3 Sky Splitter
 3 Falling Star
 3 Lecturing Yordle
 3 Stupefy

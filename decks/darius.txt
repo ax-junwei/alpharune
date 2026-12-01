@@ -8,7 +8,7 @@ MainDeck:
 3 Trifarian Gloryseeker
 3 Vanguard Captain
 3 Spectral Matron
-3 Baited Hook
+3 Blade of the Ruined King
 3 Seal of Unity
 2 Noxus Hopeful
 2 Hidden Blade

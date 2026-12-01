@@ -14,10 +14,10 @@ MainDeck:
 2 Gust
 2 Rebuke
 2 Ride the Wind
-2 Stellacorn Herder
+2 Pakaa Protector
 2 Shadow Order Disciple
 2 Up from the Deep
-1 Zhonya's Hourglass
+1 Guardian Angel
 1 Hard Bargain
 1 Switcheroo
 3 Akali, Silent

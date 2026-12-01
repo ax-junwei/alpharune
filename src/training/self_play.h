@@ -89,9 +89,12 @@ using SelfPlayGameCallback =
 /// Runs every job (one game each, `runSelfPlayV3`) on `workers` threads
 /// that share `model` and `buffer`. Each worker task first applies
 /// `torch_threads_per_worker` (applyTorchThreadsPerWorker). Returns the
-/// summed stats; `per_game` (optional) gets each job's own stats, by job
-/// index. The first exception thrown by a game is rethrown after the pool
-/// has joined.
+/// summed stats, with last_exit_reason the highest-index job's (not the
+/// job that finished last: the result does not depend on worker timing);
+/// `per_game` (optional) gets each job's own stats, by job index. The
+/// `so_far` passed to `on_game` is the running sum in completion order.
+/// The first exception thrown by a game is rethrown after the pool has
+/// joined.
 SelfPlayStats runSelfPlayPool(const std::vector<SelfPlayJob>& jobs,
                               const ::riftbound::ml::V3Model& model,
                               ReplayBuffer& buffer,

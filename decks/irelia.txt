@@ -6,9 +6,9 @@ Champion:
 
 MainDeck:
 3 Discipline
-3 Zhonya's Hourglass
+3 Guardian Angel
 3 Tideturner
-3 Stellacorn Herder
+3 The Good Stuff
 3 Defiant Dance
 3 Scuttle Crab
 3 Astral Heron

@@ -1,5 +1,6 @@
 #include "config/config.h"
 
+#include "core/card_db.h"
 #include "rules/region_filter.h"
 
 #include <nlohmann/json.hpp>
@@ -51,6 +52,9 @@ std::string resolveMaybeMissing(const fs::path& base, const std::string& path) {
 }
 
 }  // namespace
+
+static_assert(kDefaultTrainingLegalityDate == CardDef::kRadianceBanListDate,
+              "training.legality_date defaults to the Radiance ban date");
 
 void validateSelfPlayWorld(const MctsConfig& m, bool det_written) {
     if (m.world != "sampled" && m.world != "perfect")
@@ -122,6 +126,7 @@ Config parseConfig(const std::string& config_path) {
     train.torch_threads_per_worker =
         optInt(t, "torch_threads_per_worker", train.torch_threads_per_worker);
     train.max_decisions_per_game = optInt(t, "max_decisions_per_game", 600);
+    train.legality_date = optInt(t, "legality_date", train.legality_date);
     train.bootstrap_iters = optInt(t, "bootstrap_iters", 0);
     train.bootstrap_mcts_sims = optInt(t, "bootstrap_mcts_sims", 40);
     train.bootstrap_iters_min = optInt(t, "bootstrap_iters_min", 0);
@@ -236,6 +241,8 @@ Config parseConfig(const std::string& config_path) {
     if (train.torch_threads_per_worker < -1)
         fail("training.torch_threads_per_worker must be -1 (auto), 0 (LibTorch default) or >= 1");
     if (train.max_decisions_per_game < 1) fail("training.max_decisions_per_game must be >= 1");
+    if (!isValidLegalityDate(train.legality_date))
+        fail("training.legality_date must be 0 (today, UTC) or a date YYYYMMDD");
     if (train.model.trunk_hidden < 1 || train.model.trunk_blocks < 1 ||
         train.model.policy_hidden < 1 || train.model.value_hidden < 1) {
         fail("V3 widths and trunk_blocks must be >= 1");

@@ -12,6 +12,7 @@
     "batch_size": 256,
     "replay_capacity": 32768,
     "mirror_ratio": 1.0,
+    "legality_date": 20261123,
     "checkpoint_dir": "checkpoints/smoke_miss_fortune_v3",
     "checkpoint_every_iter": 1,
     "keep_last_n": 10,

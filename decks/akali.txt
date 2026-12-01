@@ -7,8 +7,8 @@ Champion:
 MainDeck:
 3 Defy
 3 Discipline
-3 Zhonya's Hourglass
-3 Stellacorn Herder
+3 Guardian Angel
+3 Jhin, Murderous Artist
 3 Mournful Witness
 3 Astral Heron
 3 Shuriken Flip

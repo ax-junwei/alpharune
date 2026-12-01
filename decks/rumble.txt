@@ -13,7 +13,7 @@ MainDeck:
 3 Production Surge
 3 Temporal Breach
 2 Cleave
-2 Brynhir Thundersong
+2 Rumble, Scrapper
 2 Falling Star
 2 Singularity
 2 Ferrous Forerunner
@@ -37,7 +37,7 @@ Sideboard:
 2 Brittle Steel
 2 Decree of Insight
 1 Thermo Beam
-1 Brynhir Thundersong
+1 Mega-Mech
 1 Falling Star
 1 Against the Odds
 1 Ferrous Forerunner

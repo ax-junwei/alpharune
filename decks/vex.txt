@@ -11,7 +11,7 @@ MainDeck:
 3 Mutated Mouser
 3 Steel Paws
 3 Tornado Warrior
-2 Zhonya's Hourglass
+2 Guardian Angel
 2 Rebuke
 2 Tideturner
 2 Boots of Swiftness

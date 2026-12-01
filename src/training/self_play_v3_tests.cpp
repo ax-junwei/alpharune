@@ -17,6 +17,8 @@
 #include "ml/v3_model.h"
 #include "openspiel/action_vocab.h"
 #include "openspiel/riftbound_game.h"
+#include "rules/deck_validator.h"
+#include "training/config_driver.h"
 #include "training/replay_buffer.h"
 #include "training/self_play.h"
 #include "training/self_play_game.h"
@@ -25,7 +27,9 @@
 
 #include <cstdlib>
 #include <iostream>
+#include <mutex>
 #include <numeric>
+#include <set>
 #include <string>
 #include <thread>
 #include <vector>
@@ -166,12 +170,16 @@ TEST(SelfPlayPoolTest, TwoWorkersCountTuplesPerGame) {
         std::vector<training::SelfPlayStats> per_game;
         int callbacks = 0;
         int64_t last_running = 0;
+        // on_game runs on the worker that played the job (under the pool's
+        // lock): the ids show that two threads, neither the test's, ran games.
+        std::set<std::thread::id> game_threads;
         const training::SelfPlayStats total = training::runSelfPlayPool(
             jobs, model, buffer, cfg, /*workers=*/2, /*torch_threads_per_worker=*/1, 0,
             &per_game,
             [&](int job, const training::SelfPlayStats& game,
                 const training::SelfPlayStats& so_far, double) {
                 ++callbacks;
+                game_threads.insert(std::this_thread::get_id());
                 EXPECT_GE(job, 0);
                 EXPECT_EQ(game.games_played, 1);
                 EXPECT_EQ(so_far.tuples_added, last_running + game.tuples_added);
@@ -179,6 +187,11 @@ TEST(SelfPlayPoolTest, TwoWorkersCountTuplesPerGame) {
             });
         ASSERT_EQ(per_game.size(), jobs.size());
         EXPECT_EQ(callbacks, static_cast<int>(jobs.size()));
+        EXPECT_EQ(game_threads.size(), 2u) << "games ran on " << game_threads.size()
+                                           << " distinct thread(s)";
+        EXPECT_EQ(game_threads.count(std::this_thread::get_id()), 0u);
+        // The last job's, by index, whichever worker finished last.
+        EXPECT_EQ(total.last_exit_reason, per_game.back().last_exit_reason);
         int64_t sum_tuples = 0, sum_decisions = 0;
         for (size_t g = 0; g < per_game.size(); ++g) {
             const auto& s = per_game[g];
@@ -221,6 +234,7 @@ TEST(TorchThreadsPerWorkerTest, AutoIsOneOnCpuAndAWorkersSettingIsItsOwn) {
     EXPECT_EQ(training::resolveTorchThreadsPerWorker(0, "cpu"), 0);
     EXPECT_EQ(training::resolveTorchThreadsPerWorker(3, "cuda:0"), 3);
 
+    const int original_threads = torch::get_num_threads();
     torch::set_num_threads(2);
     const int main_threads = torch::get_num_threads();
     ASSERT_EQ(main_threads, 2);
@@ -239,7 +253,48 @@ TEST(TorchThreadsPerWorkerTest, AutoIsOneOnCpuAndAWorkersSettingIsItsOwn) {
     });
     other.join();
     EXPECT_GE(untouched, 1);
-    torch::set_num_threads(1);
+    torch::set_num_threads(original_threads);   // as the test found it
+    EXPECT_EQ(torch::get_num_threads(), original_threads);
+}
+
+TEST(DeckPoolValidationTest, AnIllegalPoolDeckFailsFastWithItsNameAndErrors) {
+    config::DeckPools pools;
+    pools.self = {repoRoot() + "/decks/missfortune.txt"};
+    pools.opponent = {repoRoot() + "/decks/khazix.txt"};
+    EXPECT_EQ(training::validateDeckPools(pools, 20261123), 20261123);   // the date it used
+    EXPECT_EQ(training::validateDeckPools(pools, 0), utcCalendarDate());  // 0: today, UTC
+
+    // yasuo_546.txt is the pinned pre-ban coverage list (Stellacorn Herder).
+    pools.opponent.push_back(repoRoot() + "/decks/yasuo_546.txt");
+    EXPECT_NO_THROW(training::validateDeckPools(pools, 20261122));
+    const int before = legalityDate();
+    try {
+        training::validateDeckPools(pools, 20261123);
+        ADD_FAILURE() << "an illegal opponent deck was accepted";
+    } catch (const std::runtime_error& e) {
+        const std::string what = e.what();
+        EXPECT_NE(what.find("opponent pool"), std::string::npos) << what;
+        EXPECT_NE(what.find("yasuo_546.txt"), std::string::npos) << what;
+        // One line per distinct error, with its count (3 copies).
+        EXPECT_NE(what.find("Banned card in main deck: Stellacorn Herder (x3)"),
+                  std::string::npos) << what;
+        EXPECT_NE(what.find("on 20261123: 1 illegal deck(s), 0 that do not load"),
+                  std::string::npos) << what;
+        EXPECT_EQ(what.find("khazix.txt"), std::string::npos) << what;
+    }
+    EXPECT_EQ(legalityDate(), before);   // dated validation leaves the clock alone
+
+    pools.self.push_back(repoRoot() + "/decks/no_such_deck.txt");
+    try {
+        training::validateDeckPools(pools, 20261123);
+        ADD_FAILURE() << "a missing self deck was accepted";
+    } catch (const std::runtime_error& e) {
+        const std::string what = e.what();
+        // A deck that does not load is counted apart from illegal ones.
+        EXPECT_NE(what.find("1 illegal deck(s), 1 that do not load"), std::string::npos) << what;
+        EXPECT_NE(what.find("self pool"), std::string::npos) << what;
+        EXPECT_NE(what.find("does not load"), std::string::npos) << what;
+    }
 }
 
 }  // namespace riftbound::test::self_play_v3

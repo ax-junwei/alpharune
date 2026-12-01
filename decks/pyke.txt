@@ -35,7 +35,7 @@ Runes:
 5 Chaos Rune
 
 Sideboard:
-2 Brynhir Thundersong
+2 Brazen Buccaneer
 2 Decree of Rage
 2 Ravenbloom Prefect
 1 Rebuke

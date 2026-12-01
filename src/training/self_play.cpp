@@ -89,6 +89,9 @@ SelfPlayStats runSelfPlayPool(const std::vector<SelfPlayJob>& jobs,
                               const SelfPlayGameCallback& on_game) {
     SelfPlayStats total;
     if (per_game) per_game->assign(jobs.size(), SelfPlayStats{});
+    // Each job's exit reason by job index (-1: the job threw), so the
+    // returned last_exit_reason is the last job's, whichever worker ends last.
+    std::vector<int> exit_reasons(jobs.size(), -1);
     std::mutex mu;
     std::exception_ptr error;
     {
@@ -106,6 +109,7 @@ SelfPlayStats runSelfPlayPool(const std::vector<SelfPlayJob>& jobs,
                                             .count();
                     std::lock_guard<std::mutex> lk(mu);
                     accumulate(total, s);
+                    exit_reasons[g] = s.last_exit_reason;
                     if (per_game) (*per_game)[g] = s;
                     if (on_game) on_game(static_cast<int>(g), s, total, secs);
                 } catch (...) {
@@ -117,6 +121,12 @@ SelfPlayStats runSelfPlayPool(const std::vector<SelfPlayJob>& jobs,
         pool.join();
     }
     if (error) std::rethrow_exception(error);
+    for (auto it = exit_reasons.rbegin(); it != exit_reasons.rend(); ++it) {
+        if (*it >= 0) {
+            total.last_exit_reason = *it;
+            break;
+        }
+    }
     return total;
 }
 

@@ -16,7 +16,7 @@ MainDeck:
 2 Trusty Ramhound
 2 Deathgrip
 2 Sacrifice
-1 Brynhir Thundersong
+1 Towering Pairofant
 1 Salvage
 1 B.F. Sword
 1 Perfect Execution

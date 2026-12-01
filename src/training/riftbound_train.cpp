@@ -42,6 +42,8 @@ void printSummary(const riftbound::config::Config& cfg) {
               << "\n";
     std::cout << "  training.bootstrap_iters    : " << t.bootstrap_iters << "\n";
     std::cout << "  training.max_decisions      : " << t.max_decisions_per_game << "\n";
+    std::cout << "  training.legality_date      : " << t.legality_date
+              << (t.legality_date == 0 ? " (today, UTC)" : "") << "\n";
     std::cout << "  training.mcts_sims          : "
               << t.self_play_agent.sims.value_or(50) << "\n";
     std::cout << "  training.mcts.world         : " << t.mcts.world << "\n";
@@ -81,6 +83,9 @@ int main(int argc, char* argv[]) {
         ("torch-threads-per-worker", po::value<int>(),
          "Override training.torch_threads_per_worker: LibTorch intra-op threads per self-play "
          "worker (-1 auto = 1 on cpu, 0 = LibTorch default, n)")
+        ("legality-date", po::value<int>(),
+         "Override training.legality_date: YYYYMMDD the deck pools and the weighted prior "
+         "are judged on (0 = today's UTC date)")
         ("world", po::value<std::string>(),
          "Self-play worlds: sampled (default) or perfect (debug / ablation only)")
         ("det", po::value<std::string>(),
@@ -128,6 +133,13 @@ int main(int argc, char* argv[]) {
         t.torch_threads_per_worker = vm["torch-threads-per-worker"].as<int>();
         if (t.torch_threads_per_worker < -1) {
             std::cerr << "Argument error: --torch-threads-per-worker must be >= -1\n";
+            return 2;
+        }
+    }
+    if (vm.count("legality-date")) {
+        t.legality_date = vm["legality-date"].as<int>();
+        if (!riftbound::config::isValidLegalityDate(t.legality_date)) {
+            std::cerr << "Argument error: --legality-date must be 0 (today, UTC) or YYYYMMDD\n";
             return 2;
         }
     }

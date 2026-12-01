@@ -783,6 +783,9 @@ file(GLOB_RECURSE RIFTBOUND_TEST_SOURCES CONFIGURE_DEPENDS
 # (riftbound_v3_tests) when RIFTBOUND_BUILD_LIBTORCH=ON, and it is not
 # part of riftbound_tests either way: that binary does not link LibTorch.
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_v3_model_forward\\.cpp$")
+# The deck legality check is its own binary (riftbound_deck_legality_tests,
+# below), so it builds and runs while riftbound_tests does not compile.
+list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_deck_legality\\.cpp$")
 
 add_executable(riftbound_tests ${RIFTBOUND_TEST_SOURCES})
 
@@ -871,6 +874,16 @@ endif()
 
 include(GoogleTest)
 gtest_discover_tests(riftbound_tests)
+
+# Every decks/*.txt is legal on 20261123 (tests/test_deck_legality.cpp; an
+# explicit allowlist names the exceptions). Kept out of riftbound_tests,
+# which does not compile at present.
+add_executable(riftbound_deck_legality_tests tests/test_deck_legality.cpp)
+target_link_libraries(riftbound_deck_legality_tests PRIVATE riftbound_core GTest::gtest_main)
+riftbound_enable_warnings(riftbound_deck_legality_tests)
+gtest_discover_tests(riftbound_deck_legality_tests
+    PROPERTIES ENVIRONMENT "RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
 
 # Id kinds do not mix (plan item 5.5). Each case of
 # tests/compile_fail/strong_id_mix.cc is compiled on its own, syntax only:

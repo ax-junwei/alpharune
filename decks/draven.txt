@@ -32,14 +32,14 @@ MainDeck:
 Battlefields:
 1 Grove of the God-Willow
 1 Startipped Peak
-1 Star Spring
+1 Hunters' Circle
 
 Runes:
 6 Fury Rune
 6 Chaos Rune
 
 Sideboard:
-2 Brynhir Thundersong
+2 Armed Assailant
 2 Ferrous Forerunner
 2 Ravenbloom Prefect
 1 Gust

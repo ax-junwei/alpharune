@@ -6,7 +6,7 @@ Champion:
 
 MainDeck:
 3 Traveling Merchant
-3 Rhasa the Sunderer
+3 Soulgorger
 3 Seal of Discord
 3 Shadow Order Disciple
 3 Tail-Cloaked Matriarch

@@ -21,7 +21,7 @@ MainDeck:
 1 Existential Dread
 1 Baron Nashor
 2 Teemo, Strategist
-3 Nocturne, Horrifying
+3 Momentary Companion
 3 Teemo, Scout
 1 Vex, Apathetic
 

@@ -7,7 +7,7 @@ Champion:
 MainDeck:
 3 Noxus Hopeful
 3 Traveling Merchant
-3 Rhasa the Sunderer
+3 Soulgorger
 3 Seal of Discord
 3 Last Rites
 3 Shadow Order Disciple

@@ -28,7 +28,7 @@ MainDeck:
 Battlefields:
 1 Windswept Hillock
 1 Dusk Rose Lab
-1 Star Spring
+1 Forbidding Waste
 
 Runes:
 8 Order Rune

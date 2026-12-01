@@ -28,7 +28,7 @@ MainDeck:
 
 Battlefields:
 1 Zaun Warrens
-1 Star Spring
+1 Forbidding Waste
 1 Sandswept Tomb
 
 Runes:

@@ -44,6 +44,10 @@ struct ModelConfig {
     int value_hidden = 128;
 };
 
+/// training.legality_date's default: the Radiance ban date (checked against
+/// CardDef::kRadianceBanListDate in config.cpp).
+inline constexpr int kDefaultTrainingLegalityDate = 20261123;
+
 struct DeckPools {
     std::vector<std::string> self;
     std::vector<std::string> opponent;
@@ -73,6 +77,12 @@ struct TrainingConfig {
     /// 0 LibTorch's default, n > 0 exactly n.
     int torch_threads_per_worker = -1;
     int max_decisions_per_game = 600;
+    /// Constructed legality date (YYYYMMDD) of the run: the deck pools are
+    /// validated on it and the weighted determinizer prior reads its
+    /// tournament lists as of it, so a run does not follow the wall clock.
+    /// Default: the Radiance ban date (CardDef::kRadianceBanListDate);
+    /// 0 = the UTC calendar date at startup (resolved once).
+    int legality_date = kDefaultTrainingLegalityDate;
     int bootstrap_iters = 0;
     int bootstrap_mcts_sims = 40;
     int bootstrap_iters_min = 0;
@@ -103,6 +113,18 @@ public:
 };
 
 Config parseConfig(const std::string& config_path);
+
+/// True for 0 (today's UTC date) or a real calendar date YYYYMMDD in
+/// 2000-01-01 .. 2099-12-31 (leap years counted). Inline: the LibTorch-free
+/// deck legality test reads it without linking the config parser.
+inline bool isValidLegalityDate(int yyyymmdd) {
+    if (yyyymmdd == 0) return true;
+    const int y = yyyymmdd / 10000, m = yyyymmdd / 100 % 100, d = yyyymmdd % 100;
+    if (y < 2000 || y > 2099 || m < 1 || m > 12 || d < 1) return false;
+    constexpr int kDays[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+    const bool leap = (y % 4 == 0 && y % 100 != 0) || y % 400 == 0;
+    return d <= kDays[m - 1] + (m == 2 && leap ? 1 : 0);
+}
 
 /// Throws ConfigError unless `m.world` is sampled|perfect, `m.det` is
 /// weighted|uniform and `m.det_region` is a valid region spec. With
