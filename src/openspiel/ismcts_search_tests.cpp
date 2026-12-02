@@ -39,6 +39,7 @@
 #include "agents/determinizer.h"
 #include "agents/gumbel.h"
 #include "agents/ismcts_search.h"
+#include "agents/search_agent_spec.h"
 #include "core/game_state.h"
 #include "engine/knowledge_tracker.h"
 #include "ml/feature_extractor.h"
@@ -691,6 +692,7 @@ TEST(SelfPlayV3HonestAndDeterministicTest, HeuristicBootstrapGameIsHonestAndRepe
         EXPECT_EQ(a.samples[i].flat_state, b.samples[i].flat_state) << "tuple " << i;
         EXPECT_EQ(a.samples[i].legal_actions, b.samples[i].legal_actions) << "tuple " << i;
         EXPECT_EQ(a.samples[i].policy_over_legal, b.samples[i].policy_over_legal) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].skip_policy, b.samples[i].skip_policy) << "tuple " << i;
         EXPECT_EQ(a.samples[i].value, b.samples[i].value) << "tuple " << i;
     }
     std::cout << "[ self-play (heuristic, det=weighted, sims=8): " << a.decisions
@@ -754,10 +756,38 @@ TEST(SelfPlayV3HonestAndDeterministicTest, HeuristicGumbelGameIsHonestAndRepeata
         EXPECT_EQ(a.samples[i].flat_state, b.samples[i].flat_state) << "tuple " << i;
         EXPECT_EQ(a.samples[i].legal_actions, b.samples[i].legal_actions) << "tuple " << i;
         EXPECT_EQ(a.samples[i].policy_over_legal, b.samples[i].policy_over_legal) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].skip_policy, b.samples[i].skip_policy) << "tuple " << i;
         EXPECT_EQ(a.samples[i].value, b.samples[i].value) << "tuple " << i;
+    }
+    // S2 mask setting: off (the SelfPlayConfig default) marks nothing; on
+    // marks exactly the forced / unsearched / chosen=-1 tuples and changes
+    // nothing else about the game.
+    int marked = 0;
+    for (const auto& s : a.samples) EXPECT_FALSE(s.skip_policy);
+    {
+        training::SelfPlayConfig on_cfg = cfg;
+        on_cfg.mask_uniform_policy = true;
+        const training::SelfPlayWorker on_worker(dbOf(*game), on_cfg);
+        std::mt19937 rng(424242);
+        const training::SelfPlayGameRecord c =
+            on_worker.playGame(*game, std::make_shared<training::HeuristicValueEvaluator>(), rng);
+        ASSERT_EQ(c.samples.size(), a.samples.size());
+        EXPECT_EQ(c.actions_played, a.actions_played);
+        for (size_t i = 0; i < c.samples.size(); ++i) {
+            EXPECT_EQ(c.samples[i].flat_state, a.samples[i].flat_state) << "tuple " << i;
+            EXPECT_EQ(c.samples[i].policy_over_legal, a.samples[i].policy_over_legal)
+                << "tuple " << i;
+            EXPECT_EQ(c.samples[i].value, a.samples[i].value) << "tuple " << i;
+            if (c.samples[i].skip_policy) ++marked;
+        }
+        EXPECT_GT(marked, 0);
+        // Every unsearched tuple is marked; a searched one only on chosen=-1.
+        EXPECT_GE(marked, c.decisions - c.searched_decisions);
+        EXPECT_LE(marked, c.decisions);
     }
     std::cout << "[ self-play (heuristic Gumbel, target=improved, act=sh, sims=8): "
               << a.decisions << " decisions, " << a.searched_decisions << " searched, "
+              << marked << " masked with policy_mask=on, "
               << a.worlds_checked << " worlds checked, " << a.world_check_violations
               << " violations, exit=" << a.exit_reason << " ]\n";
 }
@@ -1477,6 +1507,280 @@ TEST(IsMctsGumbelSearchTest, NonRootPuctAblationAndOptionChecks) {
     EXPECT_EQ(IsMctsSearchOptions{}.gumbel_c_visit, 50.0);
     EXPECT_EQ(IsMctsSearchOptions{}.gumbel_c_scale, 1.0);
     EXPECT_EQ(IsMctsSearchOptions{}.gumbel_scale, 1.0);
+}
+
+TEST(SearchAgentSpecParse, SelectCAndGumbelKeys) {
+    SearchAgentSpec spec = parseSearchAgentSpec("alpha");
+    EXPECT_EQ(spec.select, "uct");
+    EXPECT_FALSE(spec.select_set);
+    EXPECT_DOUBLE_EQ(spec.c, kDefaultAgentC);
+    EXPECT_DOUBLE_EQ(spec.gumbel_scale, 0.0);
+    EXPECT_TRUE(spec.model.empty());
+
+    spec = parseSearchAgentSpec("alpha:sims=16,select=gumbel,det=weighted");
+    EXPECT_EQ(spec.select, "gumbel");
+    EXPECT_EQ(spec.sims, 16);
+    EXPECT_DOUBLE_EQ(spec.gumbel_scale, 0.0);
+
+    spec = parseSearchAgentSpec(
+        "ismcts:sims=32,select=gumbel,c=1.5,m=8,c_visit=40,c_scale=0.1,gscale=1,nonroot=puct");
+    EXPECT_EQ(spec.select, "gumbel");
+    EXPECT_DOUBLE_EQ(spec.c, 1.5);
+    EXPECT_EQ(spec.gumbel_m, 8);
+    EXPECT_DOUBLE_EQ(spec.gumbel_c_visit, 40.0);
+    EXPECT_DOUBLE_EQ(spec.gumbel_c_scale, 0.1);
+    EXPECT_DOUBLE_EQ(spec.gumbel_scale, 1.0);
+    EXPECT_EQ(spec.gumbel_nonroot, "puct");
+
+    spec = parseSearchAgentSpec("alpha:select=puct,c=3,model=/tmp/ckpt.pt");
+    EXPECT_EQ(spec.select, "puct");
+    EXPECT_EQ(spec.model, "/tmp/ckpt.pt");
+
+    EXPECT_EQ(expandSearchAgentAlias("ismcts:100"), "ismcts:sims=100");
+    EXPECT_EQ(expandSearchAgentAlias("ismcts-perfect:50"), "ismcts:sims=50,world=perfect");
+    EXPECT_EQ(expandSearchAgentAlias("mcts:20"), "mcts:sims=20");
+    EXPECT_EQ(appendSearchSelect("alpha:sims=25", "gumbel"), "alpha:sims=25,select=gumbel");
+    EXPECT_EQ(appendSearchSelect("alpha:sims=25,select=puct", "gumbel"),
+              "alpha:sims=25,select=puct");
+}
+
+TEST(SearchAgentSpecParse, RejectsSelectAndGumbelKeysInTheWrongPlace) {
+    auto rejects = [](const std::string& spec, const std::string& needle) {
+        try {
+            parseSearchAgentSpec(spec);
+            ADD_FAILURE() << spec << " was accepted";
+        } catch (const std::invalid_argument& e) {
+            EXPECT_NE(std::string(e.what()).find(needle), std::string::npos)
+                << spec << ": " << e.what();
+        }
+    };
+    rejects("mcts:sims=5,select=gumbel", "select= applies only");
+    rejects("mcts:sims=5,c=2", "select= applies only");
+    rejects("ismcts:sims=8,m=4", "need select=gumbel");
+    rejects("alpha:gscale=1", "need select=gumbel");
+    rejects("alpha:select=uct,c_visit=50", "need select=gumbel");
+    rejects("ismcts:sims=8,select=bayes", "select must be");
+    rejects("alpha:model=", "non-empty path");
+    rejects("ismcts:sims=8,model=/tmp/x.pt", "model= applies only");
+    rejects("alpha:select=gumbel,gscale=-1", "gscale must be >= 0");
+    rejects("alpha:select=gumbel,select=uct", "select= is given more than once");
+    rejects("alpha:sims=8,sims=16", "sims= is given more than once");
+    rejects("alpha:select=uct,c=0", "c must be > 0");
+    rejects("ismcts:sims=8,c=-1", "c must be > 0");
+    // appendSearchSelect matches the select key exactly, not a substring.
+    EXPECT_EQ(appendSearchSelect("alpha:model=/tmp/select=x.pt", "gumbel"),
+              "alpha:model=/tmp/select=x.pt,select=gumbel");
+    EXPECT_EQ(appendSearchSelect("alpha:sims=8,select=uct", "gumbel"), "alpha:sims=8,select=uct");
+    EXPECT_EQ(appendSearchSelect("alpha", "puct"), "alpha:select=puct");
+}
+
+/// The opponent's Chosen Champion as `observer` sees it before a redraw:
+/// its object, its card def, and whether it is floating (identity known,
+/// slot not: in Hand, MainDeck or Facedown).
+struct FloatingChampion {
+    GameObjectId object = kInvalidId;
+    CardDefId def = kInvalidId;
+    bool floating = false;
+};
+
+FloatingChampion floatingChampion(const GameState& g, PlayerId observer) {
+    FloatingChampion f;
+    const PlayerId opp = opponent(observer);
+    f.object = g.player(opp).chosen_champion;
+    if (f.object == kInvalidId || !g.objectExists(f.object)) return f;
+    const knowledge::GameKnowledgeView view(g, observer);
+    const CardKnowledge k = view.about(f.object);
+    const ZoneType z = g.getObject(f.object).zone.get();
+    f.floating = k.identity_known && !k.zone_confirmed &&
+                 (z == ZoneType::Hand || z == ZoneType::MainDeck ||
+                  z == ZoneType::FacedownZone);
+    f.def = g.getObject(f.object).card_def_id;
+    return f;
+}
+
+/// Counts of one corrected alt construction. `pointer_checks` is the number
+/// of redraws of a floating champion; `pointer_stale` is how many of them
+/// left `chosen_champion` on an object that no longer holds the champion
+/// card (the #60 bug: the card moved and the pointer did not follow).
+struct ChampionPointerCounts {
+    int moves = 0;
+    int pointer_checks = 0;
+    int pointer_stale = 0;
+};
+
+/// After a redraw that started from `before`, check that the opponent's
+/// Chosen Champion pointer still names an object holding the champion card.
+void checkChampionPointer(const GameState& g, PlayerId observer,
+                          const FloatingChampion& before, ChampionPointerCounts& c) {
+    if (!before.floating) return;
+    ++c.pointer_checks;
+    const GameObjectId now = g.player(opponent(observer)).chosen_champion;
+    if (now == kInvalidId || !g.objectExists(now) ||
+        g.getObject(now).card_def_id != before.def) {
+        ++c.pointer_stale;
+    }
+    // The card moved if the original object no longer holds that def
+    // (the pointer may have followed it).
+    if (!g.objectExists(before.object) ||
+        g.getObject(before.object).card_def_id != before.def) {
+        ++c.moves;
+    }
+}
+
+/// QA's corrected alt construction (REPORT.md, altDraw in qa_sp59_f1.cpp):
+/// redraw hidden cards with WorldSampler::sample. With the Chosen-Champion
+/// pointer fix (#60) the pointer follows a floating champion to its new
+/// object, as it does in every real truth, so the two positions are in the
+/// same information set. Without the fix the pointer is left on whatever
+/// card now sits in the old slot, which checkChampionPointer reports.
+void altDrawCorrected(GameState& g, PlayerId observer, const WorldSampler& drawer,
+                      std::mt19937_64& rng, ChampionPointerCounts& c) {
+    const FloatingChampion before = floatingChampion(g, observer);
+    drawer.sample(g, observer, rng);
+    checkChampionPointer(g, observer, before, c);
+}
+
+/// Worlds of a search of `root` as if the real position were a corrected
+/// alt draw T' (fixed `alt_seed`), then sampled as DeterminizedWorlds::make
+/// does. T' is built on each clone of the live root, never cloned itself
+/// (editHiddenInformation states cannot be cloned at some decisions).
+/// Both redraws (T' and the search world) check the champion pointer.
+struct CorrectedAltWorlds {
+    const RiftboundState& root;
+    PlayerId observer;
+    const WorldSampler& drawer;
+    uint64_t alt_seed;
+    ChampionPointerCounts counts;
+    int champ_moves = 0;  // T' relocations, counted once per search
+    bool counted = false;
+
+    std::unique_ptr<RiftboundState> make(std::mt19937_64& rng) {
+        std::unique_ptr<RiftboundState> world(
+            static_cast<RiftboundState*>(root.Clone().release()));
+        const uint64_t draw_seed = rng();
+        const uint64_t reseed = rng();
+        world->editHiddenInformation(
+            [&](GameState& g) {
+                std::mt19937_64 a(alt_seed);
+                const int moves_before = counts.moves;
+                altDrawCorrected(g, observer, drawer, a, counts);
+                if (!counted) {
+                    champ_moves += counts.moves - moves_before;
+                    counted = true;
+                }
+                std::mt19937_64 draw(draw_seed);
+                const FloatingChampion before = floatingChampion(g, observer);
+                drawer.sample(g, observer, draw);
+                ChampionPointerCounts ignore_moves;
+                checkChampionPointer(g, observer, before, ignore_moves);
+                counts.pointer_checks += ignore_moves.pointer_checks;
+                counts.pointer_stale += ignore_moves.pointer_stale;
+            },
+            reseed);
+        return world;
+    }
+};
+
+TEST(SelfPlayV3HonestAndDeterministicTest, GumbelTeemoLeakUsesCorrectedChampionPointer) {
+    // P1 Fiora vs P2 Teemo: Teemo's champion can return to hand and become
+    // a floating (identity known, slot not) Chosen Champion. The self-play
+    // Gumbel leak test of spec §6.1, built QA's corrected way.
+    const std::string d1 = repoRoot() + "/decks/fiora.txt";
+    const std::string d2 = repoRoot() + "/decks/teemo.txt";
+    auto ev = std::make_shared<training::HeuristicValueEvaluator>();
+    IsMctsSearchOptions opts;
+    opts.policy = SelectionPolicy::Gumbel;
+    opts.max_simulations = 8;
+    opts.gumbel_scale = 1.0;
+    opts.root_player_keys = true;
+    opts.dirichlet_fraction = 0.0;
+
+    int compared = 0, differ = 0, champ_moves = 0, decisions_all = 0;
+    int pointer_checks = 0, pointer_stale = 0;
+    const int kMaxDecisions = 250;
+    for (int game_seed : {11, 13, 17, 19, 23}) {
+        if (champ_moves > 0 && compared > 10) break;
+        auto game = ::open_spiel::LoadGame("riftbound(deck1=" + d1 + ",deck2=" + d2 +
+                                          ",seed=" + std::to_string(game_seed) + ")");
+        ASSERT_NE(game, nullptr);
+        const CardDB& db = dbOf(*game);
+        const WorldSampler drawer(db, DeckPriorIndex::shared(db, 0, "ALL", {tournamentRoot()}));
+        ASSERT_EQ(drawer.mode(), DeterminizerMode::Weighted);
+
+        auto state = game->NewInitialState();
+        int decisions = 0;
+        while (!state->IsTerminal() && decisions < kMaxDecisions) {
+            const auto legal = state->LegalActions();
+            if (legal.empty()) break;
+            const auto& rb = rbOf(*state);
+            const std::vector<Intent> live = rb.legalIntents();
+            const bool searchable = legal.size() > 1 && live.size() > 1 &&
+                                    !rb.engineState().battlefields.empty();
+            int pick = 0;
+            if (searchable) {
+                const PlayerId pid = pidOf(state->CurrentPlayer());
+                const uint64_t seed = 424242 + static_cast<uint64_t>(game_seed) * 1000 +
+                                      static_cast<uint64_t>(decisions) * 17;
+                DeterminizedWorlds worlds(&drawer, /*check=*/true);
+                IsMctsSearch search(seed, ev, opts);
+                const SearchSummary truth = search.step(
+                    [&]() { return worlds.make(rb, pid, search.rng()); }, live);
+
+                CorrectedAltWorlds alt{rb, pid, drawer, 0xC0FFEEULL ^ seed, {}, 0, false};
+                IsMctsSearch alt_search(seed, ev, opts);
+                const SearchSummary variant = alt_search.step(
+                    [&]() { return alt.make(alt_search.rng()); }, live);
+                champ_moves += alt.champ_moves;
+                pointer_checks += alt.counts.pointer_checks;
+                pointer_stale += alt.counts.pointer_stale;
+
+                ++compared;
+                if (truth.chosen != variant.chosen ||
+                    truth.improved_policy != variant.improved_policy ||
+                    truth.visits != variant.visits ||
+                    truth.completed_q != variant.completed_q ||
+                    truth.considered != variant.considered ||
+                    truth.gumbel != variant.gumbel) {
+                    ++differ;
+                }
+                EXPECT_EQ(worlds.violations(), 0);
+                if (!truth.improved_policy.empty()) {
+                    double sum = 0;
+                    for (double p : truth.improved_policy) sum += p;
+                    EXPECT_NEAR(sum, 1.0, 1e-9);
+                }
+                pick = 0;
+                const auto ids = ::riftbound::openspiel::actionIds(live, rb.engineState());
+                if (truth.chosen >= 0 && static_cast<size_t>(truth.chosen) < ids.size()) {
+                    const auto it = std::lower_bound(
+                        legal.begin(), legal.end(),
+                        static_cast<::open_spiel::Action>(ids[truth.chosen]));
+                    if (it != legal.end() && *it == ids[truth.chosen])
+                        pick = static_cast<int>(it - legal.begin());
+                }
+            }
+            state->ApplyAction(legal[static_cast<size_t>(pick)]);
+            ++decisions;
+        }
+        decisions_all += decisions;
+    }
+
+    EXPECT_GT(compared, 10);
+    EXPECT_EQ(differ, 0) << differ << " of " << compared
+                         << " Gumbel Teemo searches changed after a corrected alt draw";
+    EXPECT_GT(champ_moves, 0)
+        << "expected the Teemo champion to float and be relocated at least once";
+    // The #60 property itself: every redraw of a floating champion leaves
+    // chosen_champion on an object that holds the champion card.
+    EXPECT_GT(pointer_checks, 0);
+    EXPECT_EQ(pointer_stale, 0)
+        << pointer_stale << " of " << pointer_checks
+        << " floating-champion redraws left a stale Chosen Champion pointer";
+    std::cout << "[ S3 Gumbel Teemo leak (corrected champion pointer): " << compared
+              << " searches compared, " << differ << " differ, " << champ_moves
+              << " floating-champion relocations, " << pointer_checks
+              << " pointer checks, " << pointer_stale << " stale, " << decisions_all
+              << " decisions ]\n";
 }
 
 }  // namespace riftbound::test::ismcts_search

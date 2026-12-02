@@ -79,6 +79,10 @@ void validateSelfPlayWorld(const MctsConfig& m, bool det_written) {
         fail("training.mcts.policy_target must be \"auto\", \"visits\", or "
              "\"improved\" (got \"" + m.policy_target + "\")");
     }
+    if (m.policy_mask != "auto" && m.policy_mask != "on" && m.policy_mask != "off") {
+        fail("training.mcts.policy_mask must be \"auto\", \"on\", or \"off\" (got \"" +
+             m.policy_mask + "\")");
+    }
     if (m.policy_target == "improved" && m.select != "gumbel") {
         fail("training.mcts.policy_target=improved requires select=gumbel");
     }
@@ -280,6 +284,7 @@ Config parseConfig(const std::string& config_path) {
         str("gumbel_nonroot", train.mcts.gumbel_nonroot);
         str("gumbel_act", train.mcts.gumbel_act);
         str("policy_target", train.mcts.policy_target);
+        str("policy_mask", train.mcts.policy_mask);
     };
     if (t.contains("mcts") && t["mcts"].is_object()) takeWorldOptions(t["mcts"], "mcts");
     if (t.contains("self_play_agent") && t["self_play_agent"].is_object())

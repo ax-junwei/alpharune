@@ -38,9 +38,9 @@ TrainerV3::TrainerV3(::riftbound::ml::V3Model model,
             .weight_decay(cfg_.weight_decay));
 }
 
-std::tuple<float, float, float>
+TrainerStepStats
 TrainerV3::step(const std::vector<ReplaySample>& batch) {
-    if (batch.empty()) return {0.0f, 0.0f, 0.0f};
+    if (batch.empty()) return {};
 
     const auto& cfg = model_->config();
     const int B = static_cast<int>(batch.size());
@@ -83,15 +83,21 @@ TrainerV3::step(const std::vector<ReplaySample>& batch) {
     }
 
     auto value_target = torch::empty({B, 1}, torch::TensorOptions().dtype(torch::kFloat));
+    auto policy_keep = torch::empty({B}, torch::TensorOptions().dtype(torch::kFloat));
     {
         float* vd = value_target.data_ptr<float>();
-        for (int i = 0; i < B; ++i) vd[i] = batch[i].value;
+        float* kd = policy_keep.data_ptr<float>();
+        for (int i = 0; i < B; ++i) {
+            vd[i] = batch[i].value;
+            kd[i] = (cfg_.mask_uniform_policy && batch[i].skip_policy) ? 0.0f : 1.0f;
+        }
     }
 
     index = index.to(device_);
     target = target.to(device_);
     valid = valid.to(device_);
     value_target = value_target.to(device_);
+    policy_keep = policy_keep.to(device_);
 
     model_->train();
     auto out = model_->forward(x);
@@ -103,13 +109,24 @@ TrainerV3::step(const std::vector<ReplaySample>& batch) {
     auto log_probs = torch::log_softmax(masked, /*dim=*/1);
     auto contributions = torch::where(target > 0, target * log_probs,
                                        torch::zeros_like(log_probs));
-    auto policy_loss = -contributions.sum(/*dim=*/1).mean();
+    auto row_policy = -contributions.sum(/*dim=*/1);
+    const bool mask = cfg_.mask_uniform_policy;
+    // Mask on: keep the denominator at least 1 so an all-masked batch is a
+    // well-defined 0/1 = 0. torch::where(keep_sum>0, sum/keep_sum, 0)
+    // still backprops through sum/keep_sum, which is 0/0 = NaN.
+    // Mask off: the pre-S2 mean over every row, op for op.
+    torch::Tensor denom;
+    if (mask) denom = policy_keep.sum().clamp_min(1);
+    auto policy_loss = mask ? (row_policy * policy_keep).sum() / denom
+                            : row_policy.mean();
 
     torch::Tensor entropy_term;
     if (cfg_.entropy_coef != 0.0) {
         auto safe_log = log_probs.masked_fill(~valid, 0.0);
         auto probs = torch::exp(log_probs).masked_fill(~valid, 0.0);
-        auto model_entropy = -(probs * safe_log).sum(/*dim=*/1).mean();
+        auto row_entropy = -(probs * safe_log).sum(/*dim=*/1);
+        auto model_entropy = mask ? (row_entropy * policy_keep).sum() / denom
+                                  : row_entropy.mean();
         entropy_term = -static_cast<float>(cfg_.entropy_coef) * model_entropy;
     } else {
         entropy_term = torch::zeros({}, masked.options());
@@ -126,9 +143,17 @@ TrainerV3::step(const std::vector<ReplaySample>& batch) {
     }
     optimizer_->step();
 
-    return {policy_loss.item<float>(),
-            value_loss.item<float>(),
-            total_loss.item<float>()};
+    TrainerStepStats stats;
+    stats.policy_loss = policy_loss.item<float>();
+    stats.value_loss = value_loss.item<float>();
+    stats.total_loss = total_loss.item<float>();
+    stats.n_policy_rows = 0;
+    for (const auto& sample : batch) {
+        if (!mask || !sample.skip_policy) ++stats.n_policy_rows;
+    }
+    stats.masked_fraction = static_cast<float>(B - stats.n_policy_rows) /
+                            static_cast<float>(B);
+    return stats;
 }
 
 void TrainerV3::save(const std::string& path) {

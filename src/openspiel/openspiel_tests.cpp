@@ -1352,14 +1352,15 @@ struct HonestRun {
 HonestRun playSearcherGame(const std::string& searcher_deck, const std::string& passer_deck,
                            bool searcher_is_p1, uint64_t seed, int sims,
                            ::riftbound::IsMctsAgent::WorldModel model,
-                           ::riftbound::DeterminizerOptions det = {}) {
+                           ::riftbound::DeterminizerOptions det = {},
+                           ::riftbound::IsMctsSearchOptions select = {}) {
     const std::string d1 = searcher_is_p1 ? searcher_deck : passer_deck;
     const std::string d2 = searcher_is_p1 ? passer_deck : searcher_deck;
     auto game = ::open_spiel::LoadGame("riftbound(deck1=" + d1 + ",deck2=" + d2 +
                                        ",seed=" + std::to_string(seed) + ")");
     const auto& rb_game = static_cast<const RiftboundGame&>(*game);
     ::riftbound::IsMctsAgent agent(d1, d2, "ignored", seed, /*mcts_seed=*/seed * 31 + 7, sims,
-                                   model, ::riftbound::MatchFormat::BestOf1, det);
+                                   model, ::riftbound::MatchFormat::BestOf1, det, select);
     RecordingSearcher searcher(agent);
     PasserAgent passer;
     ::riftbound::EventBus bus;
@@ -1383,7 +1384,10 @@ std::pair<int, int> compareRuns(const HonestRun& a, const HonestRun& b) {
         const auto& x = a.searches[i];
         const auto& y = b.searches[i];
         if (x.searched != y.searched || x.chosen != y.chosen || x.visits != y.visits ||
-            x.value != y.value || x.root_value != y.root_value)
+            x.value != y.value || x.root_value != y.root_value ||
+            x.improved_policy != y.improved_policy || x.completed_q != y.completed_q ||
+            x.gumbel != y.gumbel || x.considered != y.considered ||
+            x.sh_misses != y.sh_misses || x.sh_reassigned != y.sh_reassigned)
             ++differ;
     }
     return {compared, differ};
@@ -1538,6 +1542,35 @@ TEST_F(IsMctsHonestTest, WeightedWorldsGiveTheSameSearchForIndistinguishableGame
         }
     }
     std::cout << "[ weighted honest search: " << total_compared << " searches compared ]\n";
+}
+
+// Same honesty property under Gumbel (agent-seat default gscale=0), once
+// seats accept select=gumbel. compareRuns also checks pi', completed Q, g,
+// candidates, and SH miss / reassignment counts.
+TEST_F(IsMctsHonestTest, GumbelWorldsGiveTheSameSearchForIndistinguishableGames) {
+    constexpr int kSims = 16;
+    ::riftbound::IsMctsSearchOptions gumbel;
+    gumbel.policy = ::riftbound::SelectionPolicy::Gumbel;
+    gumbel.gumbel_scale = 0.0;  // agent-seat default
+    int total_compared = 0;
+    for (bool p1 : {true, false}) {
+        const uint64_t seed = p1 ? 66001 : 66002;
+        const HonestRun base = playSearcherGame(yi_, fiora_, p1, seed, kSims,
+                                                ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                                kWeighted, gumbel);
+        for (const std::string& variant : {reordered_, other_}) {
+            const HonestRun run = playSearcherGame(yi_, variant, p1, seed, kSims,
+                                                   ::riftbound::IsMctsAgent::WorldModel::Sampled,
+                                                   kWeighted, gumbel);
+            const auto [compared, differ] = compareRuns(base, run);
+            EXPECT_EQ(differ, 0) << variant << (p1 ? " (searcher P1)" : " (searcher P2)")
+                                 << ": " << differ << " of " << compared
+                                 << " Gumbel searches differ between indistinguishable games";
+            EXPECT_GE(compared, 20) << variant << ": the games diverged too early to compare";
+            total_compared += compared;
+        }
+    }
+    std::cout << "[ Gumbel honest search: " << total_compared << " searches compared ]\n";
 }
 
 // alpha:sims=25,det=weighted: every world of a whole game passes

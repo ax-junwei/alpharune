@@ -20,6 +20,11 @@ struct ReplaySample {
     /// every legal action was a child of the MCTS root.
     std::vector<float> policy_over_legal;
     float value = 0.0f;
+    /// True when the policy target is the uniform fallback (the decision was
+    /// not searched: one option, the setup battlefield choice, or
+    /// `chosen == -1`). TrainerV3 skips the policy loss for these; the value
+    /// target is still used.
+    bool skip_policy = false;
 };
 
 class ReplayBuffer {

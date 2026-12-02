@@ -660,6 +660,25 @@ endif()
 # )
 # target_link_libraries(riftbound_engine PUBLIC riftbound_core)
 
+
+# When LibTorch is on, search seats can load a V3 checkpoint as the
+# evaluator (`alpha:model=PATH`). The factory lives in
+# alpha_model_evaluator.cpp; without this define, mcts_agent.cpp provides a
+# stub that errors clearly. Applied to the binaries that seat agents from a
+# SearchAgentSpec.
+function(riftbound_link_alpha_model target)
+    if(NOT RIFTBOUND_HAVE_LIBTORCH)
+        return()
+    endif()
+    target_sources(${target} PRIVATE ${PROJECT_SOURCE_DIR}/src/agents/alpha_model_evaluator.cpp)
+    target_link_libraries(${target} PRIVATE riftbound_ml)
+    target_compile_definitions(${target} PRIVATE RIFTBOUND_HAVE_LIBTORCH=1)
+    target_compile_options(${target} PRIVATE ${RIFTBOUND_TORCH_CXX_FLAGS})
+    set_target_properties(${target} PROPERTIES
+        BUILD_RPATH "${LIBTORCH_DIR}/lib"
+        INSTALL_RPATH "${LIBTORCH_DIR}/lib")
+endfunction()
+
 # ─── Unified riftbound binary ────────────────────────────────────────────────
 # One entry point for all modes: random / mcts / ismcts / human (1 or 2 seats),
 # single-game or batch via --games, optional Beast HTTP+WebSocket web UI via
@@ -697,6 +716,7 @@ target_link_libraries(riftbound PRIVATE
 # open_spiel/ subdir on the include path.
 target_include_directories(riftbound PRIVATE ${open_spiel_SOURCE_DIR})
 riftbound_enable_warnings(riftbound)
+riftbound_link_alpha_model(riftbound)
 
 # tools/search_strength.cpp: a search agent against another over the deck
 # lists of a directory, win rate with a 95% interval and seconds per decision
@@ -717,8 +737,13 @@ target_link_libraries(search_strength PRIVATE
     absl::algorithm absl::flags absl::flags_parse absl::flat_hash_map
     absl::optional absl::random_random absl::str_format absl::strings absl::time
 )
-target_include_directories(search_strength PRIVATE ${open_spiel_SOURCE_DIR})
+target_include_directories(search_strength PRIVATE ${open_spiel_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR})
 riftbound_enable_warnings(search_strength)
+riftbound_link_alpha_model(search_strength)
+# model= load errors are unit-tested in the LibTorch self-play suite.
+if(TARGET riftbound_self_play_tests)
+    riftbound_link_alpha_model(riftbound_self_play_tests)
+endif()
 
 # tools/prompt_trace.cpp: one game as `riftbound --trace --debug` plays it,
 # with what every decision asks (describePrompt) printed beside the trace
@@ -791,6 +816,8 @@ list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_deck_legality\\.cpp$")
 # The Gumbel math goldens likewise (riftbound_gumbel_tests, below).
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_gumbel\\.cpp$")
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_sampler_champion_pointer\\.cpp$")
+# search_strength pair statistics (riftbound_search_strength_tests, below).
+list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_search_strength_stats\\.cpp$")
 
 add_executable(riftbound_tests ${RIFTBOUND_TEST_SOURCES})
 
@@ -901,6 +928,14 @@ gtest_discover_tests(riftbound_gumbel_tests)
 # WorldSampler Chosen-Champion pointer: follows the card when a floating
 # (or own-deck) champion is moved, and WorldSampler::check reports a stale
 # pointer. Its own binary while riftbound_tests does not compile.
+# tools/search_strength_stats.h: --pairs layout and per-pair statistics.
+# Header-only; needs no engine.
+add_executable(riftbound_search_strength_tests tests/test_search_strength_stats.cpp)
+target_include_directories(riftbound_search_strength_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(riftbound_search_strength_tests PRIVATE GTest::gtest_main)
+riftbound_enable_warnings(riftbound_search_strength_tests)
+gtest_discover_tests(riftbound_search_strength_tests)
+
 add_executable(riftbound_determinizer_tests tests/test_sampler_champion_pointer.cpp)
 target_link_libraries(riftbound_determinizer_tests PRIVATE riftbound_core GTest::gtest_main)
 riftbound_enable_warnings(riftbound_determinizer_tests)
@@ -986,3 +1021,4 @@ target_link_libraries(deck_explorer PRIVATE
 )
 target_include_directories(deck_explorer PRIVATE ${open_spiel_SOURCE_DIR})
 riftbound_enable_warnings(deck_explorer)
+riftbound_link_alpha_model(deck_explorer)

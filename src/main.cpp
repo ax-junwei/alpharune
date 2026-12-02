@@ -17,20 +17,25 @@
 ///                       both deck orders (a benchmark, never a teacher);
 ///                       leaves scored by RiftboundHeuristicEvaluator (no rollout)
 ///   ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted]
+///                     [,select=uct|puct|gumbel][,c=X][,m=N][,c_visit=X]
+///                     [,c_scale=X][,gscale=X][,nonroot=deterministic|puct]
 ///                     — information-set MCTS: our IsMctsSearch (the ISMCTSBot
 ///                       algorithm, reproducible for a seed), same evaluator.
 ///                       world=sampled (default) is honest: each simulation
 ///                       runs in a world drawn from what the player knows
 ///                       (agents/determinizer.h); world=perfect searches the
-///                       real game and sees hidden cards. At the root it
-///                       mixes actions with at least three quarters of the
-///                       leader's visits, in proportion to those visits; a
-///                       clear best is played outright
+///                       real game and sees hidden cards. select=uct (the
+///                       default) mixes actions with at least three quarters
+///                       of the leader's visits; select=gumbel plays the
+///                       Sequential-Halving final action (gscale defaults to
+///                       0, a deterministic search).
 ///   alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]
-///                     — the same honest search as ismcts, including that
-///                       root mix, for a seat in a real game. Omitting sims
-///                       uses AlphaAgent::kDefaultSims (50), the
-///                       ismcts:sims=50 matchup budget. Answers are taken
+///                     [,select=uct|puct|gumbel][,c=X][,gscale=X][,model=PATH]
+///                     — the same honest search as ismcts, for a seat in a
+///                       real game. Omitting sims uses AlphaAgent::kDefaultSims
+///                       (50), the ismcts:sims=50 matchup budget. model=PATH
+///                       (LibTorch builds) loads a V3 checkpoint as the
+///                       evaluator; a bad path is an error. Answers are taken
 ///                       from the actions the engine offers.
 ///   det=uniform|weighted (ismcts/alpha, sampled worlds only; default
 ///                       uniform) — how a world draws the opponent's unseen
@@ -214,6 +219,7 @@ struct AgentSpec {
     bool sims_set = false; // alpha omits this and uses AlphaAgent::kDefaultSims
     bool perfect_world = false;   // ismcts/alpha: world=perfect (sees hidden cards)
     DeterminizerOptions det;      // ismcts/alpha: det=uniform|weighted, det_region=CODES
+    SearchAgentSpec search;       // full parsed spec for mcts/ismcts/alpha
     double pass = kDefaultPassProbability;   // random-player: how often it passes when it could act
 };
 
@@ -246,12 +252,12 @@ AgentSpec parseAgentSpec(const std::string& s) {
     // sims=N, and for ismcts and alpha world=sampled|perfect,
     // det=uniform|weighted and det_region=CODES (agents/search_agent_spec.h,
     // shared with deck_explorer).
-    const SearchAgentSpec search = parseSearchAgentSpec(s);
-    out.sims = search.sims;
-    out.sims_set = search.sims_set;
-    out.perfect_world = search.perfect_world;
-    out.det.mode = search.det;
-    out.det.region = search.det_region;
+    out.search = parseSearchAgentSpec(s);
+    out.sims = out.search.sims;
+    out.sims_set = out.search.sims_set;
+    out.perfect_world = out.search.perfect_world;
+    out.det.mode = out.search.det;
+    out.det.region = out.search.det_region;
     return out;
 }
 
@@ -288,14 +294,8 @@ std::unique_ptr<AgentInterface> buildAgent(const AgentSpec& spec,
                                             game_seed, derived_seed, spec.sims, format);
     }
     if (spec.kind == "ismcts" || spec.kind == "alpha") {
-        const auto world = spec.perfect_world ? IsMctsAgent::WorldModel::Perfect
-                                              : IsMctsAgent::WorldModel::Sampled;
-        if (spec.kind == "alpha") {
-            return std::make_unique<AlphaAgent>(
-                deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format, spec.det);
-        }
-        return std::make_unique<IsMctsAgent>(
-            deck1, deck2, registry, game_seed, derived_seed, spec.sims, world, format, spec.det);
+        return makeSearchAgent(spec.search, deck1, deck2, registry, game_seed, derived_seed,
+                               format);
     }
     throw std::runtime_error("Unsupported agent spec '" + spec.raw + "'");
 }
@@ -359,6 +359,8 @@ int main(int argc, char* argv[]) {
         "                    one, so the cost per decision does not grow\n"
         "                    with the length of the game.\n"
         "  ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted]\n"
+        "                    [,select=uct|puct|gumbel][,c=X][,m=N][,c_visit=X]\n"
+        "                    [,c_scale=X][,gscale=X][,nonroot=deterministic|puct]\n"
         "                    Information-set MCTS: the engine's own search\n"
         "                    (the algorithm of OpenSpiel's ISMCTSBot, made\n"
         "                    reproducible for a fixed seed), same N and\n"
@@ -366,27 +368,30 @@ int main(int argc, char* argv[]) {
         "                    each simulation runs in a world drawn from what\n"
         "                    the player knows (the opponent's unseen cards\n"
         "                    from a legal deck around their legend, both deck\n"
-        "                    orders shuffled except known slots). At the\n"
-        "                    root it mixes actions with at least three\n"
-        "                    quarters of the leader's visits, in proportion\n"
-        "                    to those visits; a clear best is played outright.\n"
-        "                    world=perfect searches copies of the real game\n"
-        "                    and sees hidden cards. The mix only chooses\n"
-        "                    among legal actions.\n"
+        "                    orders shuffled except known slots). select=uct\n"
+        "                    (the default, c=2) mixes actions with at least\n"
+        "                    three quarters of the leader's visits; a clear\n"
+        "                    best is played outright. select=gumbel plays the\n"
+        "                    Sequential-Halving final action; gscale defaults\n"
+        "                    to 0 (a deterministic search). world=perfect\n"
+        "                    searches copies of the real game and sees hidden\n"
+        "                    cards. The mix only chooses among legal actions.\n"
         "                    Caveat for both: a god-mode edit bypasses the\n"
         "                    history the mirror is built from. After one the\n"
         "                    agent searches from a copy of the live state at\n"
         "                    main-phase decisions only and answers every\n"
         "                    other decision at random.\n"
         "  alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]\n"
+        "                    [,select=uct|puct|gumbel][,c=X][,model=PATH]\n"
         "                    The same honest information-set search as ismcts,\n"
-        "                    including that root mix, for seating an opponent\n"
-        "                    in a real game. With no\n"
+        "                    for seating an opponent in a real game. With no\n"
         "                    sims, N is 50 (the ismcts:sims=50 matchup budget).\n"
         "                    world=sampled (default) draws each simulation from\n"
         "                    what the player knows. world=perfect searches the\n"
-        "                    real hidden cards. It plays one of the actions the\n"
-        "                    engine already offers.\n"
+        "                    real hidden cards. model=PATH (LibTorch builds)\n"
+        "                    loads a V3 checkpoint as the evaluator; a missing\n"
+        "                    or unreadable path is an error. It plays one of\n"
+        "                    the actions the engine already offers.\n"
         "  det=uniform|weighted (ismcts and alpha, sampled worlds only)\n"
         "                    How a world draws the opponent's unseen cards:\n"
         "                    uniform (default) from a legal deck around their\n"
@@ -486,10 +491,10 @@ int main(int argc, char* argv[]) {
          "(validation/export tool; does not require decks)")
         ("agent1", po::value<std::string>()->default_value("random"),
          "Player 1 agent spec (see top of --help for full descriptions). "
-         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]")
+         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted][,select=uct|puct|gumbel] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted][,select=uct|puct|gumbel][,model=PATH]")
         ("agent2", po::value<std::string>()->default_value("random"),
          "Player 2 agent spec (see top of --help for full descriptions). "
-         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted]")
+         "One of: random | random-player[:pass=P] | human | mcts:sims=N | ismcts:sims=N[,world=sampled|perfect][,det=uniform|weighted][,select=uct|puct|gumbel] | alpha[:sims=N][,world=sampled|perfect][,det=uniform|weighted][,select=uct|puct|gumbel][,model=PATH]")
         ("web", po::value<std::string>()->default_value("auto"),
          "Web UI mode: auto (default — ON if any seat is human, else OFF), "
          "on (force ON: with no human seat this is spectator mode), off. "

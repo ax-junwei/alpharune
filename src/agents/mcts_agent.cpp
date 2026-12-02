@@ -11,6 +11,7 @@
 #include "agents/ismcts_search.h"
 #include "agents/friendly_harm.h"
 #include "agents/search_agent_spec.h"
+#include "agents/alpha_model_evaluator.h"
 #include "openspiel/action_vocab.h"
 #include "openspiel/riftbound_game.h"
 #include "openspiel/riftbound_state.h"
@@ -19,6 +20,7 @@
 #include "open_spiel/algorithms/mcts.h"
 
 #include <algorithm>
+#include <atomic>
 #include <cmath>
 #include <cstdlib>
 #include <functional>
@@ -472,10 +474,58 @@ Intent MctsAgent::selectAction(const GameState& state,
     return *intent;
 }
 
+
+#ifndef RIFTBOUND_HAVE_LIBTORCH
+std::shared_ptr<::open_spiel::algorithms::Evaluator>
+makeAlphaModelEvaluator(const std::string& checkpoint_path) {
+    throw std::runtime_error(
+        "alpha model='" + checkpoint_path +
+        "': requires a LibTorch build (-DRIFTBOUND_BUILD_LIBTORCH=ON)");
+}
+#endif
+
+namespace {
+
+/// Counts Evaluate / Prior / EvaluateAndPrior. Combined evaluators stay one
+/// call per leaf (PUCT / Gumbel) so forwards/decision stay comparable.
+class CountingEvaluator : public ::open_spiel::algorithms::Evaluator,
+                          public CombinedEvaluator {
+public:
+    explicit CountingEvaluator(std::shared_ptr<::open_spiel::algorithms::Evaluator> inner)
+        : inner_(std::move(inner)) {
+        if (!inner_) throw std::invalid_argument("CountingEvaluator: null evaluator");
+    }
+    std::vector<double> Evaluate(const ::open_spiel::State& state) override {
+        ++calls_;
+        return inner_->Evaluate(state);
+    }
+    ::open_spiel::ActionsAndProbs Prior(const ::open_spiel::State& state) override {
+        ++calls_;
+        return inner_->Prior(state);
+    }
+    ValueAndPrior EvaluateAndPrior(const ::open_spiel::State& state) override {
+        ++calls_;
+        if (auto* c = dynamic_cast<CombinedEvaluator*>(inner_.get()))
+            return c->EvaluateAndPrior(state);
+        ValueAndPrior out;
+        out.value = inner_->Evaluate(state);
+        out.prior = inner_->Prior(state);
+        return out;
+    }
+    long calls() const { return calls_; }
+
+private:
+    std::shared_ptr<::open_spiel::algorithms::Evaluator> inner_;
+    std::atomic<long> calls_{0};
+};
+
+}  // namespace
+
 // ─── IsMctsAgent ───────────────────────────────────────────────────────────
 
 struct IsMctsAgent::Impl {
     std::shared_ptr<const ::open_spiel::Game> game;
+    std::shared_ptr<CountingEvaluator> evaluator;
     std::unique_ptr<IsMctsSearch> search;
     int sims;
     WorldModel world_model;
@@ -483,10 +533,13 @@ struct IsMctsAgent::Impl {
     std::unique_ptr<WorldSampler> sampler;   // Sampled only
     std::unique_ptr<DeterminizedWorlds> worlds;
     SearchSummary last;
+    IsMctsSearchOptions select;
 
     Impl(std::string d1, std::string d2,
          uint64_t engine_seed, uint64_t mcts_seed, int sim_count, WorldModel model,
-         MatchFormat format, const DeterminizerOptions& det)
+         MatchFormat format, const DeterminizerOptions& det,
+         IsMctsSearchOptions options,
+         std::shared_ptr<::open_spiel::algorithms::Evaluator> ev)
         : sims(sim_count), world_model(model) {
         if (model == WorldModel::Perfect && det.mode == DeterminizerMode::Weighted) {
             throw std::invalid_argument(
@@ -501,12 +554,13 @@ struct IsMctsAgent::Impl {
         }
         mirror = std::make_unique<LiveMirror>(game, engine_seed,
                                               mcts_seed ^ 0xC3C3C3C3u);
+        options.max_simulations = sims;
+        options.root_player_keys = model == WorldModel::Sampled;
+        select = options;
+        if (!ev) ev = std::make_shared<RiftboundHeuristicEvaluator>(/*board_value=*/true);
+        evaluator = std::make_shared<CountingEvaluator>(std::move(ev));
         search = std::make_unique<IsMctsSearch>(
-            /*seed=*/mcts_seed ^ 0x3C3C3C3Cu,
-            std::make_shared<RiftboundHeuristicEvaluator>(/*board_value=*/true),
-            /*uct_c=*/2.0,
-            /*max_simulations=*/sims,
-            /*root_player_keys=*/model == WorldModel::Sampled);
+            /*seed=*/mcts_seed ^ 0x3C3C3C3Cu, evaluator, select);
         if (world_model == WorldModel::Sampled) {
             const CardDB& db = static_cast<const openspiel::RiftboundGame&>(*game).cardDb();
             if (det.mode == DeterminizerMode::Weighted) {
@@ -537,10 +591,13 @@ IsMctsAgent::IsMctsAgent(std::string deck1_path,
                          int         sims,
                          WorldModel  world,
                          MatchFormat format,
-                         DeterminizerOptions det)
+                         DeterminizerOptions det,
+                         IsMctsSearchOptions select,
+                         std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator)
     : impl_(std::make_unique<Impl>(std::move(deck1_path),
                                    std::move(deck2_path),
-                                   engine_seed, mcts_seed, sims, world, format, det)) {}
+                                   engine_seed, mcts_seed, sims, world, format, det,
+                                   select, std::move(evaluator))) {}
 
 IsMctsAgent::~IsMctsAgent() = default;
 
@@ -550,6 +607,10 @@ long IsMctsAgent::worldsChecked() const { return impl_->worlds->checked(); }
 DeterminizerMode IsMctsAgent::determinizerMode() const {
     return impl_->sampler ? impl_->sampler->mode() : DeterminizerMode::Uniform;
 }
+long IsMctsAgent::evaluatorCalls() const {
+    return impl_->evaluator ? impl_->evaluator->calls() : 0;
+}
+const IsMctsSearchOptions& IsMctsAgent::searchOptions() const { return impl_->select; }
 
 Intent IsMctsAgent::selectAction(const GameState& state,
                                  const std::vector<Intent>& legal_actions) {
@@ -599,9 +660,11 @@ struct AlphaAgent::Impl {
     IsMctsAgent inner;
     Impl(std::string d1, std::string d2, std::string registry,
          uint64_t engine_seed, uint64_t search_seed, int sims,
-         IsMctsAgent::WorldModel world, MatchFormat format, const DeterminizerOptions& det)
+         IsMctsAgent::WorldModel world, MatchFormat format, const DeterminizerOptions& det,
+         IsMctsSearchOptions select,
+         std::shared_ptr<::open_spiel::algorithms::Evaluator> ev)
         : inner(std::move(d1), std::move(d2), std::move(registry),
-                engine_seed, search_seed, sims, world, format, det) {}
+                engine_seed, search_seed, sims, world, format, det, select, std::move(ev)) {}
 };
 
 AlphaAgent::AlphaAgent(std::string deck1_path,
@@ -612,7 +675,9 @@ AlphaAgent::AlphaAgent(std::string deck1_path,
                        int         sims,
                        IsMctsAgent::WorldModel world,
                        MatchFormat format,
-                       DeterminizerOptions det) {
+                       DeterminizerOptions det,
+                       IsMctsSearchOptions select,
+                       std::shared_ptr<::open_spiel::algorithms::Evaluator> evaluator) {
     if (sims <= 0) {
         throw std::invalid_argument(
             "AlphaAgent requires sims > 0 (the bare 'alpha' seat uses " +
@@ -620,7 +685,7 @@ AlphaAgent::AlphaAgent(std::string deck1_path,
     }
     impl_ = std::make_unique<Impl>(std::move(deck1_path), std::move(deck2_path),
                                    std::move(registry_path), engine_seed, search_seed,
-                                   sims, world, format, det);
+                                   sims, world, format, det, select, std::move(evaluator));
 }
 
 AlphaAgent::~AlphaAgent() = default;
@@ -637,6 +702,60 @@ Intent AlphaAgent::selectAction(const GameState& state,
     // The search answers from the list it was given. If that ever fails,
     // still play an offered action.
     return legal_actions.front();
+}
+
+const SearchSummary& AlphaAgent::lastSearch() const { return impl_->inner.lastSearch(); }
+void AlphaAgent::setCheckWorlds(bool on) { impl_->inner.setCheckWorlds(on); }
+long AlphaAgent::worldsChecked() const { return impl_->inner.worldsChecked(); }
+DeterminizerMode AlphaAgent::determinizerMode() const { return impl_->inner.determinizerMode(); }
+long AlphaAgent::evaluatorCalls() const { return impl_->inner.evaluatorCalls(); }
+const IsMctsSearchOptions& AlphaAgent::searchOptions() const { return impl_->inner.searchOptions(); }
+
+IsMctsSearchOptions searchOptionsFromSpec(const SearchAgentSpec& spec, bool root_player_keys) {
+    IsMctsSearchOptions o;
+    o.policy = parseSelectionPolicy(spec.select);
+    o.c = spec.c;
+    o.max_simulations = spec.sims;
+    o.root_player_keys = root_player_keys;
+    o.gumbel_m = spec.gumbel_m;
+    o.gumbel_c_visit = spec.gumbel_c_visit;
+    o.gumbel_c_scale = spec.gumbel_c_scale;
+    o.gumbel_scale = spec.gumbel_scale;
+    o.gumbel_nonroot = parseGumbelNonRoot(spec.gumbel_nonroot);
+    return o;
+}
+
+std::unique_ptr<AgentInterface> makeSearchAgent(
+    const SearchAgentSpec& spec,
+    const std::string& deck1,
+    const std::string& deck2,
+    const std::string& registry,
+    uint64_t engine_seed,
+    uint64_t agent_seed,
+    MatchFormat format,
+    std::shared_ptr<::open_spiel::algorithms::Evaluator> model_evaluator) {
+    if (spec.kind == "mcts")
+        return std::make_unique<MctsAgent>(deck1, deck2, registry, engine_seed, agent_seed,
+                                           spec.sims, format);
+    const auto world = spec.perfect_world ? IsMctsAgent::WorldModel::Perfect
+                                          : IsMctsAgent::WorldModel::Sampled;
+    const DeterminizerOptions det{spec.det, spec.det_region};
+    const IsMctsSearchOptions select = searchOptionsFromSpec(spec, world == IsMctsAgent::WorldModel::Sampled);
+    std::shared_ptr<::open_spiel::algorithms::Evaluator> ev = std::move(model_evaluator);
+    if (!ev && !spec.model.empty()) ev = makeAlphaModelEvaluator(spec.model);
+    if (spec.kind == "alpha")
+        return std::make_unique<AlphaAgent>(deck1, deck2, registry, engine_seed, agent_seed,
+                                            spec.sims, world, format, det, select, std::move(ev));
+    if (spec.kind == "ismcts")
+        return std::make_unique<IsMctsAgent>(deck1, deck2, registry, engine_seed, agent_seed,
+                                             spec.sims, world, format, det, select, std::move(ev));
+    throw std::invalid_argument("makeSearchAgent: unknown kind '" + spec.kind + "'");
+}
+
+std::shared_ptr<::open_spiel::algorithms::Evaluator>
+loadSearchAgentModel(const SearchAgentSpec& spec) {
+    if (spec.model.empty()) return nullptr;
+    return makeAlphaModelEvaluator(spec.model);
 }
 
 } // namespace riftbound

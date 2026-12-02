@@ -22,16 +22,20 @@
 #include "training/replay_buffer.h"
 #include "training/self_play.h"
 #include "training/self_play_game.h"
+#include "training/trainer_v3.h"
+#include "agents/alpha_model_evaluator.h"
 #include "config/config.h"
 
 #include "open_spiel/spiel.h"
 
 #include <nlohmann/json.hpp>
 
+#include <cmath>
 #include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <functional>
+#include <iterator>
 #include <iostream>
 #include <mutex>
 #include <numeric>
@@ -123,6 +127,7 @@ TEST(SelfPlayV3HonestAndDeterministicTest, V3GameIsHonestRepeatableAndSinglePass
         EXPECT_EQ(a.samples[i].flat_state, b.samples[i].flat_state) << "tuple " << i;
         EXPECT_EQ(a.samples[i].legal_actions, b.samples[i].legal_actions) << "tuple " << i;
         EXPECT_EQ(a.samples[i].policy_over_legal, b.samples[i].policy_over_legal) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].skip_policy, b.samples[i].skip_policy) << "tuple " << i;
         EXPECT_EQ(a.samples[i].value, b.samples[i].value) << "tuple " << i;
     }
     // One forward per expanded node (EvaluateAndPrior) and one root prior per
@@ -350,6 +355,7 @@ TEST(SelfPlayV3HonestAndDeterministicTest, V3GumbelGameIsHonestRepeatableAndSing
         EXPECT_EQ(a.samples[i].flat_state, b.samples[i].flat_state) << "tuple " << i;
         EXPECT_EQ(a.samples[i].legal_actions, b.samples[i].legal_actions) << "tuple " << i;
         EXPECT_EQ(a.samples[i].policy_over_legal, b.samples[i].policy_over_legal) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].skip_policy, b.samples[i].skip_policy) << "tuple " << i;
         EXPECT_EQ(a.samples[i].value, b.samples[i].value) << "tuple " << i;
     }
     EXPECT_EQ(forwards[0], forwards[1]);
@@ -440,6 +446,270 @@ TEST(ConfigParseTest, NegativeGumbelMIsRejected) {
         },
         "neg-m.json");
     EXPECT_THROW(config::parseConfig(path), config::ConfigError);
+}
+
+TEST(TrainerV3PolicyMaskTest, UniformTargetTuplesAreLeftOutOfThePolicyLoss) {
+    training::TrainerConfig cfg;
+    cfg.entropy_coef = 0.0;
+    cfg.mask_uniform_policy = true;
+
+    auto make_sample = [](bool skip) {
+        training::ReplaySample s;
+        s.flat_state.assign(static_cast<size_t>(ml::kStateFeatureDim), 0.0f);
+        s.legal_actions = {0, 1, 2};
+        s.policy_over_legal = {0.5f, 0.3f, 0.2f};
+        s.value = 1.0f;
+        s.skip_policy = skip;
+        return s;
+    };
+    const auto kept = make_sample(false);
+    const auto skipped = make_sample(true);
+
+    {
+        torch::manual_seed(7);
+        training::TrainerV3 trainer(smallModel(), cfg);
+        const auto st = trainer.step({skipped, skipped, skipped});
+        EXPECT_EQ(st.policy_loss, 0.0f)
+            << "an all-uniform-target batch must not train the policy";
+        EXPECT_TRUE(std::isfinite(st.value_loss));
+        EXPECT_GT(st.value_loss, 0.0f);
+        EXPECT_TRUE(std::isfinite(st.total_loss));
+        EXPECT_EQ(st.n_policy_rows, 0);
+        EXPECT_FLOAT_EQ(st.masked_fraction, 1.0f);
+    }
+    {
+        torch::manual_seed(7);
+        training::TrainerV3 trainer(smallModel(), cfg);
+        const auto st = trainer.step({kept, skipped, kept});
+        EXPECT_GT(st.policy_loss, 0.0f);
+        EXPECT_TRUE(std::isfinite(st.policy_loss));
+        EXPECT_TRUE(std::isfinite(st.value_loss));
+        EXPECT_TRUE(std::isfinite(st.total_loss));
+        EXPECT_EQ(st.n_policy_rows, 2);
+        EXPECT_FLOAT_EQ(st.masked_fraction, 1.0f / 3.0f);
+    }
+}
+
+// torch::where backprops through both branches, so an all-masked policy
+// mean of the form where(keep_sum>0, sum/keep_sum, 0) still evaluates
+// 0/0 on the backward of the unused branch and writes NaNs into the
+// weights. This test takes one AdamW step on a fully skipped batch and
+// requires every parameter and gradient to stay finite.
+TEST(TrainerV3PolicyMaskTest, AnAllMaskedBatchKeepsFiniteParametersAndGradients) {
+    training::TrainerConfig cfg;
+    cfg.entropy_coef = 0.02;  // exercise the entropy mean as well
+    cfg.mask_uniform_policy = true;
+
+    auto skipped = [] {
+        training::ReplaySample s;
+        s.flat_state.assign(static_cast<size_t>(ml::kStateFeatureDim), 0.0f);
+        s.legal_actions = {0, 1, 2};
+        s.policy_over_legal = {0.5f, 0.3f, 0.2f};
+        s.value = 1.0f;
+        s.skip_policy = true;
+        return s;
+    }();
+
+    torch::manual_seed(7);
+    training::TrainerV3 trainer(smallModel(), cfg);
+    const auto st = trainer.step({skipped, skipped, skipped});
+    EXPECT_EQ(st.policy_loss, 0.0f);
+    EXPECT_TRUE(std::isfinite(st.policy_loss));
+    EXPECT_TRUE(std::isfinite(st.value_loss));
+    EXPECT_TRUE(std::isfinite(st.total_loss));
+    EXPECT_EQ(st.n_policy_rows, 0);
+    EXPECT_FLOAT_EQ(st.masked_fraction, 1.0f);
+
+    int n_params = 0;
+    for (const auto& param : trainer.model()->parameters()) {
+        ++n_params;
+        ASSERT_TRUE(param.defined());
+        EXPECT_TRUE(torch::all(torch::isfinite(param)).item<bool>())
+            << "parameter is not finite after an all-masked step";
+        ASSERT_TRUE(param.grad().defined())
+            << "parameter has no gradient after an all-masked step";
+        EXPECT_TRUE(torch::all(torch::isfinite(param.grad())).item<bool>())
+            << "gradient is not finite after an all-masked step";
+    }
+    EXPECT_GT(n_params, 0);
+}
+
+namespace {
+
+/// Three rows with distinct, non-uniform targets over three actions, so a
+/// masked row carries a nonzero cross-entropy (unlike a forced row).
+std::vector<training::ReplaySample> mixedMaskBatch(bool mark) {
+    std::vector<training::ReplaySample> batch;
+    const std::vector<std::vector<float>> targets = {
+        {0.7f, 0.2f, 0.1f}, {0.1f, 0.1f, 0.8f}, {0.3f, 0.4f, 0.3f}};
+    for (size_t r = 0; r < targets.size(); ++r) {
+        training::ReplaySample s;
+        s.flat_state.assign(static_cast<size_t>(ml::kStateFeatureDim), 0.0f);
+        s.flat_state[r] = 1.0f;  // distinct rows
+        s.legal_actions = {0, 1, 2};
+        s.policy_over_legal = targets[r];
+        s.value = r == 0 ? 1.0f : -0.5f;
+        s.skip_policy = mark && r == 1;
+        batch.push_back(std::move(s));
+    }
+    return batch;
+}
+
+/// Policy loss of each row alone, from the same initial weights.
+std::vector<float> perRowPolicyLoss(const training::TrainerConfig& cfg,
+                                    const std::vector<training::ReplaySample>& batch) {
+    std::vector<float> out;
+    for (const auto& s : batch) {
+        training::TrainerConfig one = cfg;
+        one.mask_uniform_policy = false;
+        torch::manual_seed(7);
+        training::TrainerV3 trainer(smallModel(), one);
+        auto row = s;
+        row.skip_policy = false;
+        out.push_back(trainer.step({row}).policy_loss);
+    }
+    return out;
+}
+
+std::vector<torch::Tensor> paramsOf(training::TrainerV3& t) {
+    std::vector<torch::Tensor> out;
+    for (const auto& p : t.model()->parameters()) out.push_back(p.detach().clone());
+    return out;
+}
+
+}  // namespace
+
+// Mask off (the default): skip_policy is ignored and the step is the
+// pre-S2 one, op for op: a batch with marked rows trains bit-identically
+// to the same batch unmarked, and the policy loss is the mean over all
+// rows.
+TEST(TrainerV3PolicyMaskTest, MaskOffIsThePreS2LossAndIgnoresSkipPolicy) {
+    training::TrainerConfig cfg;
+    cfg.entropy_coef = 0.02;
+    ASSERT_FALSE(cfg.mask_uniform_policy) << "the mask must default to off";
+
+    torch::manual_seed(7);
+    training::TrainerV3 marked(smallModel(), cfg);
+    const auto sm = marked.step(mixedMaskBatch(/*mark=*/true));
+    torch::manual_seed(7);
+    training::TrainerV3 unmarked(smallModel(), cfg);
+    const auto su = unmarked.step(mixedMaskBatch(/*mark=*/false));
+
+    EXPECT_EQ(sm.policy_loss, su.policy_loss);
+    EXPECT_EQ(sm.value_loss, su.value_loss);
+    EXPECT_EQ(sm.total_loss, su.total_loss);
+    EXPECT_EQ(sm.n_policy_rows, 3);
+    EXPECT_EQ(sm.masked_fraction, 0.0f);
+    const auto pm = paramsOf(marked);
+    const auto pu = paramsOf(unmarked);
+    ASSERT_EQ(pm.size(), pu.size());
+    for (size_t i = 0; i < pm.size(); ++i) {
+        EXPECT_TRUE(torch::equal(pm[i], pu[i])) << "parameter " << i << " differs";
+    }
+
+    const auto rows = perRowPolicyLoss(cfg, mixedMaskBatch(true));
+    const float mean_all = (rows[0] + rows[1] + rows[2]) / 3.0f;
+    EXPECT_NEAR(sm.policy_loss, mean_all, 1e-5f);
+    EXPECT_GT(rows[1], 0.0f) << "the marked row must carry policy loss for this test";
+}
+
+// Mask on: the marked row leaves the policy mean, which is then over the
+// two kept rows; value MSE still uses every row.
+TEST(TrainerV3PolicyMaskTest, MaskOnAveragesOnlyTheKeptRows) {
+    training::TrainerConfig cfg;
+    cfg.entropy_coef = 0.0;
+    cfg.mask_uniform_policy = true;
+
+    torch::manual_seed(7);
+    training::TrainerV3 on(smallModel(), cfg);
+    const auto s_on = on.step(mixedMaskBatch(true));
+    training::TrainerConfig off_cfg = cfg;
+    off_cfg.mask_uniform_policy = false;
+    torch::manual_seed(7);
+    training::TrainerV3 off(smallModel(), off_cfg);
+    const auto s_off = off.step(mixedMaskBatch(true));
+
+    const auto rows = perRowPolicyLoss(cfg, mixedMaskBatch(true));
+    EXPECT_NEAR(s_on.policy_loss, (rows[0] + rows[2]) / 2.0f, 1e-5f);
+    EXPECT_NEAR(s_off.policy_loss, (rows[0] + rows[1] + rows[2]) / 3.0f, 1e-5f);
+    EXPECT_NE(s_on.policy_loss, s_off.policy_loss);
+    EXPECT_EQ(s_on.value_loss, s_off.value_loss) << "value MSE uses every row either way";
+    EXPECT_EQ(s_on.n_policy_rows, 2);
+    EXPECT_FLOAT_EQ(s_on.masked_fraction, 1.0f / 3.0f);
+}
+
+TEST(ConfigParseTest, PolicyMaskDefaultsToAutoAndResolvesOnOnlyUnderGumbel) {
+    const auto cfg = config::parseConfig(repoRoot() + "/configs/smoke_miss_fortune_v3.json");
+    EXPECT_EQ(cfg.training->mcts.policy_mask, "auto");
+    EXPECT_FALSE(training::resolvePolicyMask(SelectionPolicy::PUCT, "auto"));
+    EXPECT_TRUE(training::resolvePolicyMask(SelectionPolicy::Gumbel, "auto"));
+    EXPECT_TRUE(training::resolvePolicyMask(SelectionPolicy::PUCT, "on"));
+    EXPECT_FALSE(training::resolvePolicyMask(SelectionPolicy::Gumbel, "off"));
+    EXPECT_THROW(training::resolvePolicyMask(SelectionPolicy::Gumbel, "yes"),
+                 std::invalid_argument);
+    EXPECT_FALSE(training::SelfPlayConfig{}.mask_uniform_policy);
+
+    const auto on = writePatchedSmoke(
+        [](nlohmann::json& j) { j["training"]["mcts"]["policy_mask"] = "on"; }, "mask-on.json");
+    EXPECT_EQ(config::parseConfig(on).training->mcts.policy_mask, "on");
+    const auto bad = writePatchedSmoke(
+        [](nlohmann::json& j) { j["training"]["mcts"]["policy_mask"] = "maybe"; },
+        "mask-bad.json");
+    EXPECT_THROW(config::parseConfig(bad), config::ConfigError);
+}
+
+// model=PATH: every bad checkpoint is a one-line std::runtime_error that
+// names the path (no torch stack trace); a real one loads.
+TEST(AlphaModelEvaluatorTest, BadCheckpointsGiveOneLineErrorsAndAGoodOneLoads) {
+    namespace fs = std::filesystem;
+    const fs::path dir = fs::temp_directory_path() / "alpharune_model_errors";
+    fs::remove_all(dir);
+    fs::create_directories(dir / "a_dir.pt");
+    auto expectError = [](const std::string& path, const std::string& needle) {
+        try {
+            (void)makeAlphaModelEvaluator(path);
+            ADD_FAILURE() << path << " loaded";
+        } catch (const std::runtime_error& e) {
+            const std::string what = e.what();
+            EXPECT_NE(what.find("alpha model='" + path + "'"), std::string::npos) << what;
+            EXPECT_NE(what.find(needle), std::string::npos) << what;
+            EXPECT_EQ(what.find('\n'), std::string::npos) << "multi-line: " << what;
+        }
+    };
+    expectError((dir / "missing.pt").string(), "file not found");
+    expectError((dir / "a_dir.pt").string(), "is a directory");
+
+    const std::string no_side = (dir / "no_sidecar.pt").string();
+    std::ofstream(no_side) << "x";
+    expectError(no_side, "no sidecar");
+
+    const std::string bad_json = (dir / "bad_json.pt").string();
+    std::ofstream(bad_json) << "x";
+    std::ofstream(bad_json + ".config.json") << "{not json";
+    expectError(bad_json, "not valid JSON");
+
+    const std::string v2 = (dir / "v2.pt").string();
+    std::ofstream(v2) << "x";
+    std::ofstream(v2 + ".config.json") << R"({"kind":"v2"})";
+    expectError(v2, "not kind \"v3\"");
+
+    // A real checkpoint, then the same weights truncated.
+    training::TrainerConfig cfg;
+    torch::manual_seed(7);
+    training::TrainerV3 trainer(smallModel(), cfg);
+    const std::string good = (dir / "good.pt").string();
+    trainer.save(good);
+    EXPECT_NE(makeAlphaModelEvaluator(good), nullptr);
+
+    const std::string corrupt = (dir / "corrupt.pt").string();
+    {
+        std::ifstream in(good, std::ios::binary);
+        std::string bytes((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+        std::ofstream(corrupt, std::ios::binary) << bytes.substr(0, bytes.size() / 3);
+    }
+    fs::copy_file(good + ".config.json", corrupt + ".config.json");
+    expectError(corrupt, "not a loadable V3 checkpoint");
+    fs::remove_all(dir);
 }
 
 }  // namespace riftbound::test::self_play_v3

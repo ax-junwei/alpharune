@@ -107,7 +107,10 @@ int main(int argc, char* argv[]) {
         ("gumbel-c-scale", po::value<double>(),
          "Gumbel c_scale (default 1.0)")
         ("policy-target", po::value<std::string>(),
-         "Policy target: auto (default), visits, or improved (requires --select gumbel)");
+         "Policy target: auto (default), visits, or improved (requires --select gumbel)")
+        ("policy-mask", po::value<std::string>(),
+         "S2 policy mask of forced/unsearched/chosen=-1 tuples: auto (default; on "
+         "under --select gumbel), on, or off");
 
     po::variables_map vm;
     try {
@@ -165,6 +168,7 @@ int main(int argc, char* argv[]) {
     if (vm.count("gumbel-m")) t.mcts.gumbel_m = vm["gumbel-m"].as<int>();
     if (vm.count("gumbel-c-scale")) t.mcts.gumbel_c_scale = vm["gumbel-c-scale"].as<double>();
     if (vm.count("policy-target")) t.mcts.policy_target = vm["policy-target"].as<std::string>();
+    if (vm.count("policy-mask")) t.mcts.policy_mask = vm["policy-mask"].as<std::string>();
     try {
         riftbound::config::validateSelfPlayWorld(t.mcts, vm.count("det") > 0);
     } catch (const std::exception& e) {

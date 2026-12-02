@@ -56,6 +56,12 @@ struct MctsConfig {
     /// "auto" (improved under Gumbel, visits otherwise), "visits", or
     /// "improved". "improved" requires select=gumbel.
     std::string policy_target = "auto";
+    /// S2 policy mask: "auto" (default: on under select=gumbel, off
+    /// otherwise), "on", or "off". When on, forced / unsearched /
+    /// chosen=-1 tuples are left out of the policy loss and entropy, which
+    /// are then normalized over the remaining rows. Off keeps the pre-S2
+    /// loss exactly (mean over every row).
+    std::string policy_mask = "auto";
 };
 
 struct ModelConfig {

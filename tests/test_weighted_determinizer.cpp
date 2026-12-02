@@ -597,6 +597,81 @@ TEST(SearchAgentSpecParse, RejectsDetWhereNoWorldIsDrawn) {
     rejects("alpha:foo=1", "unrecognised option");
 }
 
+TEST(SearchAgentSpecParse, SelectCAndGumbelKeys) {
+    SearchAgentSpec s = parseSearchAgentSpec("alpha");
+    EXPECT_EQ(s.select, "uct");
+    EXPECT_FALSE(s.select_set);
+    EXPECT_DOUBLE_EQ(s.c, kDefaultAgentC);
+    EXPECT_DOUBLE_EQ(s.gumbel_scale, 0.0);
+    EXPECT_TRUE(s.model.empty());
+
+    s = parseSearchAgentSpec("alpha:sims=16,select=gumbel,det=weighted");
+    EXPECT_EQ(s.select, "gumbel");
+    EXPECT_TRUE(s.select_set);
+    EXPECT_EQ(s.sims, 16);
+    EXPECT_EQ(s.det, DeterminizerMode::Weighted);
+    EXPECT_DOUBLE_EQ(s.gumbel_scale, 0.0);  // agent-seat Q6 default
+
+    s = parseSearchAgentSpec(
+        "ismcts:sims=32,select=gumbel,c=1.5,m=8,c_visit=40,c_scale=0.1,gscale=1,nonroot=puct");
+    EXPECT_EQ(s.select, "gumbel");
+    EXPECT_DOUBLE_EQ(s.c, 1.5);
+    EXPECT_EQ(s.gumbel_m, 8);
+    EXPECT_DOUBLE_EQ(s.gumbel_c_visit, 40.0);
+    EXPECT_DOUBLE_EQ(s.gumbel_c_scale, 0.1);
+    EXPECT_DOUBLE_EQ(s.gumbel_scale, 1.0);
+    EXPECT_EQ(s.gumbel_nonroot, "puct");
+
+    s = parseSearchAgentSpec("alpha:select=puct,c=3,model=/tmp/ckpt.pt");
+    EXPECT_EQ(s.select, "puct");
+    EXPECT_DOUBLE_EQ(s.c, 3.0);
+    EXPECT_EQ(s.model, "/tmp/ckpt.pt");
+
+    EXPECT_EQ(expandSearchAgentAlias("ismcts:100"), "ismcts:sims=100");
+    EXPECT_EQ(expandSearchAgentAlias("ismcts-perfect:50"), "ismcts:sims=50,world=perfect");
+    EXPECT_EQ(expandSearchAgentAlias("mcts:20"), "mcts:sims=20");
+    EXPECT_EQ(expandSearchAgentAlias("alpha:sims=16,select=gumbel"),
+              "alpha:sims=16,select=gumbel");
+    EXPECT_EQ(parseSearchAgentSpec(expandSearchAgentAlias("ismcts-perfect:8")).perfect_world,
+              true);
+
+    EXPECT_EQ(appendSearchSelect("alpha:sims=25", "gumbel"), "alpha:sims=25,select=gumbel");
+    EXPECT_EQ(appendSearchSelect("alpha:sims=25,select=puct", "gumbel"),
+              "alpha:sims=25,select=puct");
+    EXPECT_EQ(appendSearchSelect("alpha", "uct"), "alpha:select=uct");
+}
+
+TEST(SearchAgentSpecParse, RejectsSelectAndGumbelKeysInTheWrongPlace) {
+    auto rejects = [](const std::string& spec, const std::string& needle) {
+        try {
+            parseSearchAgentSpec(spec);
+            ADD_FAILURE() << spec << " was accepted";
+        } catch (const std::invalid_argument& e) {
+            EXPECT_NE(std::string(e.what()).find(needle), std::string::npos)
+                << spec << ": " << e.what();
+        }
+    };
+    rejects("mcts:sims=5,select=gumbel", "select= applies only");
+    rejects("mcts:sims=5,c=2", "select= applies only");
+    rejects("mcts:sims=5,m=8", "select= applies only");
+    rejects("ismcts:sims=8,m=4", "need select=gumbel");
+    rejects("alpha:gscale=1", "need select=gumbel");
+    rejects("alpha:select=uct,c_visit=50", "need select=gumbel");
+    rejects("ismcts:sims=8,select=bayes", "select must be");
+    rejects("alpha:model=", "non-empty path");
+    rejects("ismcts:sims=8,model=/tmp/x.pt", "model= applies only");
+    rejects("alpha:select=gumbel,gscale=-1", "gscale must be >= 0");
+    rejects("alpha:select=gumbel,select=uct", "select= is given more than once");
+    rejects("alpha:sims=8,sims=16", "sims= is given more than once");
+    rejects("alpha:select=uct,c=0", "c must be > 0");
+    rejects("ismcts:sims=8,c=-1", "c must be > 0");
+    // appendSearchSelect matches the select key exactly, not a substring.
+    EXPECT_EQ(appendSearchSelect("alpha:model=/tmp/select=x.pt", "gumbel"),
+              "alpha:model=/tmp/select=x.pt,select=gumbel");
+    EXPECT_EQ(appendSearchSelect("alpha:sims=8,select=uct", "gumbel"), "alpha:sims=8,select=uct");
+    EXPECT_EQ(appendSearchSelect("alpha", "puct"), "alpha:select=puct");
+}
+
 
 // ─── Short game through the riftbound binary ────────────────────────────────
 

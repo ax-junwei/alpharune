@@ -107,6 +107,14 @@ PolicyTarget resolvePolicyTarget(SelectionPolicy select, const std::string& text
     return parsePolicyTarget(text);
 }
 
+bool resolvePolicyMask(SelectionPolicy select, const std::string& text) {
+    if (text == "auto" || text.empty()) return select == SelectionPolicy::Gumbel;
+    if (text == "on") return true;
+    if (text == "off") return false;
+    throw std::invalid_argument(
+        "policy_mask must be \"auto\", \"on\", or \"off\" (got \"" + text + "\")");
+}
+
 const char* toString(GumbelAct act) {
     switch (act) {
         case GumbelAct::SH: return "sh";
@@ -282,6 +290,11 @@ SelfPlayGameRecord SelfPlayWorker::playGame(
         // on a zero mass). Under Gumbel SH, chosen = -1 (no world offered a
         // searchable option) is the same uniform-target + uniform-draw case.
         sample.policy_over_legal = policyFromMass(mass);
+        // Unsearched decisions, or a Gumbel SH search that never chose
+        // (chosen == -1), record a uniform target. The trainer skips their
+        // policy loss (the value target is still used).
+        sample.skip_policy =
+            cfg_.mask_uniform_policy && (!searchable || summary.chosen < 0);
 
         const size_t pick = pickSelfPlayAction(cfg_, searchable, summary, ids, legal,
                                                mass, decisions, rng);
@@ -339,6 +352,8 @@ SelfPlayStats runSelfPlayGames(const ::open_spiel::Game& game,
                       << p << "\n";
         // Counted here, not from buffer.total_pushes(): workers share the buffer.
         stats.tuples_added += static_cast<int64_t>(record.samples.size());
+        for (const auto& sample : record.samples)
+            if (sample.skip_policy) ++stats.uniform_target_tuples;
         for (auto& s : record.samples) buffer.push(std::move(s));
         if (cfg.verbose) {
             std::cerr << "  self-play[V3] game " << (g + 1) << "/" << cfg.num_games

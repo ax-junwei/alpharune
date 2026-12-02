@@ -198,6 +198,14 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
             const CardDef* d = def(cards[i]);
             if (d) becomeCard(world.getObject(ids[i]), *d);
         }
+        // The pointer follows to the FIRST slot that receives the champion's
+        // def. With duplicate copies in the same shuffle (the observer's own
+        // deck, or a known group) that may be a different object than the
+        // one the real game tracks. That is rules-correct: per CR 103.3.a.3
+        // every same-name copy counts as the Chosen Champion, and
+        // WorldSampler::check accepts any object holding the def. Only the
+        // def is read (the observer's own cards, or a group whose identity
+        // the observer knows), so no hidden truth leaks into the choice.
         for (const Follow& f : follow) {
             for (size_t i = 0; i < ids.size(); ++i) {
                 if (cards[i] == f.card) {
@@ -752,6 +760,10 @@ std::vector<std::string> WorldSampler::check(const GameState& truth, const GameS
     auto checkChampion = [&](PlayerId p, const char* who) {
         const GameObjectId tc = truth.player(p).chosen_champion;
         if (tc == kInvalidId || !truth.objectExists(tc)) return;
+        // An opponent champion the observer does not know by identity is
+        // redrawn like any hidden card: the world's pointer names whatever
+        // card its slot received, a random card, and it is deliberately not
+        // checked. Following the real champion there would leak it.
         if (p == opp && !view.about(tc).identity_known) return;
         const CardDefId want = truth.getObject(tc).card_def_id;
         const GameObjectId wc = world.player(p).chosen_champion;

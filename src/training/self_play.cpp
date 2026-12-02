@@ -76,7 +76,9 @@ void accumulate(SelfPlayStats& total, const SelfPlayStats& game) {
     total.searched_decisions += game.searched_decisions;
     total.worlds_checked += game.worlds_checked;
     total.world_check_violations += game.world_check_violations;
+    total.uniform_target_tuples += game.uniform_target_tuples;
 }
+
 
 SelfPlayStats runSelfPlayPool(const std::vector<SelfPlayJob>& jobs,
                               const ::riftbound::ml::V3Model& model,
