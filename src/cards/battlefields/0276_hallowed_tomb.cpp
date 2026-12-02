@@ -16,25 +16,50 @@ public:
     const CardDef& def() const override { return def_; }
     // "When you hold here, you may return your Chosen Champion from your trash
     //  to your Champion Zone if it is empty."
-    // The Chosen Champion is one particular card (PlayerState::chosen_champion),
-    // not any champion unit: a Main Deck copy of it in the trash does not count.
+    // CR 103.3.a.3: a player's Chosen Champion is both the specific card
+    // chosen for the slot and any Champion Unit with the same name. A Main
+    // Deck copy in the trash counts; PlayerState::chosen_champion is only the
+    // tracked object used to read that name.
     unsigned choicesAtFinalization() const override { return kFinalizeTrigger; }
     void onTrigger(CardContext& ctx, const std::vector<GameObjectId>& /*targets*/) override {
         auto& ps = ctx.state.player(ctx.controller);
-        auto can_return = [&]() {
+        auto candidates = [&]() -> std::vector<GameObjectId> {
             if (ps.champion_zone != kInvalidId && ctx.state.objectExists(ps.champion_zone))
-                return false;   // Champion Zone not empty
-            return ps.chosen_champion != kInvalidId &&
-                   std::find(ps.trash.begin(), ps.trash.end(), ps.chosen_champion) !=
-                       ps.trash.end();
+                return {};   // Champion Zone not empty
+            if (ps.chosen_champion == kInvalidId ||
+                !ctx.state.objectExists(ps.chosen_champion))
+                return {};
+            const auto& chosen = ctx.state.getObject(ps.chosen_champion);
+            if (chosen.name.get().empty()) return {};
+            std::vector<GameObjectId> out;
+            for (auto id : ps.trash) {
+                if (!ctx.state.objectExists(id)) continue;
+                const auto& cand = ctx.state.getObject(id);
+                if (cand.isChampion() && cand.isUnit() && cand.name == chosen.name)
+                    out.push_back(id);
+            }
+            return out;
         };
         int go = confirmOptional(ctx, "Hallowed Tomb: return your Chosen Champion to your "
-                                      "Champion Zone?", can_return);
+                                      "Champion Zone?",
+                                 [&]() { return !candidates().empty(); });
+        GameObjectId champ = kInvalidId;
+        if (go >= 1) {
+            // A card in the trash is a target (CR 355.9.a). Always through
+            // pickTarget: it is chosen at finalization, and at resolution
+            // pickTarget returns that pick or a mistarget (CR 359.3.e.6).
+            const auto cands = candidates();
+            if (!cands.empty())
+                champ = pickTarget(ctx, "Hallowed Tomb: which Chosen Champion from your trash?",
+                                   cands);
+        }
         if (finalizingChoices(ctx)) return;   // choices end here (CR 383.3)
-        if (go < 1 || !can_return()) return;
-        const GameObjectId champ = ps.chosen_champion;
-        ps.trash.erase(std::remove(ps.trash.begin(), ps.trash.end(), champ),
-                       ps.trash.end());
+        if (go < 1 || champ == kInvalidId || !ctx.state.objectExists(champ)) return;
+        if (ps.champion_zone != kInvalidId && ctx.state.objectExists(ps.champion_zone))
+            return;
+        auto it = std::find(ps.trash.begin(), ps.trash.end(), champ);
+        if (it == ps.trash.end()) return;
+        ps.trash.erase(it);
         auto& obj = ctx.state.getObject(champ);
         obj.zone = ZoneType::ChampionZone;
         obj.location = std::nullopt;

@@ -39,6 +39,8 @@ constexpr CardDefId kRecruit = 266;            // unit, 1 [M]
 constexpr CardDefId kBackAlleyBar = 272;
 constexpr CardDefId kFortifiedPosition = 274;
 constexpr CardDefId kHallowedTomb = 276;
+constexpr CardDefId kTeemoStrategist = 121;  // Champion Unit (Chosen Champion in the Tomb test)
+constexpr CardDefId kJinxRebel = 202;        // a different-name Champion Unit
 constexpr CardDefId kMonasteryOfHirana = 277;
 constexpr CardDefId kNavoriFightingPit = 278;
 constexpr CardDefId kSigilOfTheStorm = 282;
@@ -248,14 +250,10 @@ TEST_F(C0Test, FortifiedPosition_OffersEveryUnit) {
 
 TEST_F(C0Test, HallowedTomb_ReturnsTheChosenChampionAndCanBeDeclined) {
     auto tomb = battlefield(0, kHallowedTomb);
-    // A Main Deck copy of the champion sits in the trash ahead of the Chosen
-    // Champion itself: only the latter may come back.
-    auto copy = trashCard(P1, kInvalidId);
-    o(copy).card_type = CardType::Unit;
-    o(copy).super_type = SuperType::Champion;
-    auto chosen = trashCard(P1, kInvalidId);
-    o(chosen).card_type = CardType::Unit;
-    o(chosen).super_type = SuperType::Champion;
+    // CR 103.3.a.3: only a Champion Unit with the same name as the Chosen
+    // Champion counts. A different-name champion in the trash does not.
+    auto other = trashCard(P1, kJinxRebel);
+    auto chosen = trashCard(P1, kTeemoStrategist);
     state.player(P1).chosen_champion = chosen;
 
     EnginePathAgent no(sayingNo());
@@ -264,11 +262,11 @@ TEST_F(C0Test, HallowedTomb_ReturnsTheChosenChampionAndCanBeDeclined) {
     EXPECT_EQ(state.player(P1).champion_zone, kInvalidId);
     EXPECT_TRUE(inTrash(P1, chosen));
 
-    EnginePathAgent yes(EnginePathAgent::script({1}));
+    EnginePathAgent yes(EnginePathAgent::script({1, EnginePathAgent::kRest}));
     fireTriggerThroughEngine(tomb, TriggerType::WhenYouHoldHere, &yes);
     EXPECT_EQ(state.player(P1).champion_zone, chosen);
     EXPECT_FALSE(inTrash(P1, chosen));
-    EXPECT_TRUE(inTrash(P1, copy)) << "not just any champion unit";
+    EXPECT_TRUE(inTrash(P1, other)) << "a different-name champion is not the Chosen Champion";
     EXPECT_EQ(o(chosen).zone, ZoneType::ChampionZone);
 
     // Zone occupied: nothing to offer.
