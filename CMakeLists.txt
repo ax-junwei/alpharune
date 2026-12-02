@@ -790,6 +790,7 @@ list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_v3_model_forward\\.cpp$")
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_deck_legality\\.cpp$")
 # The Gumbel math goldens likewise (riftbound_gumbel_tests, below).
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_gumbel\\.cpp$")
+list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_sampler_champion_pointer\\.cpp$")
 
 add_executable(riftbound_tests ${RIFTBOUND_TEST_SOURCES})
 
@@ -896,6 +897,16 @@ add_executable(riftbound_gumbel_tests tests/test_gumbel.cpp)
 target_link_libraries(riftbound_gumbel_tests PRIVATE riftbound_core GTest::gtest_main)
 riftbound_enable_warnings(riftbound_gumbel_tests)
 gtest_discover_tests(riftbound_gumbel_tests)
+
+# WorldSampler Chosen-Champion pointer: follows the card when a floating
+# (or own-deck) champion is moved, and WorldSampler::check reports a stale
+# pointer. Its own binary while riftbound_tests does not compile.
+add_executable(riftbound_determinizer_tests tests/test_sampler_champion_pointer.cpp)
+target_link_libraries(riftbound_determinizer_tests PRIVATE riftbound_core GTest::gtest_main)
+riftbound_enable_warnings(riftbound_determinizer_tests)
+gtest_discover_tests(riftbound_determinizer_tests
+    PROPERTIES ENVIRONMENT "RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
 
 # Id kinds do not mix (plan item 5.5). Each case of
 # tests/compile_fail/strong_id_mix.cc is compiled on its own, syntax only:

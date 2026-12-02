@@ -180,11 +180,31 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
     // Refill `ids` (in their order) with `cards`, shuffled. Sorting first makes
     // the result a function of the multiset, not of which id held what.
     auto refill = [&](const std::vector<GameObjectId>& ids, std::vector<CardDefId> cards) {
+        // The Chosen Champion is one particular card. If its object is in
+        // this shuffle, the pointer must follow the card to the slot that
+        // receives its def (otherwise it would name whatever card refills
+        // the old slot).
+        struct Follow { PlayerId owner; CardDefId card; };
+        std::vector<Follow> follow;
+        for (PlayerId p : {observer, opp}) {
+            const GameObjectId c = world.player(p).chosen_champion;
+            if (c == kInvalidId || !world.objectExists(c)) continue;
+            if (std::find(ids.begin(), ids.end(), c) == ids.end()) continue;
+            follow.push_back({p, world.getObject(c).card_def_id});
+        }
         std::sort(cards.begin(), cards.end());
         std::shuffle(cards.begin(), cards.end(), rng);
         for (size_t i = 0; i < ids.size(); ++i) {
             const CardDef* d = def(cards[i]);
             if (d) becomeCard(world.getObject(ids[i]), *d);
+        }
+        for (const Follow& f : follow) {
+            for (size_t i = 0; i < ids.size(); ++i) {
+                if (cards[i] == f.card) {
+                    world.player(f.owner).chosen_champion = ids[i];
+                    break;
+                }
+            }
         }
         out.shuffled += static_cast<int>(ids.size());
     };
@@ -315,6 +335,9 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
         refillGroups(groups);
 
         std::vector<bool> filled(open.size(), false);
+        // Snapshot before any rewrite of the living player state.
+        const GameObjectId opp_champ = world.player(opp).chosen_champion;
+
         // The observer's facts about the floating cards follow them to their
         // new slots (they still say what the observer knows of that card).
         auto& facts = world.knowledge.facts[playerIndex(observer)];
@@ -356,6 +379,15 @@ WorldDraw WorldSampler::sample(GameState& world, PlayerId observer,
                        : open[j].place == Place::Facedown ? ZoneType::FacedownZone
                        : ZoneType::MainDeck;
             moved_facts.emplace_back(open[j].id, moved);
+            // The Chosen Champion is one particular card
+            // (PlayerState::chosen_champion). Known by identity but not by
+            // slot, it moves with its card: the world's champion is the
+            // slot it was drawn to, as the truth's is the object that
+            // holds it. (Left behind, the world's champion would be
+            // whatever card refills the old slot, and an observer of that
+            // world would lose the champion's identity: its Step A
+            // evidence would differ from the truth's.)
+            if (f.was == opp_champ) world.player(opp).chosen_champion = open[j].id;
             ++out.placed;
         }
         for (const auto& [id, f] : moved_facts) facts[id] = f;
@@ -712,6 +744,23 @@ std::vector<std::string> WorldSampler::check(const GameState& truth, const GameS
             counts.add(*d);
         }
     }
+
+    // The Chosen Champion: a champion the observer knows by identity is
+    // still that card in the world (it may sit in another slot, carried
+    // with it). The observer's own champion is always checked: they chose
+    // it, even when it has been shuffled into their deck.
+    auto checkChampion = [&](PlayerId p, const char* who) {
+        const GameObjectId tc = truth.player(p).chosen_champion;
+        if (tc == kInvalidId || !truth.objectExists(tc)) return;
+        if (p == opp && !view.about(tc).identity_known) return;
+        const CardDefId want = truth.getObject(tc).card_def_id;
+        const GameObjectId wc = world.player(p).chosen_champion;
+        if (wc == kInvalidId || !world.objectExists(wc) ||
+            world.getObject(wc).card_def_id != want)
+            say(std::string(who) + " Chosen Champion is another card");
+    };
+    checkChampion(opp, "the opponent's");
+    checkChampion(observer, "the observer's");
 
     for (const auto& line : knowledge::check(world)) say("knowledge: " + line);
     return out;
