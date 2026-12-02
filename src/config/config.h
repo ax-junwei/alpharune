@@ -34,6 +34,28 @@ struct MctsConfig {
     std::string det_region = "ALL";
     /// Verify every sampled world (also RIFTBOUND_ISMCTS_CHECK_WORLDS=1).
     bool check_worlds = false;
+    /// Self-play search rule: "puct" (default) or "gumbel". "uct" is rejected
+    /// for self-play (it never reads the net prior).
+    std::string select = "puct";
+    /// 0 = auto, min(16, max(1, sims/2)), capped at |U| (JT Q1).
+    /// No upper bound in validation: a value larger than sims or |U| is
+    /// allowed (accepted in PR #58) and is capped at the root option
+    /// count when the search runs.
+    int gumbel_m = 0;
+    /// 0 is allowed (with c_scale = 0, or on its own): pi' = softmax(logits)
+    /// = the (split) prior. A useful ablation; not rejected.
+    double gumbel_c_visit = 50.0;
+    /// 0 is allowed: sigma = 0, so pi' = the (split) prior.
+    double gumbel_c_scale = 1.0;
+    /// Self-play keeps Gumbel noise on (JT Q6).
+    double gumbel_scale = 1.0;
+    std::string gumbel_nonroot = "deterministic";
+    /// "sh" (default, Sequential-Halving final action, no temperature) or
+    /// "temperature" (sample pi' with the existing schedule).
+    std::string gumbel_act = "sh";
+    /// "auto" (improved under Gumbel, visits otherwise), "visits", or
+    /// "improved". "improved" requires select=gumbel.
+    std::string policy_target = "auto";
 };
 
 struct ModelConfig {
@@ -56,8 +78,9 @@ struct DeckPools {
 struct AgentSpec {
     std::string kind = "mcts";
     std::optional<int> sims;
-    // world / det / det_region / check_worlds may also be written here; the
-    // parser merges them into `TrainingConfig::mcts` (this block wins).
+    // world / det / det_region / check_worlds / select / gumbel_* /
+    // policy_target may also be written here; the parser merges them into
+    // `TrainingConfig::mcts` (this block wins).
 };
 
 struct TrainingConfig {
@@ -96,6 +119,9 @@ struct TrainingConfig {
     OptimizerConfig optimizer;
     MctsConfig mcts;
     ModelConfig model;
+    /// When set, overrides the entropy-bonus schedule (0.02 in bootstrap,
+    /// then a 10-iter decay). Unset + policy_target=improved ⇒ 0 (Q4).
+    std::optional<double> entropy_coef;
 };
 
 struct Config {
@@ -127,10 +153,14 @@ inline bool isValidLegalityDate(int yyyymmdd) {
 }
 
 /// Throws ConfigError unless `m.world` is sampled|perfect, `m.det` is
-/// weighted|uniform and `m.det_region` is a valid region spec. With
-/// `det_written` (det was set explicitly), det=weighted together with
-/// world=perfect is rejected: a perfect world draws nothing. (The default
-/// det=weighted is simply unused with world=perfect.)
+/// weighted|uniform and `m.det_region` is a valid region spec; also unless
+/// `m.select` is puct|gumbel (uct is rejected for self-play), the Gumbel
+/// keys are in range, `gumbel_act` is sh|temperature, `gumbel_nonroot` is
+/// deterministic|puct, and `policy_target` is auto|visits|improved
+/// (improved requires select=gumbel). With `det_written` (det was set
+/// explicitly), det=weighted together with world=perfect is rejected: a
+/// perfect world draws nothing. (The default det=weighted is simply unused
+/// with world=perfect.)
 void validateSelfPlayWorld(const MctsConfig& m, bool det_written);
 
 }  // namespace riftbound::config

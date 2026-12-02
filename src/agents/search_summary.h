@@ -57,7 +57,9 @@ struct SearchSummary {
     double root_value_hat = 0.0;
     /// Gumbel: simulations whose world offered no candidate still in the
     /// halving (consumed, no root visit), and simulations given to another
-    /// candidate because the world did not offer the scheduled one.
+    /// candidate because the world did not offer the scheduled one. The
+    /// reassigned count also includes catch-ups: a lagging frozen survivor
+    /// served when no offered candidate had N == schedule[k].
     int sh_misses = 0;
     int sh_reassigned = 0;
 

@@ -30,8 +30,13 @@
 ///   (`gumbel::consideredVisitSequence(m, sims)`) names: argmax of
 ///   g + logit + sigma(q_hat) among candidates with N == schedule[k] that
 ///   this world offers (matched against its UNFILTERED legal intents). No
-///   such candidate: the best one still in the halving (N >= schedule[k],
-///   fewest visits first) is reassigned; none at all: the simulation is a
+///   such candidate: a lagging survivor of the phase (in the frozen
+///   top-S(t) set, with N < t) is served first — the set is the previous
+///   phase's survivors, shrunk to the top-S by score at the cut, so an
+///   eliminated option cannot come back after a later score flip;
+///   otherwise the best one still in the halving (N >= schedule[k],
+///   fewest visits first) is reassigned;
+///   none at all: the simulation is a
 ///   miss (consumed, no visit). The schedule index k is the number of root
 ///   visits so far (a miss does not advance it), the same as mctx. Exactly
 ///   `max_simulations` worlds per decision.
@@ -140,6 +145,21 @@ public:
 /// otherwise `Evaluate` then `Prior` (two calls).
 ValueAndPrior evaluateAndPrior(::open_spiel::algorithms::Evaluator& evaluator,
                                const ::open_spiel::State& state);
+
+/// Top-`S` of `pool` (or of `considered` when `pool` is empty) by `score`,
+/// ties to the lower live index. Used to freeze Sequential-Halving
+/// survivors at a cut so an eliminated candidate cannot be ranked back in.
+std::vector<int> gumbelHalvingSurvivors(const std::vector<int>& considered,
+                                        const std::vector<int>& pool, int S,
+                                        const std::map<int, double>& score);
+
+/// Catch-up pick among `survivors`: offered, N < `target`, fewest visits
+/// then best score, ties to the lower index. Returns -1 if none qualify
+/// (the simulation is not a catch-up).
+int gumbelCatchUpCandidate(const std::vector<int>& survivors,
+                           const std::map<int, ::open_spiel::Action>& offered,
+                           const std::map<int, int>& visits, int target,
+                           const std::map<int, double>& score);
 
 struct IsMctsSearchOptions {
     SelectionPolicy policy = SelectionPolicy::UCT;
@@ -276,6 +296,10 @@ private:
     mutable bool root_score_valid_ = false;
     int sh_misses_ = 0;
     int sh_reassigned_ = 0;
+    /// Frozen Sequential-Halving survivors of the current phase (size
+    /// `sh_survivor_count_`). Reset in step; shrunk at a cut.
+    std::vector<int> sh_survivors_;
+    int sh_survivor_count_ = 0;
 };
 
 /// Makes the worlds of a search for one observer: copies of a root position

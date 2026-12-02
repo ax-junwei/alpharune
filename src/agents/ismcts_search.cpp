@@ -206,6 +206,8 @@ SearchSummary IsMctsSearch::step(const WorldMaker& make_world,
     sim_index_ = 0;
     sh_misses_ = 0;
     sh_reassigned_ = 0;
+    sh_survivors_.clear();
+    sh_survivor_count_ = 0;
     root_score_cache_.clear();
     root_score_valid_ = false;
     SearchSummary out;
@@ -441,14 +443,56 @@ const std::map<int, double>& IsMctsSearch::gumbelRootScores() const {
     return root_score_cache_;
 }
 
+
+std::vector<int> gumbelHalvingSurvivors(const std::vector<int>& considered,
+                                        const std::vector<int>& pool, int S,
+                                        const std::map<int, double>& score) {
+    std::vector<int> ranked = pool.empty() ? considered : pool;
+    std::sort(ranked.begin(), ranked.end());
+    std::stable_sort(ranked.begin(), ranked.end(),
+                     [&](int a, int b) { return score.at(a) > score.at(b); });
+    if (S < 0) S = 0;
+    if (S < static_cast<int>(ranked.size())) ranked.resize(static_cast<size_t>(S));
+    return ranked;
+}
+
+int gumbelCatchUpCandidate(const std::vector<int>& survivors,
+                           const std::map<int, ::open_spiel::Action>& offered,
+                           const std::map<int, int>& visits, int target,
+                           const std::map<int, double>& score) {
+    auto visitsOf = [&](int i) {
+        const auto it = visits.find(i);
+        return it != visits.end() ? it->second : 0;
+    };
+    int pick = -1;
+    for (int i : survivors) {
+        if (!offered.count(i) || visitsOf(i) >= target) continue;
+        if (pick < 0 || visitsOf(i) < visitsOf(pick) ||
+            (visitsOf(i) == visitsOf(pick) && score.at(i) > score.at(pick)))
+            pick = i;
+    }
+    return pick;
+}
+
 int IsMctsSearch::selectRootGumbel(const std::map<int, ::open_spiel::Action>& offered_unfiltered) {
     if (considered_.empty() || sim_index_ >= static_cast<int>(visit_sequence_.size())) return -1;
     const int target = visit_sequence_[static_cast<size_t>(sim_index_)];
-    const std::map<int, double> score = gumbelRootScores();
+    const auto& score = gumbelRootScores();
     auto visitsOf = [&](int i) {
         const auto it = root_.find(i);
         return it != root_.end() ? it->second.visits : 0;
     };
+    // S(t) = how often t appears in the schedule = survivors at this level.
+    // Freeze / shrink the survivor set at a cut (first sim of a smaller S),
+    // before N == t is applied, using scores at the end of the previous
+    // phase. Catch-up later in the phase cannot revive an eliminated option
+    // even if its score later rises into the current top-S.
+    const int S = static_cast<int>(
+        std::count(visit_sequence_.begin(), visit_sequence_.end(), target));
+    if (sh_survivor_count_ == 0 || S < sh_survivor_count_) {
+        sh_survivors_ = gumbelHalvingSurvivors(considered_, sh_survivors_, S, score);
+        sh_survivor_count_ = static_cast<int>(sh_survivors_.size());
+    }
     // Candidates this world offers, in ascending live index.
     std::vector<int> offered;
     for (int i : considered_)
@@ -460,6 +504,16 @@ int IsMctsSearch::selectRootGumbel(const std::map<int, ::open_spiel::Action>& of
         if (pick < 0 || score.at(i) > score.at(pick)) pick = i;
     }
     if (pick >= 0) return pick;
+    {   // A frozen survivor of this phase that lags (N < target) catches up.
+        std::map<int, int> visits;
+        for (int i : sh_survivors_) visits[i] = visitsOf(i);
+        pick = gumbelCatchUpCandidate(sh_survivors_, offered_unfiltered, visits,
+                                      target, score);
+        if (pick >= 0) {
+            ++sh_reassigned_;
+            return pick;
+        }
+    }
     for (int i : offered) {   // still in the halving: fewest visits, best score
         const int n = visitsOf(i);
         if (n < target) continue;
@@ -507,7 +561,7 @@ void IsMctsSearch::fillGumbelSummary(SearchSummary& out, size_t live_size) const
     for (int i : considered_) out.considered[static_cast<size_t>(i)] = 1;
     // The halving's final action: among the most-visited candidates, the
     // best g + logit + sigma(q_hat); ties -> lower index. No RNG.
-    const std::map<int, double> score = gumbelRootScores();
+    const auto& score = gumbelRootScores();
     int best_n = 0;
     for (int i : considered_) best_n = std::max(best_n, out.visits[static_cast<size_t>(i)]);
     if (best_n <= 0) return;

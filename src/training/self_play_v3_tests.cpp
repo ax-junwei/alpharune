@@ -22,10 +22,16 @@
 #include "training/replay_buffer.h"
 #include "training/self_play.h"
 #include "training/self_play_game.h"
+#include "config/config.h"
 
 #include "open_spiel/spiel.h"
 
+#include <nlohmann/json.hpp>
+
 #include <cstdlib>
+#include <filesystem>
+#include <fstream>
+#include <functional>
 #include <iostream>
 #include <mutex>
 #include <numeric>
@@ -295,6 +301,145 @@ TEST(DeckPoolValidationTest, AnIllegalPoolDeckFailsFastWithItsNameAndErrors) {
         EXPECT_NE(what.find("self pool"), std::string::npos) << what;
         EXPECT_NE(what.find("does not load"), std::string::npos) << what;
     }
+}
+
+training::SelfPlayConfig gumbelHonestConfig() {
+    auto cfg = honestConfig();
+    cfg.select = SelectionPolicy::Gumbel;
+    cfg.policy_target = training::PolicyTarget::Improved;
+    cfg.gumbel_act = training::GumbelAct::SH;
+    return cfg;
+}
+
+TEST(SelfPlayV3HonestAndDeterministicTest, V3GumbelGameIsHonestRepeatableAndSinglePass) {
+    auto game = loadTournamentGame(2026);
+    ASSERT_NE(game, nullptr);
+    const auto cfg = gumbelHonestConfig();
+    const auto& rb_game = static_cast<const openspiel::RiftboundGame&>(*game);
+    const training::SelfPlayWorker worker(rb_game.cardDb(), cfg);
+    ASSERT_EQ(worker.determinizerMode(), DeterminizerMode::Weighted);
+    ml::V3Model model = smallModel();
+
+    long forwards[2] = {0, 0};
+    training::SelfPlayGameRecord runs[2];
+    for (int r = 0; r < 2; ++r) {
+        auto evaluator = ml::makeEvaluatorFromModel(model);
+        std::mt19937 rng(424242);
+        runs[r] = worker.playGame(*game, evaluator, rng);
+        forwards[r] = ml::evaluatorForwardCount(*evaluator);
+    }
+    const auto& a = runs[0];
+    const auto& b = runs[1];
+    EXPECT_GT(a.decisions, 20);
+    EXPECT_GT(a.searched_decisions, 10);
+    EXPECT_EQ(a.worlds_checked, a.searched_decisions * cfg.mcts_sims);
+    EXPECT_EQ(a.world_check_violations, 0);
+    for (const auto& p : a.world_check_problems) ADD_FAILURE() << p;
+    ASSERT_EQ(a.samples.size(), static_cast<size_t>(a.decisions));
+    for (size_t i = 0; i < a.samples.size(); ++i) {
+        const auto& s = a.samples[i];
+        ASSERT_EQ(s.policy_over_legal.size(), s.legal_actions.size());
+        double sum = 0.0;
+        for (float p : s.policy_over_legal) sum += p;
+        EXPECT_NEAR(sum, 1.0, 1e-5) << "tuple " << i;
+    }
+    ASSERT_EQ(a.samples.size(), b.samples.size());
+    EXPECT_EQ(a.actions_played, b.actions_played);
+    EXPECT_EQ(a.returns, b.returns);
+    for (size_t i = 0; i < a.samples.size(); ++i) {
+        EXPECT_EQ(a.samples[i].flat_state, b.samples[i].flat_state) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].legal_actions, b.samples[i].legal_actions) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].policy_over_legal, b.samples[i].policy_over_legal) << "tuple " << i;
+        EXPECT_EQ(a.samples[i].value, b.samples[i].value) << "tuple " << i;
+    }
+    EXPECT_EQ(forwards[0], forwards[1]);
+    EXPECT_GT(forwards[0], a.searched_decisions);
+    EXPECT_LE(forwards[0], a.searched_decisions * (cfg.mcts_sims + 1));
+    std::cout << "[ V3 Gumbel self-play (target=improved, act=sh, sims=8): "
+              << a.decisions << " decisions, " << a.searched_decisions << " searched, "
+              << a.worlds_checked << " worlds checked, " << a.world_check_violations
+              << " violations, " << forwards[0] << " V3 forwards ]\n";
+}
+
+std::string writePatchedSmoke(const std::function<void(nlohmann::json&)>& patch,
+                              const std::string& name) {
+    const std::string src = repoRoot() + "/configs/smoke_miss_fortune_v3.json";
+    std::ifstream in(src);
+    nlohmann::json j;
+    in >> j;
+    patch(j);
+    const auto dir = std::filesystem::temp_directory_path() / "alpharune-prb-cfg";
+    std::filesystem::create_directories(dir);
+    const auto outp = dir / name;
+    std::ofstream out(outp);
+    out << j.dump(2);
+    return outp.string();
+}
+
+TEST(ConfigParseTest, DefaultsStayPuctVisitsAutoWhenKeysAreAbsent) {
+    const auto cfg = config::parseConfig(repoRoot() + "/configs/smoke_miss_fortune_v3.json");
+    ASSERT_TRUE(cfg.training.has_value());
+    const auto& m = cfg.training->mcts;
+    EXPECT_EQ(m.select, "puct");
+    EXPECT_EQ(m.policy_target, "auto");
+    EXPECT_EQ(m.gumbel_act, "sh");
+    EXPECT_EQ(m.gumbel_m, 0);
+    EXPECT_EQ(m.gumbel_scale, 1.0);
+    EXPECT_EQ(m.gumbel_c_scale, 1.0);
+    EXPECT_FALSE(cfg.training->entropy_coef.has_value());
+}
+
+TEST(ConfigParseTest, GumbelKeysParseAndSelfPlayAgentWins) {
+    const auto path = writePatchedSmoke(
+        [](nlohmann::json& j) {
+            j["training"]["mcts"]["select"] = "puct";
+            j["training"]["mcts"]["policy_target"] = "visits";
+            j["training"]["mcts"]["gumbel_m"] = 4;
+            j["training"]["mcts"]["gumbel_c_scale"] = 0.1;
+            j["training"]["self_play_agent"]["select"] = "gumbel";
+            j["training"]["self_play_agent"]["policy_target"] = "improved";
+            j["training"]["self_play_agent"]["gumbel_m"] = 8;
+            j["training"]["self_play_agent"]["gumbel_c_scale"] = 1.0;
+            j["training"]["self_play_agent"]["gumbel_act"] = "sh";
+            j["training"]["entropy_coef"] = 0.01;
+        },
+        "agent-wins.json");
+    const auto cfg = config::parseConfig(path);
+    const auto& m = cfg.training->mcts;
+    EXPECT_EQ(m.select, "gumbel");
+    EXPECT_EQ(m.policy_target, "improved");
+    EXPECT_EQ(m.gumbel_m, 8);
+    EXPECT_EQ(m.gumbel_c_scale, 1.0);
+    EXPECT_EQ(m.gumbel_act, "sh");
+    ASSERT_TRUE(cfg.training->entropy_coef.has_value());
+    EXPECT_NEAR(*cfg.training->entropy_coef, 0.01, 1e-12);
+}
+
+TEST(ConfigParseTest, ImprovedTargetWithoutGumbelIsRejected) {
+    const auto path = writePatchedSmoke(
+        [](nlohmann::json& j) {
+            j["training"]["mcts"]["select"] = "puct";
+            j["training"]["mcts"]["policy_target"] = "improved";
+        },
+        "improved-puct.json");
+    EXPECT_THROW(config::parseConfig(path), config::ConfigError);
+}
+
+TEST(ConfigParseTest, UctSelectIsRejectedForSelfPlay) {
+    const auto path = writePatchedSmoke(
+        [](nlohmann::json& j) { j["training"]["mcts"]["select"] = "uct"; },
+        "uct.json");
+    EXPECT_THROW(config::parseConfig(path), config::ConfigError);
+}
+
+TEST(ConfigParseTest, NegativeGumbelMIsRejected) {
+    const auto path = writePatchedSmoke(
+        [](nlohmann::json& j) {
+            j["training"]["mcts"]["select"] = "gumbel";
+            j["training"]["mcts"]["gumbel_m"] = -1;
+        },
+        "neg-m.json");
+    EXPECT_THROW(config::parseConfig(path), config::ConfigError);
 }
 
 }  // namespace riftbound::test::self_play_v3

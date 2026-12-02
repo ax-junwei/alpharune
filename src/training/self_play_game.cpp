@@ -16,6 +16,7 @@
 #include <cmath>
 #include <iostream>
 #include <map>
+#include <random>
 #include <stdexcept>
 
 namespace riftbound::training {
@@ -30,6 +31,36 @@ size_t mostVisited(const std::vector<double>& visits) {
     for (size_t i = 1; i < visits.size(); ++i)
         if (visits[i] > visits[best]) best = i;
     return best;
+}
+
+size_t sampleFromMass(const std::vector<double>& mass, double tau, std::mt19937& rng) {
+    std::vector<double> v = mass;
+    double total = 0.0;
+    for (double x : v) {
+        if (std::isfinite(x) && x > 0.0) total += x;
+    }
+    if (total <= 0.0) v.assign(v.size(), 1.0);
+    if (v.empty()) return 0;
+    if (tau <= 0.0) return mostVisited(v);
+    std::vector<double> weights(v.size(), 0.0);
+    double sum = 0.0;
+    for (size_t i = 0; i < v.size(); ++i) {
+        weights[i] = v[i] > 0.0 ? std::pow(v[i], 1.0 / tau) : 0.0;
+        sum += weights[i];
+    }
+    if (sum > 0.0 && std::isfinite(sum)) {
+        std::uniform_real_distribution<double> u(0.0, sum);
+        const double draw = u(rng);
+        double cum = 0.0;
+        size_t pick = mostVisited(v);
+        for (size_t i = 0; i < weights.size(); ++i) {
+            if (weights[i] <= 0.0) continue;
+            cum += weights[i];
+            if (draw <= cum) { pick = i; break; }
+        }
+        return pick;
+    }
+    return mostVisited(v);
 }
 
 }  // namespace
@@ -48,6 +79,103 @@ DeterminizerMode parseDeterminizerMode(const std::string& text) {
     if (text == "weighted") return DeterminizerMode::Weighted;
     if (text == "uniform") return DeterminizerMode::Uniform;
     throw std::invalid_argument("det must be \"weighted\" or \"uniform\" (got \"" + text + "\")");
+}
+
+const char* toString(PolicyTarget target) {
+    switch (target) {
+        case PolicyTarget::Visits: return "visits";
+        case PolicyTarget::Improved: return "improved";
+    }
+    return "visits";
+}
+
+PolicyTarget parsePolicyTarget(const std::string& text) {
+    if (text == "visits") return PolicyTarget::Visits;
+    if (text == "improved") return PolicyTarget::Improved;
+    throw std::invalid_argument(
+        "policy_target must be \"visits\" or \"improved\" (got \"" + text + "\")");
+}
+
+PolicyTarget resolvePolicyTarget(SelectionPolicy select, const std::string& text) {
+    if (text == "auto" || text.empty()) {
+        return select == SelectionPolicy::Gumbel ? PolicyTarget::Improved
+                                                 : PolicyTarget::Visits;
+    }
+    if (text == "improved" && select != SelectionPolicy::Gumbel) {
+        throw std::invalid_argument("policy_target=improved requires select=gumbel");
+    }
+    return parsePolicyTarget(text);
+}
+
+const char* toString(GumbelAct act) {
+    switch (act) {
+        case GumbelAct::SH: return "sh";
+        case GumbelAct::Temperature: return "temperature";
+    }
+    return "sh";
+}
+
+GumbelAct parseGumbelAct(const std::string& text) {
+    if (text == "sh") return GumbelAct::SH;
+    if (text == "temperature") return GumbelAct::Temperature;
+    throw std::invalid_argument(
+        "gumbel_act must be \"sh\" or \"temperature\" (got \"" + text + "\")");
+}
+
+size_t legalIndexOfLiveChoice(int chosen, const std::vector<int>& live_action_ids,
+                              const std::vector<::open_spiel::Action>& legal) {
+    if (chosen < 0 || static_cast<size_t>(chosen) >= live_action_ids.size()) {
+        return legal.size();
+    }
+    const int id = live_action_ids[static_cast<size_t>(chosen)];
+    const auto it = std::lower_bound(legal.begin(), legal.end(),
+                                     static_cast<::open_spiel::Action>(id));
+    if (it == legal.end() || *it != id) return legal.size();
+    return static_cast<size_t>(it - legal.begin());
+}
+
+std::vector<float> policyFromMass(const std::vector<double>& mass) {
+    const size_t n = mass.size();
+    std::vector<float> out(n, 0.0f);
+    if (n == 0) return out;
+    double sum = 0.0;
+    for (double x : mass) {
+        if (std::isfinite(x) && x > 0.0) sum += x;
+    }
+    if (sum <= 0.0) {
+        const float u = 1.0f / static_cast<float>(n);
+        std::fill(out.begin(), out.end(), u);
+        return out;
+    }
+    for (size_t i = 0; i < n; ++i) {
+        const double x = mass[i];
+        out[i] = (std::isfinite(x) && x > 0.0) ? static_cast<float>(x / sum) : 0.0f;
+    }
+    return out;
+}
+
+size_t pickSelfPlayAction(const SelfPlayConfig& cfg, bool searched,
+                          const SearchSummary& summary,
+                          const std::vector<int>& live_action_ids,
+                          const std::vector<::open_spiel::Action>& legal,
+                          const std::vector<double>& mass, int decision_index,
+                          std::mt19937& rng) {
+    const size_t n = legal.size();
+    if (n == 0) return 0;
+    const bool gumbel_sh =
+        cfg.select == SelectionPolicy::Gumbel && cfg.gumbel_act == GumbelAct::SH;
+    if (gumbel_sh) {
+        if (searched) {
+            const size_t idx =
+                legalIndexOfLiveChoice(summary.chosen, live_action_ids, legal);
+            if (idx < n) return idx;
+        }
+        std::uniform_int_distribution<size_t> uni(0, n - 1);
+        return uni(rng);
+    }
+    const double tau =
+        (decision_index < cfg.temperature_drop_at_decision) ? cfg.temperature : 0.0;
+    return sampleFromMass(mass, tau, rng);
 }
 
 SelfPlayWorker::SelfPlayWorker(const CardDB& db, const SelfPlayConfig& cfg) : cfg_(cfg) {
@@ -78,12 +206,21 @@ SelfPlayGameRecord SelfPlayWorker::playGame(
     const uint64_t hi = rng();
     const uint64_t lo = rng();
     IsMctsSearchOptions options;
-    options.policy = SelectionPolicy::PUCT;
+    options.policy = cfg_.select;
     options.c = cfg_.uct_c;
     options.max_simulations = std::max(1, cfg_.mcts_sims);
     options.root_player_keys = cfg_.world == SelfPlayWorld::Sampled;
     options.dirichlet_alpha = cfg_.dirichlet_alpha;
-    options.dirichlet_fraction = cfg_.dirichlet_fraction;
+    // Gumbel's constructor rejects any non-zero Dirichlet fraction
+    // (including NaN). The SelfPlayConfig default is 0.25; zero it here
+    // so select=gumbel is usable without a JSON change to dirichlet_*.
+    options.dirichlet_fraction =
+        cfg_.select == SelectionPolicy::Gumbel ? 0.0 : cfg_.dirichlet_fraction;
+    options.gumbel_m = cfg_.gumbel_m;
+    options.gumbel_c_visit = cfg_.gumbel_c_visit;
+    options.gumbel_c_scale = cfg_.gumbel_c_scale;
+    options.gumbel_scale = cfg_.gumbel_scale;
+    options.gumbel_nonroot = cfg_.gumbel_nonroot;
     IsMctsSearch search((hi << 32) | lo, std::move(evaluator), options);
     DeterminizedWorlds worlds(sampler_.get(),
                               cfg_.check_worlds || DeterminizedWorlds::checkWorldsFromEnv(),
@@ -113,65 +250,41 @@ SelfPlayGameRecord SelfPlayWorker::playGame(
         sample.legal_actions.reserve(legal.size());
         for (auto a : legal) sample.legal_actions.push_back(static_cast<int32_t>(a));
 
-        // Root visits per legal action id.
-        std::vector<double> visits(legal.size(), 0.0);
+        // Search policy target per legal action id (visits, or Gumbel pi').
+        std::vector<double> mass(legal.size(), 0.0);
         const std::vector<Intent> live = rb_state.legalIntents();   // a copy
         const bool searchable = legal.size() > 1 && live.size() > 1 &&
                                 !rb_state.engineState().battlefields.empty();
+        SearchSummary summary;
+        std::vector<int> ids;
         if (searchable) {
-            const SearchSummary summary = search.step(
+            summary = search.step(
                 [&]() { return worlds.make(rb_state, pid, search.rng()); }, live);
             ++out.searched_decisions;
-            const std::vector<int> ids = ::riftbound::openspiel::actionIds(live, rb_state.engineState());
+            ids = ::riftbound::openspiel::actionIds(live, rb_state.engineState());
+            const bool improved = cfg_.policy_target == PolicyTarget::Improved;
             for (size_t i = 0; i < live.size() && i < ids.size(); ++i) {
                 const auto it = std::lower_bound(legal.begin(), legal.end(),
                                                  static_cast<::open_spiel::Action>(ids[i]));
-                if (it != legal.end() && *it == ids[i])
-                    visits[static_cast<size_t>(it - legal.begin())] += summary.visits[i];
-            }
-        }
-        double total = 0.0;
-        for (double v : visits) total += v;
-        sample.policy_over_legal.reserve(legal.size());
-        if (total > 0.0) {
-            for (double v : visits) sample.policy_over_legal.push_back(static_cast<float>(v / total));
-        } else {
-            // Not searched (one option; the setup battlefield choice, which a
-            // world cannot redraw; or every option dropped by the search's
-            // prune): a uniform target over the engine's options.
-            const float u = 1.0f / static_cast<float>(legal.size());
-            sample.policy_over_legal.assign(legal.size(), u);
-            visits.assign(legal.size(), 1.0);
-            total = static_cast<double>(legal.size());
-        }
-
-        // The move: visits^(1/tau) before the temperature drop, then the most
-        // visited action.
-        const double tau = decisions < cfg_.temperature_drop_at_decision ? cfg_.temperature : 0.0;
-        size_t pick = 0;
-        if (tau <= 0.0) {
-            pick = mostVisited(visits);
-        } else {
-            std::vector<double> weights(visits.size(), 0.0);
-            double sum = 0.0;
-            for (size_t i = 0; i < visits.size(); ++i) {
-                weights[i] = visits[i] > 0.0 ? std::pow(visits[i], 1.0 / tau) : 0.0;
-                sum += weights[i];
-            }
-            if (sum > 0.0 && std::isfinite(sum)) {
-                std::uniform_real_distribution<double> u(0.0, sum);
-                const double draw = u(rng);
-                double cum = 0.0;
-                pick = mostVisited(visits);
-                for (size_t i = 0; i < weights.size(); ++i) {
-                    if (weights[i] <= 0.0) continue;
-                    cum += weights[i];
-                    if (draw <= cum) { pick = i; break; }
+                if (it == legal.end() || *it != ids[i]) continue;
+                const size_t li = static_cast<size_t>(it - legal.begin());
+                if (improved) {
+                    if (i < summary.improved_policy.size())
+                        mass[li] += summary.improved_policy[i];
+                } else if (i < summary.visits.size()) {
+                    mass[li] += static_cast<double>(summary.visits[i]);
                 }
-            } else {
-                pick = mostVisited(visits);
             }
         }
+        // Not searched (one option; the setup battlefield choice, which a
+        // world cannot redraw; or every option dropped by the search's
+        // prune): a uniform target over the engine's options (policyFromMass
+        // on a zero mass). Under Gumbel SH, chosen = -1 (no world offered a
+        // searchable option) is the same uniform-target + uniform-draw case.
+        sample.policy_over_legal = policyFromMass(mass);
+
+        const size_t pick = pickSelfPlayAction(cfg_, searchable, summary, ids, legal,
+                                               mass, decisions, rng);
         const ::open_spiel::Action act = legal[pick];
         out.samples.push_back(std::move(sample));
         out.acting_players.push_back(static_cast<int>(cp));
@@ -234,6 +347,8 @@ SelfPlayStats runSelfPlayGames(const ::open_spiel::Game& game,
                       << "  W/L/D=" << stats.p1_wins << "/" << stats.p2_wins << "/" << stats.draws
                       << "  world=" << toString(cfg.world)
                       << "  det=" << toString(worker.determinizerMode())
+                      << "  select=" << toString(cfg.select)
+                      << "  target=" << toString(cfg.policy_target)
                       << "  buffer=" << buffer.size() << "\n";
         }
     }

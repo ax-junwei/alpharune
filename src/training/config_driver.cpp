@@ -279,20 +279,6 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
 
         const int bootstrap_cap = bootstrap_ended_at_iter.value_or(t.bootstrap_iters);
         const bool is_bootstrap = iter < bootstrap_cap;
-        // Entropy decays for 10 iterations after bootstrap. The value head
-        // is never frozen for V3.
-        constexpr int kEntropyDecayIters = 10;
-        double entropy_coef = 0.0;
-        if (is_bootstrap) {
-            entropy_coef = 0.02;
-        } else {
-            const int post = iter - t.bootstrap_iters;
-            if (post < kEntropyDecayIters) {
-                entropy_coef = 0.02 * (1.0 - static_cast<double>(post) / kEntropyDecayIters);
-            }
-        }
-        trainer.setEntropyCoef(entropy_coef);
-        trainer.setFreezeValueHead(false);
 
         SelfPlayConfig sp_cfg;
         sp_cfg.num_games = 1;
@@ -313,6 +299,38 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
         sp_cfg.det_region = t.mcts.det_region;
         sp_cfg.check_worlds = t.mcts.check_worlds;
         sp_cfg.det_legality_date = legality_date;
+        sp_cfg.select = parseSelectionPolicy(t.mcts.select);
+        sp_cfg.gumbel_m = t.mcts.gumbel_m;
+        sp_cfg.gumbel_c_visit = t.mcts.gumbel_c_visit;
+        sp_cfg.gumbel_c_scale = t.mcts.gumbel_c_scale;
+        sp_cfg.gumbel_scale = t.mcts.gumbel_scale;
+        sp_cfg.gumbel_nonroot = parseGumbelNonRoot(t.mcts.gumbel_nonroot);
+        sp_cfg.gumbel_act = parseGumbelAct(t.mcts.gumbel_act);
+        sp_cfg.policy_target = resolvePolicyTarget(sp_cfg.select, t.mcts.policy_target);
+        if (sp_cfg.select == SelectionPolicy::Gumbel) {
+            sp_cfg.dirichlet_fraction = 0.0;
+        }
+
+        // Entropy decays for 10 iterations after bootstrap. The value head
+        // is never frozen for V3. Q4: under the improved target the default
+        // bonus is 0 (pi' already regularises toward the prior); an explicit
+        // training.entropy_coef overrides either way.
+        constexpr int kEntropyDecayIters = 10;
+        double entropy_coef = 0.0;
+        if (t.entropy_coef.has_value()) {
+            entropy_coef = *t.entropy_coef;
+        } else if (sp_cfg.policy_target != PolicyTarget::Improved) {
+            if (is_bootstrap) {
+                entropy_coef = 0.02;
+            } else {
+                const int post = iter - t.bootstrap_iters;
+                if (post < kEntropyDecayIters) {
+                    entropy_coef = 0.02 * (1.0 - static_cast<double>(post) / kEntropyDecayIters);
+                }
+            }
+        }
+        trainer.setEntropyCoef(entropy_coef);
+        trainer.setFreezeValueHead(false);
 
         if (is_bootstrap) {
             std::cout << "  [bootstrap] iter " << iter << " < " << t.bootstrap_iters
@@ -320,11 +338,35 @@ int runConfigTraining(const ::riftbound::config::Config& cfg) {
                       << "), V3 is not in the search\n";
         }
         if (iter == t.start_iter) {
-            std::cout << "  self-play search: ISMCTS PUCT  world=" << t.mcts.world
+            std::cout << "  self-play search: ISMCTS "
+                      << (sp_cfg.select == SelectionPolicy::Gumbel ? "GUMBEL" : "PUCT");
+            if (sp_cfg.select == SelectionPolicy::Gumbel) {
+                std::cout << " m="
+                          << (sp_cfg.gumbel_m == 0 ? "auto" : std::to_string(sp_cfg.gumbel_m))
+                          << " c_visit=" << sp_cfg.gumbel_c_visit
+                          << " c_scale=" << sp_cfg.gumbel_c_scale
+                          << " gscale=" << sp_cfg.gumbel_scale;
+            }
+            std::cout << "  world=" << t.mcts.world
                       << "  det="
                       << (sp_cfg.world == SelfPlayWorld::Perfect ? "(none)" : t.mcts.det)
                       << "  det_region=" << t.mcts.det_region
-                      << "  check_worlds=" << (sp_cfg.check_worlds ? "on" : "off") << "\n";
+                      << "  check_worlds=" << (sp_cfg.check_worlds ? "on" : "off")
+                      << "  target=" << toString(sp_cfg.policy_target) << "\n";
+            if (sp_cfg.select == SelectionPolicy::Gumbel) {
+                std::cout << "  dirichlet_* ignored under select=gumbel (Gumbel root noise)\n";
+                if (sp_cfg.gumbel_act == GumbelAct::SH) {
+                    std::cout << "  temperature / temperature_drop_at_decision ignored "
+                                 "under gumbel_act=sh\n";
+                }
+            }
+            if (t.entropy_coef.has_value()) {
+                std::cout << "  entropy_coef=" << *t.entropy_coef
+                          << " (training.entropy_coef)\n";
+            } else if (sp_cfg.policy_target == PolicyTarget::Improved) {
+                std::cout << "  entropy bonus 0 under policy_target=improved "
+                             "(override with training.entropy_coef)\n";
+            }
         }
 
         std::vector<SelfPlayJob> jobs;

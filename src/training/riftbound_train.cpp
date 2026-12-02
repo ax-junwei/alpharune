@@ -51,6 +51,12 @@ void printSummary(const riftbound::config::Config& cfg) {
     std::cout << "  training.mcts.det_region    : " << t.mcts.det_region << "\n";
     std::cout << "  training.mcts.check_worlds  : " << (t.mcts.check_worlds ? "true" : "false")
               << "\n";
+    std::cout << "  training.mcts.select        : " << t.mcts.select << "\n";
+    std::cout << "  training.mcts.policy_target : " << t.mcts.policy_target << "\n";
+    std::cout << "  training.mcts.gumbel_act    : " << t.mcts.gumbel_act << "\n";
+    std::cout << "  training.mcts.gumbel_m      : " << t.mcts.gumbel_m
+              << (t.mcts.gumbel_m == 0 ? " (auto)" : "") << "\n";
+    std::cout << "  training.mcts.gumbel_c_scale: " << t.mcts.gumbel_c_scale << "\n";
     std::cout << "  training.train_device       : " << t.train_device << "\n";
     std::cout << "  training.checkpoint_dir     : " << t.checkpoint_dir << "\n";
     std::cout << "  training.deck_pools.self    : " << t.deck_pools.self.size() << "\n";
@@ -93,7 +99,15 @@ int main(int argc, char* argv[]) {
         ("det-region", po::value<std::string>(),
          "Region filter of the weighted prior's tournament lists (ALL, or codes joined by '+')")
         ("check-worlds", po::bool_switch()->default_value(false),
-         "Verify every sampled world against the acting player's knowledge");
+         "Verify every sampled world against the acting player's knowledge")
+        ("select", po::value<std::string>(),
+         "Self-play search: puct (default) or gumbel")
+        ("gumbel-m", po::value<int>(),
+         "Gumbel candidate cap m (0 = auto, min(16, sims/2), capped at |U|)")
+        ("gumbel-c-scale", po::value<double>(),
+         "Gumbel c_scale (default 1.0)")
+        ("policy-target", po::value<std::string>(),
+         "Policy target: auto (default), visits, or improved (requires --select gumbel)");
 
     po::variables_map vm;
     try {
@@ -147,6 +161,10 @@ int main(int argc, char* argv[]) {
     if (vm.count("det")) t.mcts.det = vm["det"].as<std::string>();
     if (vm.count("det-region")) t.mcts.det_region = vm["det-region"].as<std::string>();
     if (vm["check-worlds"].as<bool>()) t.mcts.check_worlds = true;
+    if (vm.count("select")) t.mcts.select = vm["select"].as<std::string>();
+    if (vm.count("gumbel-m")) t.mcts.gumbel_m = vm["gumbel-m"].as<int>();
+    if (vm.count("gumbel-c-scale")) t.mcts.gumbel_c_scale = vm["gumbel-c-scale"].as<double>();
+    if (vm.count("policy-target")) t.mcts.policy_target = vm["policy-target"].as<std::string>();
     try {
         riftbound::config::validateSelfPlayWorld(t.mcts, vm.count("det") > 0);
     } catch (const std::exception& e) {

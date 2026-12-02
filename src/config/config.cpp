@@ -6,6 +6,7 @@
 #include <nlohmann/json.hpp>
 
 #include <filesystem>
+#include <cmath>
 #include <fstream>
 
 namespace riftbound::config {
@@ -68,6 +69,41 @@ void validateSelfPlayWorld(const MctsConfig& m, bool det_written) {
         (void)::riftbound::RegionFilter::parse(m.det_region);
     } catch (const std::exception& e) {
         fail("training.mcts.det_region: " + std::string(e.what()));
+    }
+    if (m.select != "puct" && m.select != "gumbel") {
+        fail("training.mcts.select must be \"puct\" or \"gumbel\" (got \"" +
+             m.select + "\")");
+    }
+    if (m.policy_target != "auto" && m.policy_target != "visits" &&
+        m.policy_target != "improved") {
+        fail("training.mcts.policy_target must be \"auto\", \"visits\", or "
+             "\"improved\" (got \"" + m.policy_target + "\")");
+    }
+    if (m.policy_target == "improved" && m.select != "gumbel") {
+        fail("training.mcts.policy_target=improved requires select=gumbel");
+    }
+    if (m.gumbel_act != "sh" && m.gumbel_act != "temperature") {
+        fail("training.mcts.gumbel_act must be \"sh\" or \"temperature\" (got \"" +
+             m.gumbel_act + "\")");
+    }
+    if (m.gumbel_nonroot != "deterministic" && m.gumbel_nonroot != "puct") {
+        fail("training.mcts.gumbel_nonroot must be \"deterministic\" or \"puct\" (got \"" +
+             m.gumbel_nonroot + "\")");
+    }
+    // No upper bound on gumbel_m: the search caps it at |U|. 0 = auto.
+    // c_visit = 0 and c_scale = 0 are allowed (pi' = prior).
+    if (m.gumbel_m < 0) {
+        fail("training.mcts.gumbel_m must be >= 0 (0 = auto)");
+    }
+    auto finiteNonNeg = [](double x) { return std::isfinite(x) && x >= 0.0; };
+    if (!finiteNonNeg(m.gumbel_c_visit)) {
+        fail("training.mcts.gumbel_c_visit must be a finite number >= 0");
+    }
+    if (!finiteNonNeg(m.gumbel_c_scale)) {
+        fail("training.mcts.gumbel_c_scale must be a finite number >= 0");
+    }
+    if (!finiteNonNeg(m.gumbel_scale)) {
+        fail("training.mcts.gumbel_scale must be a finite number >= 0");
     }
 }
 
@@ -197,8 +233,16 @@ Config parseConfig(const std::string& config_path) {
             optInt(m, "temperature_drop_at_decision",
                    train.mcts.temperature_drop_at_decision);
     }
-    // world / det / det_region / check_worlds: in training.mcts, or in
-    // training.self_play_agent (which wins when both name one).
+    if (t.contains("entropy_coef")) {
+        if (!t["entropy_coef"].is_number()) fail("training.entropy_coef must be a number");
+        train.entropy_coef = t["entropy_coef"].get<double>();
+        if (!std::isfinite(*train.entropy_coef) || *train.entropy_coef < 0.0) {
+            fail("training.entropy_coef must be a finite number >= 0");
+        }
+    }
+    // world / det / det_region / check_worlds / select / gumbel_* /
+    // policy_target: in training.mcts, or in training.self_play_agent
+    // (which wins when both name one).
     bool det_written = false;
     auto takeWorldOptions = [&](const nlohmann::json& j, const char* where) {
         auto str = [&](const char* key, std::string& dst) {
@@ -208,6 +252,18 @@ Config parseConfig(const std::string& config_path) {
             dst = j[key].get<std::string>();
             return true;
         };
+        auto numI = [&](const char* key, int& dst) {
+            if (!j.contains(key)) return;
+            if (!j[key].is_number_integer())
+                fail(std::string("training.") + where + "." + key + " must be an integer");
+            dst = j[key].get<int>();
+        };
+        auto numD = [&](const char* key, double& dst) {
+            if (!j.contains(key)) return;
+            if (!j[key].is_number())
+                fail(std::string("training.") + where + "." + key + " must be a number");
+            dst = j[key].get<double>();
+        };
         str("world", train.mcts.world);
         if (str("det", train.mcts.det)) det_written = true;
         str("det_region", train.mcts.det_region);
@@ -216,6 +272,14 @@ Config parseConfig(const std::string& config_path) {
                 fail(std::string("training.") + where + ".check_worlds must be a boolean");
             train.mcts.check_worlds = j["check_worlds"].get<bool>();
         }
+        str("select", train.mcts.select);
+        numI("gumbel_m", train.mcts.gumbel_m);
+        numD("gumbel_c_visit", train.mcts.gumbel_c_visit);
+        numD("gumbel_c_scale", train.mcts.gumbel_c_scale);
+        numD("gumbel_scale", train.mcts.gumbel_scale);
+        str("gumbel_nonroot", train.mcts.gumbel_nonroot);
+        str("gumbel_act", train.mcts.gumbel_act);
+        str("policy_target", train.mcts.policy_target);
     };
     if (t.contains("mcts") && t["mcts"].is_object()) takeWorldOptions(t["mcts"], "mcts");
     if (t.contains("self_play_agent") && t["self_play_agent"].is_object())

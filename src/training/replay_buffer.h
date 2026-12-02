@@ -16,7 +16,7 @@ namespace riftbound::training {
 struct ReplaySample {
     std::vector<float> flat_state;
     std::vector<int32_t> legal_actions;
-    /// Visit distribution, aligned with `legal_actions`. Sums to 1 when
+    /// Search policy target (visits or Gumbel π'), aligned with `legal_actions`. Sums to 1 when
     /// every legal action was a child of the MCTS root.
     std::vector<float> policy_over_legal;
     float value = 0.0f;
