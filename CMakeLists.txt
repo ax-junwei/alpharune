@@ -489,6 +489,8 @@ add_library(riftbound_core
     src/agents/friendly_harm.cpp
     src/agents/board_score.cpp
     src/agents/battlefield_assignment.cpp
+    # Gumbel root-search math (pure functions; agents/gumbel.h).
+    src/agents/gumbel.cpp
     src/io/state_renderer.cpp
     src/io/play_by_play.cpp
     src/io/replay_writer.cpp
@@ -786,6 +788,8 @@ list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_v3_model_forward\\.cpp$")
 # The deck legality check is its own binary (riftbound_deck_legality_tests,
 # below), so it builds and runs while riftbound_tests does not compile.
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_deck_legality\\.cpp$")
+# The Gumbel math goldens likewise (riftbound_gumbel_tests, below).
+list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_gumbel\\.cpp$")
 
 add_executable(riftbound_tests ${RIFTBOUND_TEST_SOURCES})
 
@@ -884,6 +888,14 @@ riftbound_enable_warnings(riftbound_deck_legality_tests)
 gtest_discover_tests(riftbound_deck_legality_tests
     PROPERTIES ENVIRONMENT "RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
     WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
+
+# Gumbel root-search math (agents/gumbel.h): mctx visit schedules and
+# hand-worked v_mix / sigma / pi' goldens. Its own binary, like the deck
+# legality check, while riftbound_tests does not compile.
+add_executable(riftbound_gumbel_tests tests/test_gumbel.cpp)
+target_link_libraries(riftbound_gumbel_tests PRIVATE riftbound_core GTest::gtest_main)
+riftbound_enable_warnings(riftbound_gumbel_tests)
+gtest_discover_tests(riftbound_gumbel_tests)
 
 # Id kinds do not mix (plan item 5.5). Each case of
 # tests/compile_fail/strong_id_mix.cc is compiled on its own, syntax only:

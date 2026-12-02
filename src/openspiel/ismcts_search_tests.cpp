@@ -14,6 +14,12 @@
 //                                 favoured action at a low budget; a live
 //                                 option without a world_0 prior gets the
 //                                 fill and Dirichlet noise.
+//   IsMctsGumbel*                 SelectionPolicy::Gumbel: the same leak
+//                                 test (pi', completed Q, g, candidates),
+//                                 exactly 2 * sims + |U| RNG draws, the
+//                                 Sequential-Halving budget with scripted
+//                                 worlds that hide candidates, determinism,
+//                                 gumbel_scale = 0, option validation.
 //   SelfPlayV3HonestAndDeterministicTest
 //                                 one game with check_worlds, det=weighted,
 //                                 mcts_sims=8: no WorldSampler::check
@@ -31,6 +37,7 @@
 
 #include "agents/deck_prior.h"
 #include "agents/determinizer.h"
+#include "agents/gumbel.h"
 #include "agents/ismcts_search.h"
 #include "core/game_state.h"
 #include "engine/knowledge_tracker.h"
@@ -43,6 +50,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <limits>
 #include <cstdlib>
 #include <functional>
 #include <iostream>
@@ -233,7 +241,10 @@ void forEachDecision(const ::open_spiel::Game& game, uint64_t seed, int max_deci
 bool sameSummary(const SearchSummary& a, const SearchSummary& b) {
     return a.searched == b.searched && a.chosen == b.chosen && a.visits == b.visits &&
            a.value == b.value && a.prior == b.prior && a.root_value == b.root_value &&
-           a.simulations == b.simulations;
+           a.simulations == b.simulations && a.improved_policy == b.improved_policy &&
+           a.completed_q == b.completed_q && a.gumbel == b.gumbel &&
+           a.considered == b.considered && a.root_value_hat == b.root_value_hat &&
+           a.sh_misses == b.sh_misses && a.sh_reassigned == b.sh_reassigned;
 }
 
 IsMctsSearchOptions puctOptions(int sims, double alpha = 0.3, double eps = 0.25) {
@@ -700,6 +711,571 @@ TEST(SelfPlayV3HonestAndDeterministicTest, ConfigStringsParse) {
     EXPECT_EQ(defaults.det, DeterminizerMode::Weighted);
     EXPECT_EQ(defaults.det_region, "ALL");
     EXPECT_FALSE(defaults.check_worlds);
+}
+
+// ─── IsMctsGumbel* (Phase 5 PR A) ──────────────────────────────────────────
+
+IsMctsSearchOptions gumbelOptions(int sims, int m = 0, double gscale = 1.0) {
+    IsMctsSearchOptions o;
+    o.policy = SelectionPolicy::Gumbel;
+    o.c = 1.4;
+    o.max_simulations = sims;
+    o.root_player_keys = true;
+    o.dirichlet_alpha = 0.0;
+    o.dirichlet_fraction = 0.0;
+    o.gumbel_m = m;
+    o.gumbel_scale = gscale;
+    return o;
+}
+
+int countPositive(const std::vector<double>& v) {
+    return static_cast<int>(std::count_if(v.begin(), v.end(), [](double p) { return p > 0.0; }));
+}
+
+/// The invariants every Gumbel summary keeps.
+void expectGumbelInvariants(const SearchSummary& s, const IsMctsSearchOptions& o, size_t live,
+                            const std::string& where) {
+    ASSERT_EQ(s.improved_policy.size(), live) << where;
+    ASSERT_EQ(s.considered.size(), live) << where;
+    ASSERT_EQ(s.gumbel.size(), live) << where;
+    ASSERT_EQ(s.completed_q.size(), live) << where;
+    EXPECT_EQ(s.simulations, o.max_simulations) << where;
+    const int u = countPositive(s.prior);
+    double psum = 0.0;
+    for (double p : s.improved_policy) psum += p;
+    if (u > 0) {
+        EXPECT_NEAR(psum, 1.0, 1e-9) << where;
+    }
+    const int considered =
+        static_cast<int>(std::count(s.considered.begin(), s.considered.end(), 1));
+    EXPECT_EQ(considered, gumbelConsideredCount(o, u)) << where;
+    int visits = 0, best = 0;
+    for (size_t i = 0; i < live; ++i) {
+        visits += s.visits[i];
+        if (!s.considered[i]) {
+            EXPECT_EQ(s.visits[i], 0) << where << " option " << i;
+        }
+        if (s.prior[i] <= 0.0) {
+            EXPECT_EQ(s.improved_policy[i], 0.0) << where;
+        }
+        best = std::max(best, s.visits[i]);
+    }
+    EXPECT_LE(visits + s.sh_misses, o.max_simulations) << where;
+    if (best > 0) {
+        ASSERT_GE(s.chosen, 0) << where;
+        EXPECT_TRUE(s.considered[static_cast<size_t>(s.chosen)]) << where;
+        EXPECT_EQ(s.visits[static_cast<size_t>(s.chosen)], best)
+            << where << ": the final action is not among the most visited";
+    }
+}
+
+TEST(IsMctsGumbelLeakTest, HiddenOpponentCardsDoNotChangeTheGumbelSearch) {
+    auto game = loadTournamentGame(4242);
+    ASSERT_NE(game, nullptr);
+    const CardDB& db = dbOf(*game);
+    const WorldSampler weighted(db, realPrior(db));
+    const WorldSampler weighted_variant(db, realPrior(db));
+    const WorldSampler uniform(db);
+    const WorldSampler uniform_variant(db);
+    ASSERT_EQ(weighted.mode(), DeterminizerMode::Weighted);
+    ASSERT_EQ(uniform.mode(), DeterminizerMode::Uniform);
+
+    int compared = 0, mutated = 0, perfect_differs = 0;
+    long violations = 0;
+    for (int sims : {16, 50}) {
+        for (bool use_weighted : {true, false}) {
+            const WorldSampler& sampler = use_weighted ? weighted : uniform;
+            const WorldSampler& variant_sampler = use_weighted ? weighted_variant : uniform_variant;
+            int here = 0;
+            for (uint64_t game_seed : {11ull, 12ull}) {
+                forEachDecision(*game, game_seed, 400, [&](int n, const RiftboundState& rb) {
+                    if (n % 9 != 0) return true;
+                    const PlayerId observer = pidOf(rb.CurrentPlayer());
+                    const uint64_t s = game_seed * 100003 + static_cast<uint64_t>(n) + sims;
+                    const std::vector<Intent> live = rb.legalIntents();
+                    const auto opts = gumbelOptions(sims);
+                    const SearchSummary a = searchOnce(rb, observer, live, &sampler,
+                                                       std::make_shared<ProbeEvaluator>(), opts,
+                                                       s, &violations);
+                    VariantWorlds variant{rb, observer, db, &variant_sampler, s ^ 0xABCDEFull,
+                                          true};
+                    const SearchSummary b = searchVariant(
+                        variant, live, std::make_shared<ProbeEvaluator>(), opts, s);
+                    if (variant.changed == 0) return true;
+                    const std::string where = "sims " + std::to_string(sims) +
+                                              (use_weighted ? " weighted" : " uniform") +
+                                              " decision " + std::to_string(n);
+                    EXPECT_TRUE(sameSummary(a, b))
+                        << where << ": the Gumbel search depends on cards "
+                        << toString(observer) << " cannot see";
+                    expectGumbelInvariants(a, opts, live.size(), where);
+                    VariantWorlds same{rb, observer, db, nullptr, s ^ 0xABCDEFull, false, s ^ 0x55};
+                    VariantWorlds other{rb, observer, db, nullptr, s ^ 0xABCDEFull, true, s ^ 0x55};
+                    const SearchSummary pa =
+                        searchVariant(same, live, std::make_shared<ProbeEvaluator>(), opts, s);
+                    const SearchSummary pb =
+                        searchVariant(other, live, std::make_shared<ProbeEvaluator>(), opts, s);
+                    if (!sameSummary(pa, pb)) ++perfect_differs;
+                    ++compared;
+                    ++here;
+                    mutated += variant.changed;
+                    return here < 6;
+                });
+            }
+        }
+    }
+    EXPECT_GE(compared, 16);
+    EXPECT_EQ(violations, 0);
+    EXPECT_GT(perfect_differs, 0) << "the probe evaluator must be able to see a leak";
+    std::cout << "[ Gumbel leak: " << compared << " decisions compared, " << mutated
+              << " hidden cards mutated, perfect-world control differed at " << perfect_differs
+              << " ]\n";
+}
+
+TEST(IsMctsGumbelSearchTest, DrawsExactlyTwoPerWorldPlusOnePerRootOption) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    const CardDB& db = dbOf(*game);
+    const WorldSampler sampler(db, realPrior(db));
+    int checked = 0;
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        if (live.size() < 3) return true;
+        const PlayerId observer = pidOf(rb.CurrentPlayer());
+        const uint64_t seed = 9000 + static_cast<uint64_t>(n);
+        for (int sims : {16, 32}) {
+            for (double gscale : {1.0, 0.0}) {
+                for (bool sampled : {true, false}) {
+                    const auto opts = gumbelOptions(sims, 0, gscale);
+                    IsMctsSearch search(seed, std::make_shared<ProbeEvaluator>(), opts);
+                    DeterminizedWorlds worlds(sampled ? &sampler : nullptr, sampled,
+                                              DeterminizedWorlds::OnViolation::Count);
+                    int made = 0;
+                    const SearchSummary s = search.step(
+                        [&]() {
+                            ++made;
+                            return worlds.make(rb, observer, search.rng());
+                        },
+                        live);
+                    const std::string where = "decision " + std::to_string(n) + " sims " +
+                                              std::to_string(sims) + " gscale " +
+                                              std::to_string(gscale) +
+                                              (sampled ? " sampled" : " perfect");
+                    EXPECT_EQ(made, sims) << where;
+                    const int u = countPositive(s.prior);
+                    EXPECT_GT(u, 0) << where;
+                    if (u <= 0) return false;
+                    std::mt19937_64 reference(seed);
+                    reference.discard(static_cast<unsigned long long>((sampled ? 2 * sims : 0) + u));
+                    EXPECT_TRUE(search.rng() == reference)
+                        << where << ": not exactly " << (sampled ? 2 * sims : 0) << " + " << u
+                        << " draws";
+                    expectGumbelInvariants(s, opts, live.size(), where);
+                    int visits = 0;
+                    for (int v : s.visits) visits += v;
+                    EXPECT_EQ(visits + s.sh_misses, sims) << where;
+                    EXPECT_EQ(s.sh_misses, 0) << where;
+                    if (gscale == 0.0) {
+                        for (double g : s.gumbel) EXPECT_EQ(g, 0.0) << where;
+                    } else {
+                        int noisy = 0;
+                        for (double g : s.gumbel) noisy += g != 0.0;
+                        EXPECT_EQ(noisy, u) << where;
+                    }
+                    EXPECT_TRUE(std::isfinite(s.root_value_hat)) << where;
+                    // Same seed, same search.
+                    IsMctsSearch again(seed, std::make_shared<ProbeEvaluator>(), opts);
+                    DeterminizedWorlds worlds2(sampled ? &sampler : nullptr, sampled,
+                                               DeterminizedWorlds::OnViolation::Count);
+                    const SearchSummary s2 = again.step(
+                        [&]() { return worlds2.make(rb, observer, again.rng()); }, live);
+                    EXPECT_TRUE(sameSummary(s, s2)) << where;
+                }
+            }
+        }
+        ++checked;
+        return checked < 4;
+    });
+    EXPECT_GE(checked, 3);
+}
+
+TEST(IsMctsGumbelSearchTest, NoNoiseMakesTheSearchIndependentOfTheSeed) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    int checked = 0, seeds_matter = 0;
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        if (live.size() < 3) return true;
+        const PlayerId observer = pidOf(rb.CurrentPlayer());
+        // Perfect worlds take no draw; with gumbel_scale = 0 the search is a
+        // function of the position only.
+        const SearchSummary a = searchOnce(rb, observer, live, nullptr,
+                                           std::make_shared<ProbeEvaluator>(),
+                                           gumbelOptions(16, 0, 0.0), 1);
+        const SearchSummary b = searchOnce(rb, observer, live, nullptr,
+                                           std::make_shared<ProbeEvaluator>(),
+                                           gumbelOptions(16, 0, 0.0), 987654321);
+        EXPECT_TRUE(sameSummary(a, b)) << "decision " << n;
+        const SearchSummary c = searchOnce(rb, observer, live, nullptr,
+                                           std::make_shared<ProbeEvaluator>(),
+                                           gumbelOptions(16, 0, 1.0), 1);
+        const SearchSummary d = searchOnce(rb, observer, live, nullptr,
+                                           std::make_shared<ProbeEvaluator>(),
+                                           gumbelOptions(16, 0, 1.0), 987654321);
+        EXPECT_NE(c.gumbel, d.gumbel);
+        if (!sameSummary(c, d)) ++seeds_matter;
+        ++checked;
+        return checked < 4;
+    });
+    EXPECT_GE(checked, 3);
+    EXPECT_GT(seeds_matter, 0);
+}
+
+/// Per-rank visits of a stable ranking (SPEC §1.2 table).
+std::vector<int> scheduledRankVisits(int m, int n) {
+    const auto seq = gumbel::consideredVisitSequence(m, n);
+    std::vector<int> visits(static_cast<size_t>(std::max(m, 1)), 0);
+    for (int t : seq)
+        for (auto& v : visits)
+            if (v == t) { ++v; break; }
+    return visits;
+}
+
+/// Value 0 everywhere, an even prior over every legal action.
+class FlatZero : public ::open_spiel::algorithms::Evaluator {
+public:
+    std::vector<double> Evaluate(const ::open_spiel::State& state) override {
+        if (state.IsTerminal()) return state.Returns();
+        return {0.0, 0.0};
+    }
+    ::open_spiel::ActionsAndProbs Prior(const ::open_spiel::State& state) override {
+        ::open_spiel::ActionsAndProbs out;
+        const auto legal = state.LegalActions();
+        for (auto a : legal) out.emplace_back(a, 1.0 / static_cast<double>(legal.size()));
+        return out;
+    }
+};
+
+TEST(IsMctsGumbelBudgetTest, VisitsFollowTheHalvingScheduleOnAStableRanking) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    int checked = 0, schedules = 0;
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        if (live.size() < 5) return true;
+        const PlayerId observer = pidOf(rb.CurrentPlayer());
+        for (int sims : {16, 32, 50}) {
+            for (int m : {1, 2, 3, 4, 8, 16, 20}) {
+                const auto opts = gumbelOptions(sims, m, 1.0);
+                // Perfect worlds, every value 0: every Q is equal, so the
+                // ranking is g + logit throughout and the visits are the
+                // schedule's per-rank visits.
+                const SearchSummary s = searchOnce(rb, observer, live, nullptr,
+                                                   std::make_shared<FlatZero>(), opts,
+                                                   777 + static_cast<uint64_t>(n));
+                const std::string where = "decision " + std::to_string(n) + " sims " +
+                                          std::to_string(sims) + " m " + std::to_string(m);
+                expectGumbelInvariants(s, opts, live.size(), where);
+                bool flat = true;
+                for (size_t i = 0; i < live.size(); ++i)
+                    if (s.visits[i] > 0 && s.value[i] != 0.0) flat = false;
+                if (!flat) continue;   // a terminal line broke the tie
+                int total = 0;
+                std::vector<int> got;
+                for (size_t i = 0; i < live.size(); ++i) {
+                    total += s.visits[i];
+                    if (s.considered[i]) got.push_back(s.visits[i]);
+                }
+                EXPECT_EQ(total, sims) << where;
+                EXPECT_EQ(s.sh_misses, 0) << where;
+                EXPECT_EQ(s.sh_reassigned, 0) << where;
+                std::sort(got.rbegin(), got.rend());
+                std::vector<int> want =
+                    scheduledRankVisits(static_cast<int>(got.size()), sims);
+                std::sort(want.rbegin(), want.rend());
+                EXPECT_EQ(got, want) << where;
+                ++schedules;
+            }
+        }
+        ++checked;
+        return checked < 3;
+    });
+    EXPECT_GE(checked, 2);
+    EXPECT_GE(schedules, 30);
+    std::cout << "[ Gumbel schedule: " << schedules << " (decision, sims, m) cells matched ]\n";
+}
+
+TEST(IsMctsGumbelBudgetTest, ACandidateNoWorldOffersIsReassignedNeverMissed) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    const CardDB& db = dbOf(*game);
+    const WorldSampler sampler(db, realPrior(db));
+    int checked = 0, reassigned = 0;
+    std::vector<Intent> earlier;
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        const std::vector<Intent> previous = earlier;
+        earlier = live;
+        if (live.size() < 3) return true;
+        std::vector<Intent> wider = live;
+        for (const Intent& i : previous)
+            if (std::find(live.begin(), live.end(), i) == live.end()) {
+                wider.push_back(i);
+                break;
+            }
+        if (wider.size() == live.size()) return true;
+        const size_t fi = wider.size() - 1;
+        const PlayerId observer = pidOf(rb.CurrentPlayer());
+        for (int sims : {16, 32}) {
+            // Every option of U is a candidate, the foreign one too.
+            const auto opts = gumbelOptions(sims, 64, 1.0);
+            const SearchSummary s = searchOnce(rb, observer, wider, &sampler,
+                                               std::make_shared<ProbeEvaluator>(), opts,
+                                               4242 + static_cast<uint64_t>(n));
+            if (s.prior[fi] <= 0.0) return true;   // not worth searching: not in U
+            const std::string where = "decision " + std::to_string(n) + " sims " +
+                                      std::to_string(sims);
+            expectGumbelInvariants(s, opts, wider.size(), where);
+            EXPECT_TRUE(s.considered[fi]) << where;
+            EXPECT_EQ(s.visits[fi], 0) << where;
+            EXPECT_GT(s.sh_reassigned, 0) << where;
+            EXPECT_EQ(s.sh_misses, 0) << where;
+            int total = 0;
+            for (int v : s.visits) total += v;
+            EXPECT_EQ(total, sims) << where;
+            EXPECT_NE(s.chosen, static_cast<int>(fi)) << where;
+            reassigned += s.sh_reassigned;
+        }
+        ++checked;
+        return checked < 4;
+    });
+    EXPECT_GE(checked, 2);
+    std::cout << "[ Gumbel hidden candidate: " << checked << " decisions, " << reassigned
+              << " reassignments, 0 misses ]\n";
+}
+
+/// One world (simulation 3) offers none of the root's candidates. The
+/// schedule index is ΣN, so that miss does not drop or starve the
+/// candidate: later worlds still spend the remaining budget on it.
+TEST(IsMctsGumbelBudgetTest, AMissDoesNotStarveACandidate) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    std::vector<std::unique_ptr<::open_spiel::State>> kept;
+    forEachDecision(*game, 31, 600, [&](int, const RiftboundState& rb) {
+        kept.push_back(rb.Clone());
+        return kept.size() < 300;
+    });
+    int checked = 0;
+    for (size_t r = 0; r < kept.size() && checked < 3; ++r) {
+        const auto& root = rbOf(*kept[r]);
+        const std::vector<Intent> mine = root.legalIntents();
+        if (mine.size() < 3) continue;
+        const RiftboundState* other = nullptr;
+        for (size_t o = r + 1; o < kept.size() && !other; ++o) {
+            const auto& cand = rbOf(*kept[o]);
+            if (cand.CurrentPlayer() != root.CurrentPlayer()) continue;
+            bool disjoint = true;
+            for (const Intent& i : cand.legalIntents())
+                if (std::find(mine.begin(), mine.end(), i) != mine.end()) disjoint = false;
+            if (disjoint) other = &cand;
+        }
+        if (!other) continue;
+        // Include the other decision's options in `live` so the bad world
+        // offers something (those options) and the empty-offer early return
+        // does not fire. They are not Gumbel candidates (fill prior only),
+        // so simulation 3 is a miss, not a reassignment.
+        std::vector<Intent> live = mine;
+        for (const Intent& i : other->legalIntents()) live.push_back(i);
+        for (int sims : {16, 32}) {
+            for (int m : {1, 2, 4}) {
+                if (m > static_cast<int>(mine.size())) continue;
+                const auto opts = gumbelOptions(sims, m, 0.0);
+                IsMctsSearch search(55, std::make_shared<ProbeEvaluator>(), opts);
+                int made = 0;
+                const SearchSummary s = search.step(
+                    [&]() -> std::unique_ptr<RiftboundState> {
+                        const RiftboundState& from = made++ == 3 ? *other : root;
+                        return std::unique_ptr<RiftboundState>(
+                            static_cast<RiftboundState*>(from.Clone().release()));
+                    },
+                    live);
+                const std::string where = "root " + std::to_string(r) + " sims " +
+                                          std::to_string(sims) + " m " + std::to_string(m);
+                EXPECT_EQ(made, sims) << where;
+                expectGumbelInvariants(s, opts, live.size(), where);
+                for (size_t i = mine.size(); i < live.size(); ++i)
+                    EXPECT_FALSE(s.considered[i]) << where;
+                // One miss, then the remaining budget is spent: no cascade.
+                EXPECT_EQ(s.sh_misses, 1) << where;
+                EXPECT_EQ(s.sh_reassigned, 0) << where;
+                int total = 0, best = 0;
+                for (int v : s.visits) {
+                    total += v;
+                    best = std::max(best, v);
+                }
+                EXPECT_EQ(total + s.sh_misses, sims) << where;
+                EXPECT_EQ(total, sims - 1) << where;
+                if (m == 1) {
+                    EXPECT_EQ(best, sims - 1)
+                        << where << ": the sole candidate was starved after the miss";
+                } else {
+                    EXPECT_GE(best, 1) << where;
+                }
+            }
+        }
+        ++checked;
+    }
+    EXPECT_GE(checked, 1);
+    std::cout << "[ Gumbel miss does not starve: " << checked
+              << " roots, 1 miss then remaining budget spent ]\n";
+}
+
+/// Alternating worlds over QA's decision pair 8/19 (Riven vs Kai'Sa, game
+/// seed 99, walk seed 31, first 300 searched decisions): A and B are the
+/// same player's decisions, they share some options, and at least one of
+/// A's options is missing from B. Worlds are A, B, A, B, ... so that
+/// option is offered only every other world.
+TEST(IsMctsGumbelBudgetTest, AlternatingWorldsOverAnOverlappingDecisionPair) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    std::vector<std::unique_ptr<::open_spiel::State>> kept;
+    forEachDecision(*game, 31, 600, [&](int, const RiftboundState& rb) {
+        kept.push_back(rb.Clone());
+        return kept.size() < 300;
+    });
+    ASSERT_GT(kept.size(), 19u);
+    // QA's four overlapping pairs were 4/17, 5/31, 8/19, 9/22. Pair 8/19
+    // is the one the report used to show a lagging candidate (offered
+    // only in A) under the old schedule index.
+    constexpr size_t kA = 8, kB = 19;
+    const auto& A = rbOf(*kept[kA]);
+    const auto& B = rbOf(*kept[kB]);
+    ASSERT_EQ(A.CurrentPlayer(), B.CurrentPlayer()) << "pair 8/19 is no longer the same player";
+    const std::vector<Intent> ia = A.legalIntents();
+    const std::vector<Intent> ib = B.legalIntents();
+    std::vector<char> inB(ia.size(), 0);
+    int common = 0, onlyA = 0;
+    for (size_t i = 0; i < ia.size(); ++i) {
+        inB[i] = std::find(ib.begin(), ib.end(), ia[i]) != ib.end();
+        common += inB[i] ? 1 : 0;
+        onlyA += inB[i] ? 0 : 1;
+    }
+    ASSERT_GE(common, 2) << "pair 8/19 no longer overlaps";
+    ASSERT_GE(onlyA, 1) << "pair 8/19 no longer hides an option of A";
+    ASSERT_LT(common, static_cast<int>(ia.size()));
+    ASSERT_LT(common, static_cast<int>(ib.size()));
+
+    int cells = 0;
+    for (int sims : {16, 32}) {
+        for (int m : {1, 2, 4}) {
+            const auto opts = gumbelOptions(sims, m, 0.0);
+            IsMctsSearch search(77, std::make_shared<ProbeEvaluator>(), opts);
+            int made = 0;
+            const SearchSummary s = search.step(
+                [&]() -> std::unique_ptr<RiftboundState> {
+                    const RiftboundState& from = (made++ % 2 == 0) ? A : B;
+                    return std::unique_ptr<RiftboundState>(
+                        static_cast<RiftboundState*>(from.Clone().release()));
+                },
+                ia);
+            const std::string where = "pair 8/19 sims " + std::to_string(sims) +
+                                      " m " + std::to_string(m);
+            EXPECT_EQ(made, sims) << where;
+            expectGumbelInvariants(s, opts, ia.size(), where);
+            int total = 0, hidden_considered = 0, hidden_visits = 0;
+            for (size_t i = 0; i < ia.size(); ++i) {
+                total += s.visits[i];
+                if (s.considered[i] && !inB[i]) {
+                    ++hidden_considered;
+                    hidden_visits += s.visits[i];
+                }
+            }
+            EXPECT_EQ(total + s.sh_misses, sims) << where;
+            if (m >= static_cast<int>(ia.size())) {
+                // Every option of A is a candidate, including those B hides.
+                EXPECT_GE(hidden_considered, 1) << where;
+            }
+            // A miss must not cascade: later A worlds still spend budget.
+            if (s.sh_misses > 0) {
+                EXPECT_EQ(total, sims - s.sh_misses) << where;
+                EXPECT_GE(total, 1) << where << ": starved after a miss";
+            }
+            ++cells;
+            std::cout << "[ Gumbel alternating 8/19 sims=" << sims << " m=" << m
+                      << " misses=" << s.sh_misses << " reassigned=" << s.sh_reassigned
+                      << " sumN=" << total << " hidden_cand=" << hidden_considered
+                      << " hidden_visits=" << hidden_visits << " ]\n";
+        }
+    }
+    EXPECT_EQ(cells, 6);
+}
+
+TEST(IsMctsGumbelSearchTest, NonRootPuctAblationAndOptionChecks) {
+    auto game = loadTournamentGame(99);
+    ASSERT_NE(game, nullptr);
+    const CardDB& db = dbOf(*game);
+    const WorldSampler sampler(db, realPrior(db));
+    int checked = 0;
+    forEachDecision(*game, 31, 600, [&](int n, const RiftboundState& rb) {
+        const std::vector<Intent> live = rb.legalIntents();
+        if (live.size() < 3) return true;
+        auto opts = gumbelOptions(24);
+        opts.gumbel_nonroot = GumbelNonRoot::Puct;
+        const SearchSummary s = searchOnce(rb, pidOf(rb.CurrentPlayer()), live, &sampler,
+                                           std::make_shared<ProbeEvaluator>(), opts,
+                                           31337 + static_cast<uint64_t>(n));
+        expectGumbelInvariants(s, opts, live.size(), "decision " + std::to_string(n));
+        ++checked;
+        return checked < 3;
+    });
+    EXPECT_GE(checked, 2);
+
+    auto ev = std::make_shared<ProbeEvaluator>();
+    auto with = [](auto edit) {
+        auto o = gumbelOptions(16);
+        edit(o);
+        return o;
+    };
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.dirichlet_fraction = 0.25; o.dirichlet_alpha = 0.3; })),
+                 std::invalid_argument);
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) {
+                     o.dirichlet_fraction = std::numeric_limits<double>::quiet_NaN();
+                 })),
+                 std::invalid_argument);
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.gumbel_m = -1; })), std::invalid_argument);
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.gumbel_c_visit = -1; })),
+                 std::invalid_argument);
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.gumbel_c_scale = -0.1; })),
+                 std::invalid_argument);
+    EXPECT_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.gumbel_scale = -1; })),
+                 std::invalid_argument);
+    EXPECT_NO_THROW(IsMctsSearch(1, ev, with([](auto& o) { o.gumbel_scale = 0; })));
+    // PUCT keeps its Dirichlet noise.
+    EXPECT_NO_THROW(IsMctsSearch(1, ev, puctOptions(16)));
+
+    EXPECT_EQ(parseSelectionPolicy("uct"), SelectionPolicy::UCT);
+    EXPECT_EQ(parseSelectionPolicy("puct"), SelectionPolicy::PUCT);
+    EXPECT_EQ(parseSelectionPolicy("gumbel"), SelectionPolicy::Gumbel);
+    EXPECT_THROW(parseSelectionPolicy("Gumbel"), std::invalid_argument);
+    EXPECT_STREQ(toString(SelectionPolicy::Gumbel), "gumbel");
+    EXPECT_STREQ(toString(SelectionPolicy::PUCT), "puct");
+    EXPECT_STREQ(toString(SelectionPolicy::UCT), "uct");
+    EXPECT_EQ(parseGumbelNonRoot("deterministic"), GumbelNonRoot::Deterministic);
+    EXPECT_EQ(parseGumbelNonRoot("puct"), GumbelNonRoot::Puct);
+    EXPECT_THROW(parseGumbelNonRoot("uct"), std::invalid_argument);
+
+    // JT Q1: m = min(16, sims / 2) by default, capped at the options.
+    EXPECT_EQ(gumbelConsideredLimit(gumbelOptions(16)), 8);
+    EXPECT_EQ(gumbelConsideredLimit(gumbelOptions(50)), 16);
+    EXPECT_EQ(gumbelConsideredLimit(gumbelOptions(1)), 1);
+    EXPECT_EQ(gumbelConsideredCount(gumbelOptions(50), 5), 5);
+    EXPECT_EQ(gumbelConsideredLimit(gumbelOptions(16, 16)), 16);   // explicit m wins
+    // Defaults do not change: UCT for IsMctsSearchOptions, PUCT for self-play.
+    EXPECT_EQ(IsMctsSearchOptions{}.policy, SelectionPolicy::UCT);
+    EXPECT_EQ(IsMctsSearchOptions{}.gumbel_m, 0);
+    EXPECT_EQ(IsMctsSearchOptions{}.gumbel_c_visit, 50.0);
+    EXPECT_EQ(IsMctsSearchOptions{}.gumbel_c_scale, 1.0);
+    EXPECT_EQ(IsMctsSearchOptions{}.gumbel_scale, 1.0);
 }
 
 }  // namespace riftbound::test::ismcts_search

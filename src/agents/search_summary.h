@@ -21,22 +21,45 @@ struct SearchSummary {
     /// setup battlefield choice, or no position to search from); the vectors
     /// are then empty and `chosen` is still the index answered.
     bool searched = false;
-    /// Index into the live legal list of the option played. When `searched`,
-    /// this is the root mix (`chooseMixedRootAction`): proportional to visits
-    /// among actions close to the most visited, or that action alone when the
-    /// others are clearly behind.
+    /// Index into the live legal list of the option played. When `searched`:
+    /// UCT/PUCT, the root mix (`chooseMixedRootAction`): proportional to
+    /// visits among actions close to the most visited, or that action alone
+    /// when the others are clearly behind. Gumbel: the Sequential-Halving
+    /// final action (no RNG draw).
     int chosen = -1;
     /// Per live legal index: root visits, and the mean return of the deciding
     /// player over them (0 where unvisited).
     std::vector<int> visits;
     std::vector<double> value;
-    /// PUCT only: the root prior per live legal index after Dirichlet noise,
-    /// as evaluated once on the first world (0 where that world did not offer
-    /// the option). Empty under UCT.
+    /// PUCT and Gumbel: the root prior per live legal index after Dirichlet
+    /// noise (none under Gumbel), as evaluated once on the first world (0
+    /// where that world did not offer the option). Empty under UCT.
+    /// Under Gumbel this is the unsplit prior (two live options that share a
+    /// world_0 action id each keep that id's full mass, PUCT's k× quirk).
+    /// The Gumbel logits use P/k, so softmax(log prior) is not the base of
+    /// pi' when action ids are duplicated.
     std::vector<double> prior;
     /// Visit-weighted mean return of the deciding player at the root.
     double root_value = 0.0;
     int simulations = 0;
+
+    /// Gumbel only (empty otherwise), per live legal index, over the root
+    /// population U = E ∪ O (0 outside U):
+    ///   improved_policy  pi' = softmax(logit + sigma(q_hat)), no g; sums to 1
+    ///   completed_q      completed Q (q where visited, else v_mix), unscaled
+    ///   gumbel           g, already multiplied by gumbel_scale
+    ///   considered       1 for the Gumbel-top-m candidates
+    std::vector<double> improved_policy;
+    std::vector<double> completed_q;
+    std::vector<double> gumbel;
+    std::vector<char> considered;
+    /// Gumbel: v_hat, world_0's value for the deciding player.
+    double root_value_hat = 0.0;
+    /// Gumbel: simulations whose world offered no candidate still in the
+    /// halving (consumed, no root visit), and simulations given to another
+    /// candidate because the world did not offer the scheduled one.
+    int sh_misses = 0;
+    int sh_reassigned = 0;
 
     /// Root visits normalised to a distribution over the live legal list
     /// (pi_a = N(a) / sum_b N(b)); all zero when nothing was visited.

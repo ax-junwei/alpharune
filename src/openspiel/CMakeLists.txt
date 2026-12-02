@@ -124,6 +124,7 @@ target_include_directories(riftbound_parity_baseline PRIVATE
 add_executable(riftbound_openspiel_tests
     openspiel_tests.cpp
     ismcts_search_tests.cpp
+    ismcts_golden_tests.cpp
     riftbound_game.cpp
     riftbound_state.cpp
     ${PROJECT_SOURCE_DIR}/src/agents/mcts_agent.cpp
