@@ -78,8 +78,8 @@ public:
 
 class Batch8Test : public CardTestFixture {
 protected:
-    // yasuo_546.txt plays Stellacorn Herder. The coverage lists are legal on
-    // the day before the Radiance bans. TearDownTestSuite restores the UTC date.
+    // The coverage lists are checked on the day before the Radiance bans, the
+    // day they were written for. TearDownTestSuite restores the UTC date.
     static void SetUpTestSuite() { riftbound::setLegalityDate(20261122); }
     static void TearDownTestSuite() { riftbound::setLegalityDate(0); }
 
