@@ -381,7 +381,9 @@ constexpr CardDefId kThrillOfTheHunt = 745;
 // chose it.
 TEST_F(Batch5dTest, M4_ThrillOfTheHuntAsksTheOwnerWhichBattlefield) {
     auto spell = addToHand(P1, kThrillOfTheHunt);
-    auto unit = addUnit(P1, kInvalidId, 2, 0);
+    // A real card (Shipyard Skulker, no text): an effect play needs a card def
+    // (GameEngine::canAffordWith refuses an object without one).
+    auto unit = addUnit(P1, /*Shipyard Skulker*/ 175, 2, 0);
     o(unit).owner = P2;   // P1 controls P2's unit
     for (auto& bf : state.battlefields) bf.controller = std::nullopt;
     EnginePathAgent caster([&](const std::vector<Intent>& legal) {
