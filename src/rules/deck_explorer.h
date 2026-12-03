@@ -181,7 +181,8 @@ std::string multisetKey(const CardDB& db, const DeckSubmission& deck);
 /// With `files` (from `loadCandidateFiles`), ranked_b3, ranked_b6,
 /// sleeper_b4, sleeper_b6 and sleeper_agg start from files.front()'s list;
 /// anchor, legacy and alt_archetype stay builds from the saved lists. The
-/// files are added after the generated candidates.
+/// result is the anchor, then the files in order, then the other generated
+/// candidates (dedupCandidates' order).
 std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& legend,
                                           const DeckBuildOptions& base,
                                           const std::vector<std::string>& list_roots,
@@ -365,7 +366,9 @@ std::string resolveBaseline(const std::vector<Candidate>& candidates, const std:
 /// candidate (which must be present; file candidates are refused). Candidates
 /// are evaluated in the order given; file candidates skip every stage but the
 /// last, and the anchor, the baseline and every file candidate join the last
-/// stage when not already in it. Throws what `resolveBaseline` throws. An
+/// stage when not already in it. Throws what `resolveBaseline` throws, and
+/// std::invalid_argument for a file candidate named like an opponent (the
+/// report names both by that name, so their rows could not be told apart). An
 /// error scores 0 in the paired deltas and counts as a no-result in the gate,
 /// as a draw or timeout does.
 ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,

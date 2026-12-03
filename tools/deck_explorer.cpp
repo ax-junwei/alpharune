@@ -359,6 +359,10 @@ int main(int argc, char** argv) {
             out << rec->build.list;
         }
         if (keep_files) {
+            // A reused --out-dir keeps nothing a previous run recommended.
+            std::error_code ec;
+            fs::remove(work / "recommended.txt", ec);
+            fs::remove_all(work / "promoted", ec);
             fs::create_directories(work / "promoted");
             for (const FinalistVerdict& v : report.verdicts) {
                 if (v.gate.verdict != Verdict::Promote) continue;

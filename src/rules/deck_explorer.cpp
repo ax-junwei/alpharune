@@ -600,6 +600,14 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
         throw std::invalid_argument(
             "deck explorer: a --candidate list needs a gauntlet of opponents (--gauntlet meta[:N] or deck "
             "files), not head-to-head against the anchor");
+    for (const Candidate& c : candidates) {
+        if (c.source != CandidateSource::File) continue;
+        for (const Entrant& o : opponents)
+            if (o.name == c.name)
+                throw std::invalid_argument("deck explorer: candidate '" + c.name +
+                                            "' has the name of a gauntlet opponent; leave its file out of "
+                                            "the gauntlet or rename one of them");
+    }
 
     ExplorerReport report;
     report.head_to_head = opponents.empty();

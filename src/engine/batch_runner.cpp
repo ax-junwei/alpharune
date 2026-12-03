@@ -54,12 +54,15 @@ void BatchRunner::runBatch(
             playGame(i);
             return;
         }
+        // A game already recorded as finished (and counted in the totals)
+        // stays finished when something after its record throws.
+        GameRecord& rec = results.games[static_cast<std::size_t>(i)];  // seed set by GameRunner
         try {
             playGame(i);
         } catch (const std::exception& e) {
-            GameRecord& rec = results.games[static_cast<std::size_t>(i)];  // seed set by GameRunner
-            rec.done = false;
-            rec.reason = e.what();
+            if (!rec.done) rec.reason = e.what();
+        } catch (...) {
+            if (!rec.done) rec.reason = "unknown exception";
         }
     };
 
