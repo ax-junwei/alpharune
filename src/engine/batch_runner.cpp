@@ -29,7 +29,7 @@ void BatchRunner::runBatch(
 
     std::mutex telemetry_mu;
     // One game: its own collector when telemetry is on, merged afterwards.
-    auto playOne = [&](int i) {
+    auto playGame = [&](int i) {
         GameConfig config = config_template;
         config.game_index = i;
         config.total_games = num_games;
@@ -47,6 +47,22 @@ void BatchRunner::runBatch(
         runner.run();
         std::lock_guard<std::mutex> lock(telemetry_mu);
         telemetry->merge(local);
+    };
+    const bool keep_going = results.record_games && results.record_failures;
+    auto playOne = [&](int i) {
+        if (!keep_going) {
+            playGame(i);
+            return;
+        }
+        try {
+            playGame(i);
+        } catch (const std::exception& e) {
+            GameRecord& rec = results.games[static_cast<std::size_t>(i)];
+            rec.done = false;
+            if (config_template.base_seed != 0)  // GameRunner's seed for this game
+                rec.seed = (config_template.base_seed + static_cast<uint64_t>(i)) & 0x7FFFFFFFu;
+            rec.reason = e.what();
+        }
     };
 
     // Single-threaded fast path

@@ -11,6 +11,7 @@
 
 #include <algorithm>
 #include <cctype>
+#include <chrono>
 #include <cmath>
 #include <filesystem>
 #include <fstream>
@@ -152,6 +153,22 @@ std::vector<ScheduledGame> pairedSchedule(int opponents, int pairs, uint64_t bas
 
 // ── Candidates ─────────────────────────────────────────────────────────────
 
+const char* toString(CandidateSource s) {
+    return s == CandidateSource::File ? "file" : "generated";
+}
+
+const std::vector<std::string>& generatedCandidateNames() {
+    static const std::vector<std::string> names = {"anchor",     "legacy",     "ranked_b3",   "ranked_b6",
+                                                   "sleeper_b4", "sleeper_b6", "sleeper_agg", "alt_archetype"};
+    return names;
+}
+
+std::string legendListName(const CardDB& db, CardDefId legend) {
+    const CardDef& d = db.get(legend);
+    const std::string& tag = d.legendChampionTag();
+    return tag.empty() ? d.name : tag + ", " + d.name;
+}
+
 std::vector<CandidateSpec> candidateSpecs(const DeckBuildOptions& base, int cluster_count) {
     auto make = [&](const std::string& name, BuildMode mode, int budget, int cap, double bonus,
                     int archetype) {
@@ -188,14 +205,16 @@ std::string multisetKey(const CardDB& db, const DeckSubmission& deck) {
 }
 
 std::vector<Candidate> dedupCandidates(std::vector<Candidate> built) {
-    // The anchor is kept whatever its position; then first come, first kept.
-    std::stable_partition(built.begin(), built.end(), [](const Candidate& c) { return c.anchor; });
+    // The anchor and the file candidates are kept whatever their position;
+    // then first come, first kept.
+    auto always = [](const Candidate& c) { return c.anchor || c.source == CandidateSource::File; };
+    std::stable_partition(built.begin(), built.end(), always);
     std::vector<Candidate> out;
     for (Candidate& c : built) {
         auto same = std::find_if(out.begin(), out.end(), [&](const Candidate& k) {
             return k.multiset_key == c.multiset_key;
         });
-        if (same != out.end()) {
+        if (same != out.end() && !always(c)) {
             same->aliases.push_back(c.name);
             continue;
         }
@@ -206,13 +225,20 @@ std::vector<Candidate> dedupCandidates(std::vector<Candidate> built) {
 
 std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& legend,
                                           const DeckBuildOptions& base,
-                                          const std::vector<std::string>& list_roots) {
+                                          const std::vector<std::string>& list_roots,
+                                          const std::vector<Candidate>& files) {
     const std::vector<std::string> roots = list_roots.empty() ? discoverDeckListRoots() : list_roots;
+    static const std::set<std::string> kSwapBuilds = {"ranked_b3", "ranked_b6", "sleeper_b4", "sleeper_b6",
+                                                      "sleeper_agg"};
     auto build = [&](const CandidateSpec& spec) {
         Candidate c;
         c.name = spec.name;
         c.spec = spec;
-        DeckBuildOptions o = spec.options;
+        if (!files.empty() && kSwapBuilds.count(spec.name)) {
+            c.spec.options.start_deck = files.front().build.deck;
+            c.spec.options.start_name = files.front().entrant.path;
+        }
+        DeckBuildOptions o = c.spec.options;
         o.list_roots = roots;
         c.build = buildLegendDeck(db, legend, roots, o);
         c.entrant.name = spec.name;
@@ -227,6 +253,7 @@ std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& l
     built.push_back(build(specs.front()));  // anchor: its cluster count picks alt_archetype
     specs = candidateSpecs(base, built.front().build.cluster_count);
     for (std::size_t i = 1; i < specs.size(); ++i) built.push_back(build(specs[i]));
+    for (const Candidate& f : files) built.push_back(f);
     return dedupCandidates(std::move(built));
 }
 
@@ -304,6 +331,63 @@ std::vector<Entrant> loadGauntletFiles(const CardDB& db, const std::vector<std::
         e.path = f.string();
         e.list_text = readText(f);
         out.push_back(std::move(e));
+    }
+    return out;
+}
+
+std::vector<Candidate> loadCandidateFiles(const CardDB& db, const std::vector<std::string>& paths,
+                                          const std::string& legend, int legality_date) {
+    if (paths.empty()) return {};
+    const DeckValidator validator(db);
+    const std::vector<std::string>& reserved = generatedCandidateNames();
+    CardDefId want = kInvalidId;
+    if (!legend.empty()) {
+        const CardDef* found = db.findByName(legend);
+        if (!found || found->card_type != CardType::Legend)
+            throw std::invalid_argument("--legend '" + legend + "' is not a legend");
+        want = found->id;
+    }
+    std::vector<Candidate> out;
+    std::set<std::string> stems;
+    for (const std::string& raw : paths) {
+        const fs::path f(raw);
+        const std::string stem = f.stem().string();
+        if (std::find(reserved.begin(), reserved.end(), stem) != reserved.end())
+            throw std::invalid_argument("candidate " + raw + ": the name '" + stem +
+                                        "' is a generated candidate's; rename the file");
+        if (!stems.insert(stem).second)
+            throw std::invalid_argument("candidate " + raw + ": another candidate file is also named '" +
+                                        stem + "'");
+        std::error_code ec;
+        if (!fs::is_regular_file(f, ec)) throw std::invalid_argument("candidate " + raw + ": no such file");
+        Candidate c;
+        try {
+            c.build.deck = DeckValidator::loadFromDeckList(f.string(), db);
+        } catch (const std::exception& e) {
+            throw std::invalid_argument("candidate " + raw + " does not load: " + e.what());
+        }
+        const ValidationResult v = validator.validateOn(c.build.deck, legality_date);
+        if (!v.is_legal)
+            throw std::invalid_argument("candidate " + raw + " is not legal on " + std::to_string(legality_date) +
+                                        ": " + (v.errors.empty() ? std::string("illegal") : v.errors.front()));
+        if (want == kInvalidId) want = c.build.deck.legend;
+        if (c.build.deck.legend != want)
+            throw std::invalid_argument("candidate " + raw + " has legend '" +
+                                        legendListName(db, c.build.deck.legend) + "', not '" +
+                                        legendListName(db, want) + "'");
+        c.name = stem;
+        c.source = CandidateSource::File;
+        c.spec.name = stem;
+        c.spec.options.swap_budget = 0;
+        c.build.build_mode = "file";
+        c.build.legality_date = legality_date;
+        c.build.list = readText(f);
+        c.entrant.name = stem;
+        c.entrant.deck = c.build.deck;
+        c.entrant.path = f.string();
+        c.entrant.list_text = c.build.list;
+        c.multiset_key = multisetKey(db, c.build.deck);
+        out.push_back(std::move(c));
     }
     return out;
 }
@@ -391,27 +475,32 @@ std::vector<StageConfig> defaultStages() {
 
 CandidateResult evaluateEntrant(const Entrant& entrant, const std::vector<Entrant>& opponents,
                                 MatchRunner& runner, const std::string& agent, int pairs,
-                                uint64_t base_seed, bool telemetry) {
+                                uint64_t base_seed, bool telemetry,
+                                const std::function<void(const MatchupResult&, double)>& on_matchup) {
     CandidateResult r;
     r.candidate = entrant.name;
     r.has_telemetry = telemetry;
     for (const Entrant& opp : opponents) {
+        const auto started = std::chrono::steady_clock::now();
         CardTelemetryCollector ta, tb;
         ta.setTracked(PlayerId::Player2, false);  // game A: candidate is P1
         tb.setTracked(PlayerId::Player1, false);  // game B: candidate is P2
         AggregateResults a;
         a.record_games = true;
+        a.record_failures = true;
         runner.play(entrant, opp, pairs, base_seed, agent, a, telemetry ? &ta : nullptr);
         AggregateResults b;
         b.record_games = true;
+        b.record_failures = true;
         runner.play(opp, entrant, pairs, base_seed, agent, b, telemetry ? &tb : nullptr);
 
         MatchupResult m;
         m.opponent = opp.name;
         auto tally = [&](const GameRecord& g, PlayerId me) {
             int score = 0;
-            if (!g.done) throw std::runtime_error("deck explorer: a game did not finish");
-            if (g.winner == me) {
+            if (!g.done) {
+                ++m.errors;
+            } else if (g.winner == me) {
                 ++m.wins;
                 score = 1;
             } else if (g.winner != PlayerId::None) {
@@ -422,20 +511,25 @@ CandidateResult evaluateEntrant(const Entrant& entrant, const std::vector<Entran
                 ++m.draws;
             }
             r.scores.push_back(score);
+            return score;
         };
         for (int p = 0; p < pairs; ++p) {
-            tally(a.games.at(static_cast<std::size_t>(p)), PlayerId::Player1);
-            tally(b.games.at(static_cast<std::size_t>(p)), PlayerId::Player2);
+            const int sa = tally(a.games.at(static_cast<std::size_t>(p)), PlayerId::Player1);
+            const int sb = tally(b.games.at(static_cast<std::size_t>(p)), PlayerId::Player2);
+            m.scores.push_back({sa, sb});
         }
         r.wins += m.wins;
         r.losses += m.losses;
         r.draws += m.draws;
         r.timeouts += m.timeouts;
-        r.matchups.push_back(m);
+        r.errors += m.errors;
         if (telemetry) {
             r.telemetry.mergeSeat(ta, PlayerId::Player1, PlayerId::Player1);
             r.telemetry.mergeSeat(tb, PlayerId::Player2, PlayerId::Player1);
         }
+        if (on_matchup)
+            on_matchup(m, std::chrono::duration<double>(std::chrono::steady_clock::now() - started).count());
+        r.matchups.push_back(std::move(m));
     }
     const int64_t decided = r.wins + r.losses;
     const int64_t games = decided + r.draws + r.timeouts;
@@ -461,12 +555,31 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
     if (candidates.empty()) throw std::invalid_argument("deck explorer: no candidates");
     const auto anchor_it = std::find_if(candidates.begin(), candidates.end(),
                                         [](const Candidate& c) { return c.anchor; });
+    const auto first_file = std::find_if(candidates.begin(), candidates.end(), [](const Candidate& c) {
+        return c.source == CandidateSource::File;
+    });
     if (opponents.empty() && anchor_it == candidates.end())
         throw std::invalid_argument("deck explorer: head-to-head needs an anchor candidate");
+    if (opponents.empty() && first_file != candidates.end())
+        throw std::invalid_argument(
+            "deck explorer: a --candidate list needs a gauntlet of opponents (--gauntlet meta[:N] or deck "
+            "files), not head-to-head against the anchor");
 
     ExplorerReport report;
     report.head_to_head = opponents.empty();
     report.base_seed = config.base_seed;
+    if (!config.baseline.empty()) report.baseline = config.baseline;
+    else if (first_file != candidates.end()) report.baseline = first_file->name;
+    else if (anchor_it != candidates.end()) report.baseline = anchor_it->name;
+    auto index_of = [&](const std::string& name) -> std::optional<std::size_t> {
+        for (std::size_t j = 0; j < candidates.size(); ++j)
+            if (candidates[j].name == name) return j;
+        return std::nullopt;
+    };
+    const std::optional<std::size_t> baseline_index = index_of(report.baseline);
+    if (!report.baseline.empty() && !baseline_index)
+        throw std::invalid_argument("deck explorer: --baseline '" + report.baseline + "' names no candidate");
+
     std::vector<Entrant> opps = opponents;
     if (opps.empty()) {
         Entrant a = anchor_it->entrant;
@@ -477,24 +590,40 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
 
     const std::vector<StageConfig> stages = config.stages.empty() ? defaultStages() : config.stages;
     std::vector<std::size_t> alive;
-    for (std::size_t i = 0; i < candidates.size(); ++i) alive.push_back(i);
+    for (std::size_t i = 0; i < candidates.size(); ++i)
+        if (candidates[i].source != CandidateSource::File) alive.push_back(i);
 
     for (std::size_t s = 0; s < stages.size(); ++s) {
         const StageConfig& st = stages[s];
         const bool last = s + 1 == stages.size();
-        if (last && anchor_it != candidates.end()) {
-            const std::size_t ai = static_cast<std::size_t>(anchor_it - candidates.begin());
-            if (std::find(alive.begin(), alive.end(), ai) == alive.end()) alive.push_back(ai);
+        if (last) {
+            // The anchor, the baseline and the file candidates play the final stage.
+            auto join = [&](std::size_t i) {
+                if (std::find(alive.begin(), alive.end(), i) == alive.end()) alive.push_back(i);
+            };
+            if (anchor_it != candidates.end()) join(static_cast<std::size_t>(anchor_it - candidates.begin()));
+            if (baseline_index) join(*baseline_index);
+            for (std::size_t i = 0; i < candidates.size(); ++i)
+                if (candidates[i].source == CandidateSource::File) join(i);
         }
         StageReport sr;
         sr.config = st;
         for (std::size_t i : alive) {
             const Candidate& c = candidates[i];
+            std::function<void(const MatchupResult&, double)> progress;
+            if (config.on_matchup)
+                progress = [&](const MatchupResult& m, double seconds) {
+                    config.on_matchup(MatchupProgress{st.name, st.agent, c.name, m, seconds});
+                };
             CandidateResult r = evaluateEntrant(c.entrant, opps, runner, st.agent, st.pairs,
-                                                config.base_seed, st.telemetry);
+                                                config.base_seed, st.telemetry, progress);
             r.candidate = c.name;
             r.anchor = c.anchor;
+            r.baseline = c.name == report.baseline;
+            r.source = c.source;
             r.objective_final = c.build.objective_final;
+            report.games += r.wins + r.losses + r.draws + r.timeouts + r.errors;
+            report.errors += r.errors;
             sr.leaderboard.push_back(std::move(r));
         }
         rankStage(sr.leaderboard);
@@ -508,24 +637,30 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
         for (int i = 0; i < keep; ++i) {
             const std::string& name = sr.leaderboard[static_cast<std::size_t>(i)].candidate;
             sr.advanced.push_back(name);
-            for (std::size_t j = 0; j < candidates.size(); ++j)
-                if (candidates[j].name == name) alive.push_back(j);
+            if (const auto j = index_of(name)) alive.push_back(*j);
         }
         report.stages.push_back(std::move(sr));
+        if (static_cast<double>(report.errors) > kMaxErrorRate * static_cast<double>(report.games)) {
+            report.failed = true;
+            report.failure = std::to_string(report.errors) + " of " + std::to_string(report.games) +
+                             " games did not finish (more than " + pct(kMaxErrorRate) + ") by the end of " +
+                             st.name;
+            report.recommended = report.baseline;
+            return report;
+        }
     }
 
-    // ── Verdicts on the final stage ───────────────────────────────────────
-    const std::string anchor_name = anchor_it != candidates.end() ? anchor_it->name : std::string();
-    report.recommended = anchor_name;
+    // ── Verdicts on the final stage, against the baseline ─────────────────
+    report.recommended = report.baseline;
     report.verdict = Verdict::KeepBaseline;
     if (report.stages.empty()) return report;
     const std::vector<CandidateResult>& fin = report.stages.back().leaderboard;
     const CandidateResult* base = nullptr;
     for (const CandidateResult& r : fin)
-        if (r.anchor) base = &r;
+        if (r.baseline) base = &r;
     bool first = true;
     for (const CandidateResult& r : fin) {
-        if (r.anchor) continue;
+        if (r.baseline) continue;
         FinalistVerdict v;
         v.candidate = r.candidate;
         if (base && base->scores.size() == r.scores.size()) {
@@ -627,24 +762,26 @@ std::string formatReport(const CardDB& db, const ExplorerReport& report, const R
             << " pairs (" << per_opp << " games/opponent)" << (s.config.telemetry ? ", telemetry on" : "")
             << "\n";
         out << "  " << padRight("#", 3) << padRight("candidate", 14) << padLeft("W", 5) << padLeft("L", 5)
-            << padLeft("T", 4) << padLeft("WR", 8) << "  " << padRight("Wilson 95%", 17) << padLeft("F", 8)
-            << "\n";
+            << padLeft("T", 4) << padLeft("E", 4) << padLeft("WR", 8) << "  " << padRight("Wilson 95%", 17)
+            << padLeft("F", 8) << "\n";
         int rank = 0;
         for (const CandidateResult& r : s.leaderboard) {
             ++rank;
             const bool adv = std::find(s.advanced.begin(), s.advanced.end(), r.candidate) != s.advanced.end();
             out << "  " << padRight(std::to_string(rank), 3) << padRight(r.candidate, 14)
                 << padLeft(std::to_string(r.wins), 5) << padLeft(std::to_string(r.losses), 5)
-                << padLeft(std::to_string(r.timeouts + r.draws), 4) << padLeft(pct(r.wr), 8) << "  "
+                << padLeft(std::to_string(r.timeouts + r.draws), 4) << padLeft(std::to_string(r.errors), 4)
+                << padLeft(pct(r.wr), 8) << "  "
                 << padRight("[" + fixed(r.ci.low, 3) + ", " + fixed(r.ci.high, 3) + "]", 17)
                 << padLeft(fixed(r.objective_final, 3), 8)
                 << (adv && &s != &report.stages.back() ? "  -> advances" : "") << "\n";
         }
     }
 
-    out << "\nPromotion gate (" << (report.head_to_head ? "head-to-head vs anchor" : "gauntlet vs anchor")
-        << "):\n";
-    if (report.verdicts.empty()) out << "  no non-anchor finalist\n";
+    if (report.failed) out << "\nRun failed: " << report.failure << "\n";
+    out << "\nPromotion gate (" << (report.head_to_head ? "head-to-head" : "gauntlet") << ", baseline "
+        << (report.baseline.empty() ? std::string("none") : report.baseline) << "):\n";
+    if (report.verdicts.empty()) out << "  no finalist other than the baseline\n";
     for (const FinalistVerdict& v : report.verdicts) {
         out << "  " << padRight(v.candidate, 14) << padRight(toString(v.gate.verdict), 14)
             << "WR " << pct(v.gate.p_cand) << "  Wilson low " << fixed(v.gate.ci.low, 3) << "  dWR "
@@ -709,6 +846,8 @@ std::string reportJson(const CardDB& db, const ExplorerReport& report, const Rep
                              {"efficiency", s.efficiency}, {"playrate", s.playrate}, {"sleeper", s.sleeper}});
         cands.push_back({{"name", c.name},
                          {"anchor", c.anchor},
+                         {"source", toString(c.source)},
+                         {"baseline", c.name == report.baseline},
                          {"aliases", c.aliases},
                          {"build_mode", c.build.build_mode},
                          {"swap_budget", c.spec.options.swap_budget},
@@ -730,8 +869,11 @@ std::string reportJson(const CardDB& db, const ExplorerReport& report, const Rep
             json m = json::array();
             for (const MatchupResult& x : r.matchups)
                 m.push_back({{"opponent", x.opponent}, {"wins", x.wins}, {"losses", x.losses},
-                             {"draws", x.draws}, {"timeouts", x.timeouts}});
+                             {"draws", x.draws}, {"timeouts", x.timeouts}, {"errors", x.errors},
+                             {"scores", x.scores}});
             json row = {{"candidate", r.candidate}, {"anchor", r.anchor},       {"wins", r.wins},
+                        {"baseline", r.baseline},   {"source", toString(r.source)},
+                        {"errors", r.errors},
                         {"losses", r.losses},       {"draws", r.draws},         {"timeouts", r.timeouts},
                         {"wr", r.wr},               {"wilson95", wilsonJson(r.ci)},
                         {"timeout_rate", r.timeout_rate}, {"objective_final", r.objective_final},
@@ -794,7 +936,12 @@ std::string reportJson(const CardDB& db, const ExplorerReport& report, const Rep
                             {"paired_n", v.paired.n}});
     j["verdicts"] = verdicts;
     j["verdict"] = toString(report.verdict);
+    j["baseline"] = report.baseline;
     j["recommended"] = report.recommended;
+    j["games"] = report.games;
+    j["errors"] = report.errors;
+    j["failed"] = report.failed;
+    j["failure"] = report.failure;
     return j.dump(indent);
 }
 

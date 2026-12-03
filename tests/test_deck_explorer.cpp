@@ -1,9 +1,12 @@
 // PR 3: deck explorer — Wilson 95% intervals, paired-seed seat swaps, the
 // promotion gate, CardTelemetryCollector (on real GameEngine / BatchRunner
 // games), candidate dedup, successive-halving determinism, and QA & Rules'
-// three PR 2 cleanups.
+// three PR 2 cleanups. Section 7: deck list files as pinned candidates, the
+// verdict baseline, swap builds that start from a list, per-pair scores, and
+// games the engine did not finish.
 
 #include <gtest/gtest.h>
+#include <nlohmann/json.hpp>
 
 #include "agents/random_agent.h"
 #include "agents/random_player_agent.h"
@@ -23,6 +26,7 @@
 #include <cmath>
 #include <cstdio>
 #include <filesystem>
+#include <functional>
 #include <fstream>
 #include <map>
 #include <set>
@@ -830,6 +834,418 @@ TEST_F(DeckExplorerTest, ShortUsageNamesSleeperCapAndLegalityDate) {
     const std::string usage = out.substr(common, flags - common);
     EXPECT_NE(usage.find("--max-sleeper-copies"), std::string::npos);
     EXPECT_NE(usage.find("--legality-date"), std::string::npos);
+}
+
+
+// ═══ 7. Pinned candidate files, the baseline, unfinished games ══════════════
+
+const std::string& kaisaLegacyListText() {
+    static const std::string text = buildLegendDeck(g_db, kKaisa).list;
+    return text;
+}
+
+/// The message of the std::invalid_argument `f` throws; "" when it throws none.
+std::string refusal(const std::function<void()>& f) {
+    try {
+        f();
+    } catch (const std::invalid_argument& e) {
+        return e.what();
+    }
+    return "";
+}
+
+/// Copies of each name in the main deck plus the champion.
+std::map<std::string, int> fortyCards(const DeckSubmission& d) {
+    std::map<std::string, int> m;
+    for (CardDefId id : d.main_deck) ++m[g_db.get(id).name];
+    if (d.chosen_champion != kInvalidId) ++m[g_db.get(d.chosen_champion).name];
+    return m;
+}
+
+/// Copies in `a` that are not in `b`: the single-copy swaps between them.
+int swapsBetween(const DeckSubmission& a, const DeckSubmission& b) {
+    const std::map<std::string, int> ma = fortyCards(a), mb = fortyCards(b);
+    int n = 0;
+    for (const auto& [name, k] : ma) {
+        const auto it = mb.find(name);
+        n += std::max(0, k - (it == mb.end() ? 0 : it->second));
+    }
+    return n;
+}
+
+ex::Candidate fakeFileCandidate(const std::string& name, const std::string& key) {
+    ex::Candidate c = fakeCandidate(name, key, false);
+    c.source = ex::CandidateSource::File;
+    return c;
+}
+
+TEST_F(DeckExplorerTest, CandidateFileLoadsAsAPinnedCandidate) {
+    ExplorerScratch dir("candidate");
+    const fs::path p = dir.path / "my-list.txt";
+    writeText(p, kaisaLegacyListText());
+    const auto files = ex::loadCandidateFiles(g_db, {p.string()}, kKaisa, 20261123);
+    ASSERT_EQ(files.size(), 1u);
+    const ex::Candidate& c = files[0];
+    EXPECT_EQ(c.name, "my-list");
+    EXPECT_EQ(c.entrant.name, "my-list");
+    EXPECT_EQ(c.source, ex::CandidateSource::File);
+    EXPECT_FALSE(c.anchor);
+    EXPECT_EQ(c.entrant.path, p.string());
+    EXPECT_EQ(c.build.list, kaisaLegacyListText());
+    EXPECT_EQ(c.build.build_mode, "file");
+    EXPECT_EQ(c.build.deck.main_deck.size(), 39u);
+    EXPECT_EQ(c.multiset_key, ex::multisetKey(g_db, c.build.deck));
+    // With no --legend the first file's legend is taken, in the deck-list form.
+    const auto inferred = ex::loadCandidateFiles(g_db, {p.string()}, "", 20261123);
+    ASSERT_EQ(inferred.size(), 1u);
+    EXPECT_EQ(ex::legendListName(g_db, inferred[0].build.deck.legend), kKaisa);
+    EXPECT_STREQ(ex::toString(ex::CandidateSource::File), "file");
+    EXPECT_STREQ(ex::toString(ex::CandidateSource::Generated), "generated");
+    EXPECT_TRUE(ex::loadCandidateFiles(g_db, {}, kKaisa, 20261123).empty());
+}
+
+TEST_F(DeckExplorerTest, CandidateFilesAreRefusedWithAReason) {
+    ExplorerScratch dir("refused");
+    // Illegal: the first Main Deck line raised past the copy limit.
+    std::string illegal = kaisaLegacyListText();
+    const auto at = illegal.find("MainDeck:\n");
+    ASSERT_NE(at, std::string::npos);
+    const auto line = at + std::string("MainDeck:\n").size();
+    illegal.replace(line, illegal.find(' ', line) - line, "9");
+    writeText(dir.path / "illegal.txt", illegal);
+    EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "illegal.txt").string()}, kKaisa, 20261123); })
+                  .find("is not legal on 20261123"),
+              std::string::npos);
+    // Another legend's list.
+    writeText(dir.path / "riven.txt", buildLegendDeck(g_db, kRivenExile).list);
+    const std::string wrong =
+        refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "riven.txt").string()}, kKaisa, 20261123); });
+    EXPECT_NE(wrong.find("has legend"), std::string::npos) << wrong;
+    EXPECT_NE(wrong.find(kKaisa), std::string::npos) << wrong;
+    // A second file of another legend than the first, with no --legend.
+    writeText(dir.path / "kaisa.txt", kaisaLegacyListText());
+    EXPECT_NE(refusal([&] {
+                  ex::loadCandidateFiles(g_db, {(dir.path / "kaisa.txt").string(), (dir.path / "riven.txt").string()},
+                                         "", 20261123);
+              }).find("has legend"),
+              std::string::npos);
+    // A generated candidate's name.
+    writeText(dir.path / "ranked_b3.txt", kaisaLegacyListText());
+    EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "ranked_b3.txt").string()}, kKaisa, 20261123); })
+                  .find("generated candidate"),
+              std::string::npos);
+    // One stem twice.
+    writeText(dir.path / "other" / "kaisa.txt", kaisaLegacyListText());
+    EXPECT_NE(refusal([&] {
+                  ex::loadCandidateFiles(
+                      g_db, {(dir.path / "kaisa.txt").string(), (dir.path / "other" / "kaisa.txt").string()}, kKaisa,
+                      20261123);
+              }).find("also named"),
+              std::string::npos);
+    // A path with no file.
+    EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "none.txt").string()}, kKaisa, 20261123); })
+                  .find("no such file"),
+              std::string::npos);
+}
+
+TEST_F(DeckExplorerTest, CandidateNeedsAGauntletNotHeadToHead) {
+    std::vector<ex::Candidate> cands = {fakeCandidate("anchor", "a", true), fakeFileCandidate("mine", "m")};
+    FakeRunner runner;
+    ex::ExplorerConfig cfg;
+    cfg.stages = {{"stage1", "s1", 2, false, 0}, {"stage2", "s2", 2, false, 2}, {"stage3", "s3", 2, true, 0}};
+    const std::string why = refusal([&] { ex::runSuccessiveHalving(cands, {}, runner, cfg); });
+    EXPECT_NE(why.find("--candidate"), std::string::npos) << why;
+    EXPECT_NE(why.find("gauntlet"), std::string::npos) << why;
+    EXPECT_TRUE(runner.calls.empty()) << "refused before any game";
+}
+
+/// Eight generated candidates and one file candidate, `mine`, against two
+/// opponents; `mine` beats everything.
+struct PinnedSetup {
+    std::vector<ex::Candidate> cands;
+    std::vector<ex::Entrant> opps = {{"o1", {}, "", ""}, {"o2", {}, "", ""}};
+    ex::ExplorerConfig cfg;
+    PinnedSetup() {
+        const std::vector<std::string> names = {"anchor", "legacy", "ranked_b3", "ranked_b6",
+                                                "sleeper_b4", "sleeper_b6", "sleeper_agg", "alt_archetype"};
+        for (std::size_t i = 0; i < names.size(); ++i)
+            cands.push_back(fakeCandidate(names[i], std::to_string(i), i == 0, static_cast<double>(i)));
+        cands.push_back(fakeFileCandidate("mine", "m"));
+        cfg.base_seed = 1;
+        cfg.stages = {{"stage1", "s1", 10, false, 0}, {"stage2", "s2", 15, false, 2}, {"stage3", "s3", 25, true, 0}};
+    }
+    void strengths(FakeRunner& r) const {
+        r.strength = {{"anchor", 0},     {"legacy", -3},     {"ranked_b3", 1},   {"ranked_b6", 2}, {"sleeper_b4", -1},
+                      {"sleeper_b6", 3}, {"sleeper_agg", -2}, {"alt_archetype", 1}, {"mine", 5},     {"o1", 0},
+                      {"o2", 0}};
+    }
+};
+
+bool hasCandidate(const ex::StageReport& s, const std::string& name) {
+    return std::any_of(s.leaderboard.begin(), s.leaderboard.end(),
+                       [&](const ex::CandidateResult& r) { return r.candidate == name; });
+}
+
+TEST_F(DeckExplorerTest, PinnedCandidateSkipsToTheFinalStageAndIsTheBaseline) {
+    PinnedSetup setup;
+    FakeRunner runner;
+    setup.strengths(runner);
+    std::vector<std::string> seen;
+    setup.cfg.on_matchup = [&](const ex::MatchupProgress& p) {
+        seen.push_back(p.stage + "|" + p.agent + "|" + p.candidate + "|" + p.result.opponent);
+        EXPECT_EQ(p.result.wins + p.result.losses + p.result.draws + p.result.timeouts + p.result.errors,
+                  2 * static_cast<int64_t>(p.result.scores.size()));
+        EXPECT_GE(p.seconds, 0.0);
+    };
+    const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+    ASSERT_EQ(r.stages.size(), 3u);
+    EXPECT_FALSE(r.head_to_head);
+    // Stages 1 and 2 play only generated candidates; stage 2 still keeps 2.
+    EXPECT_FALSE(hasCandidate(r.stages[0], "mine"));
+    EXPECT_EQ(r.stages[0].leaderboard.size(), 8u);
+    EXPECT_FALSE(hasCandidate(r.stages[1], "mine"));
+    EXPECT_EQ(r.stages[1].advanced.size(), 2u);
+    // The final stage: the two survivors, the anchor and the file, with telemetry.
+    const auto& fin = r.stages[2].leaderboard;
+    ASSERT_TRUE(hasCandidate(r.stages[2], "mine"));
+    EXPECT_TRUE(hasCandidate(r.stages[2], "anchor"));
+    for (const std::string& a : r.stages[1].advanced) EXPECT_TRUE(hasCandidate(r.stages[2], a));
+    const bool anchor_survived =
+        std::count(r.stages[1].advanced.begin(), r.stages[1].advanced.end(), "anchor") > 0;
+    EXPECT_EQ(fin.size(), anchor_survived ? 3u : 4u);
+    for (const auto& c : fin) {
+        EXPECT_TRUE(c.has_telemetry) << c.candidate;
+        EXPECT_EQ(c.baseline, c.candidate == "mine") << c.candidate;
+        EXPECT_EQ(c.source, c.candidate == "mine" ? ex::CandidateSource::File : ex::CandidateSource::Generated);
+        EXPECT_EQ(c.scores.size(), 2u * 25 * 2);
+    }
+    // The file is the baseline: compared with, not judged, and recommended
+    // while nothing beats it.
+    EXPECT_EQ(r.baseline, "mine");
+    EXPECT_EQ(r.verdicts.size(), fin.size() - 1);
+    for (const auto& v : r.verdicts) EXPECT_NE(v.candidate, "mine");
+    EXPECT_TRUE(std::any_of(r.verdicts.begin(), r.verdicts.end(), [](const auto& v) { return v.candidate == "anchor"; }));
+    EXPECT_EQ(r.recommended, "mine");
+    EXPECT_FALSE(r.failed);
+    EXPECT_EQ(r.errors, 0);
+    EXPECT_EQ(r.games, 2 * 2 * (10 * 8 + 15 * 4 + 25 * static_cast<int64_t>(fin.size())));
+    // One progress call per matchup, in play order.
+    ASSERT_EQ(seen.size(), 2u * (8 + 4 + fin.size()));
+    EXPECT_EQ(seen.front(), "stage1|s1|anchor|o1");
+    EXPECT_EQ(seen.back().substr(0, 9), "stage3|s3");
+    // report.json carries the source, the baseline and per-pair scores.
+    ex::ReportContext ctx;
+    ctx.legend = kKaisa;
+    ctx.candidates = setup.cands;
+    const nlohmann::json j = nlohmann::json::parse(ex::reportJson(g_db, r, ctx));
+    EXPECT_EQ(j["baseline"], "mine");
+    EXPECT_EQ(j["failed"], false);
+    bool found = false;
+    for (const auto& c : j["candidates"]) {
+        EXPECT_EQ(c["baseline"], c["name"] == "mine");
+        EXPECT_EQ(c["source"], c["name"] == "mine" ? "file" : "generated");
+        found = found || c["name"] == "mine";
+    }
+    EXPECT_TRUE(found);
+    for (const auto& row : j["stages"][2]["leaderboard"]) {
+        ASSERT_EQ(row["matchups"].size(), 2u);
+        for (const auto& m : row["matchups"]) {
+            ASSERT_EQ(m["scores"].size(), 25u);
+            for (const auto& pair : m["scores"]) ASSERT_EQ(pair.size(), 2u);
+            EXPECT_EQ(m["errors"], 0);
+        }
+        EXPECT_EQ(row["baseline"], row["candidate"] == "mine");
+    }
+}
+
+TEST_F(DeckExplorerTest, BaselineSwitch) {
+    PinnedSetup setup;
+    {
+        // --baseline anchor: the file is judged against the anchor.
+        FakeRunner runner;
+        setup.strengths(runner);
+        setup.cfg.baseline = "anchor";
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        EXPECT_EQ(r.baseline, "anchor");
+        for (const auto& v : r.verdicts) EXPECT_NE(v.candidate, "anchor");
+        EXPECT_TRUE(std::any_of(r.verdicts.begin(), r.verdicts.end(), [](const auto& v) { return v.candidate == "mine"; }));
+        for (const auto& c : r.stages.back().leaderboard) EXPECT_EQ(c.baseline, c.candidate == "anchor");
+    }
+    {
+        // A baseline knocked out in stage 1 still plays the final stage.
+        FakeRunner runner;
+        setup.strengths(runner);
+        setup.cfg.baseline = "legacy";
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        EXPECT_FALSE(std::count(r.stages[0].advanced.begin(), r.stages[0].advanced.end(), "legacy"));
+        EXPECT_TRUE(hasCandidate(r.stages[2], "legacy"));
+        EXPECT_EQ(r.baseline, "legacy");
+    }
+    {
+        FakeRunner runner;
+        setup.cfg.baseline = "nobody";
+        EXPECT_NE(refusal([&] { ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg); })
+                      .find("'nobody' names no candidate"),
+                  std::string::npos);
+    }
+    {
+        // No file and no --baseline: the anchor, as before.
+        FakeRunner runner;
+        setup.strengths(runner);
+        setup.cfg.baseline.clear();
+        setup.cands.pop_back();
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        EXPECT_EQ(r.baseline, "anchor");
+    }
+}
+
+TEST_F(DeckExplorerTest, SwapBuildsStartFromTheCandidate) {
+    ExplorerScratch dir("start");
+    const fs::path p = dir.path / "start.txt";
+    writeText(p, kaisaLegacyListText());
+    const auto files = ex::loadCandidateFiles(g_db, {p.string()}, kKaisa, 20261123);
+    ASSERT_EQ(files.size(), 1u);
+    const DeckSubmission& start = files[0].build.deck;
+
+    // The builder: D_0 is the start list, so the build is within its budget of it.
+    DeckBuildOptions o;
+    o.mode = BuildMode::Ranked;
+    o.swap_budget = 3;
+    o.start_deck = start;
+    o.start_name = p.string();
+    const DeckBuild b = buildLegendDeck(g_db, kKaisa, o);
+    EXPECT_LE(swapsBetween(b.deck, start), 3);
+    EXPECT_EQ(static_cast<int>(b.swaps.size()), swapsBetween(b.deck, start));
+    EXPECT_EQ(b.anchor_list, p.string());
+    EXPECT_EQ(b.deck.battlefields, start.battlefields);
+    for (const auto& sw : b.swaps) EXPECT_TRUE(fortyCards(start).count(sw.out_name)) << sw.out_name;
+    o.swap_budget = 0;
+    EXPECT_EQ(swapsBetween(buildLegendDeck(g_db, kKaisa, o).deck, start), 0);
+    DeckBuildOptions other = o;
+    other.start_deck = buildLegendDeck(g_db, kRivenExile).deck;
+    EXPECT_NE(refusal([&] { buildLegendDeck(g_db, kKaisa, other); }).find("start list's legend"),
+              std::string::npos);
+
+    // The candidates: the five swap builds start from the file; the anchor,
+    // legacy and alt_archetype do not; the file is kept.
+    const auto cands = ex::generateCandidates(g_db, kKaisa, DeckBuildOptions{}, {}, files);
+    const std::set<std::string> swap_builds = {"ranked_b3", "ranked_b6", "sleeper_b4", "sleeper_b6", "sleeper_agg"};
+    bool have_file = false;
+    std::size_t specs = 0;
+    for (const auto& c : cands) {
+        specs += 1 + c.aliases.size();
+        if (c.source == ex::CandidateSource::File) {
+            have_file = true;
+            EXPECT_EQ(c.name, "start");
+            continue;
+        }
+        EXPECT_EQ(c.spec.options.start_deck.has_value(), swap_builds.count(c.name) > 0) << c.name;
+        if (swap_builds.count(c.name))
+            EXPECT_LE(swapsBetween(c.build.deck, start), c.spec.options.swap_budget) << c.name;
+    }
+    EXPECT_TRUE(have_file);
+    EXPECT_EQ(specs, 9u) << "eight generated specs and the file";
+    EXPECT_EQ(cands.front().name, "anchor");
+}
+
+/// FakeRunner whose games for which `fails` is true did not finish.
+class FlakyRunner : public FakeRunner {
+public:
+    std::function<bool(const ex::Entrant&, const ex::Entrant&, uint64_t)> fails;
+    void play(const ex::Entrant& p1, const ex::Entrant& p2, int games, uint64_t base_seed,
+              const std::string& agent, AggregateResults& out, CardTelemetryCollector* t) override {
+        FakeRunner::play(p1, p2, games, base_seed, agent, out, t);
+        for (GameRecord& g : out.games)
+            if (fails && fails(p1, p2, g.seed)) {
+                g.done = false;
+                g.winner = PlayerId::None;
+                g.timeout = false;
+            }
+    }
+};
+
+TEST_F(DeckExplorerTest, UnfinishedGameIsCountedNotThrown) {
+    {
+        FlakyRunner runner;
+        runner.fails = [](const ex::Entrant& p1, const ex::Entrant& p2, uint64_t seed) {
+            return p1.name == "cand" && p2.name == "o2" && seed == 13;
+        };
+        ex::Entrant cand{"cand", {}, "", ""};
+        std::vector<ex::Entrant> opps = {{"o1", {}, "", ""}, {"o2", {}, "", ""}};
+        const ex::CandidateResult r = ex::evaluateEntrant(cand, opps, runner, "random", 5, 11, false);
+        EXPECT_EQ(r.errors, 1);
+        EXPECT_EQ(r.wins + r.losses + r.draws + r.timeouts + r.errors, 20);
+        ASSERT_EQ(r.matchups.size(), 2u);
+        EXPECT_EQ(r.matchups[0].errors, 0);
+        EXPECT_EQ(r.matchups[1].errors, 1);
+        ASSERT_EQ(r.matchups[1].scores.size(), 5u);
+        EXPECT_EQ(r.matchups[1].scores[2][0], 0) << "pair 2 (seed 13), game A: an error scores 0";
+        // The per-pair scores are the flat scores, matchup by matchup.
+        std::vector<int> flat;
+        for (const auto& m : r.matchups)
+            for (const auto& pr : m.scores) {
+                flat.push_back(pr[0]);
+                flat.push_back(pr[1]);
+            }
+        EXPECT_EQ(flat, r.scores);
+    }
+    PinnedSetup setup;
+    {
+        // One error in 320 stage-1 games is under 1%: the run goes on.
+        FlakyRunner runner;
+        setup.strengths(runner);
+        runner.fails = [](const ex::Entrant& p1, const ex::Entrant& p2, uint64_t seed) {
+            return p1.name == "legacy" && p2.name == "o1" && seed == 1;
+        };
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        EXPECT_FALSE(r.failed);
+        EXPECT_EQ(r.stages.size(), 3u);
+        EXPECT_EQ(r.errors, 1);
+        for (const auto& c : r.stages[0].leaderboard) EXPECT_EQ(c.errors, c.candidate == "legacy" ? 1 : 0);
+    }
+    {
+        // Every game A of legacy fails: 20 of 320 (6.25%) stops the run after stage 1.
+        FlakyRunner runner;
+        setup.strengths(runner);
+        runner.fails = [](const ex::Entrant& p1, const ex::Entrant&, uint64_t) { return p1.name == "legacy"; };
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        EXPECT_TRUE(r.failed);
+        EXPECT_EQ(r.stages.size(), 1u);
+        EXPECT_EQ(r.errors, 20);
+        EXPECT_EQ(r.games, 320);
+        EXPECT_TRUE(r.verdicts.empty());
+        EXPECT_EQ(r.recommended, "mine");
+        EXPECT_NE(r.failure.find("20 of 320 games"), std::string::npos) << r.failure;
+        ex::ReportContext ctx;
+        ctx.legend = kKaisa;
+        ctx.candidates = setup.cands;
+        EXPECT_NE(ex::formatReport(g_db, r, ctx).find("Run failed: "), std::string::npos);
+        EXPECT_EQ(nlohmann::json::parse(ex::reportJson(g_db, r, ctx))["failed"], true);
+    }
+}
+
+TEST_F(DeckExplorerTest, BatchRecordsAThrownGameWhenAsked) {
+    GameConfig cfg;
+    cfg.base_seed = 5;
+    cfg.quiet = true;
+    cfg.agent1_spec = cfg.agent2_spec = "no-such-agent";  // every game throws while seating
+    for (int threads : {1, 2}) {
+        AggregateResults agg;
+        agg.record_games = true;
+        agg.record_failures = true;
+        BatchRunner(g_db, g_registry, threads).runBatch(kaisaAnchor(), kaisaLegacy(), 3, cfg, agg);
+        ASSERT_EQ(agg.games.size(), 3u);
+        for (std::size_t i = 0; i < 3; ++i) {
+            EXPECT_FALSE(agg.games[i].done);
+            EXPECT_EQ(agg.games[i].seed, 5u + i);
+            EXPECT_NE(agg.games[i].reason.find("no-such-agent"), std::string::npos);
+        }
+        EXPECT_EQ(agg.games_completed.load(), 0);
+    }
+    AggregateResults strict;
+    strict.record_games = true;
+    EXPECT_THROW(BatchRunner(g_db, g_registry, 1).runBatch(kaisaAnchor(), kaisaLegacy(), 3, cfg, strict),
+                 std::runtime_error);
 }
 
 }  // namespace riftbound::test::deck_explorer_pr3
