@@ -971,6 +971,17 @@ TEST_F(DeckExplorerTest, CandidateNeedsAGauntletNotHeadToHead) {
     EXPECT_TRUE(runner.calls.empty()) << "refused before any game";
 }
 
+TEST_F(DeckExplorerTest, CandidateNamedLikeAnOpponentIsRefused) {
+    std::vector<ex::Candidate> cands = {fakeCandidate("anchor", "a", true), fakeFileCandidate("mine", "m")};
+    std::vector<ex::Entrant> opps = {{"o1", {}, "", ""}, {"mine", {}, "", ""}};
+    FakeRunner runner;
+    ex::ExplorerConfig cfg;
+    cfg.stages = {{"stage1", "s1", 2, false, 0}, {"stage2", "s2", 2, false, 2}, {"stage3", "s3", 2, true, 0}};
+    const std::string why = refusal([&] { ex::runSuccessiveHalving(cands, opps, runner, cfg); });
+    EXPECT_NE(why.find("'mine' has the name of a gauntlet opponent"), std::string::npos) << why;
+    EXPECT_TRUE(runner.calls.empty()) << "refused before any game";
+}
+
 /// Eight generated candidates and one file candidate, `mine`, against two
 /// opponents; `mine` beats everything.
 struct PinnedSetup {

@@ -25,13 +25,6 @@ GameRunner::GameRunner(const CardDB& card_db,
       deck1_(deck1), deck2_(deck2), config_(config), results_(results) {}
 
 GameResult GameRunner::run() {
-    // Per-game resources (all stack/heap local — thread-safe)
-    EventBus events;
-    GameEngine engine(card_db_, events, card_registry_);
-    engine.setMatchFormat(config_.match_format);
-    StateRenderer renderer(card_db_);
-    renderer.show_hand = config_.show_hand;
-
     // Compute seed. Truncated to 31 bits so any MCTS-style agent that
     // builds an OpenSpiel state internally (whose `seed` GameParameter
     // is int-typed) sees the same value the engine uses here. Without
@@ -41,10 +34,18 @@ GameResult GameRunner::run() {
     uint64_t game_seed = (config_.base_seed == 0
         ? std::random_device{}()
         : config_.base_seed + config_.game_index) & 0x7FFFFFFFu;
-    // Written now so a game that throws still names the seed that replays it.
+    // Written before anything that can throw, so a game that throws still
+    // names the seed that replays it.
     if (results_.record_games && config_.game_index >= 0 &&
         static_cast<std::size_t>(config_.game_index) < results_.games.size())
         results_.games[static_cast<std::size_t>(config_.game_index)].seed = game_seed;
+
+    // Per-game resources (all stack/heap local — thread-safe)
+    EventBus events;
+    GameEngine engine(card_db_, events, card_registry_);
+    engine.setMatchFormat(config_.match_format);
+    StateRenderer renderer(card_db_);
+    renderer.show_hand = config_.show_hand;
 
     // Generate UUID
     std::string game_uuid;
