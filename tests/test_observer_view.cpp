@@ -60,7 +60,12 @@ protected:
         db_ = new CardDB();
         db_->buildFromClasses(*registry_);
         builder_ = new RandomDeckBuilder(*db_);
-        model_ = new DeckModel(*db_);
+        // The pool is judged on the day before the Radiance ban list: some of the
+        // coverage lists in decks/ (yasuo_546.txt: 3 Stellacorn Herder, banned
+        // from 2026-11-23) were written for legal play before it, and the
+        // pool of a legend leaves banned cards out (isLegendPoolCard). The
+        // check keeps its strength: every unseen card must be in the pool.
+        model_ = new DeckModel(*db_, CardDef::kRadianceBanListDate - 1);
         for (const auto& entry : std::filesystem::directory_iterator(deckDir()))
             if (entry.path().extension() == ".txt") lists_.push_back(entry.path().string());
         std::sort(lists_.begin(), lists_.end());
