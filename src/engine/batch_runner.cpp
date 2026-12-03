@@ -57,10 +57,8 @@ void BatchRunner::runBatch(
         try {
             playGame(i);
         } catch (const std::exception& e) {
-            GameRecord& rec = results.games[static_cast<std::size_t>(i)];
+            GameRecord& rec = results.games[static_cast<std::size_t>(i)];  // seed set by GameRunner
             rec.done = false;
-            if (config_template.base_seed != 0)  // GameRunner's seed for this game
-                rec.seed = (config_template.base_seed + static_cast<uint64_t>(i)) & 0x7FFFFFFFu;
             rec.reason = e.what();
         }
     };

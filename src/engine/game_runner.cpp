@@ -41,6 +41,10 @@ GameResult GameRunner::run() {
     uint64_t game_seed = (config_.base_seed == 0
         ? std::random_device{}()
         : config_.base_seed + config_.game_index) & 0x7FFFFFFFu;
+    // Written now so a game that throws still names the seed that replays it.
+    if (results_.record_games && config_.game_index >= 0 &&
+        static_cast<std::size_t>(config_.game_index) < results_.games.size())
+        results_.games[static_cast<std::size_t>(config_.game_index)].seed = game_seed;
 
     // Generate UUID
     std::string game_uuid;

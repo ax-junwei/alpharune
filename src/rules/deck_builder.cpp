@@ -1782,6 +1782,12 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     const std::string& champion_tag = found->legendChampionTag();
     if (options.start_deck && options.start_deck->legend != legend)
         throw std::invalid_argument("the start list's legend is not '" + found->name + "'");
+    if (options.start_deck) {
+        const ValidationResult v = DeckValidator(db).validateOn(*options.start_deck, date);
+        if (!v.is_legal)
+            throw std::invalid_argument("the start list is not legal on " + std::to_string(date) +
+                                        joinErrors(v.errors));
+    }
 
     std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions, date);
     std::stable_sort(lists.begin(), lists.end(),
@@ -1941,7 +1947,10 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     }
     // Replace every copy that is banned or outside the pool on `date` with
     // the best legal card of the same (type, energy band), else the same type.
-    for (std::size_t i = 0; i < deck.main_deck.size(); ++i) {
+    // A start list is legal as it stands (Neeko, Blending In with its chosen
+    // legends included), and is kept so: its swaps are the search's alone.
+    const std::size_t to_legalize = options.start_deck ? 0 : deck.main_deck.size();
+    for (std::size_t i = 0; i < to_legalize; ++i) {
         const CardDefId bad = deck.main_deck[i];
         if (legalCard(bad)) continue;
         const CardDef& bd = db.get(bad);

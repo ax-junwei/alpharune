@@ -929,19 +929,31 @@ TEST_F(DeckExplorerTest, CandidateFilesAreRefusedWithAReason) {
                                          "", 20261123);
               }).find("has legend"),
               std::string::npos);
-    // A generated candidate's name.
-    writeText(dir.path / "ranked_b3.txt", kaisaLegacyListText());
-    EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "ranked_b3.txt").string()}, kKaisa, 20261123); })
-                  .find("generated candidate"),
-              std::string::npos);
-    // One stem twice.
+    // A generated candidate's list file: by name, by case, or once written.
+    for (const std::string stem : {"ranked_b3", "Anchor", "ranked b3"}) {
+        writeText(dir.path / (stem + ".txt"), kaisaLegacyListText());
+        EXPECT_NE(refusal([&] {
+                      ex::loadCandidateFiles(g_db, {(dir.path / (stem + ".txt")).string()}, kKaisa, 20261123);
+                  }).find("is a generated candidate's"),
+                  std::string::npos)
+            << stem;
+    }
+    // Two files that would share one list file: the same stem, or stems
+    // that differ in case or in characters the written name replaces.
     writeText(dir.path / "other" / "kaisa.txt", kaisaLegacyListText());
-    EXPECT_NE(refusal([&] {
-                  ex::loadCandidateFiles(
-                      g_db, {(dir.path / "kaisa.txt").string(), (dir.path / "other" / "kaisa.txt").string()}, kKaisa,
-                      20261123);
-              }).find("also named"),
-              std::string::npos);
+    writeText(dir.path / "KAISA.txt", kaisaLegacyListText());
+    writeText(dir.path / "my deck.txt", kaisaLegacyListText());
+    writeText(dir.path / "my_deck.txt", kaisaLegacyListText());
+    for (const auto& [a, b] : std::vector<std::pair<fs::path, fs::path>>{
+             {dir.path / "kaisa.txt", dir.path / "other" / "kaisa.txt"},
+             {dir.path / "kaisa.txt", dir.path / "KAISA.txt"},
+             {dir.path / "my deck.txt", dir.path / "my_deck.txt"}}) {
+        EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {a.string(), b.string()}, kKaisa, 20261123); })
+                      .find("is also another candidate file's"),
+                  std::string::npos)
+            << b;
+    }
+    EXPECT_EQ(ex::listFileStem("my deck's #1"), "my_deck_s__1");
     // A path with no file.
     EXPECT_NE(refusal([&] { ex::loadCandidateFiles(g_db, {(dir.path / "none.txt").string()}, kKaisa, 20261123); })
                   .find("no such file"),
@@ -1087,6 +1099,26 @@ TEST_F(DeckExplorerTest, BaselineSwitch) {
         EXPECT_NE(refusal([&] { ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg); })
                       .find("'nobody' names no candidate"),
                   std::string::npos);
+        EXPECT_TRUE(runner.calls.empty()) << "refused before any game";
+    }
+    {
+        // A name merged away as a duplicate is its keeper's.
+        std::vector<ex::Candidate> cands = setup.cands;
+        cands[2].aliases = {"ranked_b6_twin"};
+        EXPECT_EQ(ex::resolveBaseline(cands, "ranked_b6_twin", false), cands[2].name);
+        EXPECT_EQ(ex::resolveBaseline(cands, "", false), "mine");
+        EXPECT_EQ(ex::resolveBaseline(cands, "", true), "mine") << "the caller refuses a file in head-to-head";
+        // Head-to-head judges against the anchor, so no other baseline is taken.
+        cands.pop_back();
+        EXPECT_EQ(ex::resolveBaseline(cands, "", true), "anchor");
+        EXPECT_EQ(ex::resolveBaseline(cands, "anchor", true), "anchor");
+        EXPECT_NE(refusal([&] { ex::resolveBaseline(cands, "legacy", true); }).find("needs a gauntlet"),
+                  std::string::npos);
+        FakeRunner runner;
+        ex::ExplorerConfig cfg = setup.cfg;
+        cfg.baseline = "legacy";
+        EXPECT_NE(refusal([&] { ex::runSuccessiveHalving(cands, {}, runner, cfg); }).find("needs a gauntlet"),
+                  std::string::npos);
     }
     {
         // No file and no --baseline: the anchor, as before.
@@ -1121,9 +1153,14 @@ TEST_F(DeckExplorerTest, SwapBuildsStartFromTheCandidate) {
     for (const auto& sw : b.swaps) EXPECT_TRUE(fortyCards(start).count(sw.out_name)) << sw.out_name;
     o.swap_budget = 0;
     EXPECT_EQ(swapsBetween(buildLegendDeck(g_db, kKaisa, o).deck, start), 0);
+    EXPECT_TRUE(b.anchor_replacements.empty());
     DeckBuildOptions other = o;
     other.start_deck = buildLegendDeck(g_db, kRivenExile).deck;
     EXPECT_NE(refusal([&] { buildLegendDeck(g_db, kKaisa, other); }).find("start list's legend"),
+              std::string::npos);
+    other.start_deck = start;
+    other.start_deck->main_deck.pop_back();  // 38 cards
+    EXPECT_NE(refusal([&] { buildLegendDeck(g_db, kKaisa, other); }).find("start list is not legal"),
               std::string::npos);
 
     // The candidates: the five swap builds start from the file; the anchor,
@@ -1140,8 +1177,10 @@ TEST_F(DeckExplorerTest, SwapBuildsStartFromTheCandidate) {
             continue;
         }
         EXPECT_EQ(c.spec.options.start_deck.has_value(), swap_builds.count(c.name) > 0) << c.name;
-        if (swap_builds.count(c.name))
+        if (swap_builds.count(c.name)) {
             EXPECT_LE(swapsBetween(c.build.deck, start), c.spec.options.swap_budget) << c.name;
+            EXPECT_EQ(c.build.anchor_list, "start") << c.name;
+        }
     }
     EXPECT_TRUE(have_file);
     EXPECT_EQ(specs, 9u) << "eight generated specs and the file";
@@ -1202,6 +1241,30 @@ TEST_F(DeckExplorerTest, UnfinishedGameIsCountedNotThrown) {
         EXPECT_EQ(r.stages.size(), 3u);
         EXPECT_EQ(r.errors, 1);
         for (const auto& c : r.stages[0].leaderboard) EXPECT_EQ(c.errors, c.candidate == "legacy" ? 1 : 0);
+    }
+    {
+        // Errors in the final stage: no-results for the gate, as draws and timeouts are.
+        FlakyRunner runner;
+        setup.strengths(runner);
+        runner.fails = [](const ex::Entrant& p1, const ex::Entrant&, uint64_t seed) {
+            return p1.name == "anchor" && seed == 20;  // seed 20 is played in stage 3 only
+        };
+        const ex::ExplorerReport r = ex::runSuccessiveHalving(setup.cands, setup.opps, runner, setup.cfg);
+        ASSERT_FALSE(r.failed);
+        EXPECT_EQ(r.errors, 2);
+        const ex::CandidateResult* anchor = nullptr;
+        for (const auto& c : r.stages.back().leaderboard)
+            if (c.candidate == "anchor") anchor = &c;
+        ASSERT_NE(anchor, nullptr);
+        EXPECT_EQ(anchor->errors, 2);
+        const auto v = std::find_if(r.verdicts.begin(), r.verdicts.end(),
+                                    [](const auto& x) { return x.candidate == "anchor"; });
+        ASSERT_NE(v, r.verdicts.end());
+        const int64_t games = anchor->wins + anchor->losses + anchor->draws + anchor->timeouts + anchor->errors;
+        EXPECT_EQ(games, 100);
+        EXPECT_NEAR(v->gate.timeout_rate,
+                    static_cast<double>(anchor->draws + anchor->timeouts + anchor->errors) / static_cast<double>(games),
+                    1e-12);
     }
     {
         // Every game A of legacy fails: 20 of 320 (6.25%) stops the run after stage 1.

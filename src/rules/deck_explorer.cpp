@@ -236,7 +236,7 @@ std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& l
         c.spec = spec;
         if (!files.empty() && kSwapBuilds.count(spec.name)) {
             c.spec.options.start_deck = files.front().build.deck;
-            c.spec.options.start_name = files.front().entrant.path;
+            c.spec.options.start_name = files.front().name;
         }
         DeckBuildOptions o = c.spec.options;
         o.list_roots = roots;
@@ -257,13 +257,17 @@ std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& l
     return dedupCandidates(std::move(built));
 }
 
+std::string listFileStem(const std::string& name) {
+    std::string stem;
+    for (char ch : name)
+        stem.push_back(std::isalnum(static_cast<unsigned char>(ch)) || ch == '_' || ch == '-' ? ch : '_');
+    return stem;
+}
+
 void writeEntrantLists(std::vector<Entrant*> entrants, const std::string& dir) {
     fs::create_directories(dir);
     for (Entrant* e : entrants) {
-        std::string stem;
-        for (char ch : e->name)
-            stem.push_back(std::isalnum(static_cast<unsigned char>(ch)) || ch == '_' || ch == '-' ? ch : '_');
-        const fs::path p = fs::path(dir) / (stem + ".txt");
+        const fs::path p = fs::path(dir) / (listFileStem(e->name) + ".txt");
         std::ofstream out(p);
         if (!out) throw std::runtime_error("cannot write " + p.string());
         out << e->list_text;
@@ -347,17 +351,27 @@ std::vector<Candidate> loadCandidateFiles(const CardDB& db, const std::vector<st
             throw std::invalid_argument("--legend '" + legend + "' is not a legend");
         want = found->id;
     }
+    // Candidate lists are written as candidates/<listFileStem(name)>.txt, on
+    // file systems that may ignore case: two names that agree there would
+    // share one file, and a search agent would read the other deck.
+    auto fileKey = [](const std::string& name) { return lowerCopy(listFileStem(name)); };
+    std::set<std::string> taken;
+    for (const std::string& g : reserved) taken.insert(fileKey(g));
     std::vector<Candidate> out;
-    std::set<std::string> stems;
     for (const std::string& raw : paths) {
         const fs::path f(raw);
         const std::string stem = f.stem().string();
-        if (std::find(reserved.begin(), reserved.end(), stem) != reserved.end())
-            throw std::invalid_argument("candidate " + raw + ": the name '" + stem +
-                                        "' is a generated candidate's; rename the file");
-        if (!stems.insert(stem).second)
-            throw std::invalid_argument("candidate " + raw + ": another candidate file is also named '" +
-                                        stem + "'");
+        if (taken.count(fileKey(stem))) {
+            const bool generated = std::any_of(reserved.begin(), reserved.end(), [&](const std::string& g) {
+                return fileKey(g) == fileKey(stem);
+            });
+            throw std::invalid_argument(
+                "candidate " + raw + ": the name '" + stem + "' " +
+                (generated ? "is a generated candidate's" : "is also another candidate file's") +
+                " once written as a list file (case and characters other than letters, digits, _ and - "
+                "do not count); rename the file");
+        }
+        taken.insert(fileKey(stem));
         std::error_code ec;
         if (!fs::is_regular_file(f, ec)) throw std::invalid_argument("candidate " + raw + ": no such file");
         Candidate c;
@@ -549,6 +563,28 @@ void rankStage(std::vector<CandidateResult>& results) {
     });
 }
 
+std::string resolveBaseline(const std::vector<Candidate>& candidates, const std::string& requested,
+                            bool head_to_head) {
+    if (requested.empty()) {
+        for (const Candidate& c : candidates)
+            if (c.source == CandidateSource::File) return c.name;
+        for (const Candidate& c : candidates)
+            if (c.anchor) return c.name;
+        return "";
+    }
+    const Candidate* found = nullptr;
+    for (const Candidate& c : candidates)
+        if (c.name == requested || std::count(c.aliases.begin(), c.aliases.end(), requested)) {
+            found = &c;
+            break;
+        }
+    if (!found) throw std::invalid_argument("deck explorer: --baseline '" + requested + "' names no candidate");
+    if (head_to_head && !found->anchor)
+        throw std::invalid_argument("deck explorer: --baseline '" + requested +
+                                    "' needs a gauntlet; head-to-head judges every candidate against the anchor");
+    return found->name;
+}
+
 ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
                                     const std::vector<Entrant>& opponents, MatchRunner& runner,
                                     const ExplorerConfig& config) {
@@ -568,17 +604,13 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
     ExplorerReport report;
     report.head_to_head = opponents.empty();
     report.base_seed = config.base_seed;
-    if (!config.baseline.empty()) report.baseline = config.baseline;
-    else if (first_file != candidates.end()) report.baseline = first_file->name;
-    else if (anchor_it != candidates.end()) report.baseline = anchor_it->name;
+    report.baseline = resolveBaseline(candidates, config.baseline, report.head_to_head);
     auto index_of = [&](const std::string& name) -> std::optional<std::size_t> {
         for (std::size_t j = 0; j < candidates.size(); ++j)
             if (candidates[j].name == name) return j;
         return std::nullopt;
     };
     const std::optional<std::size_t> baseline_index = index_of(report.baseline);
-    if (!report.baseline.empty() && !baseline_index)
-        throw std::invalid_argument("deck explorer: --baseline '" + report.baseline + "' names no candidate");
 
     std::vector<Entrant> opps = opponents;
     if (opps.empty()) {
@@ -672,7 +704,7 @@ ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
         in.head_to_head = report.head_to_head;
         in.wins = r.wins;
         in.losses = r.losses;
-        in.no_result = r.draws + r.timeouts;
+        in.no_result = r.draws + r.timeouts + r.errors;  // an error is a game without a result
         in.p_base = base ? base->wr : 0.5;
         in.paired = v.paired;
         v.gate = promotionGate(in);

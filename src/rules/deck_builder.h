@@ -172,9 +172,10 @@ struct DeckBuildOptions {
     /// Sleeper mode: weight of Sl_norm in U(c).
     double sleeper_bonus = 0.35;
     /// ranked / sleeper: D_0 is this list (main deck, champion, battlefields,
-    /// runes, sideboard) in place of the cluster medoid, so every swap is one
-    /// from it. Clusters, playrates and targets still come from the saved
-    /// lists. Its legend must be the one built (else std::invalid_argument).
+    /// runes, sideboard) in place of the cluster medoid, unchanged, so every
+    /// swap is one from it. Clusters, playrates and targets still come from
+    /// the saved lists. It must be of the legend built and legal on
+    /// `legality_date` (else std::invalid_argument).
     std::optional<DeckSubmission> start_deck;
     /// The start list's display name, reported as `DeckBuild::anchor_list`.
     std::string start_name;

@@ -60,9 +60,10 @@ const char* kUsage =
     "every opponent). Stage 3 collects per-card telemetry; a Wilson 95% /\n"
     "paired-delta gate decides PROMOTE / INCONCLUSIVE / KEEP_BASELINE.\n"
     "\n"
-    "A --candidate list joins the final stage without playing the earlier\n"
-    "ones, is the baseline the verdicts compare with, and is where the swap\n"
-    "builds (ranked_b3 ... sleeper_agg) start instead of the cluster medoid.\n"
+    "Every --candidate list joins the final stage without playing the earlier\n"
+    "ones. The first is where the swap builds (ranked_b3 ... sleeper_agg)\n"
+    "start instead of the cluster medoid, and the baseline the verdicts\n"
+    "compare with unless --baseline names another candidate.\n"
     "\n"
     "One line per finished matchup goes to stderr (not with --json):\n"
     "  matchup | STAGE | AGENT | CANDIDATE | OPPONENT | W-L-D-T w-l-d-t | errors E | games G\n"
@@ -78,7 +79,8 @@ const char* kUsage =
     "                           file stem, legal on --legality-date, of the\n"
     "                           legend; needs --gauntlet meta[:N] or deck files\n"
     "  --baseline NAME          the candidate the verdicts compare with (default:\n"
-    "                           the first --candidate, else anchor)\n"
+    "                           the first --candidate, else anchor; head-to-head\n"
+    "                           takes only anchor)\n"
     "  --region CODES           ALL (default) or NA,EU,APAC,AU,ONLINE,UNKNOWN\n"
     "  --legality-date D        YYYYMMDD (default 20261123; 0 = today, UTC)\n"
     "  --gauntlet SPEC          anchor (default: head-to-head vs anchor),\n"
@@ -282,12 +284,16 @@ int main(int argc, char** argv) {
         // ── Candidates ────────────────────────────────────────────────────
         progress("Building candidates for " + legend + "...");
         std::vector<Candidate> candidates = generateCandidates(db, legend, base, list_roots, files);
+        const std::string gspec = opt.count("--gauntlet") ? opt["--gauntlet"]
+                                : (opt.count("--opponents") ? opt["--opponents"] : "anchor");
+        const bool head_to_head = gspec == "anchor" || gspec.empty();
+        // A bad --baseline fails here, before the gauntlet is built.
+        const std::string baseline =
+            resolveBaseline(candidates, opt.count("--baseline") ? opt["--baseline"] : std::string(), head_to_head);
 
         // ── Gauntlet ──────────────────────────────────────────────────────
-        std::string gspec = opt.count("--gauntlet") ? opt["--gauntlet"]
-                          : (opt.count("--opponents") ? opt["--opponents"] : "anchor");
         std::vector<Entrant> opponents;
-        if (gspec == "anchor" || gspec.empty()) {
+        if (head_to_head) {
             // head-to-head vs the anchor
         } else if (gspec == "meta" || gspec.rfind("meta:", 0) == 0) {
             const int n = gspec == "meta" ? 4 : toInt("--gauntlet meta:N", gspec.substr(5));
@@ -315,7 +321,7 @@ int main(int argc, char** argv) {
         ExplorerConfig cfg;
         cfg.base_seed = static_cast<uint64_t>(seed);
         cfg.stages = stages;
-        if (opt.count("--baseline")) cfg.baseline = opt["--baseline"];
+        cfg.baseline = baseline;
         const auto stages_start = std::chrono::steady_clock::now();
         cfg.on_matchup = [&](const MatchupProgress& p) {
             const MatchupResult& m = p.result;
@@ -343,9 +349,10 @@ int main(int argc, char** argv) {
         const std::string json_text = reportJson(db, report, ctx);
         std::cout << (json ? json_text + "\n" : table);
 
+        // A failed run recommends nothing: its report says why it stopped.
         const Candidate* rec = nullptr;
         for (const Candidate& c : candidates)
-            if (c.name == report.recommended) rec = &c;
+            if (!report.failed && c.name == report.recommended) rec = &c;
         if (opt.count("--out-deck") && rec) {
             std::ofstream out(opt["--out-deck"]);
             if (!out) throw std::runtime_error("cannot write " + opt["--out-deck"]);

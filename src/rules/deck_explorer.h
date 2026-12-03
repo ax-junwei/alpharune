@@ -167,8 +167,9 @@ std::string legendListName(const CardDB& db, CardDefId legend);
 /// Deck list files as pinned candidates, named by file stem. `legend` empty
 /// takes the first file's legend. Throws std::invalid_argument, naming the
 /// file, for a list that does not load or is not legal on `legality_date`,
-/// a legend other than `legend`, a stem that is a generated candidate's name,
-/// and a stem given twice.
+/// a legend other than `legend`, and a stem that would be written to the
+/// same list file as a generated candidate or another file (compared by
+/// `listFileStem`, ignoring case).
 std::vector<Candidate> loadCandidateFiles(const CardDB& db, const std::vector<std::string>& paths,
                                           const std::string& legend, int legality_date);
 
@@ -191,7 +192,11 @@ std::vector<Candidate> generateCandidates(const CardDB& db, const std::string& l
 /// generated candidate that repeats a kept one becomes its alias.
 std::vector<Candidate> dedupCandidates(std::vector<Candidate> built);
 
-/// Writes each entrant's list to `dir/<name>.txt` and sets its path.
+/// `name` with every character other than a letter, digit, `_` or `-`
+/// replaced by `_`: the stem `writeEntrantLists` writes it under.
+std::string listFileStem(const std::string& name);
+
+/// Writes each entrant's list to `dir/<listFileStem(name)>.txt` and sets its path.
 void writeEntrantLists(std::vector<Entrant*> entrants, const std::string& dir);
 
 // ── Gauntlet ───────────────────────────────────────────────────────────────
@@ -277,8 +282,8 @@ inline constexpr double kMaxErrorRate = 0.01;
 struct ExplorerConfig {
     uint64_t base_seed = 1;
     std::vector<StageConfig> stages;  // empty: defaultStages()
-    /// The verdicts' baseline. Empty: the first file candidate, else the
-    /// anchor. It joins the final stage like the anchor.
+    /// The verdicts' baseline (see resolveBaseline). It joins the final
+    /// stage like the anchor.
     std::string baseline;
     /// Called after each matchup, in play order.
     std::function<void(const MatchupProgress&)> on_matchup;
@@ -348,12 +353,21 @@ struct ExplorerReport {
     std::string failure;
 };
 
+/// The baseline's candidate name: `requested` (a candidate or an alias of
+/// one), else the first file candidate, else the anchor, else "". Throws
+/// std::invalid_argument when `requested` names no candidate, and in
+/// head-to-head for any candidate but the anchor, because that gate judges
+/// each finalist against the anchor alone.
+std::string resolveBaseline(const std::vector<Candidate>& candidates, const std::string& requested,
+                            bool head_to_head);
+
 /// Runs the stages. `opponents` empty: head-to-head against the anchor
 /// candidate (which must be present; file candidates are refused). Candidates
 /// are evaluated in the order given; file candidates skip every stage but the
 /// last, and the anchor, the baseline and every file candidate join the last
-/// stage when not already in it. Throws std::invalid_argument for a baseline
-/// that names no candidate.
+/// stage when not already in it. Throws what `resolveBaseline` throws. An
+/// error scores 0 in the paired deltas and counts as a no-result in the gate,
+/// as a draw or timeout does.
 ExplorerReport runSuccessiveHalving(const std::vector<Candidate>& candidates,
                                     const std::vector<Entrant>& opponents, MatchRunner& runner,
                                     const ExplorerConfig& config);
