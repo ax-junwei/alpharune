@@ -420,6 +420,22 @@ TEST_F(Batch4aTest, D47_PlayIgnoringCost_RefusesALocationUnitsCannotBePlayedTo) 
     EXPECT_EQ(bfOf(unit), std::optional<BattlefieldId>{bfId(0)});
 }
 
+// An object with no card definition has no cost to ignore (CR 356.1.b): an
+// effect that plays it is not refused for want of a price. Chronobreak,
+// Temporal Breach and Noxian Guillotine play banished units back this way.
+TEST_F(Batch4aTest, PlayIgnoringCost_AnObjectWithNoDefinitionIsStillPlaced) {
+    auto unit = addUnit(P1, kInvalidId, 2, 0);
+    resolveThroughEngine([&](EffectExecutor& exec, GameState&) {
+        exec.banishObject(unit);
+    });
+    ASSERT_FALSE(o(unit).location.has_value()) << "banished";
+    resolveThroughEngine([&](EffectExecutor& exec, GameState&) {
+        EXPECT_TRUE(exec.playIgnoringCost(P1, unit, LocationId{BattlefieldLocation{bfId(0)}}));
+    });
+    EXPECT_EQ(bfOf(unit), std::optional<BattlefieldId>{bfId(0)});
+    EXPECT_EQ(o(unit).controller, P1);
+}
+
 TEST_F(Batch4aTest, D62_ThrillOfTheHunt_RockfallPathIsNotOffered) {
     battlefieldCard(1, kRockfallPath);
     auto unit = addUnit(P1, kLoyalPoro);

@@ -11711,6 +11711,14 @@ bool GameEngine::payIgnoredBase(PlayerId player, GameObjectId card_id,
     repeats = 0;
     choices.clear();
     if (!state_.objectExists(card_id)) return false;
+    // An object with no card definition (a token, or a bare object a test
+    // builds) has no printed cost, no [Repeat], no additional cost and no
+    // domain to price a cost increase in; "ignoring its cost" leaves nothing
+    // to pay, so the play goes ahead (CR 356.1.b). canAffordWith, which
+    // cannot price such an object, would otherwise refuse it and leave an
+    // effect-played unit in the zone it came from (Chronobreak, Temporal
+    // Breach, Noxian Guillotine all play banished units back this way).
+    if (state_.getObject(card_id).card_def_id == kInvalidId) return true;
     Card::PlayCostAdjust adj;
     adj.ignore_cost = true;
     if (!canAffordWith(player, card_id, 0, adj)) return false;
