@@ -1780,6 +1780,14 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
         throw std::runtime_error("'" + found->name + "' is not a legend");
     const CardDefId legend = found->id;
     const std::string& champion_tag = found->legendChampionTag();
+    if (options.start_deck && options.start_deck->legend != legend)
+        throw std::invalid_argument("the start list's legend is not '" + found->name + "'");
+    if (options.start_deck) {
+        const ValidationResult v = DeckValidator(db).validateOn(*options.start_deck, date);
+        if (!v.is_legal)
+            throw std::invalid_argument("the start list is not legal on " + std::to_string(date) +
+                                        joinErrors(v.errors));
+    }
 
     std::vector<SavedList> lists = legendLists(db, *found, list_roots, regions, date);
     std::stable_sort(lists.begin(), lists.end(),
@@ -1896,7 +1904,20 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     std::vector<CardDefId> anchor_sideboard;
     std::vector<CardDefId> anchor_battlefields;
     std::vector<CardDefId> anchor_runes;
-    if (medoid >= 0) {
+    // An anchor list (the start list or the medoid) supplies battlefields,
+    // runes and sideboard; without one the legacy shell's are used.
+    const bool anchor_from_list = options.start_deck.has_value() || medoid >= 0;
+    if (options.start_deck) {
+        const DeckSubmission& start = *options.start_deck;
+        deck.main_deck = start.main_deck;
+        deck.chosen_champion = start.chosen_champion;
+        deck.neeko_legends = start.neeko_legends;
+        anchor_battlefields = start.battlefields;
+        anchor_runes = start.rune_deck;
+        anchor_sideboard = start.sideboard;
+        deck.sideboard = anchor_sideboard;
+        built.anchor_list = options.start_name;
+    } else if (medoid >= 0) {
         const SavedList& m = lists[static_cast<std::size_t>(medoid)];
         deck.main_deck.clear();
         for (CardDefId id : m.main) {
@@ -1926,7 +1947,10 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     }
     // Replace every copy that is banned or outside the pool on `date` with
     // the best legal card of the same (type, energy band), else the same type.
-    for (std::size_t i = 0; i < deck.main_deck.size(); ++i) {
+    // A start list is legal as it stands (Neeko, Blending In with its chosen
+    // legends included), and is kept so: its swaps are the search's alone.
+    const std::size_t to_legalize = options.start_deck ? 0 : deck.main_deck.size();
+    for (std::size_t i = 0; i < to_legalize; ++i) {
         const CardDefId bad = deck.main_deck[i];
         if (legalCard(bad)) continue;
         const CardDef& bd = db.get(bad);
@@ -2070,7 +2094,7 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     };
     std::vector<Attempt> attempts;
     const CardDefId champ = deck.chosen_champion;
-    if (medoid >= 0) {
+    if (anchor_from_list) {
         attempts.push_back({anchor_battlefields, anchor_runes, anchor_sideboard, champ, "anchor"});
         attempts.push_back({anchor_battlefields, anchor_runes, {}, champ, "anchor, no sideboard"});
         attempts.push_back({shell.battlefields, shell.rune_deck, anchor_sideboard, champ, "shell"});
@@ -2107,7 +2131,10 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
         std::ostringstream a;
         a << "Build mode: " << toString(options.mode) << ". Region filter: " << built.region_filter << " ("
           << built.region_lists << (built.region_lists == 1 ? " saved list" : " saved lists") << "). ";
-        if (medoid >= 0) {
+        if (options.start_deck) {
+            a << "Anchor: the start list " << built.anchor_list << ". Playrates p_meta from "
+              << built.playrate_lists << " lists.";
+        } else if (medoid >= 0) {
             a << "Archetype " << (built.archetype_index + 1) << " of " << built.cluster_count << ": "
               << built.cluster_size << (built.cluster_size == 1 ? " list" : " lists")
               << ", mean weighted-Jaccard distance " << fixed(built.cluster_mean_distance, 3)
@@ -2134,8 +2161,8 @@ DeckBuild buildMetaDeck(const CardDB& db, const std::string& legend_query,
     for (std::string& note : built.notes) {
         if (note.rfind("Sideboard:", 0) == 0) {
             note = "Sideboard: " + std::to_string(deck.sideboard.size()) +
-                   (medoid >= 0 ? ". Taken from the anchor list when it is legal with this main deck."
-                                : ". Taken from the legacy shell when it is legal with this main deck.");
+                   (anchor_from_list ? ". Taken from the anchor list when it is legal with this main deck."
+                                     : ". Taken from the legacy shell when it is legal with this main deck.");
         }
     }
     built.notes.insert(built.notes.begin(), head.begin(), head.end());

@@ -2,6 +2,7 @@
 /// halving gauntlet with paired-seed seat swaps (PR 3).
 ///
 ///   deck_explorer --legend "Kai'Sa, Daughter of the Void" [--region NA,EU]
+///                 [--candidate FILE]... [--baseline NAME]
 ///                 [--legality-date 20261123] [--gauntlet anchor|meta[:N]|PATH[,PATH...]]
 ///                 [--threads N] [--seed 1]
 ///                 [--stage1-pairs 10] [--stage2-pairs 15] [--stage3-pairs 25]
@@ -28,9 +29,11 @@
 
 #include <unistd.h>
 
+#include <chrono>
 #include <cstdlib>
 #include <filesystem>
 #include <fstream>
+#include <iomanip>
 #include <iostream>
 #include <map>
 #include <memory>
@@ -48,6 +51,7 @@ namespace {
 
 const char* kUsage =
     "Usage: deck_explorer --legend \"Champion, Title\" [options]\n"
+    "       deck_explorer --candidate FILE [--candidate FILE]... --gauntlet meta[:N]|PATH [options]\n"
     "\n"
     "Builds up to 8 candidate decks for the legend (anchor, legacy, ranked_b3,\n"
     "ranked_b6, sleeper_b4, sleeper_b6, sleeper_agg, alt_archetype), drops\n"
@@ -56,14 +60,33 @@ const char* kUsage =
     "every opponent). Stage 3 collects per-card telemetry; a Wilson 95% /\n"
     "paired-delta gate decides PROMOTE / INCONCLUSIVE / KEEP_BASELINE.\n"
     "\n"
+    "Every --candidate list joins the final stage without playing the earlier\n"
+    "ones. The first is where the swap builds (ranked_b3 ... sleeper_agg)\n"
+    "start instead of the cluster medoid, and the baseline the verdicts\n"
+    "compare with unless --baseline names another candidate.\n"
+    "\n"
+    "One line per finished matchup goes to stderr (not with --json):\n"
+    "  matchup | STAGE | AGENT | CANDIDATE | OPPONENT | W-L-D-T w-l-d-t | errors E | games G\n"
+    "          | took Ss | elapsed Ss\n"
+    "(elapsed counts from the start of stage 1). The run exits 1, after writing\n"
+    "its report, when games the engine did not finish exceed 1% of the games\n"
+    "played by the end of a stage.\n"
+    "\n"
     "Options:\n"
-    "  --legend NAME            target legend (required)\n"
+    "  --legend NAME            target legend (required without --candidate;\n"
+    "                           with it, taken from the first candidate)\n"
+    "  --candidate FILE         a deck list to evaluate (repeatable); named by\n"
+    "                           file stem, legal on --legality-date, of the\n"
+    "                           legend; needs --gauntlet meta[:N] or deck files\n"
+    "  --baseline NAME          the candidate the verdicts compare with (default:\n"
+    "                           the first --candidate, else anchor; head-to-head\n"
+    "                           takes only anchor)\n"
     "  --region CODES           ALL (default) or NA,EU,APAC,AU,ONLINE,UNKNOWN\n"
     "  --legality-date D        YYYYMMDD (default 20261123; 0 = today, UTC)\n"
     "  --gauntlet SPEC          anchor (default: head-to-head vs anchor),\n"
     "                           meta[:N] (top N legal post-ban legends, default 4),\n"
     "                           or deck list files / directories, comma-separated\n"
-    "  --opponents SPEC         same as --gauntlet\n"
+    "  --opponents SPEC         same as --gauntlet (with --candidate: required)\n"
     "  --list-root DIR          saved-list root (repeatable; default: discovered)\n"
     "  --threads N              worker threads per batch (default 1)\n"
     "  --seed S                 base seed, >= 1 (default 1): pair p uses seed S+p\n"
@@ -156,13 +179,14 @@ int toInt(const std::string& flag, const std::string& v) {
 int main(int argc, char** argv) {
     std::map<std::string, std::string> opt;
     std::vector<std::string> list_roots;
+    std::vector<std::string> candidate_files;
     std::set<std::string> bool_flags = {"--json", "--help", "-h"};
     std::set<std::string> value_flags = {
         "--legend", "--region", "--legality-date", "--gauntlet", "--opponents", "--threads",
         "--seed", "--stage1-pairs", "--stage2-pairs", "--stage3-pairs", "--stage1-agent",
         "--stage2-agent", "--stage3-agent", "--stage2-sims", "--stage3-sims", "--stage2-select",
         "--out-deck",
-        "--out-dir", "--list-root", "--telemetry-top"};
+        "--out-dir", "--list-root", "--telemetry-top", "--candidate", "--baseline"};
     try {
         for (int i = 1; i < argc; ++i) {
             std::string a = argv[i];
@@ -183,13 +207,20 @@ int main(int argc, char** argv) {
                 v = argv[++i];
             }
             if (a == "--list-root") list_roots.push_back(v);
+            else if (a == "--candidate") candidate_files.push_back(v);
             else opt[a] = v;
         }
         if (opt.count("--help") || opt.count("-h")) {
             std::cout << kUsage;
             return 0;
         }
-        if (!opt.count("--legend")) throw std::invalid_argument("--legend is required");
+        if (!opt.count("--legend") && candidate_files.empty())
+            throw std::invalid_argument("--legend is required without --candidate");
+        const std::string g = opt.count("--gauntlet") ? opt["--gauntlet"]
+                            : (opt.count("--opponents") ? opt["--opponents"] : "anchor");
+        if (!candidate_files.empty() && (g == "anchor" || g.empty()))
+            throw std::invalid_argument(
+                "--candidate needs --gauntlet meta[:N] or deck files; head-to-head plays the anchor");
     } catch (const std::exception& e) {
         std::cerr << "deck_explorer: " << e.what() << "\n\n" << kUsage;
         return 2;
@@ -200,7 +231,6 @@ int main(int argc, char** argv) {
         const CardDB& db = cards.db;
         const CardRegistry& registry = cards.registry;
 
-        const std::string legend = opt["--legend"];
         DeckBuildOptions base;
         if (opt.count("--region")) {
             const RegionFilter f = RegionFilter::parse(opt["--region"]);
@@ -210,6 +240,12 @@ int main(int argc, char** argv) {
         if (base.legality_date == 0) base.legality_date = resolveLegalityDate(0);
         if (list_roots.empty()) list_roots = discoverDeckListRoots();
         base.list_roots = list_roots;
+
+        const std::vector<Candidate> files =
+            loadCandidateFiles(db, candidate_files, opt.count("--legend") ? opt["--legend"] : std::string(),
+                               base.legality_date);
+        const std::string legend =
+            opt.count("--legend") ? opt["--legend"] : legendListName(db, files.front().build.deck.legend);
 
         const int threads = opt.count("--threads") ? toInt("--threads", opt["--threads"]) : 1;
         const int seed = opt.count("--seed") ? toInt("--seed", opt["--seed"]) : 1;
@@ -247,13 +283,17 @@ int main(int argc, char** argv) {
 
         // ── Candidates ────────────────────────────────────────────────────
         progress("Building candidates for " + legend + "...");
-        std::vector<Candidate> candidates = generateCandidates(db, legend, base, list_roots);
+        std::vector<Candidate> candidates = generateCandidates(db, legend, base, list_roots, files);
+        const std::string gspec = opt.count("--gauntlet") ? opt["--gauntlet"]
+                                : (opt.count("--opponents") ? opt["--opponents"] : "anchor");
+        const bool head_to_head = gspec == "anchor" || gspec.empty();
+        // A bad --baseline fails here, before the gauntlet is built.
+        const std::string baseline =
+            resolveBaseline(candidates, opt.count("--baseline") ? opt["--baseline"] : std::string(), head_to_head);
 
         // ── Gauntlet ──────────────────────────────────────────────────────
-        std::string gspec = opt.count("--gauntlet") ? opt["--gauntlet"]
-                          : (opt.count("--opponents") ? opt["--opponents"] : "anchor");
         std::vector<Entrant> opponents;
-        if (gspec == "anchor" || gspec.empty()) {
+        if (head_to_head) {
             // head-to-head vs the anchor
         } else if (gspec == "meta" || gspec.rfind("meta:", 0) == 0) {
             const int n = gspec == "meta" ? 4 : toInt("--gauntlet meta:N", gspec.substr(5));
@@ -281,6 +321,20 @@ int main(int argc, char** argv) {
         ExplorerConfig cfg;
         cfg.base_seed = static_cast<uint64_t>(seed);
         cfg.stages = stages;
+        cfg.baseline = baseline;
+        const auto stages_start = std::chrono::steady_clock::now();
+        cfg.on_matchup = [&](const MatchupProgress& p) {
+            const MatchupResult& m = p.result;
+            const double elapsed =
+                std::chrono::duration<double>(std::chrono::steady_clock::now() - stages_start).count();
+            std::ostringstream line;
+            line << std::fixed << std::setprecision(1) << "matchup | " << p.stage << " | " << p.agent << " | "
+                 << p.candidate << " | " << m.opponent << " | W-L-D-T " << m.wins << "-" << m.losses << "-"
+                 << m.draws << "-" << m.timeouts << " | errors " << m.errors << " | games "
+                 << (m.wins + m.losses + m.draws + m.timeouts + m.errors) << " | took " << p.seconds
+                 << "s | elapsed " << elapsed << "s";
+            progress(line.str());
+        };
         progress("Running " + std::to_string(stages.size()) + " stages over " +
                  std::to_string(candidates.size()) + " candidate(s)...");
         const ExplorerReport report = runSuccessiveHalving(candidates, opponents, runner, cfg);
@@ -295,9 +349,10 @@ int main(int argc, char** argv) {
         const std::string json_text = reportJson(db, report, ctx);
         std::cout << (json ? json_text + "\n" : table);
 
+        // A failed run recommends nothing: its report says why it stopped.
         const Candidate* rec = nullptr;
         for (const Candidate& c : candidates)
-            if (c.name == report.recommended) rec = &c;
+            if (!report.failed && c.name == report.recommended) rec = &c;
         if (opt.count("--out-deck") && rec) {
             std::ofstream out(opt["--out-deck"]);
             if (!out) throw std::runtime_error("cannot write " + opt["--out-deck"]);
@@ -316,6 +371,10 @@ int main(int argc, char** argv) {
         } else {
             std::error_code ec;
             fs::remove_all(work, ec);
+        }
+        if (report.failed) {
+            std::cerr << "deck_explorer: " << report.failure << "\n";
+            return 1;
         }
         return 0;
     } catch (const std::exception& e) {

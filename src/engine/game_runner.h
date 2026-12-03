@@ -99,6 +99,11 @@ struct AggregateResults {
     /// sizes `games` to the batch and each game writes its own slot (indexed
     /// by game_index; no lock needed). Used for paired-seed comparisons.
     bool record_games = false;
+    /// With `record_games`: a game that throws keeps its slot (`done` false,
+    /// its `seed`, the exception text in `reason`, no telemetry) and the
+    /// batch plays on.
+    /// Off, the batch stops and rethrows the first exception.
+    bool record_failures = false;
     std::vector<GameRecord> games;
 };
 
