@@ -319,9 +319,18 @@ TEST_F(PerfEngineGame, AListenerAttachedInMidGameIsHandedWhatOneAttachedFromTheS
 
 // 6.1 — building no log line changes nothing about the game: the same seed
 // and the same choices lead through the same decisions to the same end with
-// and without a listener.
+// and without a listener. Each game must also be long enough to mean
+// something: it runs to a result (a player reached the Victory Score and
+// won, CR 194.2), at least one decision was applied, the listener heard
+// more lines than decisions (every decision logs a DECISION line), and
+// more than 1000 lines in that game.
+//
+// #56 (2026-11-30) dropped cards banned from 2026-11-23 from fiora.txt and
+// yi_rebuild.txt. The same seeds then play different legal games, and
+// seed 5 shortened to 811 lines, under the per-game bar. Seed 2 (1700
+// lines on the current lists) replaces it; seed 42 (1332 lines) stays.
 TEST_F(PerfEngineGame, AGameIsTheSameWithAndWithoutAListener) {
-    for (const uint64_t seed : {5u, 42u}) {
+    for (const uint64_t seed : {2u, 42u}) {
         Game heard_game(seed, seed + 100);
         Heard heard(heard_game.bus);
         while (heard_game.advance(1000)) {}
@@ -329,7 +338,12 @@ TEST_F(PerfEngineGame, AGameIsTheSameWithAndWithoutAListener) {
         while (silent.advance(1000)) {}
         const GameState& a = heard_game.engine->state();
         const GameState& b = silent.engine->state();
-        EXPECT_GT(heard.lines.size(), 1000u);
+        EXPECT_TRUE(a.game_over) << "seed " << seed << ": the game ran to a result";
+        EXPECT_NE(a.winner, PlayerId::None) << "seed " << seed;
+        EXPECT_GT(heard_game.applied, 0) << "seed " << seed;
+        EXPECT_GT(heard.lines.size(), static_cast<size_t>(heard_game.applied))
+            << "seed " << seed << ": the listener heard a line for every decision";
+        EXPECT_GT(heard.lines.size(), 1000u) << "seed " << seed;
         EXPECT_EQ(a.action_history, b.action_history) << "seed " << seed;
         EXPECT_EQ(a.winner, b.winner);
         EXPECT_EQ(a.turn.turn_number, b.turn.turn_number);
