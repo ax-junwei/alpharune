@@ -201,6 +201,9 @@ void dumpRegistry(const CardDB& db, const std::string& path) {
                 {"keywords", kw},
             }},
         });
+        // The tag a deck list writes before a legend's name ("Kennen, Heart of
+        // the Tempest"); a legend with two tags is not always named by its first.
+        if (d.card_type == CardType::Legend) cards.back()["champion_tag"] = d.legendChampionTag();
     }
     json out = {
         {"version", 1},
