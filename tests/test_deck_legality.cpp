@@ -3,10 +3,9 @@
 // training.legality_date default and each configs/*.json's legality_date
 // (whose deck pools are checked on it as well).
 //
-// Built as its own binary, riftbound_deck_legality_tests: riftbound_tests
-// does not compile at present (testing::Message << StrongId ambiguity in
-// tests/cards/card_test_fixture.h), and a check that every training and test
-// fixture deck is legal should run regardless.
+// Built as its own binary, riftbound_deck_legality_tests, so a check that every
+// training and test fixture deck is legal runs without the whole of
+// riftbound_tests.
 //
 //   RIFTBOUND_ROOT=. ./build/riftbound_deck_legality_tests
 

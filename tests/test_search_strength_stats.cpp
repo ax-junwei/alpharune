@@ -102,4 +102,32 @@ TEST(SearchStrengthFlags, WholeNumbersOnly) {
     EXPECT_THROW(parseWholeNumber("--games", ""), std::invalid_argument);
 }
 
+TEST(SearchStrengthFlags, RejectsSpaceAndPlusAndOutOfRange) {
+    // stoll alone accepts all of these.
+    for (const char* bad : {" 5", "\t5", "+5", "5 ", "- 5", "-", "+", "--5", "0x10", "1e3", "5.0"})
+        EXPECT_THROW(parseWholeNumber("--pairs", bad), std::invalid_argument) << "'" << bad << "'";
+    EXPECT_EQ(parseWholeNumber("--seed", "-3"), -3);
+    EXPECT_EQ(parseWholeNumber("--seed", "0"), 0);
+
+    // Range: [lo, hi] inclusive; a number too big for long long is a range error too.
+    EXPECT_EQ(parseWholeNumber("--pairs", "2147483647", 0, 2147483647), 2147483647);
+    EXPECT_EQ(parseWholeNumber("--pairs", "0", 0, 2147483647), 0);
+    EXPECT_THROW(parseWholeNumber("--pairs", "2147483648", 0, 2147483647), std::invalid_argument);
+    EXPECT_THROW(parseWholeNumber("--pairs", "-1", 0, 2147483647), std::invalid_argument);
+    EXPECT_THROW(parseWholeNumber("--pairs", "99999999999999999999"), std::invalid_argument);
+    try {
+        parseWholeNumber("--pairs", "99999999999", 0, 2147483647);
+        ADD_FAILURE() << "accepted";
+    } catch (const std::invalid_argument& e) {
+        EXPECT_STREQ(e.what(),
+                     "--pairs must be between 0 and 2147483647, got '99999999999'");
+    }
+    try {
+        parseWholeNumber("--pairs", " 5");
+        ADD_FAILURE() << "accepted";
+    } catch (const std::invalid_argument& e) {
+        EXPECT_STREQ(e.what(), "--pairs needs a whole number, got ' 5'");
+    }
+}
+
 }  // namespace riftbound::test::search_strength_stats

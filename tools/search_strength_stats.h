@@ -7,6 +7,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstddef>
+#include <limits>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -106,19 +107,31 @@ inline PairSummary summarizePairs(const std::vector<GameScore>& games) {
     return s;
 }
 
-/// A whole decimal integer (no sign junk, no trailing text), or throws
-/// std::invalid_argument naming the flag: `--pairs abc` → "--pairs needs a
-/// whole number, got 'abc'".
-inline long long parseWholeNumber(const std::string& flag, const std::string& v) {
-    std::size_t used = 0;
+/// A whole decimal integer in [lo, hi]: optional '-', then digits only (no
+/// leading space, no '+', no trailing text), or throws std::invalid_argument
+/// naming the flag: `--pairs abc` -> "--pairs needs a whole number, got 'abc'";
+/// `--pairs 99999999999` -> "--pairs must be between 0 and 2147483647, got
+/// '99999999999'".
+inline long long parseWholeNumber(const std::string& flag, const std::string& v,
+                                  long long lo = std::numeric_limits<long long>::min(),
+                                  long long hi = std::numeric_limits<long long>::max()) {
+    const std::size_t first = (!v.empty() && v[0] == '-') ? 1 : 0;
+    bool digits = v.size() > first;
+    for (std::size_t i = first; i < v.size(); ++i)
+        if (v[i] < '0' || v[i] > '9') digits = false;
     long long n = 0;
-    try {
-        n = std::stoll(v, &used);
-    } catch (const std::exception&) {
-        used = 0;
+    bool fits = digits;
+    if (digits) {
+        try {
+            n = std::stoll(v);
+        } catch (const std::out_of_range&) {
+            fits = false;
+        }
     }
-    if (v.empty() || used != v.size())
-        throw std::invalid_argument(flag + " needs a whole number, got '" + v + "'");
+    if (!digits) throw std::invalid_argument(flag + " needs a whole number, got '" + v + "'");
+    if (!fits || n < lo || n > hi)
+        throw std::invalid_argument(flag + " must be between " + std::to_string(lo) + " and " +
+                                    std::to_string(hi) + ", got '" + v + "'");
     return n;
 }
 

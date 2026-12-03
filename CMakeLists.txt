@@ -811,7 +811,7 @@ file(GLOB_RECURSE RIFTBOUND_TEST_SOURCES CONFIGURE_DEPENDS
 # part of riftbound_tests either way: that binary does not link LibTorch.
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_v3_model_forward\\.cpp$")
 # The deck legality check is its own binary (riftbound_deck_legality_tests,
-# below), so it builds and runs while riftbound_tests does not compile.
+# below), so it builds and runs without the whole riftbound_tests binary.
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_deck_legality\\.cpp$")
 # The Gumbel math goldens likewise (riftbound_gumbel_tests, below).
 list(FILTER RIFTBOUND_TEST_SOURCES EXCLUDE REGEX "test_gumbel\\.cpp$")
@@ -908,8 +908,8 @@ include(GoogleTest)
 gtest_discover_tests(riftbound_tests)
 
 # Every decks/*.txt is legal on 20261123 (tests/test_deck_legality.cpp; an
-# explicit allowlist names the exceptions). Kept out of riftbound_tests,
-# which does not compile at present.
+# explicit allowlist names the exceptions). Kept out of riftbound_tests so it
+# builds and runs on its own.
 add_executable(riftbound_deck_legality_tests tests/test_deck_legality.cpp)
 target_link_libraries(riftbound_deck_legality_tests PRIVATE riftbound_core GTest::gtest_main)
 riftbound_enable_warnings(riftbound_deck_legality_tests)
@@ -919,7 +919,7 @@ gtest_discover_tests(riftbound_deck_legality_tests
 
 # Gumbel root-search math (agents/gumbel.h): mctx visit schedules and
 # hand-worked v_mix / sigma / pi' goldens. Its own binary, like the deck
-# legality check, while riftbound_tests does not compile.
+# legality check, so it builds and runs without riftbound_tests.
 add_executable(riftbound_gumbel_tests tests/test_gumbel.cpp)
 target_link_libraries(riftbound_gumbel_tests PRIVATE riftbound_core GTest::gtest_main)
 riftbound_enable_warnings(riftbound_gumbel_tests)
@@ -927,7 +927,14 @@ gtest_discover_tests(riftbound_gumbel_tests)
 
 # WorldSampler Chosen-Champion pointer: follows the card when a floating
 # (or own-deck) champion is moved, and WorldSampler::check reports a stale
-# pointer. Its own binary while riftbound_tests does not compile.
+# pointer. Its own binary, so it builds and runs without riftbound_tests.
+add_executable(riftbound_determinizer_tests tests/test_sampler_champion_pointer.cpp)
+target_link_libraries(riftbound_determinizer_tests PRIVATE riftbound_core GTest::gtest_main)
+riftbound_enable_warnings(riftbound_determinizer_tests)
+gtest_discover_tests(riftbound_determinizer_tests
+    PROPERTIES ENVIRONMENT "RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
+
 # tools/search_strength_stats.h: --pairs layout and per-pair statistics.
 # Header-only; needs no engine.
 add_executable(riftbound_search_strength_tests tests/test_search_strength_stats.cpp)
@@ -935,13 +942,6 @@ target_include_directories(riftbound_search_strength_tests PRIVATE ${CMAKE_CURRE
 target_link_libraries(riftbound_search_strength_tests PRIVATE GTest::gtest_main)
 riftbound_enable_warnings(riftbound_search_strength_tests)
 gtest_discover_tests(riftbound_search_strength_tests)
-
-add_executable(riftbound_determinizer_tests tests/test_sampler_champion_pointer.cpp)
-target_link_libraries(riftbound_determinizer_tests PRIVATE riftbound_core GTest::gtest_main)
-riftbound_enable_warnings(riftbound_determinizer_tests)
-gtest_discover_tests(riftbound_determinizer_tests
-    PROPERTIES ENVIRONMENT "RIFTBOUND_ROOT=${PROJECT_SOURCE_DIR}"
-    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR})
 
 # Id kinds do not mix (plan item 5.5). Each case of
 # tests/compile_fail/strong_id_mix.cc is compiled on its own, syntax only:

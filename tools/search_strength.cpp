@@ -42,6 +42,7 @@
 
 #include "open_spiel/algorithms/mcts.h"
 
+#include <limits>
 #include <algorithm>
 #include <atomic>
 #include <chrono>
@@ -61,6 +62,7 @@ using namespace riftbound;
 using riftbound::search_strength::gameLayout;
 using riftbound::search_strength::GameScore;
 using riftbound::search_strength::parseWholeNumber;
+constexpr long long kMaxCount = std::numeric_limits<int>::max();
 using riftbound::search_strength::summarizePairs;
 using riftbound::search_strength::wilson;
 
@@ -186,16 +188,16 @@ int main(int argc, char** argv) {
             if (k == "--a") a_spec = next();
             else if (k == "--b") b_spec = next();
             else if (k == "--games") {
-                games = static_cast<int>(parseWholeNumber(k, next()));
+                games = static_cast<int>(parseWholeNumber(k, next(), 0, kMaxCount));
                 games_set = true;
             } else if (k == "--pairs") {
-                pairs = static_cast<int>(parseWholeNumber(k, next()));
+                pairs = static_cast<int>(parseWholeNumber(k, next(), 0, kMaxCount));
                 pairs_set = true;
             } else if (k == "--seed") {
                 const long long v = parseWholeNumber(k, next());
                 if (v < 0) throw std::invalid_argument("--seed must be >= 0");
                 seed = static_cast<uint64_t>(v);
-            } else if (k == "--threads") threads = static_cast<int>(parseWholeNumber(k, next()));
+            } else if (k == "--threads") threads = static_cast<int>(parseWholeNumber(k, next(), 0, kMaxCount));
             else if (k == "--deck-dir") deck_dir = next();
             else if (k == "--game-mode") format = matchFormatFromString(next());
             else if (k == "--help" || k == "-h") { std::printf("%s", kUsage); return 0; }

@@ -7,6 +7,7 @@
 #include <concepts>
 #include <cstdint>
 #include <functional>
+#include <ios>
 #include <limits>
 #include <string>
 #include <variant>
@@ -83,8 +84,14 @@ public:
     friend constexpr bool operator==(StrongId a, InvalidId) noexcept { return !a.valid(); }
 
     /// Prints the number, as a plain integer id did.
+    /// Only for the standard streams (anything derived from std::ios_base). An
+    /// unconstrained `Stream` also matches testing::Message, whose own member
+    /// `operator<<(const T&)` it then ties with: every `Message() << id` in a
+    /// test was ambiguous. gtest prints an id through its own universal
+    /// printer, which finds this operator on the underlying std::ostream.
     template <class Stream>
-        requires requires(Stream& os, uint32_t n) { os << n; }
+        requires std::derived_from<Stream, std::ios_base> &&
+                 requires(Stream& os, uint32_t n) { os << n; }
     friend Stream& operator<<(Stream& os, StrongId id) {
         os << id.v_;
         return os;

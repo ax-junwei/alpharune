@@ -25,7 +25,9 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <concepts>
 #include <initializer_list>
+#include <ios>
 #include <mutex>
 #include <set>
 #include <string>
@@ -194,9 +196,11 @@ public:
         return p_->substr(std::forward<A>(a)...);
     }
 
-    /// Prints as the value does.
+    /// Prints as the value does. Standard streams only (see StrongId): an
+    /// unconstrained Stream ties with testing::Message::operator<<.
     template <class Stream>
-        requires requires(Stream& os, const T& v) { os << v; }
+        requires std::derived_from<Stream, std::ios_base> &&
+                 requires(Stream& os, const T& v) { os << v; }
     friend Stream& operator<<(Stream& os, const Interned& v) {
         os << *v.p_;
         return os;
