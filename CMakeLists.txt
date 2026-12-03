@@ -134,7 +134,7 @@ set(RIFTBOUND_BUILD_OPENSPIEL ON CACHE INTERNAL "" FORCE)
 
 # ─── Dependencies ─────────────────────────────────────────────────────────────
 
-find_package(Boost REQUIRED COMPONENTS program_options filesystem system context)
+find_package(Boost REQUIRED COMPONENTS program_options filesystem context)
 find_package(Threads REQUIRED)
 
 # nlohmann_json: prefer system. If RIFTBOUND_BUILD_OPENSPIEL=ON, OpenSpiel's
@@ -349,7 +349,6 @@ endif()
 # (required for them to share one precompiled header).
 set(RIFTBOUND_CORE_LIBS
     Boost::boost
-    Boost::system
     Boost::context   # userspace fibers for the engine's step machine
     Threads::Threads
     nlohmann_json::nlohmann_json
@@ -580,7 +579,6 @@ if(RIFTBOUND_HAVE_LIBTORCH)
         riftbound_training
         open_spiel_core
         Boost::program_options
-        Boost::system
         absl::algorithm absl::flags absl::flags_parse absl::flat_hash_map
         absl::optional absl::random_random absl::str_format absl::strings absl::time
     )
@@ -704,7 +702,6 @@ target_link_libraries(riftbound PRIVATE
     riftbound_core
     open_spiel_core
     Boost::program_options
-    Boost::system
     Boost::filesystem
     # abseil — OpenSpiel uses a directory-level link_libraries() that doesn't
     # propagate to consumers, so we replicate the list here. Mirrors the set
