@@ -275,8 +275,9 @@ TEST(DeckPoolValidationTest, AnIllegalPoolDeckFailsFastWithItsNameAndErrors) {
     EXPECT_EQ(training::validateDeckPools(pools, 20261123), 20261123);   // the date it used
     EXPECT_EQ(training::validateDeckPools(pools, 0), utcCalendarDate());  // 0: today, UTC
 
-    // yasuo_546.txt is the pinned pre-ban coverage list (Stellacorn Herder).
-    pools.opponent.push_back(repoRoot() + "/decks/yasuo_546.txt");
+    // The pre-ban Yasuo list (3 Stellacorn Herder, banned from 20261123) is
+    // kept as a fixture: legal on 20261122, illegal on 20261123.
+    pools.opponent.push_back(repoRoot() + "/tests/fixtures/decks/yasuo_546_prebans.txt");
     EXPECT_NO_THROW(training::validateDeckPools(pools, 20261122));
     const int before = legalityDate();
     try {
@@ -285,7 +286,7 @@ TEST(DeckPoolValidationTest, AnIllegalPoolDeckFailsFastWithItsNameAndErrors) {
     } catch (const std::runtime_error& e) {
         const std::string what = e.what();
         EXPECT_NE(what.find("opponent pool"), std::string::npos) << what;
-        EXPECT_NE(what.find("yasuo_546.txt"), std::string::npos) << what;
+        EXPECT_NE(what.find("yasuo_546_prebans.txt"), std::string::npos) << what;
         // One line per distinct error, with its count (3 copies).
         EXPECT_NE(what.find("Banned card in main deck: Stellacorn Herder (x3)"),
                   std::string::npos) << what;

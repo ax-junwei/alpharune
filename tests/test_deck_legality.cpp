@@ -51,16 +51,13 @@ int previousDay(int yyyymmdd) {
 /// The day before the bans: the allowlisted lists are legal on it.
 const int kDayBeforeBans = previousDay(kLegalityDate);
 
-/// Decks allowed to fail on kLegalityDate, with the only errors they may
-/// have. yasuo_546.txt is the testing-phase C1 coverage list for the
-/// Yasuo, Windrider #546 printing (Batch8Test): its Stellacorn Herder
-/// ("When I move, draw 1") is part of what it covers, so it stays as
-/// written and is checked on 20261122, the day before the bans
-/// (Batch8Test.C1_TheCoverageListsAreLegal; also checked below).
+/// Decks allowed to fail on kLegalityDate, with the only errors they may have.
+/// Empty: decks/yasuo_546.txt (the testing-phase C1 coverage list) used to be
+/// here for its 3 Stellacorn Herder, banned from 20261123; it now plays Pakaa
+/// Protector (also "When I move, ...") and is legal on the ban date. The
+/// pre-ban list is kept as tests/fixtures/decks/yasuo_546_prebans.txt.
 const std::map<std::string, std::vector<std::string>>& allowlist() {
-    static const std::map<std::string, std::vector<std::string>> kAllow = {
-        {"yasuo_546.txt", {"Banned card in main deck: Stellacorn Herder"}},
-    };
+    static const std::map<std::string, std::vector<std::string>> kAllow = {};
     return kAllow;
 }
 

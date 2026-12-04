@@ -420,6 +420,22 @@ TEST_F(Batch4aTest, D47_PlayIgnoringCost_RefusesALocationUnitsCannotBePlayedTo) 
     EXPECT_EQ(bfOf(unit), std::optional<BattlefieldId>{bfId(0)});
 }
 
+// Since #30, playIgnoringCost pays through payIgnoredBase -> canAffordWith,
+// which refuses an object whose card_def_id is kInvalidId (it has no card to
+// price); the object stays in the zone it is in. This pins that strictness:
+// a test that needs an effect to play a unit must use a real card.
+TEST_F(Batch4aTest, PlayIgnoringCost_RefusesAnObjectWithNoDefinition) {
+    auto unit = addUnit(P1, kInvalidId, 2, 0);
+    resolveThroughEngine([&](EffectExecutor& exec, GameState&) {
+        exec.banishObject(unit);
+    });
+    ASSERT_FALSE(o(unit).location.has_value()) << "banished";
+    resolveThroughEngine([&](EffectExecutor& exec, GameState&) {
+        EXPECT_FALSE(exec.playIgnoringCost(P1, unit, LocationId{BattlefieldLocation{bfId(0)}}));
+    });
+    EXPECT_FALSE(o(unit).location.has_value()) << "still banished; the play is refused";
+}
+
 TEST_F(Batch4aTest, D62_ThrillOfTheHunt_RockfallPathIsNotOffered) {
     battlefieldCard(1, kRockfallPath);
     auto unit = addUnit(P1, kLoyalPoro);
