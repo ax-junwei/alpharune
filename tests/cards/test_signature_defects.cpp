@@ -52,6 +52,7 @@ protected:
     static constexpr CardDefId kArmory = 23;
     static constexpr CardDefId kMordekaiser = 970;
     static constexpr CardDefId kElderDragon = 680;
+    static constexpr CardDefId kShipyardSkulker = 175;  // 3 [M], no text
 
     GameObject& o(GameObjectId id) { return state.getObject(id); }
 
@@ -269,7 +270,9 @@ TEST_F(SignatureDefectTest, IcathianRain_PaysDeflectEveryTimeTheUnitIsChosen) {
 }
 
 TEST_F(SignatureDefectTest, NoxianGuillotine_AReplayedUnitIsNotTheUnitItChose) {
-    auto unit = addUnit(P1, kInvalidId, 5, 0);
+    // Shipyard Skulker (no text); might kept at 5. An effect play needs a
+    // card definition: since #30, canAffordWith refuses a def-less object.
+    auto unit = addUnit(P1, kShipyardSkulker, 5, 0);
     auto spell = addToHand(P1, kGuillotine);
     EnginePathAgent agent(EnginePathAgent::choosing(unit));
     play(spell, &agent);
@@ -535,9 +538,11 @@ TEST_F(SignatureDefectTest, DeathFromBelow_TheReplayPaysSpellCostIncreases) {
 }
 
 TEST_F(SignatureDefectTest, Chronobreak_TheUnitsAreChosenBeforeAnyoneCanRespond) {
-    auto a = addUnit(P1, kInvalidId, 2, 0);
-    auto b = addUnit(P1, kInvalidId, 2, 1);
-    auto c = addUnit(P1, kInvalidId, 2);
+    // Shipyard Skulker (no text). Chronobreak plays chosen units ignoring
+    // cost; a def-less object is refused (canAffordWith, #30).
+    auto a = addUnit(P1, kShipyardSkulker, 2, 0);
+    auto b = addUnit(P1, kShipyardSkulker, 2, 1);
+    auto c = addUnit(P1, kShipyardSkulker, 2);
     const auto c_born = o(c).zone.incarnation();
     auto spell = addToHand(P1, kChrono);
     state.player(P1).rune_pool.universal_power = 2;
@@ -784,7 +789,7 @@ TEST_F(SignatureDefectTest, DeathFromBelow_LeavingTheTrashSpendsNothing) {
 
 // "Any amount" is not capped. The choice is still made before priority.
 TEST_F(SignatureDefectTest, Chronobreak_AnyAmountIsNotCapped) {
-    auto kept = addUnit(P1, kInvalidId, 2, 0);
+    auto kept = addUnit(P1, kShipyardSkulker, 2, 0);
     auto spell = addToHand(P1, kChrono);
     state.player(P1).rune_pool.universal_power = 21;
     fund(spell);
@@ -822,7 +827,7 @@ TEST_F(SignatureDefectTest, Chronobreak_AnyAmountIsNotCapped) {
 // run into the play-order prompt.
 TEST_F(SignatureDefectTest, Chronobreak_TwentyOneUnitsArePlayedBack) {
     std::vector<GameObjectId> units;
-    for (int i = 0; i < 21; ++i) units.push_back(addUnit(P1, kInvalidId, 1));
+    for (int i = 0; i < 21; ++i) units.push_back(addUnit(P1, kShipyardSkulker, 1));
     auto spell = addToHand(P1, kChrono);
     state.player(P1).rune_pool.universal_power = 21;
     fund(spell);

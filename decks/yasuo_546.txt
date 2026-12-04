@@ -14,7 +14,7 @@ MainDeck:
 3 Tideturner
 3 The Syren
 3 Forgotten Signpost
-3 Stellacorn Herder
+3 Pakaa Protector
 3 Traveling Merchant
 3 Treasure Hunter
 3 Lonely Poro
