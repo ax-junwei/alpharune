@@ -9,6 +9,8 @@
 namespace riftbound::test {
 namespace test_radiance_review {
 
+constexpr CardDefId kShipyardSkulker = 175;  // 3 [M], no text
+
 class RadianceReview : public CardTestFixture {
 protected:
     GameObjectId place(PlayerId owner, CardDefId def_id, int at_bf) {
@@ -375,8 +377,10 @@ public:
 TEST_F(RadianceReview, ChronobreakReplaysEachUnitOnceWhenXIsAtLeastTwo) {
     addRune(P1, Domain::Fury);
     addRune(P1, Domain::Fury);
-    auto first = addUnit(P1, kInvalidId, 2, -1);
-    auto second = addUnit(P1, kInvalidId, 2, 0);
+    // Shipyard Skulker (no text). Chronobreak plays them ignoring cost;
+    // a def-less object is refused (canAffordWith, #30).
+    auto first = addUnit(P1, kShipyardSkulker, 2, -1);
+    auto second = addUnit(P1, kShipyardSkulker, 2, 0);
     state.getObject(first).damage_marked = 1;
     state.getObject(second).damage_marked = 1;
     auto spell = addToHand(P1, 1117);
@@ -1152,7 +1156,7 @@ TEST_F(RadianceReview, HearteningSoulReadiesTheChosenLegendAtFinalization) {
 
 TEST_F(RadianceReview, ChronobreakDoesNotSubstituteTheOwnersBase) {
     state.battlefields[0].blocks_unit_play = true;
-    auto unit = addUnit(P1, kInvalidId, 2, 0);
+    auto unit = addUnit(P1, kShipyardSkulker, 2, 0);
     state.player(P1).rune_pool.universal_power = 1;
     auto spell = addToHand(P1, 1117);
     bool offered_same = false;

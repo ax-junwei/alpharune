@@ -55,6 +55,7 @@ constexpr CardDefId kDragonsRage = 255;
 constexpr CardDefId kStormbringer = 248;
 constexpr CardDefId kDecreeOfInsight = 848;
 constexpr CardDefId kPitRookie = 136;       // a Body unit
+constexpr CardDefId kShipyardSkulker = 175;  // 3 [M], no text
 constexpr CardDefId kAzirSovereign = 497;
 constexpr CardDefId kTornadoWarrior = 886;
 constexpr CardDefId kEvelynnEntrancing = 703;
@@ -1586,7 +1587,9 @@ TEST_F(Batch3Test, G14_AmateurRecitalDoesNotMoveAUnitTemporalBreachBanishedAndRe
         state.battlefields[0].card_object_id = recital;
         state.battlefields[0].controller = P1;
     }
-    auto unit = addUnit(P1, kInvalidId, 3, 0);
+    // Shipyard Skulker (no text, printed 3 [M]). Temporal Breach plays the
+    // unit ignoring cost; a def-less object is refused (canAffordWith, #30).
+    auto unit = addUnit(P1, kShipyardSkulker, 3, 0);
     auto breach = addToHand(P1, kTemporalBreach);
     ps(P1).hand.erase(std::remove(ps(P1).hand.begin(), ps(P1).hand.end(), breach), ps(P1).hand.end());
     o(breach).zone = ZoneType::FacedownZone;
